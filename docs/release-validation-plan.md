@@ -124,6 +124,17 @@ The [first pilot review](seirawan-grant-review.md) replays all 258 uploaded
 games and records the next cost-bracket, opening and independent-design work.
 Its six current movements are not frozen as the final six release grants.
 
+The next [independent grant design screen](grant-design-screen.md) declares
+three full-move/full-capture designs at each nominal cost from 1 to 6. Each
+faces five shared equal-cost board packages over four common cases and both
+physical colors: **720 games**. Native movement priors are frozen per design
+before collection. Keep the untouched-start and pawn-developed cohorts
+separate; the nominal costs remain hypotheses. Its
+`balance:grants:designs` command owns a new directory and changes neither the
+completed pilot nor the active playable roster. Confirm useful survivors
+before settling release costs; grant-aware material fitting remains future
+adapter work.
+
 ## 3. First six-point army experiment
 
 The requested recipe gives **192 compositions**:
