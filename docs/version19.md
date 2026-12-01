@@ -14,6 +14,11 @@ settle costs 1–6 before selecting the launch trio, then explore 7–9 later.
 It is a planning layer; current libraries and research labels
 remain available while cross-level results and human playtesting guide selection.
 
+The current [release validation plan](release-validation-plan.md) filters the
+selected fifteen board designs, tests Seirawan grants at costs 1–6, then
+prepares a 192-composition six-point recipe before targeted puzzle collection.
+These separate research tools retain existing playable and experiment rules.
+
 ## Accepted roster
 
 The final choices are **NAD at L3**, and **NDmW, QcC and Free Boar BsR at L2**.

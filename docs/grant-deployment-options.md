@@ -1,5 +1,10 @@
 # Grant deployment: release design options
 
+The selected release policy is now **Seirawan development gating**. The other
+options below remain design history. Retest grants at costs 1–6 under gating
+before selecting the initial three; existing research drop profiles retain
+their original rules and results. See the [ordered release validation plan](release-validation-plan.md).
+
 Keep the existing own-half, turn-spending, nonchecking drops as **research
 references**. A release grant is a separately tested package of movement,
 purchase cost and deployment rules. The current Warden's 63.61% expanded-roster
@@ -15,7 +20,7 @@ any rule set without changing its balance.
 
 | Policy | Predictability | Balance and implementation implications |
 | --- | --- | --- |
-| **Own second rank** | Eight entry squares: White rank 2, Black rank 7. A pawn must first vacate a square in the normal starting position. | Recommended first trial. Native region setting; retains a separate deployment turn and the no-check rule. A grant can still be held indefinitely. |
+| **Own second rank** | Eight entry squares: White rank 2, Black rank 7. A pawn must first vacate a square in the normal starting position. | Earlier trial option. Native region setting; retains a separate deployment turn and the no-check rule. A grant can still be held indefinitely. |
 | Own first two ranks | Known sixteen-square home zone. | Native setting; offers more activation/defensive choices for weaker grants. Late deployment remains possible. |
 | Own back rank | Entry behind the original army. | Native setting; development opens squares, but weak grants may be trapped behind pawns. |
 | Fixed entry squares | One or several visible recruitment squares, optionally chosen during setup. | Static regions are native. Player-selected regions need setup/profile integration; a later announced-square waiting mechanic would need extra state. |
@@ -28,7 +33,7 @@ square, or coupling a grant to a pawn's first move on rank 2. Such rules need
 matching engine and browser support. An interface-only restriction would leave
 Stockfish searching a different game.
 
-## Recommended first trial: own second rank
+## Earlier trial option: own second rank
 
 ```ini
 pieceDrops = true
@@ -98,8 +103,8 @@ preflight alone does not establish a fair opening comparison.
 
 ## Order of work
 
-1. Compare the feel of optional second-rank drops and development gating.
-   Select a common release deployment policy before tuning nine movements.
+1. Use the selected Seirawan development gating policy for release trials.
+   Keep optional second-rank drops as a separate historical alternative.
 2. Build a separate experimental playable library and clear reserve/gate
    displays. Preserve existing references and active puzzle runtimes.
 3. Validate and balance grant costs 1–6 under that policy, including human

@@ -39,6 +39,11 @@ Use three workers alongside interactive playtesting, or four for a dedicated
 run. Resume the same folder with `--openings 16`, `32` or `64` for total
 coverage; completed games and intermediate reports are retained.
 
+The [release validation tools](docs/release-validation-plan.md) can copy and
+rescore only the proposed fifteen board designs. Use `balance:v19:release`
+for the filtered archive and `balance:grants` for the separate Seirawan pilot.
+The six-point army count and targeted puzzle collection follow after review.
+
 Select the king during setup to buy one nonroyal reserve guard. Starting the game keeps the ordinary royal king and places the guard in reserve. Click a reserve piece, then a highlighted empty square in your own half. A drop spends a turn and cannot give check; captured pieces disappear rather than refill reserves. All ordinary king safety and castling rules still apply.
 
 ## Play Fairy Stockfish

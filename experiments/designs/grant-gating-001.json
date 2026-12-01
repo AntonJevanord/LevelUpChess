@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "seirawan-grant-screen-001",
+  "status": "functional-rule-policy; paired pilot is declared separately",
+  "pilotDeclaration": {
+    "file": "scripts/balance/gated-grants-plan.js",
+    "id": "gated-grants-pilot-001",
+    "comparisons": 129,
+    "scheduledGames": 258
+  },
+  "policy": {
+    "helper": "scripts/balance/grant-gating.js",
+    "deploymentId": "levelup-seirawan-grants-001",
+    "standaloneDrops": false,
+    "originalBackRankOnly": true,
+    "optionalOnDeparture": true,
+    "checkingGates": true,
+    "capturesToHand": false,
+    "oneGrantPerArmy": true,
+    "normalRoyalKingAndCheckmate": true,
+    "forcedOpeningMoves": [],
+    "initialGateRights": "KQBCDFGkqbcdfg"
+  },
+  "candidateGrantIds": [
+    "king.reserve-pawn@6",
+    "king.reserve-bishop@1",
+    "king.grant-wd-level3@1",
+    "king.reserve-king@1",
+    "king.reserve-knight@1",
+    "king.reserve-queen@1"
+  ],
+  "protocol": {
+    "nodes": 40000,
+    "skill": 20,
+    "threads": 1,
+    "hashMb": 32,
+    "maxPlies": 400,
+    "colorPairs": true,
+    "firstPilot": "One initial-position color pair per distinct comparison. Deterministic duplicates at the same settings are not extra opening evidence.",
+    "searchPriorPolicy": "Retain the recorded L1-L3 movement priors. The pilot provisionally scales Warden 563/635 by cost/3 for L4-L6: 751/847, 938/1058 and 1126/1270. These are declared search settings, not measured strengths or validated grant prices.",
+    "opponentPolicy": "Use the separately declared pilot's equal-cost single/two-piece board packages, placements and per-group mappings from the proposed release roster.",
+    "futureOpenings": "Only declare opening batches that preserve meaningful gate choices for both colors. Ordinary forced prefixes can spend gate rights before engine play begins."
+  },
+  "firstPilotBrackets": [
+    { "cost": 1, "boardBudget": "one L1 board upgrade" },
+    { "cost": 2, "boardBudget": "one L2 or two L1 board upgrades" },
+    { "cost": 3, "boardBudget": "one L3 or one L1 plus one L2 board upgrade" },
+    { "cost": 4, "boardBudget": "one L1 plus one L3 or two L2 board upgrades" },
+    { "cost": 5, "boardBudget": "one L2 plus one L3 board upgrade" },
+    { "cost": 6, "boardBudget": "two L3 board upgrades" }
+  ],
+  "requiredBeforeCollection": [
+    "Validate the pilot's frozen comparison armies, exact placements, mappings and applied MG/EG priors.",
+    "Verify native and browser legal-move agreement including both castling-gate forms, lost gates and checking gates.",
+    "Validate that all move/history/report adapters preserve compound gate suffixes rather than treating them as promotions.",
+    "Keep this deployment context separate from historical own-half-drop results and references."
+  ]
+}

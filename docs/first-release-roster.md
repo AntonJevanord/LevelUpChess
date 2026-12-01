@@ -13,15 +13,15 @@ engine priors, reference baskets or completed reports.
 | Upgrade family | Level 1 | Level 2 | Level 3 |
 | --- | --- | --- | --- |
 | Pawn | **Strider** | **Flanker** | **Ranger** |
-| Knight | **Cavalier** | **Nightrider** | **Unicorn** |
-| Bishop | **Abbot** | **Templar** | **Crusader** |
-| Rook | **Halberdier** | **Wayfarer — recommendation** | **Vanguard** |
-| Queen | **Huntress** | **Enchantress — recommendation** | **Amazon** |
+| Knight | **Cavalier** | **Nightrider** | **Pegasus** |
+| Bishop | **Acolyte** | **Prelate** | **Crusader** |
+| Rook | **Halberdier** | **Wayfarer** | **Vanguard** |
+| Queen | **Duchess** | **Matriarch** | **Amazon** |
 
-The board choices follow the user's shortlist. L2 rook/queen are still design
-decisions. Three separately selected grants complete the eighteen slots;
-their launch costs need not be 1, 2 and 3. Choose a
-[release deployment policy](grant-deployment-options.md) and settle all six
+These are the user's current fifteen board choices. Three separately selected
+grants complete the eighteen slots;
+their launch costs need not be 1, 2 and 3. Apply the selected
+[Seirawan release deployment policy](grant-deployment-options.md) and settle all six
 lower-cost grant packages before selecting that trio. Upgrading a king purchases a nonroyal reserve piece;
 the ordinary royal king retains its moves, check rules and castling.
 
@@ -31,7 +31,25 @@ compounds. Crusader's blocked knight leg still needs a clear diagram.
 Ranger's quiet orthogonal movement and forward diagonal captures also need
 separate move/capture indicators.
 
-## L2 rook and queen
+## Evidence and alternatives
+
+The [release-roster filter](release-validation-plan.md) recalculates the
+existing cross-level games against only these partners and opponents. The
+uploaded snapshot contains 7,590 paired games across all 120 selected cells;
+equal-cell L1+L2 score is 49.97%. This is a restricted opponent basket, not a
+new experiment or a measured individual piece value.
+
+Cavalier teams score 51.03% in that basket. Scout teams score 47.12% when
+compared with the same selected L2 partners and L3 opponents. Their matchups
+and human readability remain worth reviewing; Cavalier's higher score against
+the full research roster does not automatically make it too strong here.
+
+Keep Herald as an L2 suspect-test candidate, the remaining knights as
+alternatives, and the full/restricted movement choices for Horseman,
+Cataphract and Arbalest on the human-playtest list. None is silently added to
+the selected fifteen or changed by filtering old results.
+
+### Earlier same-tier context
 
 Scores below come from the [completed expanded panels](v19-expanded-panel-review.md).
 They count draws as half a point. Whole-roster and fixed-reference baskets are
@@ -45,11 +63,11 @@ different comparisons; neither is a universal strength rating.
 | Enchantress `QcC` | 52.93% | 56.77% | One added capture pattern; recommended queen. |
 | Matriarch `QsDsNA` | 47.21% | 49.22% | Plausible alternative with more jump components. |
 
-**Tentatively prefer Wayfarer and Enchantress.** Wayfarer's long Betza string
+The current selection is Wayfarer and Matriarch. Wayfarer's long Betza string
 has a relatively short human rule: ordinary rook moves/captures, plus quiet
 jumps to any empty square up to three files and three ranks away. The added jumps
 cannot capture. A diagram can make that region easier to learn than the code
-suggests. Test whether this works in practice before choosing it over Arbalest.
+suggests. Test whether this works in practice alongside Arbalest alternatives.
 
 Full Arbalest remains a useful human-playtest candidate. Keep full and
 restricted revisions distinct. A rarely played backward move can still defend
@@ -64,8 +82,8 @@ evidence separate; no movement changes are approved by this launch proposal.
 
 - **Strider:** 42.51% across the expanded L1 roster. Its simple identity is
   appealing, but check whether it delivers enough value in mixed armies.
-- **Templar:** 57.45% across L2. Watch its coordination with Flanker and its
-  contribution when several purchases share a budget.
+- **Herald and knight alternatives:** use matched selected-roster baskets
+  before proposing movement changes or replacing the chosen Flanker/knights.
 - **Warden:** 63.61% across L3, with a conditional 61.49%–65.72% range. Treat
   its price/deployment strength as an open launch decision. That result uses
   the existing research drop policy; it does not predict a gated or rank-two version.
@@ -105,9 +123,9 @@ candidates and timing remain provisional.
 
 | Wave | Pawn alternative | Knight alternative | Bishop alternative | Rook alternative | Queen alternative | New king grants |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Squire L1 | Jouster or Galloper L2 | Inquisitor L3 | Phantom L1 | Matriarch L2 | Costs 2 and 7 |
-| 2 | Herald L2 | Pegasus or Hippogriff L3 | Acolyte L1 | Arbalest L2 | Nemesis L3 | Costs 4 and 8 |
-| 3 | Horseman L3 | Scout L1 | Prelate L2 | Cataphract L3 | Duchess L1 | Costs 5 and 9 |
+| 1 | Squire L1 | Jouster or Galloper L2 | Inquisitor L3 | Phantom L1 | Enchantress L2 | Costs 2 and 7 |
+| 2 | Herald L2 | Unicorn or Hippogriff L3 | Abbot L1 | Arbalest L2 | Nemesis L3 | Costs 4 and 8 |
+| 3 | Horseman L3 | Scout L1 | Templar L2 | Cataphract L3 | Huntress L1 | Costs 5 and 9 |
 
 This rotates **2/2/1**, **1/2/2** and **2/1/2** board additions across levels
 1/2/3, alongside two grant additions. There is still no second grant at the
@@ -121,30 +139,27 @@ accents to match the release palette after choosing the grant trio; show the
 actual cost as text/badge. Existing research colors and prices remain intact.
 
 There are more named knight candidates than slots: choose one L2 alternative
-to Nightrider and one L3 alternative to Unicorn. A public name does not promise
+to Nightrider and one L3 alternative to Pegasus. A public name does not promise
 a release place; other candidates remain in the workshop. Wraith and the older
 extra pawn/bishop/queen designs likewise retain their experimental identities.
 
 ## Implementation order
 
-1. Record [public names and stable design mappings](piece-names.md). Compare
-   grant deployment policies in isolation, then select the release policy.
-2. Resolve L2 rook/queen and settle all grant packages at costs 1–6 through
-   focused playtesting and engine comparisons. Select the initial three grants
-   and their colors only after that review; develop costs 7–9 later.
-3. Use the [first board-only cross-level panel](v19-cross-level-panel.md) while
-   grant policy is explored. Later declare the grant-inclusive launch-candidate
-   comparisons under the selected release policy, retaining the original
-   reference definitions and all research libraries.
-4. After review, create a separate public roster and presentation aliases.
+1. Filter/copy the existing cross-level evidence for these fifteen designs,
+   keeping exact original mappings, priors and source identities.
+2. Test grants at costs 1–6 under the chosen Seirawan gating policy. Select
+   the initial three grants and their colors after that review; develop 7–9 later.
+3. Run the [six-point recipe experiment](release-validation-plan.md) only
+   after the grant packages and gated move handling are settled.
+4. Create the separate public roster and presentation aliases, including the
+   playable gating choice, save/import, castling and gate-right displays.
    Eighteen custom designs fit the current twenty-custom-type engine limit,
    allowing one combined launch library with all three levels.
 5. Keep later waves in a workshop until selected. The eventual 39-design
    catalogue needs per-game/group allocation of active custom types; it cannot
    be loaded wholesale into a twenty-type profile.
 
-Keep current runtime files stable while puzzle mining is unfinished: its
-receipts pin the browser/native rules facade, which also contains names.
+Keep owned runtime files and published research profiles stable.
 Publish later movement changes as new design revisions with clear change notes
 and retained old games/puzzles. Launch choices remain provisional until the
 cross-level and human reviews are complete.

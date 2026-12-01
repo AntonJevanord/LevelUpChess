@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-release-report-preview-evidence",
+  "reviewedOn": "2026-12-01",
+  "sources": [
+    {
+      "uploadedFileId": "file_00000000ff28820aa751daf16021ba78",
+      "file": "release-roster-001.cross-cells.csv.gz",
+      "rawBytes": 213489,
+      "rawSha256": "e1522bc0a7fd17c5e5575dcd159e72af5d330bf754a53a64dcaf373d9799e3d2",
+      "archiveSha256": "308be8ba9714c2bb2c4368f14e00ffa867509a97598a0318f8c979ef9c845b7f"
+    },
+    {
+      "uploadedFileId": "file_00000000e000820ab3aa76f3c9ebf205",
+      "file": "release-roster-001.uploaded-report.md.gz",
+      "rawBytes": 17892,
+      "rawSha256": "fb693e47b292458441cd2cb8d28f847cb86e7994658c6d13869d4a0e4cae508b",
+      "archiveSha256": "74879b84693e170a7b55da104fe3e4fad88125922f47993bde5f1f103e25b0fd"
+    }
+  ],
+  "scope": "Filtered aggregate CSV preview only. No source histories were uploaded in this turn, no games were copied here and no new games or confidence estimates were collected.",
+  "derived": [
+    {
+      "file": "release-roster-001.report.md",
+      "bytes": 5985,
+      "sha256": "8f541c904399a8cd389e07269709dcca6872cb7f253ce3e4f33c315dc447ee82"
+    },
+    {
+      "file": "release-roster-001.report.json",
+      "bytes": 92303,
+      "sha256": "b63350f5aae0bfc599648b7bcc718ed022a61ed7390e81e50661a507cef0cd24"
+    },
+    {
+      "file": "release-roster-001.matrix.md",
+      "bytes": 2188,
+      "sha256": "936a42c81a19a05d07925ab45b86b6ee2ccbb23837122e1c49d8020ab20a16d2"
+    },
+    {
+      "file": "release-roster-001.cells.csv",
+      "bytes": 19818,
+      "sha256": "0b9db5c04008f7c98cc77369b71b8366c993a2e79837d743c59f30a5c63899cf",
+      "lineEndings": "LF in the retained derived CSV; source CSV bytes remain losslessly archived."
+    }
+  ]
+}
