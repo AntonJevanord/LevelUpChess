@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-grant-static-search-values-query",
+  "reviewedOn": "2026-12-01",
+  "enginePath": "/workspace/LevelUpChess/node_modules/.cache/levelup-native-values/stockfish",
+  "engineSha256": "8ccde8596fb88aa7fbbf1020cc5afa52ef9d1887764275ea8e627ba0227e4f1e",
+  "platform": "linux",
+  "architecture": "x64",
+  "method": "One ordinary chess-derived variant per movement; custom a is nonroyal, both home ranks match the grant profiles, no pieceValueMg/Eg override or purchase level is declared. UCI start and levelupvalues diagnostic only; no go/search command, source match or scored game is run.",
+  "options": {
+    "skill": 20,
+    "threads": 1,
+    "hash": 16
+  },
+  "config": "[grant-followup-value-0:chess]\ncustomPiece1 = a:FimfnD\npieceToCharTable = -\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\n\n[grant-followup-value-1:chess]\ncustomPiece1 = a:FimfW2\npieceToCharTable = -\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\n\n[grant-followup-value-2:chess]\ncustomPiece1 = a:fsNbNfD\npieceToCharTable = -\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\n\n[grant-followup-value-3:chess]\ncustomPiece1 = a:fhNfF\npieceToCharTable = -\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\n\n[grant-followup-value-4:chess]\ncustomPiece1 = a:bhNfK2\npieceToCharTable = -\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\n",
+  "configSha256": "0344a2be3bfcee898204760ebafac649b7e2e5ae1a44e3443f6c9fad8928991d",
+  "rows": [
+    {
+      "movement": "FimfnD",
+      "variant": "grant-followup-value-0",
+      "diagnosticVersion": 1,
+      "white": {
+        "rawMg": 373,
+        "rawEg": 416,
+        "captureMg": 373,
+        "captureEg": 416,
+        "evalMg": 373,
+        "evalEg": 416
+      },
+      "black": {
+        "rawMg": 373,
+        "rawEg": 416,
+        "captureMg": 373,
+        "captureEg": 416,
+        "evalMg": 373,
+        "evalEg": 416
+      }
+    },
+    {
+      "movement": "FimfW2",
+      "variant": "grant-followup-value-1",
+      "diagnosticVersion": 1,
+      "white": {
+        "rawMg": 373,
+        "rawEg": 416,
+        "captureMg": 373,
+        "captureEg": 416,
+        "evalMg": 373,
+        "evalEg": 416
+      },
+      "black": {
+        "rawMg": 373,
+        "rawEg": 416,
+        "captureMg": 373,
+        "captureEg": 416,
+        "evalMg": 373,
+        "evalEg": 416
+      }
+    },
+    {
+      "movement": "fsNbNfD",
+      "variant": "grant-followup-value-2",
+      "diagnosticVersion": 1,
+      "white": {
+        "rawMg": 470,
+        "rawEg": 525,
+        "captureMg": 470,
+        "captureEg": 525,
+        "evalMg": 470,
+        "evalEg": 525
+      },
+      "black": {
+        "rawMg": 470,
+        "rawEg": 525,
+        "captureMg": 470,
+        "captureEg": 525,
+        "evalMg": 470,
+        "evalEg": 525
+      }
+    },
+    {
+      "movement": "fhNfF",
+      "variant": "grant-followup-value-3",
+      "diagnosticVersion": 1,
+      "white": {
+        "rawMg": 569,
+        "rawEg": 637,
+        "captureMg": 569,
+        "captureEg": 637,
+        "evalMg": 569,
+        "evalEg": 637
+      },
+      "black": {
+        "rawMg": 569,
+        "rawEg": 637,
+        "captureMg": 569,
+        "captureEg": 637,
+        "evalMg": 569,
+        "evalEg": 637
+      }
+    },
+    {
+      "movement": "bhNfK2",
+      "variant": "grant-followup-value-4",
+      "diagnosticVersion": 1,
+      "white": {
+        "rawMg": 717,
+        "rawEg": 772,
+        "captureMg": 717,
+        "captureEg": 772,
+        "evalMg": 717,
+        "evalEg": 772
+      },
+      "black": {
+        "rawMg": 717,
+        "rawEg": 772,
+        "captureMg": 717,
+        "captureEg": 772,
+        "evalMg": 717,
+        "evalEg": 772
+      }
+    }
+  ],
+  "ordinaryPieceContext": {
+    "P": {
+      "rawMg": 126,
+      "rawEg": 208,
+      "captureMg": 126,
+      "captureEg": 208,
+      "evalMg": 126,
+      "evalEg": 208
+    },
+    "p": {
+      "rawMg": 126,
+      "rawEg": 208,
+      "captureMg": 126,
+      "captureEg": 208,
+      "evalMg": 126,
+      "evalEg": 208
+    },
+    "N": {
+      "rawMg": 781,
+      "rawEg": 854,
+      "captureMg": 781,
+      "captureEg": 854,
+      "evalMg": 781,
+      "evalEg": 854
+    },
+    "n": {
+      "rawMg": 781,
+      "rawEg": 854,
+      "captureMg": 781,
+      "captureEg": 854,
+      "evalMg": 781,
+      "evalEg": 854
+    },
+    "B": {
+      "rawMg": 825,
+      "rawEg": 915,
+      "captureMg": 825,
+      "captureEg": 915,
+      "evalMg": 825,
+      "evalEg": 915
+    },
+    "b": {
+      "rawMg": 825,
+      "rawEg": 915,
+      "captureMg": 825,
+      "captureEg": 915,
+      "evalMg": 825,
+      "evalEg": 915
+    },
+    "R": {
+      "rawMg": 1276,
+      "rawEg": 1380,
+      "captureMg": 1276,
+      "captureEg": 1380,
+      "evalMg": 1276,
+      "evalEg": 1380
+    },
+    "r": {
+      "rawMg": 1276,
+      "rawEg": 1380,
+      "captureMg": 1276,
+      "captureEg": 1380,
+      "evalMg": 1276,
+      "evalEg": 1380
+    },
+    "Q": {
+      "rawMg": 2538,
+      "rawEg": 2682,
+      "captureMg": 2538,
+      "captureEg": 2682,
+      "evalMg": 2538,
+      "evalEg": 2682
+    },
+    "q": {
+      "rawMg": 2538,
+      "rawEg": 2682,
+      "captureMg": 2538,
+      "captureEg": 2682,
+      "evalMg": 2538,
+      "evalEg": 2682
+    },
+    "K": {
+      "rawMg": 0,
+      "rawEg": 0,
+      "captureMg": 0,
+      "captureEg": 0,
+      "evalMg": 0,
+      "evalEg": 0
+    },
+    "k": {
+      "rawMg": 0,
+      "rawEg": 0,
+      "captureMg": 0,
+      "captureEg": 0,
+      "evalMg": 0,
+      "evalEg": 0
+    }
+  },
+  "policy": "These are automatic native search heuristics to be pinned as controlled priors per movement, not fitted material values, grant purchase costs or balance estimates. The initial-only quiet additions and directional geometry require rule probes independent of this estimator."
+}

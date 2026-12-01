@@ -135,6 +135,14 @@ completed pilot nor the active playable roster. Confirm useful survivors
 before settling release costs; grant-aware material fitting remains future
 adapter work.
 
+The [five-design follow-up](grant-design-followup.md) adds two home-rank quiet
+boosts to F, a forward jump to the half-knight, forward diagonal steps to
+`fhNfF`, and the reversed `bhNfK2` pattern. It collects **200 new games** under
+the same baskets and opening cases. An offline comparison archive reuses the
+completed 720-game screen with its original histories and runtimes. Keep KN
+as a possible level-7 candidate for later; do not reprice old games or repeat
+unchanged designs to fill the new batch.
+
 ## 3. First six-point army experiment
 
 The requested recipe gives **192 compositions**:

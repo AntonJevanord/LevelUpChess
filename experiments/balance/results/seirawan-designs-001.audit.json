@@ -1,0 +1,1730 @@
+{
+  "schemaVersion": 1,
+  "format": "forensic-grant-design-screen-audit-001",
+  "reviewedOn": "2026-12-01",
+  "sourceCodeCommit": "7d0377e5f8d1b9d92a2d7aa1ca5acf7872034df0",
+  "runId": "2fcb511c-0b97-4203-bd92-54c9d0dba276",
+  "planId": "grant-design-screen-001",
+  "planHash": "b73bc08b880b0fdbe925e10250de95120fa974698f404759da0a664b44d8fe22",
+  "engineSha256": "848ad74c3fbc2684e57b42c581ee94e93e5ed832fb536846a37f9dddebbb8b16",
+  "missingOriginalRuntimeManifest": true,
+  "sourceSha256": "18662683a33e36c9bc7fb5917b4a279fef52d8174832b8ac9a895abf549b308c",
+  "reportSha256": "0f1835d9639a0c8f79cdc2136e7b16cf6d41f0d0a1849f6530058f83995f3ba0",
+  "sourceBytes": 3099387,
+  "reportBytes": 26688,
+  "validatedRecords": 720,
+  "scoredGames": 720,
+  "complete": true,
+  "statuses": {
+    "completed": 720,
+    "truncated": 0,
+    "aborted": 0,
+    "error": 0
+  },
+  "historicalErrors": 0,
+  "reportExactAfterNewlineNormalization": true,
+  "groups": [
+    {
+      "id": "l1-forward-man",
+      "movement": "fFfW",
+      "cost": 1,
+      "records": 40,
+      "score": 42.5,
+      "whiteScore": 32.5,
+      "blackScore": 52.5,
+      "wins": 9,
+      "draws": 16,
+      "losses": 15,
+      "deployments": 40,
+      "meanEntryPly": 45.45,
+      "medianEntryPly": 45,
+      "openings": [
+        {
+          "id": "start",
+          "score": 35,
+          "wins": 2,
+          "draws": 3,
+          "losses": 5,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 9,
+            "meanGrantCp": 42.111111111111114,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 1,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-e-pawns",
+          "score": 35,
+          "wins": 2,
+          "draws": 3,
+          "losses": 5,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 9,
+            "meanGrantCp": 56.888888888888886,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 1,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-d-pawns",
+          "score": 45,
+          "wins": 2,
+          "draws": 5,
+          "losses": 3,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 9,
+            "meanGrantCp": 63.888888888888886,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 1,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-g-pawns",
+          "score": 55.00000000000001,
+          "wins": 3,
+          "draws": 5,
+          "losses": 2,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 8,
+            "meanGrantCp": 51.875,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 2,
+            "unavailable": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "l1-ferz",
+      "movement": "F",
+      "cost": 1,
+      "records": 40,
+      "score": 48.75,
+      "whiteScore": 47.5,
+      "blackScore": 50,
+      "wins": 12,
+      "draws": 15,
+      "losses": 13,
+      "deployments": 40,
+      "meanEntryPly": 44.45,
+      "medianEntryPly": 43.5,
+      "openings": [
+        {
+          "id": "start",
+          "score": 55.00000000000001,
+          "wins": 4,
+          "draws": 3,
+          "losses": 3,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 7,
+            "meanGrantCp": 75.42857142857143,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 3,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-e-pawns",
+          "score": 40,
+          "wins": 3,
+          "draws": 2,
+          "losses": 5,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 9,
+            "meanGrantCp": 97.88888888888889,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 1,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-d-pawns",
+          "score": 50,
+          "wins": 3,
+          "draws": 4,
+          "losses": 3,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 6,
+            "meanGrantCp": 80.16666666666667,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 4,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-g-pawns",
+          "score": 50,
+          "wins": 2,
+          "draws": 6,
+          "losses": 2,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 7,
+            "meanGrantCp": 126.42857142857143,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 3,
+            "unavailable": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "l1-half-knight",
+      "movement": "fsNbN",
+      "cost": 1,
+      "records": 40,
+      "score": 41.25,
+      "whiteScore": 45,
+      "blackScore": 37.5,
+      "wins": 7,
+      "draws": 19,
+      "losses": 14,
+      "deployments": 38,
+      "meanEntryPly": 49.21052631578947,
+      "medianEntryPly": 50.5,
+      "openings": [
+        {
+          "id": "start",
+          "score": 35,
+          "wins": 2,
+          "draws": 3,
+          "losses": 5,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 7,
+            "meanGrantCp": 94.71428571428571,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 3,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-e-pawns",
+          "score": 50,
+          "wins": 3,
+          "draws": 4,
+          "losses": 3,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 9,
+            "meanGrantCp": 98,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 1,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-d-pawns",
+          "score": 35,
+          "wins": 1,
+          "draws": 5,
+          "losses": 4,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 8,
+            "meanGrantCp": 87.75,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 2,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-g-pawns",
+          "score": 45,
+          "wins": 1,
+          "draws": 7,
+          "losses": 2,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 9,
+            "meanGrantCp": 111.44444444444444,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 1,
+            "unavailable": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "l2-ferz-side",
+      "movement": "FsW",
+      "cost": 2,
+      "records": 40,
+      "score": 45,
+      "whiteScore": 37.5,
+      "blackScore": 52.5,
+      "wins": 11,
+      "draws": 14,
+      "losses": 15,
+      "deployments": 40,
+      "meanEntryPly": 40.45,
+      "medianEntryPly": 39,
+      "openings": [
+        {
+          "id": "start",
+          "score": 30,
+          "wins": 2,
+          "draws": 2,
+          "losses": 6,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 9,
+            "meanGrantCp": -28.88888888888889,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 1,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-e-pawns",
+          "score": 60,
+          "wins": 4,
+          "draws": 4,
+          "losses": 2,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 6,
+            "meanGrantCp": 6.333333333333333,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 4,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-d-pawns",
+          "score": 50,
+          "wins": 3,
+          "draws": 4,
+          "losses": 3,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 6,
+            "meanGrantCp": -4.333333333333333,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 4,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-g-pawns",
+          "score": 40,
+          "wins": 2,
+          "draws": 4,
+          "losses": 4,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 9,
+            "meanGrantCp": -24.88888888888889,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 1,
+            "unavailable": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "l2-side-horse",
+      "movement": "sWsnN",
+      "cost": 2,
+      "records": 40,
+      "score": 32.5,
+      "whiteScore": 17.5,
+      "blackScore": 47.5,
+      "wins": 8,
+      "draws": 10,
+      "losses": 22,
+      "deployments": 38,
+      "meanEntryPly": 44.63157894736842,
+      "medianEntryPly": 45.5,
+      "openings": [
+        {
+          "id": "start",
+          "score": 40,
+          "wins": 3,
+          "draws": 2,
+          "losses": 5,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 8,
+            "meanGrantCp": -37.375,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 2,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-e-pawns",
+          "score": 30,
+          "wins": 1,
+          "draws": 4,
+          "losses": 5,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 9,
+            "meanGrantCp": -45.111111111111114,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 1,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-d-pawns",
+          "score": 30,
+          "wins": 2,
+          "draws": 2,
+          "losses": 6,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 8,
+            "meanGrantCp": -64.875,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 2,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-g-pawns",
+          "score": 30,
+          "wins": 2,
+          "draws": 2,
+          "losses": 6,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 9,
+            "meanGrantCp": -36.666666666666664,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 1,
+            "unavailable": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "l2-forward-knight-back-ferz",
+      "movement": "fhNbF",
+      "cost": 2,
+      "records": 40,
+      "score": 61.25000000000001,
+      "whiteScore": 60,
+      "blackScore": 62.5,
+      "wins": 18,
+      "draws": 13,
+      "losses": 9,
+      "deployments": 37,
+      "meanEntryPly": 24.054054054054053,
+      "medianEntryPly": 21,
+      "openings": [
+        {
+          "id": "start",
+          "score": 70,
+          "wins": 6,
+          "draws": 2,
+          "losses": 2,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 7,
+            "meanGrantCp": -33.857142857142854,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 3,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-e-pawns",
+          "score": 65,
+          "wins": 5,
+          "draws": 3,
+          "losses": 2,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 8,
+            "meanGrantCp": -18,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 2,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-d-pawns",
+          "score": 55.00000000000001,
+          "wins": 3,
+          "draws": 5,
+          "losses": 2,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 7,
+            "meanGrantCp": 1.8571428571428572,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 3,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-g-pawns",
+          "score": 55.00000000000001,
+          "wins": 4,
+          "draws": 3,
+          "losses": 3,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 5,
+            "meanGrantCp": 0,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 5,
+            "unavailable": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "l3-warden",
+      "movement": "WD",
+      "cost": 3,
+      "records": 40,
+      "score": 47.5,
+      "whiteScore": 42.5,
+      "blackScore": 52.5,
+      "wins": 13,
+      "draws": 12,
+      "losses": 15,
+      "deployments": 40,
+      "meanEntryPly": 34.3,
+      "medianEntryPly": 34.5,
+      "openings": [
+        {
+          "id": "start",
+          "score": 60,
+          "wins": 5,
+          "draws": 2,
+          "losses": 3,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 8,
+            "meanGrantCp": -6.625,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 2,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-e-pawns",
+          "score": 40,
+          "wins": 2,
+          "draws": 4,
+          "losses": 4,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 8,
+            "meanGrantCp": -7,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 2,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-d-pawns",
+          "score": 35,
+          "wins": 2,
+          "draws": 3,
+          "losses": 5,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 6,
+            "meanGrantCp": 17.166666666666668,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 4,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-g-pawns",
+          "score": 55.00000000000001,
+          "wins": 4,
+          "draws": 3,
+          "losses": 3,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 8,
+            "meanGrantCp": 13.625,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 2,
+            "unavailable": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "l3-man",
+      "movement": "K",
+      "cost": 3,
+      "records": 40,
+      "score": 48.75,
+      "whiteScore": 60,
+      "blackScore": 37.5,
+      "wins": 14,
+      "draws": 11,
+      "losses": 15,
+      "deployments": 40,
+      "meanEntryPly": 33.6,
+      "medianEntryPly": 33,
+      "openings": [
+        {
+          "id": "start",
+          "score": 50,
+          "wins": 2,
+          "draws": 6,
+          "losses": 2,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 7,
+            "meanGrantCp": -0.7142857142857143,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 3,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-e-pawns",
+          "score": 50,
+          "wins": 4,
+          "draws": 2,
+          "losses": 4,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 6,
+            "meanGrantCp": -41.833333333333336,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 4,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-d-pawns",
+          "score": 60,
+          "wins": 5,
+          "draws": 2,
+          "losses": 3,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 7,
+            "meanGrantCp": 3.4285714285714284,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 3,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-g-pawns",
+          "score": 35,
+          "wins": 3,
+          "draws": 1,
+          "losses": 6,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 9,
+            "meanGrantCp": -18.444444444444443,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 1,
+            "unavailable": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "l3-camel",
+      "movement": "C",
+      "cost": 3,
+      "records": 40,
+      "score": 47.5,
+      "whiteScore": 52.5,
+      "blackScore": 42.5,
+      "wins": 12,
+      "draws": 14,
+      "losses": 14,
+      "deployments": 40,
+      "meanEntryPly": 15.75,
+      "medianEntryPly": 11,
+      "openings": [
+        {
+          "id": "start",
+          "score": 60,
+          "wins": 5,
+          "draws": 2,
+          "losses": 3,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 7,
+            "meanGrantCp": 37.142857142857146,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 3,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-e-pawns",
+          "score": 45,
+          "wins": 4,
+          "draws": 1,
+          "losses": 5,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 5,
+            "meanGrantCp": 3.8,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 5,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-d-pawns",
+          "score": 40,
+          "wins": 2,
+          "draws": 4,
+          "losses": 4,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 9,
+            "meanGrantCp": 2.111111111111111,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 1,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-g-pawns",
+          "score": 45,
+          "wins": 1,
+          "draws": 7,
+          "losses": 2,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 7,
+            "meanGrantCp": 14.142857142857142,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 3,
+            "unavailable": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "l4-vertical-step-wide-knight",
+      "movement": "FvWsN",
+      "cost": 4,
+      "records": 40,
+      "score": 47.5,
+      "whiteScore": 50,
+      "blackScore": 45,
+      "wins": 11,
+      "draws": 16,
+      "losses": 13,
+      "deployments": 38,
+      "meanEntryPly": 30.973684210526315,
+      "medianEntryPly": 30.5,
+      "openings": [
+        {
+          "id": "start",
+          "score": 55.00000000000001,
+          "wins": 4,
+          "draws": 3,
+          "losses": 3,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 9,
+            "meanGrantCp": 27.666666666666668,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 1,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-e-pawns",
+          "score": 60,
+          "wins": 3,
+          "draws": 6,
+          "losses": 1,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 7,
+            "meanGrantCp": -43.857142857142854,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 3,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-d-pawns",
+          "score": 45,
+          "wins": 4,
+          "draws": 1,
+          "losses": 5,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 5,
+            "meanGrantCp": -32.6,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 5,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-g-pawns",
+          "score": 30,
+          "wins": 0,
+          "draws": 6,
+          "losses": 4,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 8,
+            "meanGrantCp": -21.125,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 2,
+            "unavailable": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "l4-forward-knight-back-king-range",
+      "movement": "fhNbK2",
+      "cost": 4,
+      "records": 40,
+      "score": 48.75,
+      "whiteScore": 47.5,
+      "blackScore": 50,
+      "wins": 15,
+      "draws": 9,
+      "losses": 16,
+      "deployments": 40,
+      "meanEntryPly": 18.6,
+      "medianEntryPly": 16,
+      "openings": [
+        {
+          "id": "start",
+          "score": 60,
+          "wins": 5,
+          "draws": 2,
+          "losses": 3,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 6,
+            "meanGrantCp": -90.16666666666667,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 4,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-e-pawns",
+          "score": 35,
+          "wins": 3,
+          "draws": 1,
+          "losses": 6,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 9,
+            "meanGrantCp": -102.88888888888889,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 1,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-d-pawns",
+          "score": 45,
+          "wins": 3,
+          "draws": 3,
+          "losses": 4,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 8,
+            "meanGrantCp": -79.625,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 2,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-g-pawns",
+          "score": 55.00000000000001,
+          "wins": 4,
+          "draws": 3,
+          "losses": 3,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 6,
+            "meanGrantCp": -45.166666666666664,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 4,
+            "unavailable": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "l4-grounded-knight-dabbaba",
+      "movement": "nNnD",
+      "cost": 4,
+      "records": 40,
+      "score": 31.25,
+      "whiteScore": 30,
+      "blackScore": 32.5,
+      "wins": 7,
+      "draws": 11,
+      "losses": 22,
+      "deployments": 37,
+      "meanEntryPly": 36.108108108108105,
+      "medianEntryPly": 34,
+      "openings": [
+        {
+          "id": "start",
+          "score": 35,
+          "wins": 2,
+          "draws": 3,
+          "losses": 5,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 8,
+            "meanGrantCp": 118.375,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 2,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-e-pawns",
+          "score": 30,
+          "wins": 2,
+          "draws": 2,
+          "losses": 6,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 10,
+            "meanGrantCp": 107.9,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 0,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-d-pawns",
+          "score": 45,
+          "wins": 2,
+          "draws": 5,
+          "losses": 3,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 9,
+            "meanGrantCp": 105.66666666666667,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 1,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-g-pawns",
+          "score": 15,
+          "wins": 1,
+          "draws": 1,
+          "losses": 8,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 8,
+            "meanGrantCp": 99.75,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 2,
+            "unavailable": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "l5-knight-dabbaba",
+      "movement": "ND",
+      "cost": 5,
+      "records": 40,
+      "score": 52.5,
+      "whiteScore": 55.00000000000001,
+      "blackScore": 50,
+      "wins": 16,
+      "draws": 10,
+      "losses": 14,
+      "deployments": 40,
+      "meanEntryPly": 20.65,
+      "medianEntryPly": 20,
+      "openings": [
+        {
+          "id": "start",
+          "score": 25,
+          "wins": 0,
+          "draws": 5,
+          "losses": 5,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 6,
+            "meanGrantCp": -18.666666666666668,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 4,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-e-pawns",
+          "score": 60,
+          "wins": 5,
+          "draws": 2,
+          "losses": 3,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 7,
+            "meanGrantCp": -71.71428571428571,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 3,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-d-pawns",
+          "score": 55.00000000000001,
+          "wins": 4,
+          "draws": 3,
+          "losses": 3,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 7,
+            "meanGrantCp": -88.42857142857143,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 3,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-g-pawns",
+          "score": 70,
+          "wins": 7,
+          "draws": 0,
+          "losses": 3,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 6,
+            "meanGrantCp": -108,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 4,
+            "unavailable": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "l5-knight-alfil",
+      "movement": "NA",
+      "cost": 5,
+      "records": 40,
+      "score": 40,
+      "whiteScore": 57.49999999999999,
+      "blackScore": 22.5,
+      "wins": 12,
+      "draws": 8,
+      "losses": 20,
+      "deployments": 40,
+      "meanEntryPly": 21.3,
+      "medianEntryPly": 22,
+      "openings": [
+        {
+          "id": "start",
+          "score": 35,
+          "wins": 3,
+          "draws": 1,
+          "losses": 6,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 10,
+            "meanGrantCp": -95.4,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 0,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-e-pawns",
+          "score": 35,
+          "wins": 2,
+          "draws": 3,
+          "losses": 5,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 9,
+            "meanGrantCp": -124.11111111111111,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 1,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-d-pawns",
+          "score": 45,
+          "wins": 4,
+          "draws": 1,
+          "losses": 5,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 8,
+            "meanGrantCp": -87.875,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 2,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-g-pawns",
+          "score": 45,
+          "wins": 3,
+          "draws": 3,
+          "losses": 4,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 7,
+            "meanGrantCp": -105.42857142857143,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 3,
+            "unavailable": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "l5-king-dabbaba",
+      "movement": "KD",
+      "cost": 5,
+      "records": 40,
+      "score": 47.5,
+      "whiteScore": 57.49999999999999,
+      "blackScore": 37.5,
+      "wins": 13,
+      "draws": 12,
+      "losses": 15,
+      "deployments": 40,
+      "meanEntryPly": 24.4,
+      "medianEntryPly": 20.5,
+      "openings": [
+        {
+          "id": "start",
+          "score": 45,
+          "wins": 3,
+          "draws": 3,
+          "losses": 4,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 10,
+            "meanGrantCp": -94.7,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 0,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-e-pawns",
+          "score": 50,
+          "wins": 4,
+          "draws": 2,
+          "losses": 4,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 9,
+            "meanGrantCp": -79.88888888888889,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 1,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-d-pawns",
+          "score": 35,
+          "wins": 2,
+          "draws": 3,
+          "losses": 5,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 9,
+            "meanGrantCp": -94.33333333333333,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 1,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-g-pawns",
+          "score": 60,
+          "wins": 4,
+          "draws": 4,
+          "losses": 2,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 9,
+            "meanGrantCp": -107.88888888888889,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 1,
+            "unavailable": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "l6-king-knight",
+      "movement": "KN",
+      "cost": 6,
+      "records": 40,
+      "score": 61.25000000000001,
+      "whiteScore": 62.5,
+      "blackScore": 60,
+      "wins": 19,
+      "draws": 11,
+      "losses": 10,
+      "deployments": 40,
+      "meanEntryPly": 17.25,
+      "medianEntryPly": 15,
+      "openings": [
+        {
+          "id": "start",
+          "score": 60,
+          "wins": 6,
+          "draws": 0,
+          "losses": 4,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 9,
+            "meanGrantCp": 21.666666666666668,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 1,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-e-pawns",
+          "score": 70,
+          "wins": 5,
+          "draws": 4,
+          "losses": 1,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 8,
+            "meanGrantCp": 16.25,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 2,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-d-pawns",
+          "score": 55.00000000000001,
+          "wins": 4,
+          "draws": 3,
+          "losses": 3,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 10,
+            "meanGrantCp": 23.4,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 0,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-g-pawns",
+          "score": 60,
+          "wins": 4,
+          "draws": 4,
+          "losses": 2,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 8,
+            "meanGrantCp": 14.125,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 2,
+            "unavailable": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "l6-king-dabbaba-alfil",
+      "movement": "KDA",
+      "cost": 6,
+      "records": 40,
+      "score": 65,
+      "whiteScore": 95,
+      "blackScore": 35,
+      "wins": 22,
+      "draws": 8,
+      "losses": 10,
+      "deployments": 40,
+      "meanEntryPly": 14.55,
+      "medianEntryPly": 13,
+      "openings": [
+        {
+          "id": "start",
+          "score": 55.00000000000001,
+          "wins": 5,
+          "draws": 1,
+          "losses": 4,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 7,
+            "meanGrantCp": 11.571428571428571,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 3,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-e-pawns",
+          "score": 75,
+          "wins": 7,
+          "draws": 1,
+          "losses": 2,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 9,
+            "meanGrantCp": 39,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 1,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-d-pawns",
+          "score": 70,
+          "wins": 5,
+          "draws": 4,
+          "losses": 1,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 8,
+            "meanGrantCp": 20.375,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 2,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-g-pawns",
+          "score": 60,
+          "wins": 5,
+          "draws": 2,
+          "losses": 3,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 8,
+            "meanGrantCp": 19.125,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 2,
+            "unavailable": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "l6-knight-ferz-alfil",
+      "movement": "NFA",
+      "cost": 6,
+      "records": 40,
+      "score": 58.75,
+      "whiteScore": 67.5,
+      "blackScore": 50,
+      "wins": 17,
+      "draws": 13,
+      "losses": 10,
+      "deployments": 40,
+      "meanEntryPly": 16.25,
+      "medianEntryPly": 14.5,
+      "openings": [
+        {
+          "id": "start",
+          "score": 45,
+          "wins": 3,
+          "draws": 3,
+          "losses": 4,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 8,
+            "meanGrantCp": 59.5,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 2,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-e-pawns",
+          "score": 75,
+          "wins": 6,
+          "draws": 3,
+          "losses": 1,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 10,
+            "meanGrantCp": 37.5,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 0,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-d-pawns",
+          "score": 55.00000000000001,
+          "wins": 4,
+          "draws": 3,
+          "losses": 3,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 9,
+            "meanGrantCp": 21.22222222222222,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 1,
+            "unavailable": 0
+          }
+        },
+        {
+          "id": "open-g-pawns",
+          "score": 60,
+          "wins": 4,
+          "draws": 4,
+          "losses": 2,
+          "coverage": {
+            "represented": 5,
+            "total": 5
+          },
+          "firstSearch": {
+            "cpSamples": 9,
+            "meanGrantCp": 15.666666666666666,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 1,
+            "unavailable": 0
+          }
+        }
+      ]
+    }
+  ],
+  "scope": "All uploaded game histories, SAN, results, opening declarations and diagnostics, gate events, final pockets and rights replay against the reconstructed version-0.19.19 declaration. Original owned run/runtime manifests were not uploaded, so actual original engine invocation and runtime are not independently attested. No new search or game.",
+  "deployments": 708,
+  "completeColorPairs": 360,
+  "openingCoverage": {
+    "start": 180,
+    "open-e-pawns": 180,
+    "open-d-pawns": 180,
+    "open-g-pawns": 180
+  },
+  "attemptCoverage": {
+    "1": 720
+  },
+  "sources": [
+    {
+      "uploadedFileId": "file_0000000060d8820abb9d391f8e0f570d",
+      "file": "seirawan-designs-001.games.jsonl.gz",
+      "rawBytes": 3099387,
+      "rawSha256": "18662683a33e36c9bc7fb5917b4a279fef52d8174832b8ac9a895abf549b308c",
+      "archiveSha256": "30501c487b40ce3daa8006fc4fc231a43ae96a109ad6ee134934136aececbd97"
+    },
+    {
+      "uploadedFileId": "file_00000000c528821088be1570b65c0956",
+      "file": "seirawan-designs-001.uploaded-report.md.gz",
+      "rawBytes": 26688,
+      "rawSha256": "0f1835d9639a0c8f79cdc2136e7b16cf6d41f0d0a1849f6530058f83995f3ba0",
+      "archiveSha256": "72ba74cd5627122a3f94eb519d55465c43356557c3cda7478e0d580bba4b363b"
+    }
+  ]
+}
