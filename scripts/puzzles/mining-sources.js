@@ -5,6 +5,7 @@
 const { createHash } = require('node:crypto');
 const { isDeepStrictEqual } = require('node:util');
 const { positionKey, cancelled } = require('./mate-proof');
+const { pieceMap, pocketLetters } = require('../../src/profile-fen');
 
 const RESULTS = new Set(['1-0', '0-1', '1/2-1/2']);
 const hash = value => createHash('sha256').update(JSON.stringify(value)).digest('hex');
@@ -32,6 +33,33 @@ function planMiningGames(sources, maxGames) {
   // analysis. Profile ordering cannot decide which games enter the sample.
   return [...seen.values()].sort((a, b) => a.id.localeCompare(b.id)).slice(0, maxGames)
     .sort((a, b) => a.context.profile.hash.localeCompare(b.context.profile.hash) || a.id.localeCompare(b.id));
+}
+
+// Allocate the global native-analysis budget before grouping work by profile.
+// Otherwise a 1,200-position cap can be spent on the first 100 of 400 games.
+// Hash-ranked game IDs decide remainders, never a profile's alphabetical order.
+function planMiningBudgets(games, { maxPositions, positionsPerGame } = {}) {
+  if (!Array.isArray(games) || !Number.isSafeInteger(maxPositions) || maxPositions < 1
+    || !Number.isSafeInteger(positionsPerGame) || positionsPerGame < 1 || positionsPerGame > 1000
+    || games.some(game => typeof game?.id !== 'string' || !game.id)
+    || new Set(games.map(game => game.id)).size !== games.length) throw new Error('Choose distinct mining games and positive position budgets.');
+  if (!games.length) return [];
+  const perGame = Math.min(positionsPerGame, Math.floor(maxPositions / games.length));
+  const extra = perGame < positionsPerGame ? Math.min(games.length, maxPositions - perGame * games.length) : 0;
+  const budgets = new Map([...games].sort((a, b) => a.id.localeCompare(b.id))
+    .map((game, index) => [game.id, perGame + Number(index < extra)]));
+  return games.filter(game => budgets.get(game.id) > 0).map(game => ({ ...game, positionsPerGame: budgets.get(game.id) }));
+}
+
+function hasVariantPieces(fen, profile) {
+  // Actual allocated types count, including finite grants still in reserve.
+  // Promoted ordinary pieces and the ordinary royal king do not retain an
+  // upgrade just because an upgraded piece occupied their square earlier.
+  if (!profile?.definitionsByLetter || typeof profile.definitionsByLetter !== 'object'
+    || Array.isArray(profile.definitionsByLetter)) throw new Error('Variant eligibility needs the archived custom-piece mapping.');
+  const types = new Set(Object.keys(profile.definitionsByLetter).map(type => type.toLowerCase()).filter(type => !'pnbrqk'.includes(type)));
+  if (!types.size) return false;
+  return [...pieceMap(fen).values(), ...pocketLetters(fen)].some(piece => types.has(piece.toLowerCase()));
 }
 
 function evenly(rows, count) {
@@ -77,13 +105,13 @@ async function candidatesForMiningGame(game, settings = {}, signal) {
   if (!Number.isSafeInteger(maxMoves) || maxMoves < 1 || maxMoves > 8
     || !Number.isSafeInteger(requested) || requested < 1 || requested > 1000) throw new Error('Choose valid mining move and position bounds.');
   if (signal?.aborted) throw cancelled();
-  const count = Math.max(requested, maxMoves), { context, record } = game;
+  const count = requested, { context, record } = game;
   if (!RESULTS.has(record?.result) || record.status !== 'completed'
     || !Array.isArray(record.moves) || !Array.isArray(record.openingMoves)
     || !isDeepStrictEqual(record.moves.slice(0, record.openingMoves.length), record.openingMoves)) throw new Error('Mining requires a completed game with its unchanged forced prefix.');
   const rules = await context.rulesFactory({ profile: context.profile });
   const board = rules.createBoard(record.startFen), positions = [];
-  let previousSan = '';
+  let previousSan = '', variantlessPositions = 0;
   try {
     for (let ply = 0; ply <= record.moves.length; ply++) {
       if (signal?.aborted) throw cancelled();
@@ -102,16 +130,22 @@ async function candidatesForMiningGame(game, settings = {}, signal) {
         if (previousSan.includes('x')) signals.push('after-capture');
         if (/[+#]$/.test(previousSan)) signals.push('after-check');
         const fen = board.fen();
-        positions.push({ id: hash([game.id, ply, fen]), game, ply, rules, fen,
-          key: `${context.profile.hash}:${positionKey(board)}`, solverColor: board.turn(), signals,
-          tacticalScore: (san.includes('=') ? 6 : 0) + (san.includes('x') ? 3 : 0)
-            + (/[+#]$/.test(san) ? 2 : 0) + (previousSan.includes('x') ? 1 : 0) });
+        if (settings.requireVariant && !hasVariantPieces(fen, context.profile)) variantlessPositions++;
+        else positions.push({ id: hash([game.id, ply, fen]), game, ply, rules, fen,
+            key: `${context.profile.hash}:${positionKey(board)}`, solverColor: board.turn(), signals,
+            tacticalScore: (san.includes('=') ? 6 : 0) + (san.includes('x') ? 3 : 0)
+              + (/[+#]$/.test(san) ? 2 : 0) + (previousSan.includes('x') ? 1 : 0) });
       }
       if (!board.push(uci)) throw new Error(`Mining game ${record.id} contains an illegal move at ply ${ply + 1}.`);
       previousSan = san;
     }
   } finally { board.dispose(); }
-  return selectPositions(positions, count, maxMoves);
+  const selected = selectPositions(positions, count, maxMoves);
+  Object.defineProperty(selected, 'sampling', { value: {
+    positionsSeen: positions.length + variantlessPositions, eligiblePositions: positions.length,
+    variantlessPositions, selectedPositions: selected.length,
+  } });
+  return selected;
 }
 
-module.exports = { planMiningGames, candidatesForMiningGame, selectPositions };
+module.exports = { planMiningGames, planMiningBudgets, hasVariantPieces, candidatesForMiningGame, selectPositions };

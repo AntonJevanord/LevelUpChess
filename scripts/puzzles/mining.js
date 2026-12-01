@@ -9,14 +9,14 @@ const { UciEngine } = require('../balance/uci');
 const { renameWithRetrySync } = require('../balance/files');
 const { acquireLock } = require('../balance/storage');
 const { sourceReceipt, snapshotFor } = require('./generate');
-const { planMiningGames, candidatesForMiningGame } = require('./mining-sources');
+const { planMiningGames, planMiningBudgets, candidatesForMiningGame } = require('./mining-sources');
 const { proveMate } = require('./mate-proof');
 const { nativeParity, mismatchMessage, assertCompatibleEngineHash } = require('./native-parity');
 const model = require('../../src/puzzle-data');
 
 const ROOT = path.resolve(__dirname, '../..');
 const FORMAT = 'levelup-puzzle-mining-v2';
-const FILES = new Set(['mining.json', 'candidates.jsonl', 'puzzles.json', 'mining-report.md', 'native-rules-mismatch.json', '.puzzle-mining.lock', '.puzzle-mining.lock.reclaim']);
+const FILES = new Set(['mining.json', 'candidates.jsonl', 'sampling.jsonl', 'puzzles.json', 'mining-report.md', 'native-rules-mismatch.json', '.puzzle-mining.lock', '.puzzle-mining.lock.reclaim']);
 const ANALYSIS_FILES = ['scripts/mine-puzzles.js', 'scripts/puzzles/mining.js', 'scripts/puzzles/mining-sources.js',
   'scripts/puzzles/mate-proof.js', 'scripts/puzzles/material-proof.js', 'scripts/puzzles/variant-relevance.js',
   'scripts/puzzles/sources.js', 'scripts/puzzles/generate.js', 'scripts/balance/storage.js', 'scripts/balance/files.js', 'scripts/balance/uci.js',
@@ -62,6 +62,25 @@ function readJournal(out) {
   }
   return rows;
 }
+function readSampling(out, ownerHash, budgets) {
+  const file = path.join(out, 'sampling.jsonl'), samples = new Map();
+  if (!fs.existsSync(file)) return samples;
+  const bytes = fs.readFileSync(file), boundary = bytes.lastIndexOf(10) + 1;
+  if (boundary < bytes.length) fs.truncateSync(file, boundary);
+  const planned = new Map(budgets.map(game => [game.id, game]));
+  for (const row of bytes.subarray(0, boundary).toString('utf8').split('\n').filter(Boolean).map(JSON.parse)) {
+    if (!row || typeof row !== 'object' || Array.isArray(row)) throw new Error('Invalid mining sampling receipt or ownership.');
+    const game = planned.get(row.miningGameId), sample = row.sampling;
+    if (row.schemaVersion !== 1 || row.ownerHash !== ownerHash || !game || samples.has(game.id)
+      || row.profileHash !== game.context.profile.hash || row.positionsPerGame !== game.positionsPerGame
+      || !sample || ['positionsSeen', 'eligiblePositions', 'variantlessPositions', 'selectedPositions']
+        .some(key => !Number.isSafeInteger(sample[key]) || sample[key] < 0)
+      || sample.positionsSeen !== sample.eligiblePositions + sample.variantlessPositions
+      || sample.selectedPositions !== Math.min(game.positionsPerGame, sample.eligiblePositions)) throw new Error('Invalid mining sampling receipt or ownership.');
+    samples.set(game.id, sample);
+  }
+  return samples;
+}
 /** Select a rounded target mix without ever treating unknown as exclusive.
  * All verified overflow stays in the journal, even when it is not exported. */
 function selectMix(rows, share, maximum) {
@@ -86,19 +105,86 @@ function selectMix(rows, share, maximum) {
   }
   throw new Error('The mining mix could not be constructed.');
 }
-function renderReport(rows, mix, gameCount, stopped) {
+function candidateProvenance(game, candidate, sampling) {
+  const { context, record } = game;
+  return { miningGameId: game.id, runId: context.identity.runId, stageKey: context.identity.stageKey,
+    cohort: context.identity.cohort, gameId: record.id, attempt: record.attempt, ply: candidate.ply,
+    profileHash: context.profile.hash, registryHash: context.profile.registryHash,
+    sourceEngineSha256: context.identity.engineSha256, openingId: record.openingId,
+    fen: candidate.fen, solverColor: candidate.solverColor, initialFen: record.startFen,
+    initialMoves: record.moves.slice(0, candidate.ply), sampling };
+}
+function proofReceipt(proof, goal, settings) {
+  return { goal, status: proof.status,
+    ...(typeof proof.reason === 'string' ? { reason: proof.reason } : {}),
+    ...Object.fromEntries(['nodes', 'elapsedMs', 'moves'].filter(key => Number.isFinite(proof[key])).map(key => [key, proof[key]])),
+    limits: { nodes: settings.proofNodes, ms: settings.proofMs } };
+}
+function miningCoverage(rows, { games = [], budgets = [], sampling = new Map() } = {}) {
+  const profiles = new Map(), examined = new Set(), observedSampling = new Map(), profileForGame = new Map();
+  const profile = hash => {
+    if (!profiles.has(hash)) profiles.set(hash, { hash, selectedGames: 0, budgetedGames: 0,
+      examinedGames: new Set(), candidates: 0, screened: 0, replayedGames: 0, variantlessPositions: 0 });
+    return profiles.get(hash);
+  };
+  for (const game of games) { profile(game.context.profile.hash).selectedGames++; profileForGame.set(game.id, game.context.profile.hash); }
+  for (const game of budgets) profile(game.context.profile.hash).budgetedGames++;
+  let unknownGames = 0;
+  for (const row of rows) {
+    const provenance = row.provenance || row.puzzle?.provenance;
+    const hash = provenance?.profileHash || provenance?.sourceProfileHash || row.positionKey?.split(':')[0] || 'unknown';
+    const entry = profile(hash); entry.candidates++; if (row.search) entry.screened++;
+    const id = provenance?.miningGameId || (provenance?.runId && provenance?.stageKey && provenance?.gameId
+      && Number.isInteger(provenance.attempt) ? sha(JSON.stringify([provenance.runId, provenance.stageKey, provenance.gameId, provenance.attempt])) : undefined);
+    if (id) {
+      examined.add(id); entry.examinedGames.add(id); profileForGame.set(id, hash);
+      if (provenance.sampling) observedSampling.set(id, provenance.sampling);
+    } else unknownGames++;
+  }
+  for (const [id, value] of sampling) observedSampling.set(id, value);
+  for (const [id, value] of observedSampling) {
+    const entry = profile(profileForGame.get(id) || 'unknown');
+    entry.replayedGames++; entry.variantlessPositions += value.variantlessPositions;
+  }
+  return { profiles: [...profiles.values()].sort((a, b) => a.hash.localeCompare(b.hash)), examined: examined.size,
+    unknownGames, replayed: observedSampling.size,
+    variantlessPositions: [...observedSampling.values()].reduce((total, value) => total + value.variantlessPositions, 0),
+    noEligibleGames: [...observedSampling.values()].filter(value => value.eligiblePositions === 0).length };
+}
+function renderReport(rows, mix, gameCount, stopped, details) {
   const reasons = new Map();
   for (const row of rows.filter(row => row.status !== 'verified')) reasons.set(row.reason || row.status, (reasons.get(row.reason || row.status) || 0) + 1);
   const goals = new Map(); for (const puzzle of mix.puzzles) {
     const key = `${puzzle.goal.type}, ${puzzle.goal.moves} solver moves`; goals.set(key, (goals.get(key) || 0) + 1);
   }
+  const coverage = miningCoverage(rows, details), diagnostics = new Map();
+  let proofs = 0, missingProofs = 0, elapsedMs = 0, nodes = 0, missingMetrics = 0;
+  for (const row of rows) {
+    const proof = row.proof || row.puzzle?.provenance?.proof;
+    if (!proof) {
+      if (!['no-tactical-screen', 'duplicate-position'].includes(row.reason)) missingProofs++;
+      continue;
+    }
+    proofs++; const goal = proof.goal || row.puzzle?.goal?.type || 'unknown';
+    const key = `${goal}: ${proof.reason || proof.status}`;
+    diagnostics.set(key, (diagnostics.get(key) || 0) + 1);
+    if (Number.isFinite(proof.elapsedMs) && Number.isFinite(proof.nodes)) { elapsedMs += proof.elapsedMs; nodes += proof.nodes; }
+    else missingMetrics++;
+  }
   return `# Puzzle mining\n\n${stopped ? 'Paused safely; resume to continue.' : 'Bounded mining finished.'}\n\n`
     + `${gameCount} completed games selected; ${rows.length} candidates processed; ${mix.puzzles.length}/${mix.target} puzzles exported.\n\n`
+    + `${coverage.examined} recorded games have processed candidates; ${rows.filter(row => row.search).length} candidates received an engine search.`
+    + (coverage.unknownGames ? ` ${coverage.unknownGames} legacy candidate records lack game provenance, so total examined-game coverage is unknown.` : '') + '\n\n'
+    + `${coverage.variantlessPositions} positions without any remaining variant piece were skipped before sampling or engine work across ${coverage.replayed} legally replayed games; ${coverage.noEligibleGames} of those games had no eligible position. Counts cover recorded sampling receipts, not unvisited games.\n\n`
+    + '| Profile | Selected games | Budgeted games | Replayed games | Recorded examined games | Candidates | Engine searches | Skipped variantless positions |\n| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |\n'
+    + coverage.profiles.map(row => `| ${row.hash} | ${details?.games ? row.selectedGames : '—'} | ${details?.budgets ? row.budgetedGames : '—'} | ${row.replayedGames} | ${row.examinedGames.size} | ${row.candidates} | ${row.screened} | ${row.variantlessPositions} |`).join('\n') + '\n\n'
     + `Requested variant-specific share: ${mix.requestedShare}%. Exported: ${mix.selected.exclusive} exclusive / ${mix.selected.ordinary} ordinary (${mix.actualShare === null ? 'no pack yet' : mix.actualShare.toFixed(1) + '% exclusive'}). Counts are rounded for the finite pack.\n\n`
     + `Verified bank: ${mix.available.exclusive} exclusive / ${mix.available.ordinary} ordinary. ${mix.shortage ? 'The target mix is not filled; overflow is retained and unknown checks are never relabeled to fill it.' : 'Target pack filled.'}\n\n`
     + (mix.sizeLimited ? `The ${model.MAX_PACK_BYTES / 1024 / 1024} MiB browser import cap limits this export; verified overflow remains in the journal.\n\n` : '')
     + '| Exported goal | Puzzles |\n| --- | ---: |\n' + [...goals].map(([goal, count]) => `| ${goal} | ${count} |`).join('\n')
     + '\n\n| Other candidate decisions | Count |\n| --- | ---: |\n' + [...reasons].map(([reason, count]) => `| ${reason} | ${count} |`).join('\n')
+    + `\n\nRecorded proof diagnostics: ${proofs} attempts, ${(elapsedMs / 1000).toFixed(2)} seconds and ${nodes} visited nodes. ${missingMetrics} recorded proofs lack timing/node metrics; ${missingProofs} other decisions lack detailed proof telemetry.\n\n`
+    + '| Proof goal and outcome | Count |\n| --- | ---: |\n' + [...diagnostics].map(([reason, count]) => `| ${reason} | ${count} |`).join('\n')
     + '\n\nMate certificates test every legal defense within the declared bound. Material certificates use the declared base-plus-level counting scale and bounded tactical settling; quiet strategic threats beyond that audit are not certified. Native screening is Skill 20 regardless of source playing skill.\n\n'
     + 'Variant-specific means the stated goal fails with ordinary family movement at the same root position under the recorded comparison assumptions and bounds. Stationary effects can matter. An ordinary ladder mate remains ordinary; grant packages without a defined ordinary counterpart and work-limited comparisons remain unknown. This is not a claim about eventual game value.\n\n'
     + 'No balance outcomes, search priors or source files changed. Import puzzles.json through Menu → Puzzles.\n';
@@ -161,6 +247,7 @@ async function mine({ sources, out, resume = false, settings, enginePath, signal
   }
   const games = planMiningGames(sources, settings.maxGames);
   if (!games.length) throw new Error('No completed source games are available.');
+  const budgets = planMiningBudgets(games, settings), sampling = new Map();
   fs.mkdirSync(out, { recursive: true });
   const unlock = acquireLock(out, owner.hash, '.puzzle-mining.lock');
   let engine, temporary, stopped = false, rows;
@@ -191,24 +278,34 @@ async function mine({ sources, out, resume = false, settings, enginePath, signal
     const { pack, content } = built;
     validate(pack);
     atomic(path.join(out, 'puzzles.json'), content);
-    atomic(path.join(out, 'mining-report.md'), renderReport(rows, mix, games.length, stopped));
+    atomic(path.join(out, 'mining-report.md'), renderReport(rows, mix, games.length, stopped, { games, budgets, sampling }));
     return pack;
   }
   try {
     log(`Native analysis engine: ${path.basename(enginePath)} (${identity.engineSha256.slice(0, 12)}).`);
     if (!resume) fs.writeFileSync(path.join(out, 'mining.json'), JSON.stringify(owner, null, 2) + '\n', { flag: 'wx' });
     rows = readJournal(out); const done = new Set(rows.map(row => row.id)), positions = new Set(rows.map(row => row.positionKey));
+    for (const [id, value] of readSampling(out, owner.hash, budgets)) sampling.set(id, value);
     temporary = fs.mkdtempSync(path.join(os.tmpdir(), 'levelup-puzzle-mining-')); let activeProfile;
-    outer: for (const game of games) {
+    outer: for (const game of budgets) {
       if (signal?.aborted) { stopped = true; break; }
       if (rows.length >= settings.maxPositions || selectMix(rows, settings.variantShare, settings.maxPuzzles).puzzles.length >= settings.maxPuzzles) break;
-      const candidates = await candidatesForMiningGame(game, settings, signal);
+      const candidates = await candidatesForMiningGame(game, { ...settings, positionsPerGame: game.positionsPerGame, requireVariant: true }, signal);
+      if (sampling.has(game.id)) {
+        if (!isDeepStrictEqual(sampling.get(game.id), candidates.sampling)) throw new Error('The replayed mining sampling receipt changed.');
+      } else {
+        fs.appendFileSync(path.join(out, 'sampling.jsonl'), JSON.stringify({ schemaVersion: 1, ownerHash: owner.hash,
+          miningGameId: game.id, profileHash: game.context.profile.hash, positionsPerGame: game.positionsPerGame,
+          sampling: candidates.sampling }) + '\n');
+        sampling.set(game.id, candidates.sampling);
+      }
       for (const candidate of candidates) {
         if (done.has(candidate.id)) continue;
         if (signal?.aborted) { stopped = true; break outer; }
         if (rows.length >= settings.maxPositions || selectMix(rows, settings.variantShare, settings.maxPuzzles).puzzles.length >= settings.maxPuzzles) break outer;
         for (const source of sources) for (const file of source.files) if (file.absent && /(?:^|[\\/])(?:\.v19-panel\.lock|run\.lock)$/.test(file.file) && fs.existsSync(file.file)) throw new Error('Stop source workers before continuing puzzle mining.');
-        const { context, record } = game; let row = { id: candidate.id, positionKey: candidate.key, status: 'rejected' };
+        const { context, record } = game; let row = { id: candidate.id, positionKey: candidate.key, status: 'rejected',
+          provenance: candidateProvenance(game, candidate, candidates.sampling) };
         if (positions.has(candidate.key)) row = { ...row, status: 'duplicate', reason: 'duplicate-position' };
         else {
           snapshotFor(context.profile);
@@ -236,19 +333,22 @@ async function mine({ sources, out, resume = false, settings, enginePath, signal
           const initialMoves = record.moves.slice(0, candidate.ply);
           const search = await engine.search({ fen: record.startFen, moves: initialMoves, nodes: settings.nodes, signal });
           const info = search.scoreInfo || search.info, score = info?.score, pv = info?.pv || [];
-          row.search = { score, nodes: settings.nodes, pv };
+          row.search = { score, nodes: settings.nodes, pv, ...(typeof search.move === 'string' ? { move: search.move } : {}) };
           const base = { rules: candidate.rules, profile: context.profile, initialFen: record.startFen, initialMoves,
             fen: candidate.fen, solverColor: candidate.solverColor, minMoves: settings.minMoves, maxMoves: settings.maxMoves,
             nodeLimit: settings.proofNodes, timeLimitMs: settings.proofMs, signal,
             preferredMoves: search.move ? [search.move] : [], pv: pv.slice(0, 32) };
-          let proof, goal;
+          let proof, goal, proofGoal;
           if (settings.goals.includes('mate') && score?.type === 'mate' && !score.bound && score.value > 0 && score.value <= settings.maxMoves) {
+            proofGoal = 'mate';
             proof = await mateProof(base);
             if (proof.status === 'proved') goal = { type: 'mate', moves: proof.moves };
           } else if (settings.goals.includes('material') && score?.type === 'cp' && !score.bound && hasTacticalPv(candidate, pv, settings.maxMoves * 2)) {
+            proofGoal = 'material';
             proof = await materialProof({ ...base, minimumGain: settings.minimumGain, settlePlies: settings.settlePlies });
             if (proof.status === 'proved') goal = proof.goal;
           }
+          if (proof) row.proof = proofReceipt(proof, proofGoal, settings);
           row.reason = proof?.status || 'no-tactical-screen';
           if (goal) {
             const puzzle = { id: `mined-${sha(JSON.stringify([context.profile.hash, candidate.fen, goal, proof.solution])).slice(0, 24)}`,
@@ -293,4 +393,5 @@ async function mine({ sources, out, resume = false, settings, enginePath, signal
     }
   }
 }
-module.exports = { FORMAT, FILES, ANALYSIS_FILES, assertOutput, readJournal, selectMix, renderReport, hasTacticalPv, certificateExceedsLimit, mine };
+module.exports = { FORMAT, FILES, ANALYSIS_FILES, assertOutput, readJournal, readSampling, selectMix, candidateProvenance, proofReceipt,
+  miningCoverage, renderReport, hasTacticalPv, certificateExceedsLimit, mine };

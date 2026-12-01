@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 1,
+  "kind": "uploaded-puzzle-mining-yield-review",
+  "reviewedOn": "2026-11-26",
+  "analysisSourceCommit": "00408a66ab078792b9976746e766669e9856270a",
+  "runs": [
+    {
+      "id": "mate",
+      "sources": [
+        {
+          "uploadedFileId": "file_00000000431c820aab6f92b72ee0c9b0",
+          "file": "mining-yield-001.mate.mining.json.gz",
+          "rawBytes": 148387,
+          "rawSha256": "df90b2a02368447a63393cd67cc5bcbf7d10bd37426f54ad2ca4c36f8b311b9b",
+          "gzipSha256": "87fe11351eb4aede6f0db127164901dd443d1782a7cb94941fa4f3b4344b1f58"
+        },
+        {
+          "uploadedFileId": "file_000000000ee8820a857e5af0e070e719",
+          "file": "mining-yield-001.mate.candidates.jsonl.gz",
+          "rawBytes": 473627,
+          "rawSha256": "644b3cfc88b21ea76306c92bd9f379971c8b6cf8c29a19fc9c670ea1a7dcb95d",
+          "gzipSha256": "00f31840810eb4c89b04a8da1c4eff63e34f8f366d4c4460012dd36cf2e9665c"
+        },
+        {
+          "uploadedFileId": "file_00000000d03082108b903ada196e51c0",
+          "file": "mining-yield-001.mate.puzzles.json.gz",
+          "rawBytes": 331,
+          "rawSha256": "0abe9f03a7f10f294e861fa493043d7ee8717ef0f58f718ca56d3c346465239c",
+          "gzipSha256": "94fb693209276c692326137be977f3cb3f1c6350ea78f4a4b13373ddf04bd658"
+        }
+      ],
+      "ownerHash": "5953187ebe2f052750b344e26f0c3d5b69d54b3b6abe0c50c1d074c48e25f23a",
+      "ownerHashValid": true,
+      "createdAt": "2026-11-26T01:52:50.373Z",
+      "settings": {
+        "minMoves": 3,
+        "maxMoves": 4,
+        "goals": [
+          "mate"
+        ],
+        "variantShare": 90,
+        "maxGames": 400,
+        "maxPositions": 1200,
+        "maxPuzzles": 30,
+        "positionsPerGame": 12,
+        "nodes": 320000,
+        "proofNodes": 1000000,
+        "proofMs": 20000,
+        "timeoutMs": 60000,
+        "minimumGain": 200,
+        "settlePlies": 4
+      },
+      "engineSha256": "848ad74c3fbc2684e57b42c581ee94e93e5ed832fb536846a37f9dddebbb8b16",
+      "sourceContexts": 16,
+      "availableProfileContexts": {
+        "6a36279ece0e287a02b0f54dfadbf61c82a3ef3a163457db4b076a50d3cda4be": 8,
+        "bf684b948c6b0ee26948f1f138077d933a36e14cce681566f93781ee87d76082": 8
+      },
+      "candidateDecisions": 1200,
+      "statuses": {
+        "rejected": 1198,
+        "duplicate": 1,
+        "verified": 1
+      },
+      "reasons": {
+        "no-tactical-screen": 1086,
+        "unproven": 58,
+        "too-short": 17,
+        "ambiguous": 37,
+        "duplicate-position": 1,
+        "verified": 1
+      },
+      "examinedProfiles": {
+        "6a36279ece0e287a02b0f54dfadbf61c82a3ef3a163457db4b076a50d3cda4be": 1200
+      },
+      "customPiecePresent": 545,
+      "noCustomPiecePresent": 655,
+      "exportedPuzzles": 0,
+      "verifiedBank": {
+        "exclusive": 0,
+        "ordinary": 1
+      },
+      "proofAttempts": 113,
+      "analysisMatchesSourceCommitWithCRLF": true
+    },
+    {
+      "id": "material",
+      "sources": [
+        {
+          "uploadedFileId": "file_0000000059b48210a78e8d021ea2f415",
+          "file": "mining-yield-001.material.mining.json.gz",
+          "rawBytes": 148390,
+          "rawSha256": "b6d58bba0c0016f55c90fd0b74820d26fb553fc7c37783e82e0c1053f0e322a8",
+          "gzipSha256": "c620031b0382a500d130d87d3528694ab57383f6d94aafd85ecb56eec755ef96"
+        },
+        {
+          "uploadedFileId": "file_00000000311c820a8c78904f7979146a",
+          "file": "mining-yield-001.material.candidates.jsonl.gz",
+          "rawBytes": 459360,
+          "rawSha256": "7ceb5bf6dc3f21d311f4e6d9c0c58ecff0c2f86a2d2ea463445ee1376396e257",
+          "gzipSha256": "440cdcf008daa4cfa11384173767f84914705cf7ef65b26af901981d7ea403b0"
+        },
+        {
+          "uploadedFileId": "file_000000005e8081f4865f877aee650415",
+          "file": "mining-yield-001.material.puzzles.json.gz",
+          "rawBytes": 331,
+          "rawSha256": "587582fb3fb4e49c7d0d8066cc6a604c87df610cc8a612eeac10c963ff58d5d5",
+          "gzipSha256": "021039c29d56109b0a2b606ced2b4e6f86096cdd045b1a1abde372915c35a5fe"
+        }
+      ],
+      "ownerHash": "1c9a8eabf1937530a653c37a4a47d84e2929682e419cf7b8fec3ffed355edcc0",
+      "ownerHashValid": true,
+      "createdAt": "2026-11-25T23:39:45.962Z",
+      "settings": {
+        "minMoves": 2,
+        "maxMoves": 3,
+        "goals": [
+          "material"
+        ],
+        "variantShare": 90,
+        "maxGames": 400,
+        "maxPositions": 1200,
+        "maxPuzzles": 30,
+        "positionsPerGame": 12,
+        "nodes": 320000,
+        "proofNodes": 500000,
+        "proofMs": 15000,
+        "timeoutMs": 60000,
+        "minimumGain": 200,
+        "settlePlies": 4
+      },
+      "engineSha256": "848ad74c3fbc2684e57b42c581ee94e93e5ed832fb536846a37f9dddebbb8b16",
+      "sourceContexts": 16,
+      "availableProfileContexts": {
+        "6a36279ece0e287a02b0f54dfadbf61c82a3ef3a163457db4b076a50d3cda4be": 8,
+        "bf684b948c6b0ee26948f1f138077d933a36e14cce681566f93781ee87d76082": 8
+      },
+      "candidateDecisions": 1200,
+      "statuses": {
+        "rejected": 1191,
+        "duplicate": 9
+      },
+      "reasons": {
+        "unproven": 455,
+        "no-tactical-screen": 682,
+        "duplicate-position": 9,
+        "too-short": 48,
+        "no-material-win": 6
+      },
+      "examinedProfiles": {
+        "6a36279ece0e287a02b0f54dfadbf61c82a3ef3a163457db4b076a50d3cda4be": 1200
+      },
+      "customPiecePresent": 543,
+      "noCustomPiecePresent": 657,
+      "exportedPuzzles": 0,
+      "verifiedBank": {
+        "exclusive": 0,
+        "ordinary": 0
+      },
+      "proofAttempts": 509,
+      "analysisMatchesSourceCommitWithCRLF": true
+    }
+  ],
+  "boundedProofReplays": [
+    {
+      "candidateId": "785d9e3b355839fc5c92257afa4cfa5eb5aed1e1bf8356d05bf6008e74fb7af9",
+      "source": {
+        "runId": "4dbd7cf0-12f7-48dc-8c7a-2388a4f18d8f",
+        "sourceRunId": "4dbd7cf0-12f7-48dc-8c7a-2388a4f18d8f",
+        "stageKey": "batch-02-n40000",
+        "study": "level3",
+        "cohort": "reused-004",
+        "engineSha256": "848ad74c3fbc2684e57b42c581ee94e93e5ed832fb536846a37f9dddebbb8b16",
+        "rulesBundleSha256": "bb4921d15cd3ee962486784a4b05f587ee9aa8bc1eed19fe20f0042ab2f35e93",
+        "profileHash": "6a36279ece0e287a02b0f54dfadbf61c82a3ef3a163457db4b076a50d3cda4be",
+        "registryHash": "b3180c3bbf890fcf2229b0eba13712a53c2397b40bdc5d9d938ab18912c5b7a3",
+        "gameId": "c18_unicorn-v-crusader_o11_v19-book-15_r1_w",
+        "attempt": 1,
+        "ply": 117
+      },
+      "profileHash": "6a36279ece0e287a02b0f54dfadbf61c82a3ef3a163457db4b076a50d3cda4be",
+      "kind": "mate",
+      "originalReason": "unproven",
+      "settings": {
+        "minMoves": 3,
+        "maxMoves": 4,
+        "nodeLimit": 1000000,
+        "timeLimitMs": 20000
+      },
+      "proof": {
+        "status": "unproven",
+        "reason": "proof-time-limit",
+        "nodes": 31886,
+        "elapsedMs": 20003
+      }
+    },
+    {
+      "candidateId": "4719e53123b295b072ab8af20ca9fd674aa9e7b7970c2674f91ba65e41a603c4",
+      "source": {
+        "runId": "4dbd7cf0-12f7-48dc-8c7a-2388a4f18d8f",
+        "sourceRunId": "4dbd7cf0-12f7-48dc-8c7a-2388a4f18d8f",
+        "stageKey": "batch-03-n40000",
+        "study": "level3",
+        "cohort": "reused-004",
+        "engineSha256": "848ad74c3fbc2684e57b42c581ee94e93e5ed832fb536846a37f9dddebbb8b16",
+        "rulesBundleSha256": "bb4921d15cd3ee962486784a4b05f587ee9aa8bc1eed19fe20f0042ab2f35e93",
+        "profileHash": "6a36279ece0e287a02b0f54dfadbf61c82a3ef3a163457db4b076a50d3cda4be",
+        "registryHash": "b3180c3bbf890fcf2229b0eba13712a53c2397b40bdc5d9d938ab18912c5b7a3",
+        "gameId": "c16_unicorn-v-amazon_o11_v19-book-22_r1_w",
+        "attempt": 1,
+        "ply": 130
+      },
+      "profileHash": "6a36279ece0e287a02b0f54dfadbf61c82a3ef3a163457db4b076a50d3cda4be",
+      "kind": "mate",
+      "originalReason": "unproven",
+      "settings": {
+        "minMoves": 3,
+        "maxMoves": 4,
+        "nodeLimit": 1000000,
+        "timeLimitMs": 20000
+      },
+      "proof": {
+        "status": "unproven",
+        "reason": "proof-time-limit",
+        "nodes": 34340,
+        "elapsedMs": 20005
+      }
+    },
+    {
+      "candidateId": "18051e471de60eba5ed181e8deee9117534e4dfb6233949e7b639d6a9facd23c",
+      "source": {
+        "gameId": "c15_herald-v-wraith_o11_v19-book-08_r1_w",
+        "runId": "4dbd7cf0-12f7-48dc-8c7a-2388a4f18d8f",
+        "stageKey": "batch-01-n40000",
+        "attempt": 1,
+        "ply": 29
+      },
+      "profileHash": "6a36279ece0e287a02b0f54dfadbf61c82a3ef3a163457db4b076a50d3cda4be",
+      "kind": "material",
+      "originalReason": "unproven",
+      "settings": {
+        "minMoves": 2,
+        "maxMoves": 3,
+        "minimumGain": 200,
+        "settlePlies": 4,
+        "nodeLimit": 500000,
+        "timeLimitMs": 15000
+      },
+      "proof": {
+        "status": "unproven",
+        "reason": "proof-time-limit",
+        "nodes": 1585,
+        "elapsedMs": 15004
+      }
+    },
+    {
+      "candidateId": "59e0517aa18348bc1b487d7fb024d74218566d7c56543920d18effe9ea01bcfe",
+      "source": {
+        "gameId": "c15_herald-v-wraith_o11_v19-book-08_r1_w",
+        "runId": "4dbd7cf0-12f7-48dc-8c7a-2388a4f18d8f",
+        "stageKey": "batch-01-n40000",
+        "attempt": 1,
+        "ply": 48
+      },
+      "profileHash": "6a36279ece0e287a02b0f54dfadbf61c82a3ef3a163457db4b076a50d3cda4be",
+      "kind": "material",
+      "originalReason": "unproven",
+      "settings": {
+        "minMoves": 2,
+        "maxMoves": 3,
+        "minimumGain": 200,
+        "settlePlies": 4,
+        "nodeLimit": 500000,
+        "timeLimitMs": 15000
+      },
+      "proof": {
+        "status": "unproven",
+        "reason": "unresolved-settling-or-core-branch",
+        "nodes": 693,
+        "elapsedMs": 5936
+      }
+    }
+  ],
+  "replayCaveats": [
+    "Same semantic profiles, source histories and newline-normalized proof/rule code; Cloud timing is hardware-dependent.",
+    "Original recorded PVs supplied move-order hints; the separate native bestmove was not retained in rejected old decisions.",
+    "Only four selected failures were replayed; their causes are not extrapolated to every unproven candidate."
+  ],
+  "findings": [
+    "Both runs used the supported LevelUp engine, not the legacy executable.",
+    "All 1200 examined positions in each run used the historical roster-004 profile; none used the newer expanded profile.",
+    "The old sampler grouped selected games by profile before enforcing the global position cap.",
+    "Over half the candidates in each run had no custom pieces left; these positions cannot provide upgraded-movement-exclusive tactics.",
+    "Rejected old decisions omitted detailed proof failure reasons, node use and elapsed time.",
+    "One ordinary mate-in-three was retained in the journal; the requested 90 percent exclusive mixture exported no puzzle."
+  ],
+  "scope": "Uploaded-artifact integrity/statistics and four bounded proof replays only; no new balance games, engine priors or historical outcomes changed.",
+  "replayInputs": {
+    "file": "mining-yield-001.replay-inputs.json.gz",
+    "rawBytes": 206716,
+    "rawSha256": "c6f56a85d990657aab6b4c4da927b201f039efed4b50e864ef307fdc3ae2f4ba",
+    "gzipSha256": "a40048c276b4d518b0b0423abb1ab8c6c25e8b36ab2f28eb35026f452a1267d1",
+    "scope": "Four exact source histories/root positions and original proof arguments; no additional proof work performed while archiving."
+  }
+}

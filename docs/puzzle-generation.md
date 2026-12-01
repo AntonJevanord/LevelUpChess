@@ -70,6 +70,12 @@ npm.cmd run puzzles:mine -- --run balance-results/v19-level1-expanded --run bala
 
 ## Choose the puzzle mix
 
+Positions with no custom pieces remaining on the board or in reserve are
+excluded before native analysis. The ordinary share still permits positions
+with custom pieces whose special movement is unnecessary for the tactic.
+The [mining yield review](puzzle-mining-review.md) records the two empty-pack
+uploads, the corrected coverage policy and a small follow-up command.
+
 `--variant-share 90` targets **90% tactics requiring upgraded movement and 10%
 ordinary tactics**. The test replaces upgraded pieces with ordinary movement
 from the same family at the puzzle's starting position, then checks the same
@@ -134,6 +140,8 @@ npm.cmd run puzzles:mine -- --run balance-results/v19-level1-expanded --run bala
 Resume retains the original limits, engine and generator identity. Do not
 update the generator during an unfinished mining run. To change bounds, use a
 new output directory. `--help` lists game, position, pack and proof limits.
+The coverage/eligibility correction also requires a fresh output directory;
+old completed outputs remain available for inspection.
 Dead-process output locks can be reclaimed on resume. Exported packs stay
 within the browser's 20 MiB import limit; additional verified puzzles remain
 in the candidate journal.

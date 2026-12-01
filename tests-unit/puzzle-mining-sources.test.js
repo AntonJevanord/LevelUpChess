@@ -57,10 +57,10 @@ test('candidates include the eventual loser and tactical positions throughout th
   assert.deepEqual(rows.map(row => row.id), (await candidatesForMiningGame(game, { maxMoves: 3, positionsPerGame: 20 })).map(row => row.id));
 });
 
-test('sampling honors both physical colors and raises the position allowance to the requested mate bound', async () => {
+test('sampling respects its position allowance and covers both colors when the allowance permits', async () => {
   const game = planMiningGames([scholar()], 1)[0];
   const rows = await candidatesForMiningGame(game, { maxMoves: 5, positionsPerGame: 1 });
-  assert.equal(rows.length, 5); assert.deepEqual(new Set(rows.map(row => row.solverColor)), new Set(['w', 'b']));
+  assert.equal(rows.length, 1, 'a mate-length bound must not expand a one-position sampling budget');
   const two = await candidatesForMiningGame(game, { maxMoves: 1, positionsPerGame: 2 });
   assert.equal(two.length, 2); assert.deepEqual(new Set(two.map(row => row.solverColor)), new Set(['w', 'b']));
 });
