@@ -1,0 +1,375 @@
+{
+  "format": "forensic-grant-pilot-audit",
+  "sourceSha256": "4e58220de9874c751c4263fdc9780b9816da56b336495c24f073607d4f7d600d",
+  "reportSha256": "f2ab28694f9a31d0f56997c1c0e21f34738c6b5ef71a1bfce052661fe6f7064c",
+  "runId": "e45f4171-6bee-4bba-81cb-dfd9587a41e1",
+  "engineSha256": "848ad74c3fbc2684e57b42c581ee94e93e5ed832fb536846a37f9dddebbb8b16",
+  "validatedRecords": 258,
+  "scoredGames": 258,
+  "originalReportExactAfterNewlineNormalization": true,
+  "missingOriginalRuntimeManifest": true,
+  "groups": [
+    {
+      "cost": 1,
+      "label": "Pawn grant",
+      "movement": "fWmfF",
+      "records": 10,
+      "score": 35,
+      "deployment": {
+        "count": 9,
+        "firstTenMoves": 0,
+        "firstTwentyMoves": 2,
+        "min": 32,
+        "q25": 43,
+        "median": 56,
+        "q75": 67,
+        "max": 76,
+        "checking": 1,
+        "squares": {
+          "a1": 4,
+          "f8": 1,
+          "d8": 3,
+          "h8": 1
+        },
+        "departingFamily": {
+          "rook": 5,
+          "bishop": 1,
+          "queen": 3
+        }
+      },
+      "unused": [
+        {
+          "id": "c9568b6eef7d3f636b14e_w",
+          "result": "1-0",
+          "grantScore": 1,
+          "finalPocket": "A",
+          "remainingRights": "-"
+        }
+      ],
+      "kind": {
+        "single-l1": {
+          "comparisons": 5,
+          "games": 10,
+          "wins": 1,
+          "draws": 5,
+          "losses": 4,
+          "score": 35
+        }
+      }
+    },
+    {
+      "cost": 2,
+      "label": "Diagonal grant",
+      "movement": "F",
+      "records": 38,
+      "score": 17.105263157894736,
+      "deployment": {
+        "count": 38,
+        "firstTenMoves": 3,
+        "firstTwentyMoves": 12,
+        "min": 8,
+        "q25": 37,
+        "median": 45,
+        "q75": 54,
+        "max": 77,
+        "checking": 0,
+        "squares": {
+          "a1": 12,
+          "d1": 5,
+          "c8": 3,
+          "a8": 5,
+          "e1": 1,
+          "f8": 2,
+          "d8": 7,
+          "h8": 1,
+          "h1": 1,
+          "e8": 1
+        },
+        "departingFamily": {
+          "rook": 19,
+          "queen": 12,
+          "bishop": 5,
+          "king": 2
+        }
+      },
+      "unused": [],
+      "kind": {
+        "single-l2": {
+          "comparisons": 5,
+          "games": 10,
+          "wins": 0,
+          "draws": 3,
+          "losses": 7,
+          "score": 15
+        },
+        "pair-l1-l1": {
+          "comparisons": 14,
+          "games": 28,
+          "wins": 0,
+          "draws": 10,
+          "losses": 18,
+          "score": 17.857142857142858
+        }
+      }
+    },
+    {
+      "cost": 3,
+      "label": "Warden",
+      "movement": "WD",
+      "records": 58,
+      "score": 51.724137931034484,
+      "deployment": {
+        "count": 58,
+        "firstTenMoves": 23,
+        "firstTwentyMoves": 46,
+        "min": 4,
+        "q25": 16,
+        "median": 27,
+        "q75": 37,
+        "max": 99,
+        "checking": 0,
+        "squares": {
+          "h1": 6,
+          "e1": 1,
+          "a1": 5,
+          "h8": 3,
+          "c8": 7,
+          "c1": 4,
+          "d1": 8,
+          "d8": 8,
+          "f1": 1,
+          "a8": 6,
+          "b1": 3,
+          "e8": 3,
+          "b8": 2,
+          "g1": 1
+        },
+        "departingFamily": {
+          "rook": 20,
+          "king": 4,
+          "bishop": 12,
+          "queen": 16,
+          "knight": 6
+        }
+      },
+      "unused": [],
+      "kind": {
+        "single-l3": {
+          "comparisons": 5,
+          "games": 10,
+          "wins": 2,
+          "draws": 7,
+          "losses": 1,
+          "score": 55
+        },
+        "pair-l1-l2": {
+          "comparisons": 24,
+          "games": 48,
+          "wins": 16,
+          "draws": 17,
+          "losses": 15,
+          "score": 51.041666666666664
+        }
+      }
+    },
+    {
+      "cost": 4,
+      "label": "King grant",
+      "movement": "K",
+      "records": 76,
+      "score": 24.342105263157894,
+      "deployment": {
+        "count": 75,
+        "firstTenMoves": 16,
+        "firstTwentyMoves": 52,
+        "min": 6,
+        "q25": 21,
+        "median": 34,
+        "q75": 45,
+        "max": 77,
+        "checking": 1,
+        "squares": {
+          "d1": 13,
+          "c1": 5,
+          "d8": 12,
+          "f8": 3,
+          "a1": 14,
+          "e1": 2,
+          "a8": 10,
+          "e8": 6,
+          "g8": 1,
+          "h1": 2,
+          "b8": 1,
+          "c8": 5,
+          "g1": 1
+        },
+        "departingFamily": {
+          "queen": 25,
+          "bishop": 13,
+          "rook": 26,
+          "king": 8,
+          "knight": 3
+        }
+      },
+      "unused": [
+        {
+          "id": "cb848ad0f445aa1f10336_w",
+          "result": "0-1",
+          "grantScore": 0,
+          "finalPocket": "G",
+          "remainingRights": "-"
+        }
+      ],
+      "kind": {
+        "pair-l2-l2": {
+          "comparisons": 14,
+          "games": 28,
+          "wins": 4,
+          "draws": 4,
+          "losses": 20,
+          "score": 21.428571428571427
+        },
+        "pair-l1-l3": {
+          "comparisons": 24,
+          "games": 48,
+          "wins": 8,
+          "draws": 9,
+          "losses": 31,
+          "score": 26.041666666666668
+        }
+      }
+    },
+    {
+      "cost": 5,
+      "label": "Quiet-knight king grant",
+      "movement": "KmN",
+      "records": 48,
+      "score": 30.208333333333332,
+      "deployment": {
+        "count": 48,
+        "firstTenMoves": 29,
+        "firstTwentyMoves": 45,
+        "min": 5,
+        "q25": 11,
+        "median": 16.5,
+        "q75": 26,
+        "max": 51,
+        "checking": 0,
+        "squares": {
+          "d1": 7,
+          "c1": 3,
+          "f1": 4,
+          "c8": 4,
+          "b8": 3,
+          "e8": 5,
+          "h1": 2,
+          "g8": 2,
+          "d8": 2,
+          "b1": 4,
+          "a1": 2,
+          "f8": 2,
+          "a8": 1,
+          "h8": 5,
+          "e1": 2
+        },
+        "departingFamily": {
+          "queen": 9,
+          "bishop": 13,
+          "knight": 9,
+          "king": 7,
+          "rook": 10
+        }
+      },
+      "unused": [],
+      "kind": {
+        "pair-l2-l3": {
+          "comparisons": 24,
+          "games": 48,
+          "wins": 10,
+          "draws": 9,
+          "losses": 29,
+          "score": 30.208333333333332
+        }
+      }
+    },
+    {
+      "cost": 6,
+      "label": "Two-step king grant",
+      "movement": "K2",
+      "records": 28,
+      "score": 62.5,
+      "deployment": {
+        "count": 27,
+        "firstTenMoves": 18,
+        "firstTwentyMoves": 26,
+        "min": 3,
+        "q25": 10,
+        "median": 14,
+        "q75": 23,
+        "max": 44,
+        "checking": 1,
+        "squares": {
+          "h1": 1,
+          "b1": 3,
+          "g8": 1,
+          "f8": 1,
+          "e1": 4,
+          "a1": 1,
+          "h8": 1,
+          "d1": 3,
+          "d8": 5,
+          "c1": 1,
+          "c8": 4,
+          "b8": 1,
+          "e8": 1
+        },
+        "departingFamily": {
+          "rook": 3,
+          "knight": 5,
+          "bishop": 6,
+          "king": 5,
+          "queen": 8
+        }
+      },
+      "unused": [
+        {
+          "id": "c22bd64996cb495870226_w",
+          "result": "1/2-1/2",
+          "grantScore": 0.5,
+          "finalPocket": "G",
+          "remainingRights": "-"
+        }
+      ],
+      "kind": {
+        "pair-l3-l3": {
+          "comparisons": 14,
+          "games": 28,
+          "wins": 14,
+          "draws": 7,
+          "losses": 7,
+          "score": 62.5
+        }
+      }
+    }
+  ],
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-01",
+  "sourceCodeCommit": "59288e1403d488167d684159a422934a13b9d7dd",
+  "sources": [
+    {
+      "uploadedFileId": "file_00000000e6808210aee3ee2b75f0fb7f",
+      "file": "seirawan-grants-001.games.jsonl.gz",
+      "rawBytes": 835352,
+      "rawSha256": "4e58220de9874c751c4263fdc9780b9816da56b336495c24f073607d4f7d600d",
+      "archiveSha256": "2d2a9517c3157e2d60ed0e04b1d4db29df9749c125fda06c5aa6d3d223f0c97a"
+    },
+    {
+      "uploadedFileId": "file_000000004938820a9f303da2607d4160",
+      "file": "seirawan-grants-001.uploaded-report.md.gz",
+      "rawBytes": 14969,
+      "rawSha256": "f2ab28694f9a31d0f56997c1c0e21f34738c6b5ef71a1bfce052661fe6f7064c",
+      "archiveSha256": "73ed22ad9ea1682de4e7515b1d8d1bade77c067d378c8bff72541064187ba6a6"
+    }
+  ],
+  "scope": "All 258 uploaded game histories/outcomes/gate events replay under reconstructed version-0.19.17 declarations. Original owned run/runtime manifests were not uploaded, so the actual original settings/executable invocation are not independently attested. No new game or engine search."
+}

@@ -3,6 +3,8 @@ experiments/balance/results/release-roster-001.*.json text eol=lf
 experiments/balance/results/release-roster-001.*.md text eol=lf
 experiments/balance/results/release-roster-001.*.csv text eol=lf
 experiments/designs/grant-gating-001.json text eol=lf
+experiments/balance/results/seirawan-grants-001.*.json text eol=lf
+experiments/balance/results/seirawan-grants-001.*.md text eol=lf
 experiments/balance/results/*.summary.json -text
 experiments/balance/results/*.uploaded-summary.json -text
 experiments/balance/results/*.uploaded-dataset.json -text

@@ -50,11 +50,11 @@ The same restricted basket gives these pairwise alternatives. Scores describe
 whole teams containing each design; partner/opponent cells receive equal
 weight and draws count half:
 
-| Choice | First design | Second design | Current recommendation |
+| Choice | First design | Second design | Confirmed follow-up choice |
 | --- | ---: | ---: | --- |
 | Strider / Squire | 47.10% | 56.19% | Strider |
 | Abbot / Acolyte | 53.26% | 49.66% | Acolyte |
-| Duchess / Huntress | 48.03% | 52.30% | Duchess, provisional |
+| Duchess / Huntress | 48.03% | 52.30% | Duchess |
 | Prelate / Templar | 51.84% | 56.20% | Prelate |
 | Matriarch / Enchantress | 49.85% | 56.05% | Matriarch |
 
@@ -62,6 +62,8 @@ Both bishops remain plausible, with Acolyte closer to even and Abbot retaining
 its square color. The L1 queen choice is less settled: Huntress has a smaller
 White/Black split, and Duchess+Wayfarer has less opening coverage in this
 snapshot. Do not interpret the small distance-to-50 difference as conclusive.
+The user nevertheless confirmed all five choices for the follow-up after the
+grants are selected; these comparisons do not reopen that study selection.
 
 Keep Herald, knight alternatives and full/restricted Horseman, Cataphract and
 Arbalest comparisons as separate suspect tests. Do not replace the selected
@@ -117,6 +119,10 @@ deployment problems and gross mismatches; one initial-position pair per
 opponent is insufficient to freeze a grant. Review results and human play,
 then settle costs 1–6 and integrate a separate playable gated release library.
 Existing ordinary-drop studies and playable libraries remain intact.
+
+The [first pilot review](seirawan-grant-review.md) replays all 258 uploaded
+games and records the next cost-bracket, opening and independent-design work.
+Its six current movements are not frozen as the final six release grants.
 
 ## 3. First six-point army experiment
 

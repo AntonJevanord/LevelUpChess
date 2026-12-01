@@ -18,9 +18,10 @@ engine priors, reference baskets or completed reports.
 | Rook | **Halberdier** | **Wayfarer** | **Vanguard** |
 | Queen | **Duchess** | **Matriarch** | **Amazon** |
 
-These are the user's current fifteen board choices. Three separately selected
-grants complete the eighteen slots;
-their launch costs need not be 1, 2 and 3. Apply the selected
+These are the user's current fifteen board choices.
+Strider, Acolyte, Duchess, Prelate and Matriarch are confirmed for the follow-up
+after grant selection. Three separately selected grants complete the eighteen
+slots; their launch costs need not be 1, 2 and 3. Apply the selected
 [Seirawan release deployment policy](grant-deployment-options.md) and settle all six
 lower-cost grant packages before selecting that trio. Upgrading a king purchases a nonroyal reserve piece;
 the ordinary royal king retains its moves, check rules and castling.
