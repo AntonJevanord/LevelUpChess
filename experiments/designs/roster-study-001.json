@@ -1,0 +1,978 @@
+{
+  "schemaVersion": 1,
+  "id": "roster-study-001",
+  "reviewedOn": "2026-12-02",
+  "ini": {
+    "file": "prototypes/roster-sandbox/variants.ini",
+    "sha256": "32156f87e2a9b840ddb9cacbe4605b419190a7cdd7ea8fdd90423cc337e2d136",
+    "text": "# Personal design sandbox. These four libraries are separate variants.\n# Colors, names and levels below are labels; the engine does not enforce costs.\n# New designs and levels 6-9 grants are hypotheses, not approved balance.\n# Edit a starting FEN to use an upgrade; letters are case-sensitive by side.\n\n[LevelupChess:chess]\n# Pawn - L1 * Strider * blue\ncustomPiece1 = a:fmW2fceF2\n# Pawn - L2 * Flanker * orange\ncustomPiece2 = c:ifmnDmfWfceFsR\n# Pawn - L3 * Ranger * purple\ncustomPiece3 = d:mRfceB\n\n# Knight - L1 * Cavalier * blue\ncustomPiece4 = e:NW\n# Knight - L2 * Nightrider * orange\ncustomPiece5 = f:N0\n# Knight - L3 * Pegasus * purple\ncustomPiece6 = g:NAD\n\n# Bishop - L1 * Acolyte * blue\ncustomPiece7 = h:BsW\n# Bishop - L2 * Prelate * orange\ncustomPiece8 = i:BvN\n# Bishop - L3 * Crusader * purple: the wide knight move has a blocked leg.\ncustomPiece9 = j:BsR2nsN\n\n# Rook - L1 * Halberdier * blue\ncustomPiece10 = l:RceF\n# Rook - L2 * Wayfarer * orange: includes adjacent quiet diagonals (mF).\ncustomPiece11 = m:RmFmDmHmAmGmNmCmZ\n# Rook - L3 * Vanguard * purple\ncustomPiece12 = o:RfB\n\n# Queen - L1 * Duchess * blue\ncustomPiece13 = s:QfsN\n# Queen - L2 * Matriarch * orange\ncustomPiece14 = t:QsDsNA\n# Queen - L3 * Amazon * purple\ncustomPiece15 = u:QN\n\npieceToCharTable = -\npawnTypes = pacd\nenPassantTypes = pacd\npromotionPieceTypes = nbrq\ncastlingRookPiece = rlmo\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\n\n# Frozen roster-005 engine search priors, not measured material or prices.\n# Keep these in mind when editing a movement. Value 0 requests the engine's\n# automatic estimate. Quiet-heavy rook estimates otherwise distort exchanges.\npieceValueMg = a:189 c:773 d:762 e:984 f:1203 g:1663 h:1277 i:1506 j:1858 l:1584 m:1904 o:1904 s:2771 t:3738 u:3738\npieceValueEg = a:206 c:808 d:808 e:1105 f:1352 g:1877 h:1252 i:1506 j:1903 l:1636 m:1959 o:1932 s:2833 t:4155 u:3875\n\ntwoBoards = false\ngating = true\nseirawanGating = true\npieceDrops = false\ncapturesToHand = false\ndropRegionWhite = *1\ndropRegionBlack = *8\n# No reserve by default, so only ordinary castling rights are needed.\nstartFen = rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1\n\n\n[Expanded:LevelupChess]\n# Pawn - L1 * Squire * green. A quiet diagonal EP-target visit stays quiet.\ncustomPiece1 = a:imfnDmKceF\n# Pawn - L2 * Orthogonal pawn (new test) * yellow\ncustomPiece2 = c:mW2ceF2\n# Pawn - L3 * Horseman * red\ncustomPiece3 = d:imfnDmfWfceFsNfN\n\n# Knight - L1 * Scout * green\ncustomPiece4 = e:NmQ\n# Knight - L2 * Jouster (new vertical-zebra test) * yellow\n# NvZ is intentional here; the previously tested forward-half form is NfhZ.\ncustomPiece5 = f:NvZ\n# Knight - L3 * Unicorn * red\ncustomPiece6 = g:NC\n\n# Bishop - L1 * Abbot * green\ncustomPiece7 = h:BD\n# Bishop - L2 * Templar * yellow\ncustomPiece8 = i:BsR\n# Bishop - L3 * Inquisitor * red\ncustomPiece9 = j:BvW2vnN\n\n# Rook - L1 * Phantom * green: quiet bishop slides and quiet queen hops.\ncustomPiece10 = l:RmBgmQ0\n# Rook - L2 * Arbalest * yellow: knight captures except tall backward ones.\ncustomPiece11 = m:RcsNcfN\n# Rook - L3 * Cataphract * red\ncustomPiece12 = o:RsCfC\n\n# Queen - L1 * Huntress * green\ncustomPiece13 = s:QfN\n# Queen - L2 * Enchantress * yellow\ncustomPiece14 = t:QcC\n# Queen - L3 * Nemesis * red\ncustomPiece15 = u:QsHsCsZG\n\n# Same letters/roles as the parent; repeat them so edits remain easy to audit.\npawnTypes = pacd\nenPassantTypes = pacd\npromotionPieceTypes = nbrq\ncastlingRookPiece = rlmo\n# c/f are new experiments: clear their inherited priors to automatic estimates.\npieceValueMg = a:503 c:0 d:762 e:972 f:0 g:1663 h:1480 i:1782 j:1742 l:1716 m:1904 o:2240 s:2771 t:3738 u:3772\npieceValueEg = a:592 c:0 d:808 e:1093 f:0 g:1877 h:1302 i:1756 j:1769 l:1636 m:1959 o:2413 s:2833 t:4155 u:3470\n\n\n# Independent parent avoids duplicate inherited letters and orphaned pieces.\n[Experimental:chess]\n# Pawn - L3 test * Returning Herald * silver (not the current L2 Herald)\ncustomPiece1 = a:fQ2bmQ2\n# Knight - L3 test * Hippogriff * silver\ncustomPiece2 = c:NZ\n# Bishop - L3 test * Archbishop * silver\ncustomPiece3 = d:BN\n# Rook - L3 test * Chancellor * silver\ncustomPiece4 = e:RN\n# Queen companion test * nonroyal king steps * silver\ncustomPiece5 = f:K\n\n# Pawn - L9 test * God pawn * gold\ncustomPiece6 = g:mWmHmNmZceFceAceGceDceCifmnD\n# Knight - L9 test * gold\ncustomPiece7 = h:NHCZGA\n# Bishop - L9 test * Blasphemy * gold\ncustomPiece8 = i:BWNZ\n# Rook - L9 test * gold\ncustomPiece9 = j:RNFA\n# Queen - L9 test * The Sun * gold\ncustomPiece10 = l:QCZ\n\npieceToCharTable = -\npawnTypes = pag\nenPassantTypes = pag\npromotionPieceTypes = nbrq\ncastlingRookPiece = rej\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\ntwoBoards = false\ngating = true\nseirawanGating = true\npieceDrops = false\ncapturesToHand = false\ndropRegionWhite = *1\ndropRegionBlack = *8\n# New experimental bodies use automatic engine values, not the parent priors.\nstartFen = rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1\n# To gate the nonroyal companion, add [Ff] after the board and use\n# KQBCDFGkqbcdfg rights. It never replaces the ordinary royal king.\n\n\n# Independent parent prevents board pawn/rook roles from attaching to grants.\n[Grants:chess]\n# King - L1 test * Ferz grant * blue\ncustomPiece1 = a:FimfnD\n# King - L1 test * Cavalier grant * blue (alt); this price is untested.\ncustomPiece2 = c:fhNfW\n# King - L2 test * H grant * green\ncustomPiece3 = d:FsW\n# King - L2 test * Starfish grant * green (alt); newly moved from L1.\ncustomPiece4 = e:fsNbNfD\n# King - L3 test * Camel grant * yellow\ncustomPiece5 = f:C\n# King - L3 test * Warden grant * yellow (alt)\ncustomPiece6 = g:WD\n# King - L4 test * Manticore grant * orange\ncustomPiece7 = h:bhNfK2\n# King - L4 test * Rank grant * orange (alt)\ncustomPiece8 = j:FvWsN\n# King - L5 test * Knight/Dabbaba grant * red\ncustomPiece9 = l:ND\n# King - L5 test * King/Dabbaba grant * red (alt)\ncustomPiece10 = m:KD\n# Suggested replacements for F placeholders; these costs are unconfirmed.\n# King - L6 test * Knight/diagonal grant * purple\ncustomPiece11 = o:NFA\n# King - L6 test * Two-step king grant * purple (alt), clear paths required.\ncustomPiece12 = s:K2\n# King - L7 test * Princess grant * bronze\ncustomPiece13 = t:KN\n# King - L7 test * King/two-jump grant * bronze (alt)\ncustomPiece14 = u:KDA\n# King - L8 test * Archbishop grant * silver\ncustomPiece15 = v:BN\n# King - L8 test * Chancellor grant * silver (alt)\ncustomPiece16 = w:RN\n# King - L9 test * Queen grant * gold\ncustomPiece17 = x:Q\n\npieceToCharTable = -\npawnTypes = p\nenPassantTypes = p\npromotionPieceTypes = nbrq\ncastlingRookPiece = r\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\ntwoBoards = false\ngating = true\nseirawanGating = true\npieceDrops = false\ncapturesToHand = false\ndropRegionWhite = *1\ndropRegionBlack = *8\n# One grant each, blue Ferz by default. Change A/a to another defined letter.\n# Example: [Ee] tries the Starfish. Multiple reserves are sandbox-only choices.\n# Checking gates are allowed; ordinary captures never replenish a pocket.\nstartFen = rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR[Aa] w KQBCDFGkqbcdfg - 0 1\n"
+  },
+  "settings": {
+    "nodes": 40000,
+    "skill": 20,
+    "threads": 1,
+    "hashMb": 32,
+    "maxPlies": 400
+  },
+  "openings": [
+    {
+      "id": "roster-case-01",
+      "moves": [
+        "e2e3",
+        "e7e6"
+      ]
+    },
+    {
+      "id": "roster-case-02",
+      "moves": [
+        "d2d3",
+        "d7d6"
+      ]
+    },
+    {
+      "id": "roster-case-03",
+      "moves": [
+        "b2b3",
+        "b7b6"
+      ]
+    },
+    {
+      "id": "roster-case-04",
+      "moves": [
+        "a2a3",
+        "a7a6"
+      ]
+    },
+    {
+      "id": "roster-case-05",
+      "moves": [
+        "h2h3",
+        "h7h6"
+      ]
+    },
+    {
+      "id": "roster-case-06",
+      "moves": [
+        "b2b4",
+        "b7b5"
+      ]
+    },
+    {
+      "id": "roster-case-07",
+      "moves": [
+        "e2e4",
+        "e7e5",
+        "d2d3",
+        "d7d6"
+      ]
+    },
+    {
+      "id": "roster-case-08",
+      "moves": [
+        "e2e4",
+        "e7e5",
+        "g2g3",
+        "g7g6"
+      ]
+    },
+    {
+      "id": "roster-case-09",
+      "moves": [
+        "d2d4",
+        "d7d5",
+        "e2e3",
+        "e7e6"
+      ]
+    },
+    {
+      "id": "roster-case-10",
+      "moves": [
+        "d2d4",
+        "d7d5",
+        "g2g3",
+        "g7g6"
+      ]
+    },
+    {
+      "id": "roster-case-11",
+      "moves": [
+        "g2g3",
+        "g7g6",
+        "e2e3",
+        "e7e6"
+      ]
+    },
+    {
+      "id": "roster-case-12",
+      "moves": [
+        "g2g3",
+        "g7g6",
+        "d2d3",
+        "d7d6"
+      ]
+    },
+    {
+      "id": "roster-case-13",
+      "moves": [
+        "b2b3",
+        "b7b6",
+        "e2e3",
+        "e7e6"
+      ]
+    },
+    {
+      "id": "roster-case-14",
+      "moves": [
+        "a2a3",
+        "a7a6",
+        "d2d3",
+        "d7d6"
+      ]
+    },
+    {
+      "id": "roster-case-15",
+      "moves": [
+        "h2h3",
+        "h7h6",
+        "e2e3",
+        "e7e6"
+      ]
+    },
+    {
+      "id": "roster-case-16",
+      "moves": [
+        "e2e3",
+        "e7e6",
+        "d2d3",
+        "d7d6"
+      ]
+    }
+  ],
+  "grants": [
+    {
+      "id": "king.roster-study-a-l1@1",
+      "key": "grant-a",
+      "letter": "a",
+      "legacyType": "a",
+      "legacySlot": 1,
+      "family": "king",
+      "level": 1,
+      "label": "Ferz",
+      "movement": "FimfnD"
+    },
+    {
+      "id": "king.roster-study-c-l1@1",
+      "key": "grant-c",
+      "letter": "c",
+      "legacyType": "c",
+      "legacySlot": 2,
+      "family": "king",
+      "level": 1,
+      "label": "Forward Cavalier",
+      "movement": "fhNfW"
+    },
+    {
+      "id": "king.roster-study-d-l2@1",
+      "key": "grant-d",
+      "letter": "d",
+      "legacyType": "d",
+      "legacySlot": 3,
+      "family": "king",
+      "level": 2,
+      "label": "H grant",
+      "movement": "FsW"
+    },
+    {
+      "id": "king.roster-study-e-l2@1",
+      "key": "grant-e",
+      "letter": "e",
+      "legacyType": "e",
+      "legacySlot": 4,
+      "family": "king",
+      "level": 2,
+      "label": "Starfish",
+      "movement": "fsNbNfD"
+    },
+    {
+      "id": "king.roster-study-f-l3@1",
+      "key": "grant-f",
+      "letter": "f",
+      "legacyType": "f",
+      "legacySlot": 5,
+      "family": "king",
+      "level": 3,
+      "label": "Camel",
+      "movement": "C"
+    },
+    {
+      "id": "king.roster-study-g-l3@1",
+      "key": "grant-g",
+      "letter": "g",
+      "legacyType": "g",
+      "legacySlot": 6,
+      "family": "king",
+      "level": 3,
+      "label": "Warden",
+      "movement": "WD"
+    },
+    {
+      "id": "king.roster-study-h-l4@1",
+      "key": "grant-h",
+      "letter": "h",
+      "legacyType": "h",
+      "legacySlot": 7,
+      "family": "king",
+      "level": 4,
+      "label": "Manticore",
+      "movement": "bhNfK2"
+    },
+    {
+      "id": "king.roster-study-j-l4@1",
+      "key": "grant-j",
+      "letter": "j",
+      "legacyType": "j",
+      "legacySlot": 8,
+      "family": "king",
+      "level": 4,
+      "label": "Rank grant",
+      "movement": "FvWsN"
+    },
+    {
+      "id": "king.roster-study-l-l5@1",
+      "key": "grant-l",
+      "letter": "l",
+      "legacyType": "l",
+      "legacySlot": 9,
+      "family": "king",
+      "level": 5,
+      "label": "Knight/Dabbaba",
+      "movement": "ND"
+    },
+    {
+      "id": "king.roster-study-m-l5@1",
+      "key": "grant-m",
+      "letter": "m",
+      "legacyType": "m",
+      "legacySlot": 10,
+      "family": "king",
+      "level": 5,
+      "label": "King/Dabbaba",
+      "movement": "KD"
+    },
+    {
+      "id": "king.roster-study-o-l6@1",
+      "key": "grant-o",
+      "letter": "o",
+      "legacyType": "o",
+      "legacySlot": 11,
+      "family": "king",
+      "level": 6,
+      "label": "Knight/diagonal",
+      "movement": "NFA"
+    },
+    {
+      "id": "king.roster-study-s-l6@1",
+      "key": "grant-s",
+      "letter": "s",
+      "legacyType": "s",
+      "legacySlot": 12,
+      "family": "king",
+      "level": 6,
+      "label": "Two-step king",
+      "movement": "K2"
+    },
+    {
+      "id": "king.roster-study-t-l7@1",
+      "key": "grant-t",
+      "letter": "t",
+      "legacyType": "t",
+      "legacySlot": 13,
+      "family": "king",
+      "level": 7,
+      "label": "Princess",
+      "movement": "KN"
+    },
+    {
+      "id": "king.roster-study-u-l7@1",
+      "key": "grant-u",
+      "letter": "u",
+      "legacyType": "u",
+      "legacySlot": 14,
+      "family": "king",
+      "level": 7,
+      "label": "King/two-jump",
+      "movement": "KDA"
+    },
+    {
+      "id": "king.roster-study-v-l8@1",
+      "key": "grant-v",
+      "letter": "v",
+      "legacyType": "v",
+      "legacySlot": 15,
+      "family": "king",
+      "level": 8,
+      "label": "Archbishop",
+      "movement": "BN"
+    },
+    {
+      "id": "king.roster-study-w-l8@1",
+      "key": "grant-w",
+      "letter": "w",
+      "legacyType": "w",
+      "legacySlot": 16,
+      "family": "king",
+      "level": 8,
+      "label": "Chancellor",
+      "movement": "RN"
+    },
+    {
+      "id": "king.roster-study-x-l9@1",
+      "key": "grant-x",
+      "letter": "x",
+      "legacyType": "x",
+      "legacySlot": 17,
+      "family": "king",
+      "level": 9,
+      "label": "Queen",
+      "movement": "Q"
+    }
+  ],
+  "level9": [
+    {
+      "id": "pawn.roster-study-gold-g@1",
+      "key": "gold-pawn",
+      "letter": "g",
+      "legacyType": "g",
+      "legacySlot": 6,
+      "family": "pawn",
+      "level": 9,
+      "label": "God pawn",
+      "movement": "mWmHmNmZceFceAceGceDceCifmnD"
+    },
+    {
+      "id": "knight.roster-study-gold-h@1",
+      "key": "gold-knight",
+      "letter": "h",
+      "legacyType": "h",
+      "legacySlot": 7,
+      "family": "knight",
+      "level": 9,
+      "label": "Gold knight",
+      "movement": "NHCZGA"
+    },
+    {
+      "id": "bishop.roster-study-gold-i@1",
+      "key": "gold-bishop",
+      "letter": "i",
+      "legacyType": "i",
+      "legacySlot": 8,
+      "family": "bishop",
+      "level": 9,
+      "label": "Blasphemy",
+      "movement": "BWNZ"
+    },
+    {
+      "id": "rook.roster-study-gold-j@1",
+      "key": "gold-rook",
+      "letter": "j",
+      "legacyType": "j",
+      "legacySlot": 9,
+      "family": "rook",
+      "level": 9,
+      "label": "Gold rook",
+      "movement": "RNFA"
+    },
+    {
+      "id": "queen.roster-study-gold-l@1",
+      "key": "gold-queen",
+      "letter": "l",
+      "legacyType": "l",
+      "legacySlot": 10,
+      "family": "queen",
+      "level": 9,
+      "label": "The Sun",
+      "movement": "QCZ"
+    }
+  ],
+  "priors": {
+    "king.roster-study-a-l1@1": {
+      "mg": 373,
+      "eg": 416
+    },
+    "king.roster-study-c-l1@1": {
+      "mg": 470,
+      "eg": 525
+    },
+    "king.roster-study-d-l2@1": {
+      "mg": 569,
+      "eg": 637
+    },
+    "king.roster-study-e-l2@1": {
+      "mg": 470,
+      "eg": 525
+    },
+    "king.roster-study-f-l3@1": {
+      "mg": 773,
+      "eg": 866
+    },
+    "king.roster-study-g-l3@1": {
+      "mg": 773,
+      "eg": 866
+    },
+    "king.roster-study-h-l4@1": {
+      "mg": 717,
+      "eg": 772
+    },
+    "king.roster-study-j-l4@1": {
+      "mg": 984,
+      "eg": 1105
+    },
+    "king.roster-study-l-l5@1": {
+      "mg": 1203,
+      "eg": 1352
+    },
+    "king.roster-study-m-l5@1": {
+      "mg": 1203,
+      "eg": 1352
+    },
+    "king.roster-study-o-l6@1": {
+      "mg": 1663,
+      "eg": 1877
+    },
+    "king.roster-study-s-l6@1": {
+      "mg": 971,
+      "eg": 1032
+    },
+    "king.roster-study-t-l7@1": {
+      "mg": 1663,
+      "eg": 1877
+    },
+    "king.roster-study-u-l7@1": {
+      "mg": 1663,
+      "eg": 1877
+    },
+    "king.roster-study-v-l8@1": {
+      "mg": 1987,
+      "eg": 2042
+    },
+    "king.roster-study-w-l8@1": {
+      "mg": 2240,
+      "eg": 2413
+    },
+    "king.roster-study-x-l9@1": {
+      "mg": 2590,
+      "eg": 2590
+    },
+    "pawn.roster-study-gold-g@1": {
+      "mg": 2680,
+      "eg": 3050
+    },
+    "knight.roster-study-gold-h@1": {
+      "mg": 4479,
+      "eg": 5159
+    },
+    "bishop.roster-study-gold-i@1": {
+      "mg": 3637,
+      "eg": 3910
+    },
+    "rook.roster-study-gold-j@1": {
+      "mg": 3339,
+      "eg": 3670
+    },
+    "queen.roster-study-gold-l@1": {
+      "mg": 5043,
+      "eg": 5356
+    }
+  },
+  "policy": "The INI snapshot is immutable. Working sandbox edits change no owned run. Opponents retain the selected fifteen frozen board upgrades, not edited sandbox board variants. All sixteen prefixes are fresh shared cases; earlier deterministic strength cases are not recollected or pooled.",
+  "query": {
+    "method": "Native levelupvalues only; no search. Both independent source sections have no manual values. Freeze raw MG/EG as explicit priors for all six capture/evaluation tables on both colors; automatic tables can have small differences before override. Priors are neither material estimates nor validated costs.",
+    "engineSha256": "8ccde8596fb88aa7fbbf1020cc5afa52ef9d1887764275ea8e627ba0227e4f1e",
+    "rows": [
+      {
+        "id": "king.roster-study-a-l1@1",
+        "variant": "Grants",
+        "letter": "a",
+        "movement": "FimfnD",
+        "white": {
+          "rawMg": 373,
+          "rawEg": 416,
+          "captureMg": 373,
+          "captureEg": 416,
+          "evalMg": 373,
+          "evalEg": 416
+        },
+        "black": {
+          "rawMg": 373,
+          "rawEg": 416,
+          "captureMg": 373,
+          "captureEg": 416,
+          "evalMg": 373,
+          "evalEg": 416
+        }
+      },
+      {
+        "id": "king.roster-study-c-l1@1",
+        "variant": "Grants",
+        "letter": "c",
+        "movement": "fhNfW",
+        "white": {
+          "rawMg": 470,
+          "rawEg": 525,
+          "captureMg": 470,
+          "captureEg": 525,
+          "evalMg": 470,
+          "evalEg": 525
+        },
+        "black": {
+          "rawMg": 470,
+          "rawEg": 525,
+          "captureMg": 470,
+          "captureEg": 525,
+          "evalMg": 470,
+          "evalEg": 525
+        }
+      },
+      {
+        "id": "king.roster-study-d-l2@1",
+        "variant": "Grants",
+        "letter": "d",
+        "movement": "FsW",
+        "white": {
+          "rawMg": 569,
+          "rawEg": 637,
+          "captureMg": 569,
+          "captureEg": 637,
+          "evalMg": 569,
+          "evalEg": 637
+        },
+        "black": {
+          "rawMg": 569,
+          "rawEg": 637,
+          "captureMg": 569,
+          "captureEg": 637,
+          "evalMg": 569,
+          "evalEg": 637
+        }
+      },
+      {
+        "id": "king.roster-study-e-l2@1",
+        "variant": "Grants",
+        "letter": "e",
+        "movement": "fsNbNfD",
+        "white": {
+          "rawMg": 470,
+          "rawEg": 525,
+          "captureMg": 470,
+          "captureEg": 525,
+          "evalMg": 470,
+          "evalEg": 525
+        },
+        "black": {
+          "rawMg": 470,
+          "rawEg": 525,
+          "captureMg": 470,
+          "captureEg": 525,
+          "evalMg": 470,
+          "evalEg": 525
+        }
+      },
+      {
+        "id": "king.roster-study-f-l3@1",
+        "variant": "Grants",
+        "letter": "f",
+        "movement": "C",
+        "white": {
+          "rawMg": 773,
+          "rawEg": 866,
+          "captureMg": 773,
+          "captureEg": 866,
+          "evalMg": 773,
+          "evalEg": 866
+        },
+        "black": {
+          "rawMg": 773,
+          "rawEg": 866,
+          "captureMg": 773,
+          "captureEg": 866,
+          "evalMg": 773,
+          "evalEg": 866
+        }
+      },
+      {
+        "id": "king.roster-study-g-l3@1",
+        "variant": "Grants",
+        "letter": "g",
+        "movement": "WD",
+        "white": {
+          "rawMg": 773,
+          "rawEg": 866,
+          "captureMg": 773,
+          "captureEg": 866,
+          "evalMg": 773,
+          "evalEg": 866
+        },
+        "black": {
+          "rawMg": 773,
+          "rawEg": 866,
+          "captureMg": 773,
+          "captureEg": 866,
+          "evalMg": 773,
+          "evalEg": 866
+        }
+      },
+      {
+        "id": "king.roster-study-h-l4@1",
+        "variant": "Grants",
+        "letter": "h",
+        "movement": "bhNfK2",
+        "white": {
+          "rawMg": 717,
+          "rawEg": 772,
+          "captureMg": 717,
+          "captureEg": 772,
+          "evalMg": 717,
+          "evalEg": 772
+        },
+        "black": {
+          "rawMg": 717,
+          "rawEg": 772,
+          "captureMg": 717,
+          "captureEg": 772,
+          "evalMg": 717,
+          "evalEg": 772
+        }
+      },
+      {
+        "id": "king.roster-study-j-l4@1",
+        "variant": "Grants",
+        "letter": "j",
+        "movement": "FvWsN",
+        "white": {
+          "rawMg": 984,
+          "rawEg": 1105,
+          "captureMg": 984,
+          "captureEg": 1105,
+          "evalMg": 984,
+          "evalEg": 1105
+        },
+        "black": {
+          "rawMg": 984,
+          "rawEg": 1105,
+          "captureMg": 984,
+          "captureEg": 1105,
+          "evalMg": 984,
+          "evalEg": 1105
+        }
+      },
+      {
+        "id": "king.roster-study-l-l5@1",
+        "variant": "Grants",
+        "letter": "l",
+        "movement": "ND",
+        "white": {
+          "rawMg": 1203,
+          "rawEg": 1352,
+          "captureMg": 1203,
+          "captureEg": 1352,
+          "evalMg": 1203,
+          "evalEg": 1352
+        },
+        "black": {
+          "rawMg": 1203,
+          "rawEg": 1352,
+          "captureMg": 1203,
+          "captureEg": 1352,
+          "evalMg": 1203,
+          "evalEg": 1352
+        }
+      },
+      {
+        "id": "king.roster-study-m-l5@1",
+        "variant": "Grants",
+        "letter": "m",
+        "movement": "KD",
+        "white": {
+          "rawMg": 1203,
+          "rawEg": 1352,
+          "captureMg": 1203,
+          "captureEg": 1352,
+          "evalMg": 1203,
+          "evalEg": 1352
+        },
+        "black": {
+          "rawMg": 1203,
+          "rawEg": 1352,
+          "captureMg": 1203,
+          "captureEg": 1352,
+          "evalMg": 1203,
+          "evalEg": 1352
+        }
+      },
+      {
+        "id": "king.roster-study-o-l6@1",
+        "variant": "Grants",
+        "letter": "o",
+        "movement": "NFA",
+        "white": {
+          "rawMg": 1663,
+          "rawEg": 1877,
+          "captureMg": 1663,
+          "captureEg": 1877,
+          "evalMg": 1663,
+          "evalEg": 1877
+        },
+        "black": {
+          "rawMg": 1663,
+          "rawEg": 1877,
+          "captureMg": 1663,
+          "captureEg": 1877,
+          "evalMg": 1663,
+          "evalEg": 1877
+        }
+      },
+      {
+        "id": "king.roster-study-s-l6@1",
+        "variant": "Grants",
+        "letter": "s",
+        "movement": "K2",
+        "white": {
+          "rawMg": 971,
+          "rawEg": 1032,
+          "captureMg": 971,
+          "captureEg": 1032,
+          "evalMg": 971,
+          "evalEg": 1032
+        },
+        "black": {
+          "rawMg": 971,
+          "rawEg": 1032,
+          "captureMg": 971,
+          "captureEg": 1032,
+          "evalMg": 971,
+          "evalEg": 1032
+        }
+      },
+      {
+        "id": "king.roster-study-t-l7@1",
+        "variant": "Grants",
+        "letter": "t",
+        "movement": "KN",
+        "white": {
+          "rawMg": 1663,
+          "rawEg": 1877,
+          "captureMg": 1663,
+          "captureEg": 1877,
+          "evalMg": 1663,
+          "evalEg": 1877
+        },
+        "black": {
+          "rawMg": 1663,
+          "rawEg": 1877,
+          "captureMg": 1663,
+          "captureEg": 1877,
+          "evalMg": 1663,
+          "evalEg": 1877
+        }
+      },
+      {
+        "id": "king.roster-study-u-l7@1",
+        "variant": "Grants",
+        "letter": "u",
+        "movement": "KDA",
+        "white": {
+          "rawMg": 1663,
+          "rawEg": 1877,
+          "captureMg": 1663,
+          "captureEg": 1877,
+          "evalMg": 1663,
+          "evalEg": 1877
+        },
+        "black": {
+          "rawMg": 1663,
+          "rawEg": 1877,
+          "captureMg": 1663,
+          "captureEg": 1877,
+          "evalMg": 1663,
+          "evalEg": 1877
+        }
+      },
+      {
+        "id": "king.roster-study-v-l8@1",
+        "variant": "Grants",
+        "letter": "v",
+        "movement": "BN",
+        "white": {
+          "rawMg": 1987,
+          "rawEg": 2042,
+          "captureMg": 1987,
+          "captureEg": 2042,
+          "evalMg": 1987,
+          "evalEg": 2042
+        },
+        "black": {
+          "rawMg": 1987,
+          "rawEg": 2042,
+          "captureMg": 1987,
+          "captureEg": 2042,
+          "evalMg": 1987,
+          "evalEg": 2042
+        }
+      },
+      {
+        "id": "king.roster-study-w-l8@1",
+        "variant": "Grants",
+        "letter": "w",
+        "movement": "RN",
+        "white": {
+          "rawMg": 2240,
+          "rawEg": 2413,
+          "captureMg": 2240,
+          "captureEg": 2413,
+          "evalMg": 2240,
+          "evalEg": 2413
+        },
+        "black": {
+          "rawMg": 2240,
+          "rawEg": 2413,
+          "captureMg": 2240,
+          "captureEg": 2413,
+          "evalMg": 2240,
+          "evalEg": 2413
+        }
+      },
+      {
+        "id": "king.roster-study-x-l9@1",
+        "variant": "Grants",
+        "letter": "x",
+        "movement": "Q",
+        "white": {
+          "rawMg": 2590,
+          "rawEg": 2590,
+          "captureMg": 2590,
+          "captureEg": 2594,
+          "evalMg": 2590,
+          "evalEg": 2594
+        },
+        "black": {
+          "rawMg": 2590,
+          "rawEg": 2590,
+          "captureMg": 2590,
+          "captureEg": 2594,
+          "evalMg": 2590,
+          "evalEg": 2594
+        }
+      },
+      {
+        "id": "pawn.roster-study-gold-g@1",
+        "variant": "Experimental",
+        "letter": "g",
+        "movement": "mWmHmNmZceFceAceGceDceCifmnD",
+        "white": {
+          "rawMg": 2680,
+          "rawEg": 3050,
+          "captureMg": 2680,
+          "captureEg": 3050,
+          "evalMg": 2680,
+          "evalEg": 3050
+        },
+        "black": {
+          "rawMg": 2680,
+          "rawEg": 3050,
+          "captureMg": 2680,
+          "captureEg": 3050,
+          "evalMg": 2680,
+          "evalEg": 3050
+        }
+      },
+      {
+        "id": "knight.roster-study-gold-h@1",
+        "variant": "Experimental",
+        "letter": "h",
+        "movement": "NHCZGA",
+        "white": {
+          "rawMg": 4479,
+          "rawEg": 5159,
+          "captureMg": 4479,
+          "captureEg": 5159,
+          "evalMg": 4479,
+          "evalEg": 5159
+        },
+        "black": {
+          "rawMg": 4479,
+          "rawEg": 5159,
+          "captureMg": 4479,
+          "captureEg": 5159,
+          "evalMg": 4479,
+          "evalEg": 5159
+        }
+      },
+      {
+        "id": "bishop.roster-study-gold-i@1",
+        "variant": "Experimental",
+        "letter": "i",
+        "movement": "BWNZ",
+        "white": {
+          "rawMg": 3637,
+          "rawEg": 3910,
+          "captureMg": 3637,
+          "captureEg": 3910,
+          "evalMg": 3637,
+          "evalEg": 3910
+        },
+        "black": {
+          "rawMg": 3637,
+          "rawEg": 3910,
+          "captureMg": 3637,
+          "captureEg": 3910,
+          "evalMg": 3637,
+          "evalEg": 3910
+        }
+      },
+      {
+        "id": "rook.roster-study-gold-j@1",
+        "variant": "Experimental",
+        "letter": "j",
+        "movement": "RNFA",
+        "white": {
+          "rawMg": 3339,
+          "rawEg": 3670,
+          "captureMg": 3339,
+          "captureEg": 3670,
+          "evalMg": 3339,
+          "evalEg": 3670
+        },
+        "black": {
+          "rawMg": 3339,
+          "rawEg": 3670,
+          "captureMg": 3339,
+          "captureEg": 3670,
+          "evalMg": 3339,
+          "evalEg": 3670
+        }
+      },
+      {
+        "id": "queen.roster-study-gold-l@1",
+        "variant": "Experimental",
+        "letter": "l",
+        "movement": "QCZ",
+        "white": {
+          "rawMg": 5043,
+          "rawEg": 5356,
+          "captureMg": 5043,
+          "captureEg": 5356,
+          "evalMg": 5043,
+          "evalEg": 5356
+        },
+        "black": {
+          "rawMg": 5043,
+          "rawEg": 5356,
+          "captureMg": 5043,
+          "captureEg": 5356,
+          "evalMg": 5043,
+          "evalEg": 5356
+        }
+      }
+    ]
+  }
+}

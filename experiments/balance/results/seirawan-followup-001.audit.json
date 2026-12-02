@@ -1,0 +1,1234 @@
+{
+  "schemaVersion": 1,
+  "format": "forensic-grant-followup-audit-001",
+  "reviewedOn": "2026-12-02",
+  "sourceCodeCommit": "24b8fbc8ad163bc0a243bfe7aa9c29cc4d85c560",
+  "runId": "dd89b14f-62fe-4416-beec-33488306eb5e",
+  "planId": "grant-design-followup-001",
+  "planHash": "e44d450d39d26207460977c963f119159991f7bbad51b17475b2dffe28ada94b",
+  "engineSha256": "848ad74c3fbc2684e57b42c581ee94e93e5ed832fb536846a37f9dddebbb8b16",
+  "missingOriginalRuntimeManifest": true,
+  "sourceSha256": "f48b2b867cf8c0e1308fe16a184f5a748f75a2fd1072d0afe137241e35c43de5",
+  "reportSha256": "cc81334cf57f989f8ed0cd5630a702f9893e9991b48db70f836bf3f60573c530",
+  "sourceBytes": 879672,
+  "reportBytes": 9425,
+  "validatedRecords": 200,
+  "scoredGames": 200,
+  "complete": true,
+  "statuses": {
+    "completed": 200,
+    "truncated": 0,
+    "aborted": 0,
+    "error": 0
+  },
+  "historicalErrors": 0,
+  "reportExactAfterNewlineNormalization": true,
+  "groups": [
+    {
+      "id": "l1-ferz-initial-double",
+      "movement": "FimfnD",
+      "cost": 1,
+      "score": 0.45,
+      "whiteScore": 0.575,
+      "blackScore": 0.325,
+      "wins": 12,
+      "draws": 12,
+      "losses": 16,
+      "deployments": 40,
+      "meanEntryPly": 43.7,
+      "medianEntryPly": 41.5,
+      "openings": [
+        {
+          "id": "start",
+          "score": 0.45,
+          "wins": 4,
+          "draws": 1,
+          "losses": 5,
+          "whiteScore": 0.8,
+          "blackScore": 0.1
+        },
+        {
+          "id": "open-e-pawns",
+          "score": 0.55,
+          "wins": 4,
+          "draws": 3,
+          "losses": 3,
+          "whiteScore": 0.7,
+          "blackScore": 0.4
+        },
+        {
+          "id": "open-d-pawns",
+          "score": 0.4,
+          "wins": 3,
+          "draws": 2,
+          "losses": 5,
+          "whiteScore": 0.5,
+          "blackScore": 0.3
+        },
+        {
+          "id": "open-g-pawns",
+          "score": 0.4,
+          "wins": 1,
+          "draws": 6,
+          "losses": 3,
+          "whiteScore": 0.3,
+          "blackScore": 0.5
+        }
+      ]
+    },
+    {
+      "id": "l1-ferz-initial-range",
+      "movement": "FimfW2",
+      "cost": 1,
+      "score": 0.575,
+      "whiteScore": 0.625,
+      "blackScore": 0.525,
+      "wins": 15,
+      "draws": 16,
+      "losses": 9,
+      "deployments": 40,
+      "meanEntryPly": 47.45,
+      "medianEntryPly": 47.5,
+      "openings": [
+        {
+          "id": "start",
+          "score": 0.7,
+          "wins": 4,
+          "draws": 6,
+          "losses": 0,
+          "whiteScore": 0.8,
+          "blackScore": 0.6
+        },
+        {
+          "id": "open-e-pawns",
+          "score": 0.5,
+          "wins": 3,
+          "draws": 4,
+          "losses": 3,
+          "whiteScore": 0.6,
+          "blackScore": 0.4
+        },
+        {
+          "id": "open-d-pawns",
+          "score": 0.55,
+          "wins": 4,
+          "draws": 3,
+          "losses": 3,
+          "whiteScore": 0.5,
+          "blackScore": 0.6
+        },
+        {
+          "id": "open-g-pawns",
+          "score": 0.55,
+          "wins": 4,
+          "draws": 3,
+          "losses": 3,
+          "whiteScore": 0.6,
+          "blackScore": 0.5
+        }
+      ]
+    },
+    {
+      "id": "l1-starfish",
+      "movement": "fsNbNfD",
+      "cost": 1,
+      "score": 0.6625,
+      "whiteScore": 0.775,
+      "blackScore": 0.55,
+      "wins": 24,
+      "draws": 5,
+      "losses": 11,
+      "deployments": 39,
+      "meanEntryPly": 40.35897435897436,
+      "medianEntryPly": 41,
+      "openings": [
+        {
+          "id": "start",
+          "score": 0.8,
+          "wins": 8,
+          "draws": 0,
+          "losses": 2,
+          "whiteScore": 0.8,
+          "blackScore": 0.8
+        },
+        {
+          "id": "open-e-pawns",
+          "score": 0.6,
+          "wins": 5,
+          "draws": 2,
+          "losses": 3,
+          "whiteScore": 0.6,
+          "blackScore": 0.6
+        },
+        {
+          "id": "open-d-pawns",
+          "score": 0.6,
+          "wins": 5,
+          "draws": 2,
+          "losses": 3,
+          "whiteScore": 0.7,
+          "blackScore": 0.5
+        },
+        {
+          "id": "open-g-pawns",
+          "score": 0.65,
+          "wins": 6,
+          "draws": 1,
+          "losses": 3,
+          "whiteScore": 1,
+          "blackScore": 0.3
+        }
+      ]
+    },
+    {
+      "id": "l2-forward-knight-ferz",
+      "movement": "fhNfF",
+      "cost": 2,
+      "score": 0.825,
+      "whiteScore": 0.825,
+      "blackScore": 0.825,
+      "wins": 29,
+      "draws": 8,
+      "losses": 3,
+      "deployments": 40,
+      "meanEntryPly": 18.75,
+      "medianEntryPly": 16.5,
+      "openings": [
+        {
+          "id": "start",
+          "score": 0.9,
+          "wins": 8,
+          "draws": 2,
+          "losses": 0,
+          "whiteScore": 0.9,
+          "blackScore": 0.9
+        },
+        {
+          "id": "open-e-pawns",
+          "score": 0.6,
+          "wins": 5,
+          "draws": 2,
+          "losses": 3,
+          "whiteScore": 0.5,
+          "blackScore": 0.7
+        },
+        {
+          "id": "open-d-pawns",
+          "score": 0.9,
+          "wins": 8,
+          "draws": 2,
+          "losses": 0,
+          "whiteScore": 1,
+          "blackScore": 0.8
+        },
+        {
+          "id": "open-g-pawns",
+          "score": 0.9,
+          "wins": 8,
+          "draws": 2,
+          "losses": 0,
+          "whiteScore": 0.9,
+          "blackScore": 0.9
+        }
+      ]
+    },
+    {
+      "id": "l4-back-knight-forward-range",
+      "movement": "bhNfK2",
+      "cost": 4,
+      "score": 0.5,
+      "whiteScore": 0.625,
+      "blackScore": 0.375,
+      "wins": 14,
+      "draws": 12,
+      "losses": 14,
+      "deployments": 40,
+      "meanEntryPly": 20.4,
+      "medianEntryPly": 16,
+      "openings": [
+        {
+          "id": "start",
+          "score": 0.6,
+          "wins": 3,
+          "draws": 6,
+          "losses": 1,
+          "whiteScore": 0.7,
+          "blackScore": 0.5
+        },
+        {
+          "id": "open-e-pawns",
+          "score": 0.45,
+          "wins": 4,
+          "draws": 1,
+          "losses": 5,
+          "whiteScore": 0.7,
+          "blackScore": 0.2
+        },
+        {
+          "id": "open-d-pawns",
+          "score": 0.5,
+          "wins": 4,
+          "draws": 2,
+          "losses": 4,
+          "whiteScore": 0.5,
+          "blackScore": 0.5
+        },
+        {
+          "id": "open-g-pawns",
+          "score": 0.45,
+          "wins": 3,
+          "draws": 3,
+          "losses": 4,
+          "whiteScore": 0.6,
+          "blackScore": 0.3
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "movement": "FimfnD",
+      "cost": 1,
+      "baselineMovement": "F",
+      "baselineScore": 0.4875,
+      "newScore": 0.45,
+      "delta": -0.03749999999999998,
+      "samePrior": true,
+      "openingClusters": [
+        {
+          "opening": "start",
+          "old": 0.55,
+          "current": 0.45,
+          "delta": -0.1
+        },
+        {
+          "opening": "open-e-pawns",
+          "old": 0.4,
+          "current": 0.55,
+          "delta": 0.15
+        },
+        {
+          "opening": "open-d-pawns",
+          "old": 0.5,
+          "current": 0.4,
+          "delta": -0.1
+        },
+        {
+          "opening": "open-g-pawns",
+          "old": 0.5,
+          "current": 0.4,
+          "delta": -0.1
+        }
+      ],
+      "matchedCells": [
+        {
+          "opponent": "Strider",
+          "opening": "start",
+          "old": 0.75,
+          "current": 0.5,
+          "delta": -0.25
+        },
+        {
+          "opponent": "Strider",
+          "opening": "open-e-pawns",
+          "old": 0,
+          "current": 0.25,
+          "delta": 0.25
+        },
+        {
+          "opponent": "Strider",
+          "opening": "open-d-pawns",
+          "old": 0.25,
+          "current": 0,
+          "delta": -0.25
+        },
+        {
+          "opponent": "Strider",
+          "opening": "open-g-pawns",
+          "old": 0.75,
+          "current": 0.75,
+          "delta": 0
+        },
+        {
+          "opponent": "Cavalier",
+          "opening": "start",
+          "old": 1,
+          "current": 0.5,
+          "delta": -0.5
+        },
+        {
+          "opponent": "Cavalier",
+          "opening": "open-e-pawns",
+          "old": 0.25,
+          "current": 0.75,
+          "delta": 0.5
+        },
+        {
+          "opponent": "Cavalier",
+          "opening": "open-d-pawns",
+          "old": 1,
+          "current": 0.75,
+          "delta": -0.25
+        },
+        {
+          "opponent": "Cavalier",
+          "opening": "open-g-pawns",
+          "old": 0.5,
+          "current": 0.5,
+          "delta": 0
+        },
+        {
+          "opponent": "Acolyte",
+          "opening": "start",
+          "old": 0.25,
+          "current": 0.5,
+          "delta": 0.25
+        },
+        {
+          "opponent": "Acolyte",
+          "opening": "open-e-pawns",
+          "old": 0.25,
+          "current": 0.25,
+          "delta": 0
+        },
+        {
+          "opponent": "Acolyte",
+          "opening": "open-d-pawns",
+          "old": 0.5,
+          "current": 0.25,
+          "delta": -0.25
+        },
+        {
+          "opponent": "Acolyte",
+          "opening": "open-g-pawns",
+          "old": 0.5,
+          "current": 0.5,
+          "delta": 0
+        },
+        {
+          "opponent": "Halberdier",
+          "opening": "start",
+          "old": 0.25,
+          "current": 0,
+          "delta": -0.25
+        },
+        {
+          "opponent": "Halberdier",
+          "opening": "open-e-pawns",
+          "old": 0.5,
+          "current": 0.5,
+          "delta": 0
+        },
+        {
+          "opponent": "Halberdier",
+          "opening": "open-d-pawns",
+          "old": 0,
+          "current": 0,
+          "delta": 0
+        },
+        {
+          "opponent": "Halberdier",
+          "opening": "open-g-pawns",
+          "old": 0.5,
+          "current": 0,
+          "delta": -0.5
+        },
+        {
+          "opponent": "Duchess",
+          "opening": "start",
+          "old": 0.5,
+          "current": 0.75,
+          "delta": 0.25
+        },
+        {
+          "opponent": "Duchess",
+          "opening": "open-e-pawns",
+          "old": 1,
+          "current": 1,
+          "delta": 0
+        },
+        {
+          "opponent": "Duchess",
+          "opening": "open-d-pawns",
+          "old": 0.75,
+          "current": 1,
+          "delta": 0.25
+        },
+        {
+          "opponent": "Duchess",
+          "opening": "open-g-pawns",
+          "old": 0.25,
+          "current": 0.25,
+          "delta": 0
+        }
+      ],
+      "conditionalOpeningClusterDiagnostic": {
+        "clusters": 4,
+        "standardError": 0.0625,
+        "t3HalfWidth": 0.19890289408026643,
+        "point": -0.037500000000000006,
+        "interpretation": "Descriptive four-opening-cluster t diagnostic only. These related deliberate prefixes are not random independent openings; with four clusters this is unstable and is not a confirmatory confidence interval or a universal movement effect."
+      }
+    },
+    {
+      "movement": "FimfW2",
+      "cost": 1,
+      "baselineMovement": "F",
+      "baselineScore": 0.4875,
+      "newScore": 0.575,
+      "delta": 0.08749999999999997,
+      "samePrior": true,
+      "openingClusters": [
+        {
+          "opening": "start",
+          "old": 0.55,
+          "current": 0.7,
+          "delta": 0.15
+        },
+        {
+          "opening": "open-e-pawns",
+          "old": 0.4,
+          "current": 0.5,
+          "delta": 0.1
+        },
+        {
+          "opening": "open-d-pawns",
+          "old": 0.5,
+          "current": 0.55,
+          "delta": 0.05
+        },
+        {
+          "opening": "open-g-pawns",
+          "old": 0.5,
+          "current": 0.55,
+          "delta": 0.05
+        }
+      ],
+      "matchedCells": [
+        {
+          "opponent": "Strider",
+          "opening": "start",
+          "old": 0.75,
+          "current": 0.75,
+          "delta": 0
+        },
+        {
+          "opponent": "Strider",
+          "opening": "open-e-pawns",
+          "old": 0,
+          "current": 1,
+          "delta": 1
+        },
+        {
+          "opponent": "Strider",
+          "opening": "open-d-pawns",
+          "old": 0.25,
+          "current": 0.25,
+          "delta": 0
+        },
+        {
+          "opponent": "Strider",
+          "opening": "open-g-pawns",
+          "old": 0.75,
+          "current": 0.5,
+          "delta": -0.25
+        },
+        {
+          "opponent": "Cavalier",
+          "opening": "start",
+          "old": 1,
+          "current": 0.75,
+          "delta": -0.25
+        },
+        {
+          "opponent": "Cavalier",
+          "opening": "open-e-pawns",
+          "old": 0.25,
+          "current": 0.5,
+          "delta": 0.25
+        },
+        {
+          "opponent": "Cavalier",
+          "opening": "open-d-pawns",
+          "old": 1,
+          "current": 1,
+          "delta": 0
+        },
+        {
+          "opponent": "Cavalier",
+          "opening": "open-g-pawns",
+          "old": 0.5,
+          "current": 0.5,
+          "delta": 0
+        },
+        {
+          "opponent": "Acolyte",
+          "opening": "start",
+          "old": 0.25,
+          "current": 0.5,
+          "delta": 0.25
+        },
+        {
+          "opponent": "Acolyte",
+          "opening": "open-e-pawns",
+          "old": 0.25,
+          "current": 0.75,
+          "delta": 0.5
+        },
+        {
+          "opponent": "Acolyte",
+          "opening": "open-d-pawns",
+          "old": 0.5,
+          "current": 0.5,
+          "delta": 0
+        },
+        {
+          "opponent": "Acolyte",
+          "opening": "open-g-pawns",
+          "old": 0.5,
+          "current": 0.75,
+          "delta": 0.25
+        },
+        {
+          "opponent": "Halberdier",
+          "opening": "start",
+          "old": 0.25,
+          "current": 0.75,
+          "delta": 0.5
+        },
+        {
+          "opponent": "Halberdier",
+          "opening": "open-e-pawns",
+          "old": 0.5,
+          "current": 0,
+          "delta": -0.5
+        },
+        {
+          "opponent": "Halberdier",
+          "opening": "open-d-pawns",
+          "old": 0,
+          "current": 0.5,
+          "delta": 0.5
+        },
+        {
+          "opponent": "Halberdier",
+          "opening": "open-g-pawns",
+          "old": 0.5,
+          "current": 0.5,
+          "delta": 0
+        },
+        {
+          "opponent": "Duchess",
+          "opening": "start",
+          "old": 0.5,
+          "current": 0.75,
+          "delta": 0.25
+        },
+        {
+          "opponent": "Duchess",
+          "opening": "open-e-pawns",
+          "old": 1,
+          "current": 0.25,
+          "delta": -0.75
+        },
+        {
+          "opponent": "Duchess",
+          "opening": "open-d-pawns",
+          "old": 0.75,
+          "current": 0.5,
+          "delta": -0.25
+        },
+        {
+          "opponent": "Duchess",
+          "opening": "open-g-pawns",
+          "old": 0.25,
+          "current": 0.5,
+          "delta": 0.25
+        }
+      ],
+      "conditionalOpeningClusterDiagnostic": {
+        "clusters": 4,
+        "standardError": 0.02393567769390845,
+        "t3HalfWidth": 0.0761740090414539,
+        "point": 0.0875,
+        "interpretation": "Descriptive four-opening-cluster t diagnostic only. These related deliberate prefixes are not random independent openings; with four clusters this is unstable and is not a confirmatory confidence interval or a universal movement effect."
+      }
+    },
+    {
+      "movement": "fsNbNfD",
+      "cost": 1,
+      "baselineMovement": "fsNbN",
+      "baselineScore": 0.4125,
+      "newScore": 0.6625,
+      "delta": 0.25,
+      "samePrior": false,
+      "openingClusters": [
+        {
+          "opening": "start",
+          "old": 0.35,
+          "current": 0.8,
+          "delta": 0.45
+        },
+        {
+          "opening": "open-e-pawns",
+          "old": 0.5,
+          "current": 0.6,
+          "delta": 0.1
+        },
+        {
+          "opening": "open-d-pawns",
+          "old": 0.35,
+          "current": 0.6,
+          "delta": 0.25
+        },
+        {
+          "opening": "open-g-pawns",
+          "old": 0.45,
+          "current": 0.65,
+          "delta": 0.2
+        }
+      ],
+      "matchedCells": [
+        {
+          "opponent": "Strider",
+          "opening": "start",
+          "old": 0.75,
+          "current": 0.5,
+          "delta": -0.25
+        },
+        {
+          "opponent": "Strider",
+          "opening": "open-e-pawns",
+          "old": 0.75,
+          "current": 0.5,
+          "delta": -0.25
+        },
+        {
+          "opponent": "Strider",
+          "opening": "open-d-pawns",
+          "old": 0.25,
+          "current": 1,
+          "delta": 0.75
+        },
+        {
+          "opponent": "Strider",
+          "opening": "open-g-pawns",
+          "old": 0.5,
+          "current": 0.75,
+          "delta": 0.25
+        },
+        {
+          "opponent": "Cavalier",
+          "opening": "start",
+          "old": 0.25,
+          "current": 0.5,
+          "delta": 0.25
+        },
+        {
+          "opponent": "Cavalier",
+          "opening": "open-e-pawns",
+          "old": 0.75,
+          "current": 0.5,
+          "delta": -0.25
+        },
+        {
+          "opponent": "Cavalier",
+          "opening": "open-d-pawns",
+          "old": 0,
+          "current": 0.5,
+          "delta": 0.5
+        },
+        {
+          "opponent": "Cavalier",
+          "opening": "open-g-pawns",
+          "old": 0.25,
+          "current": 0.5,
+          "delta": 0.25
+        },
+        {
+          "opponent": "Acolyte",
+          "opening": "start",
+          "old": 0.25,
+          "current": 1,
+          "delta": 0.75
+        },
+        {
+          "opponent": "Acolyte",
+          "opening": "open-e-pawns",
+          "old": 0.5,
+          "current": 0.5,
+          "delta": 0
+        },
+        {
+          "opponent": "Acolyte",
+          "opening": "open-d-pawns",
+          "old": 0.5,
+          "current": 1,
+          "delta": 0.5
+        },
+        {
+          "opponent": "Acolyte",
+          "opening": "open-g-pawns",
+          "old": 0.5,
+          "current": 0.5,
+          "delta": 0
+        },
+        {
+          "opponent": "Halberdier",
+          "opening": "start",
+          "old": 0,
+          "current": 1,
+          "delta": 1
+        },
+        {
+          "opponent": "Halberdier",
+          "opening": "open-e-pawns",
+          "old": 0,
+          "current": 0.75,
+          "delta": 0.75
+        },
+        {
+          "opponent": "Halberdier",
+          "opening": "open-d-pawns",
+          "old": 0.5,
+          "current": 0.5,
+          "delta": 0
+        },
+        {
+          "opponent": "Halberdier",
+          "opening": "open-g-pawns",
+          "old": 0.5,
+          "current": 0.5,
+          "delta": 0
+        },
+        {
+          "opponent": "Duchess",
+          "opening": "start",
+          "old": 0.5,
+          "current": 1,
+          "delta": 0.5
+        },
+        {
+          "opponent": "Duchess",
+          "opening": "open-e-pawns",
+          "old": 0.5,
+          "current": 0.75,
+          "delta": 0.25
+        },
+        {
+          "opponent": "Duchess",
+          "opening": "open-d-pawns",
+          "old": 0.5,
+          "current": 0,
+          "delta": -0.5
+        },
+        {
+          "opponent": "Duchess",
+          "opening": "open-g-pawns",
+          "old": 0.5,
+          "current": 1,
+          "delta": 0.5
+        }
+      ],
+      "conditionalOpeningClusterDiagnostic": {
+        "clusters": 4,
+        "standardError": 0.07359800721939873,
+        "t3HalfWidth": 0.23422170615166,
+        "point": 0.25,
+        "interpretation": "Descriptive four-opening-cluster t diagnostic only. These related deliberate prefixes are not random independent openings; with four clusters this is unstable and is not a confirmatory confidence interval or a universal movement effect."
+      }
+    },
+    {
+      "movement": "fhNfF",
+      "cost": 2,
+      "baselineMovement": "fhNbF",
+      "baselineScore": 0.6125,
+      "newScore": 0.825,
+      "delta": 0.2124999999999999,
+      "samePrior": true,
+      "openingClusters": [
+        {
+          "opening": "start",
+          "old": 0.7,
+          "current": 0.9,
+          "delta": 0.2
+        },
+        {
+          "opening": "open-e-pawns",
+          "old": 0.65,
+          "current": 0.6,
+          "delta": -0.05
+        },
+        {
+          "opening": "open-d-pawns",
+          "old": 0.55,
+          "current": 0.9,
+          "delta": 0.35
+        },
+        {
+          "opening": "open-g-pawns",
+          "old": 0.55,
+          "current": 0.9,
+          "delta": 0.35
+        }
+      ],
+      "matchedCells": [
+        {
+          "opponent": "Flanker",
+          "opening": "start",
+          "old": 0.5,
+          "current": 1,
+          "delta": 0.5
+        },
+        {
+          "opponent": "Flanker",
+          "opening": "open-e-pawns",
+          "old": 0.75,
+          "current": 0.5,
+          "delta": -0.25
+        },
+        {
+          "opponent": "Flanker",
+          "opening": "open-d-pawns",
+          "old": 0.5,
+          "current": 0.75,
+          "delta": 0.25
+        },
+        {
+          "opponent": "Flanker",
+          "opening": "open-g-pawns",
+          "old": 0.75,
+          "current": 1,
+          "delta": 0.25
+        },
+        {
+          "opponent": "Nightrider",
+          "opening": "start",
+          "old": 1,
+          "current": 0.75,
+          "delta": -0.25
+        },
+        {
+          "opponent": "Nightrider",
+          "opening": "open-e-pawns",
+          "old": 1,
+          "current": 0,
+          "delta": -1
+        },
+        {
+          "opponent": "Nightrider",
+          "opening": "open-d-pawns",
+          "old": 0.25,
+          "current": 0.75,
+          "delta": 0.5
+        },
+        {
+          "opponent": "Nightrider",
+          "opening": "open-g-pawns",
+          "old": 0.75,
+          "current": 0.75,
+          "delta": 0
+        },
+        {
+          "opponent": "Prelate",
+          "opening": "start",
+          "old": 0.5,
+          "current": 0.75,
+          "delta": 0.25
+        },
+        {
+          "opponent": "Prelate",
+          "opening": "open-e-pawns",
+          "old": 1,
+          "current": 1,
+          "delta": 0
+        },
+        {
+          "opponent": "Prelate",
+          "opening": "open-d-pawns",
+          "old": 0.75,
+          "current": 1,
+          "delta": 0.25
+        },
+        {
+          "opponent": "Prelate",
+          "opening": "open-g-pawns",
+          "old": 0,
+          "current": 0.75,
+          "delta": 0.75
+        },
+        {
+          "opponent": "Wayfarer",
+          "opening": "start",
+          "old": 0.75,
+          "current": 1,
+          "delta": 0.25
+        },
+        {
+          "opponent": "Wayfarer",
+          "opening": "open-e-pawns",
+          "old": 0.25,
+          "current": 0.5,
+          "delta": 0.25
+        },
+        {
+          "opponent": "Wayfarer",
+          "opening": "open-d-pawns",
+          "old": 0.75,
+          "current": 1,
+          "delta": 0.25
+        },
+        {
+          "opponent": "Wayfarer",
+          "opening": "open-g-pawns",
+          "old": 0.75,
+          "current": 1,
+          "delta": 0.25
+        },
+        {
+          "opponent": "Matriarch",
+          "opening": "start",
+          "old": 0.75,
+          "current": 1,
+          "delta": 0.25
+        },
+        {
+          "opponent": "Matriarch",
+          "opening": "open-e-pawns",
+          "old": 0.25,
+          "current": 1,
+          "delta": 0.75
+        },
+        {
+          "opponent": "Matriarch",
+          "opening": "open-d-pawns",
+          "old": 0.5,
+          "current": 1,
+          "delta": 0.5
+        },
+        {
+          "opponent": "Matriarch",
+          "opening": "open-g-pawns",
+          "old": 0.5,
+          "current": 1,
+          "delta": 0.5
+        }
+      ],
+      "conditionalOpeningClusterDiagnostic": {
+        "clusters": 4,
+        "standardError": 0.09437293044088436,
+        "t3HalfWidth": 0.3003367838004412,
+        "point": 0.2125,
+        "interpretation": "Descriptive four-opening-cluster t diagnostic only. These related deliberate prefixes are not random independent openings; with four clusters this is unstable and is not a confirmatory confidence interval or a universal movement effect."
+      }
+    },
+    {
+      "movement": "bhNfK2",
+      "cost": 4,
+      "baselineMovement": "fhNbK2",
+      "baselineScore": 0.4875,
+      "newScore": 0.5,
+      "delta": 0.012500000000000011,
+      "samePrior": true,
+      "openingClusters": [
+        {
+          "opening": "start",
+          "old": 0.6,
+          "current": 0.6,
+          "delta": 0
+        },
+        {
+          "opening": "open-e-pawns",
+          "old": 0.35,
+          "current": 0.45,
+          "delta": 0.1
+        },
+        {
+          "opening": "open-d-pawns",
+          "old": 0.45,
+          "current": 0.5,
+          "delta": 0.05
+        },
+        {
+          "opening": "open-g-pawns",
+          "old": 0.55,
+          "current": 0.45,
+          "delta": -0.1
+        }
+      ],
+      "matchedCells": [
+        {
+          "opponent": "Strider + Pegasus",
+          "opening": "start",
+          "old": 0.5,
+          "current": 0.75,
+          "delta": 0.25
+        },
+        {
+          "opponent": "Strider + Pegasus",
+          "opening": "open-e-pawns",
+          "old": 0.5,
+          "current": 0,
+          "delta": -0.5
+        },
+        {
+          "opponent": "Strider + Pegasus",
+          "opening": "open-d-pawns",
+          "old": 0.25,
+          "current": 0.75,
+          "delta": 0.5
+        },
+        {
+          "opponent": "Strider + Pegasus",
+          "opening": "open-g-pawns",
+          "old": 0.75,
+          "current": 0.5,
+          "delta": -0.25
+        },
+        {
+          "opponent": "Cavalier + Crusader",
+          "opening": "start",
+          "old": 0.75,
+          "current": 0.75,
+          "delta": 0
+        },
+        {
+          "opponent": "Cavalier + Crusader",
+          "opening": "open-e-pawns",
+          "old": 0.5,
+          "current": 0.5,
+          "delta": 0
+        },
+        {
+          "opponent": "Cavalier + Crusader",
+          "opening": "open-d-pawns",
+          "old": 0.5,
+          "current": 1,
+          "delta": 0.5
+        },
+        {
+          "opponent": "Cavalier + Crusader",
+          "opening": "open-g-pawns",
+          "old": 0.5,
+          "current": 0.25,
+          "delta": -0.25
+        },
+        {
+          "opponent": "Acolyte + Vanguard",
+          "opening": "start",
+          "old": 0.5,
+          "current": 0.5,
+          "delta": 0
+        },
+        {
+          "opponent": "Acolyte + Vanguard",
+          "opening": "open-e-pawns",
+          "old": 0.5,
+          "current": 0.5,
+          "delta": 0
+        },
+        {
+          "opponent": "Acolyte + Vanguard",
+          "opening": "open-d-pawns",
+          "old": 1,
+          "current": 0,
+          "delta": -1
+        },
+        {
+          "opponent": "Acolyte + Vanguard",
+          "opening": "open-g-pawns",
+          "old": 0.75,
+          "current": 0.25,
+          "delta": -0.5
+        },
+        {
+          "opponent": "Halberdier + Amazon",
+          "opening": "start",
+          "old": 0.5,
+          "current": 0.5,
+          "delta": 0
+        },
+        {
+          "opponent": "Halberdier + Amazon",
+          "opening": "open-e-pawns",
+          "old": 0,
+          "current": 0.5,
+          "delta": 0.5
+        },
+        {
+          "opponent": "Halberdier + Amazon",
+          "opening": "open-d-pawns",
+          "old": 0.25,
+          "current": 0.5,
+          "delta": 0.25
+        },
+        {
+          "opponent": "Halberdier + Amazon",
+          "opening": "open-g-pawns",
+          "old": 0.5,
+          "current": 0.5,
+          "delta": 0
+        },
+        {
+          "opponent": "Duchess + Ranger",
+          "opening": "start",
+          "old": 0.75,
+          "current": 0.5,
+          "delta": -0.25
+        },
+        {
+          "opponent": "Duchess + Ranger",
+          "opening": "open-e-pawns",
+          "old": 0.25,
+          "current": 0.75,
+          "delta": 0.5
+        },
+        {
+          "opponent": "Duchess + Ranger",
+          "opening": "open-d-pawns",
+          "old": 0.25,
+          "current": 0.25,
+          "delta": 0
+        },
+        {
+          "opponent": "Duchess + Ranger",
+          "opening": "open-g-pawns",
+          "old": 0.25,
+          "current": 0.75,
+          "delta": 0.5
+        }
+      ],
+      "conditionalOpeningClusterDiagnostic": {
+        "clusters": 4,
+        "standardError": 0.04269562819149833,
+        "t3HalfWidth": 0.13587654418982448,
+        "point": 0.012500000000000004,
+        "interpretation": "Descriptive four-opening-cluster t diagnostic only. These related deliberate prefixes are not random independent openings; with four clusters this is unstable and is not a confirmatory confidence interval or a universal movement effect."
+      }
+    }
+  ],
+  "scope": "All uploaded histories, SAN, outcomes, gate events, final pockets/rights and saved opening diagnostics replay under the reconstructed version-0.19.20 declaration. Original owned run/runtime manifests were not uploaded; original execution settings and invocation are not independently attested. Parent baseline histories were read from the already-audited archived 720-game journal; no new searches or games.",
+  "sources": [
+    {
+      "uploadedFileId": "file_000000000cfc820aadc7b5d698c72ffb",
+      "file": "seirawan-followup-001.games.jsonl.gz",
+      "rawBytes": 879672,
+      "rawSha256": "f48b2b867cf8c0e1308fe16a184f5a748f75a2fd1072d0afe137241e35c43de5",
+      "archiveSha256": "5a62de0d52881315a321512348582d807446ef24be7efa13907d0a6f1b868b38"
+    },
+    {
+      "uploadedFileId": "file_000000000f40820a8908a1bf2e7e7f67",
+      "file": "seirawan-followup-001.uploaded-report.md.gz",
+      "rawBytes": 9425,
+      "rawSha256": "cc81334cf57f989f8ed0cd5630a702f9893e9991b48db70f836bf3f60573c530",
+      "archiveSha256": "fd313a7b7e7c2c7dce817f4ad477215fa1265eb2f6deafebd105bbd51dc72b82"
+    },
+    {
+      "uploadedFileId": "file_000000008c9c820aacb85d3ff72cab5a",
+      "file": "seirawan-followup-001.uploaded-variants.ini.gz",
+      "rawBytes": 3393,
+      "rawSha256": "3fd373a1b103559667d21c35ece4b30f21bd42dcbf025959147ef65bf4a2b34c",
+      "archiveSha256": "d6b0288faa31b7a17795d5bed65ad3cdac6c4d219a8113c5cb40512e75c4fc14"
+    }
+  ]
+}

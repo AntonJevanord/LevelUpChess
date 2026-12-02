@@ -25,6 +25,9 @@ const OWNER = 'gated-runtime.json', MANIFEST = 'gated-run.json', LOCK = '.gated-
 const OVERLAY = Object.freeze(configuration.overlay || { name: 'gated-grants-pilot-v19-001', entryFile: 'scripts/gated-grants.js', definitionFile: 'src/balance-designs-gated-grants.js' });
 const OPENINGS = configuration.openings === true;
 const TITLE = configuration.title || 'Seirawan grant pilot';
+const SIDE_LABEL = configuration.sideLabel || 'grant';
+const REPORT_EVERY_GAMES = configuration.reportEveryGames === undefined ? 1 : configuration.reportEveryGames;
+if (!Number.isSafeInteger(REPORT_EVERY_GAMES) || REPORT_EVERY_GAMES < 1 || REPORT_EVERY_GAMES > 10000) throw new Error('reportEveryGames must be an integer from 1 through 10000.');
 const TEMP = /^\.gated-[a-f0-9-]{36}\.tmp$/;
 const RECOVERY = /^recovered-tail-[a-f0-9]{64}\.bin$/;
 const sha = input => createHash('sha256').update(typeof input === 'string' || Buffer.isBuffer(input) ? input : JSON.stringify(input)).digest('hex');
@@ -255,6 +258,9 @@ function renderReport(report) {
 }
 function writeReport(root, manifest, records) {
   const report = summarize(manifest, records);
+  return persistReport(root, report);
+}
+function persistReport(root, report) {
   atomic(path.join(root, 'report.json'), JSON.stringify(report, null, 2) + '\n');
   atomic(path.join(root, 'report.md'), renderReport(report)); return report;
 }
@@ -331,7 +337,7 @@ function controls(signals, input) {
 }
 async function runStudy(args, { enginePath, overlaySha256, log = console.log, signals = process, input = process.stdin,
   buildPlan = configuration.buildPlan || require('./gated-grants-plan').buildPlan,
-  makeRules = require('./grant-gating').createGatedRules, Engine = UciEngine, preflight = preflightGroup,
+  makeRules = configuration.makeRules || require('./grant-gating').createGatedRules, Engine = UciEngine, preflight = preflightGroup,
   verifyOverlay = openResearchOverlay } = {}) {
   const options = parseArgs(args), plan = buildPlan();
   const output = options.check ? null : path.resolve(options.out || options.resume || options.report);
@@ -347,7 +353,7 @@ async function runStudy(args, { enginePath, overlaySha256, log = console.log, si
       try { await engine.start(); await preflight({ group, rules, engine, log }); }
       finally { await engine.close(); fs.unlinkSync(temporary); }
     } } finally { fs.rmSync(temporaryDirectory, { recursive: true, force: true }); }
-    log(OPENINGS ? 'All gated grant-design profiles passed. No games played.' : 'All gated pilot profiles passed. No games played.'); return { checked: true, scheduledGames: plan.schedule.length };
+    log(configuration.checkSuccessMessage || (OPENINGS ? 'All gated grant-design profiles passed. No games played.' : 'All gated pilot profiles passed. No games played.')); return { checked: true, scheduledGames: plan.schedule.length };
   }
   validateOutput(output); let manifest;
   if (options.out) {
@@ -382,8 +388,16 @@ async function runStudy(args, { enginePath, overlaySha256, log = console.log, si
       return { group, comparison, games: games.filter(game => !finalized(current.get(game.id))) };
     });
   }).filter(pair => pair.games.length);
-  const control = controls(signals, input); let next = 0, failure;
-  const append = record => { const fd = fs.openSync(path.join(output, 'games.jsonl'), 'a'); try { fs.writeSync(fd, JSON.stringify(record) + '\n'); fs.fsyncSync(fd); } finally { fs.closeSync(fd); } records.push(record); current.set(record.id, record); report = writeReport(output, manifest, records); };
+  const control = controls(signals, input); let next = 0, failure, sinceReport = 0;
+  const append = record => {
+    const fd = fs.openSync(path.join(output, 'games.jsonl'), 'a');
+    try { fs.writeSync(fd, JSON.stringify(record) + '\n'); fs.fsyncSync(fd); } finally { fs.closeSync(fd); }
+    records.push(record); current.set(record.id, record);
+    // The durable journal and in-memory progress advance after every record.
+    // Large studies may refresh derived files less often; every exit flushes.
+    report = summarize(manifest, records);
+    if (++sinceReport >= REPORT_EVERY_GAMES) { persistReport(output, report); sinceReport = 0; }
+  };
   async function worker(index) {
     let engine, activeGroup;
     try {
@@ -403,7 +417,7 @@ async function runStudy(args, { enginePath, overlaySha256, log = console.log, si
           const record = await playGame({ manifest, game, group, rules, engine, attempt, signal: control.signal }); append(record);
           const designReport = OPENINGS ? report.groups.find(row => row.id === group.id) : null;
           const pairedProgress = designReport ? ` Design paired W/D/L ${designReport.wins}/${designReport.draws}/${designReport.losses}; score ${pct(designReport.availableScore)}; pairs ${designReport.coverage.represented}/${designReport.coverage.total}.` : '';
-          log(`Finished ${game.id}: ${record.result} (${record.reason}); grant ${record.status === 'completed' ? score(record) === 1 ? 'win' : score(record) === 0.5 ? 'draw' : 'loss' : 'unscored'}. ${report.finalizedGames}/${report.scheduledGames} finalized.${pairedProgress}`);
+          log(`Finished ${game.id}: ${record.result} (${record.reason}); ${SIDE_LABEL} ${record.status === 'completed' ? score(record) === 1 ? 'win' : score(record) === 0.5 ? 'draw' : 'loss' : 'unscored'}. ${report.finalizedGames}/${report.scheduledGames} finalized.${pairedProgress}`);
           if (record.status === 'error') { failure = new Error(`Gated pilot paused after an engine/rules error: ${record.reason}`); control.stop(); break; }
           if (record.status === 'aborted') break;
         }
@@ -413,6 +427,7 @@ async function runStudy(args, { enginePath, overlaySha256, log = console.log, si
   }
   try {
     log(`${TITLE}: ${plan.schedule.length} scheduled games, ${manifest.jobs} workers. q/Ctrl+C now; g after active games; p after active pairs.`);
+    if (REPORT_EVERY_GAMES > 1) log(`Every game is saved durably. Report files refresh every ${REPORT_EVERY_GAMES} games and on exit; console scores stay current.`);
     await Promise.all(Array.from({ length: Math.min(manifest.jobs, queue.length) }, (_, index) => worker(index)));
     report = writeReport(output, manifest, records);
     if (failure) throw failure;
@@ -449,7 +464,7 @@ async function main(args = process.argv.slice(2), { sourceRoot = ROOT, enginePat
     return await (execute || require(overlay.entry).runStudy)(args, { enginePath, overlaySha256: overlay.manifestSha256, log });
   } finally { unlock?.(); }
 }
-return { ROOT, FORMAT, OWNER, MANIFEST, LOCK, OVERLAY, HELP, parseArgs, atomic,
+return { ROOT, FORMAT, OWNER, MANIFEST, LOCK, OVERLAY, HELP, REPORT_EVERY_GAMES, parseArgs, atomic,
   requireOverlay, validateOutput, materializeProfiles, latestRecords, readRecords, summarize, renderReport,
   writeReport, preflightGroup, playGame, controls, runStudy, main, applyOpening, openingFor };
 }
