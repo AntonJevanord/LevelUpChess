@@ -1,0 +1,757 @@
+{
+  "schemaVersion": 1,
+  "id": "roster-revision-001",
+  "reviewedOn": "2026-12-02",
+  "ini": {
+    "file": "prototypes/roster-sandbox/variants.ini",
+    "sha256": "527a04b0186d1e0f35e88a8451849b8f2cad0d63c2fc687cade25b64483a96b5",
+    "text": "# Personal design sandbox. These four libraries are separate variants.\n# Colors, names and levels below are labels; the engine does not enforce costs.\n# New designs and levels 6-9 grants are hypotheses, not approved balance.\n# Edit a starting FEN to use an upgrade; letters are case-sensitive by side.\n\n[LevelupChess:chess]\n# Pawn - L1 * Strider * blue\ncustomPiece1 = a:fmW2fceF2\n# Pawn - L2 * Flanker * orange\ncustomPiece2 = c:ifmnDmfWfceFsR\n# Pawn - L3 * Ranger * purple\ncustomPiece3 = d:mRfceB\n\n# Knight - L1 * Cavalier * blue\ncustomPiece4 = e:NW\n# Knight - L2 * Nightrider * orange\ncustomPiece5 = f:N0\n# Knight - L3 * Pegasus * purple\ncustomPiece6 = g:NAD\n\n# Bishop - L1 * Acolyte * blue\ncustomPiece7 = h:BsW\n# Bishop - L2 * Prelate * orange\ncustomPiece8 = i:BvN\n# Bishop - L3 * Crusader * purple: the wide knight move has a blocked leg.\ncustomPiece9 = j:BsR2nsN\n\n# Rook - L1 * Halberdier * blue\ncustomPiece10 = l:RceF\n# Rook - L2 * Wayfarer * orange: includes adjacent quiet diagonals (mF).\ncustomPiece11 = m:RmFmDmHmAmGmNmCmZ\n# Rook - L3 * Vanguard * purple\ncustomPiece12 = o:RfB\n\n# Queen - L1 * Duchess * blue\ncustomPiece13 = s:QfsN\n# Queen - L2 * Matriarch * orange\ncustomPiece14 = t:QsDsNA\n# Queen - L3 * Amazon * purple\ncustomPiece15 = u:QN\n\npieceToCharTable = -\npawnTypes = pacd\nenPassantTypes = pacd\npromotionPieceTypes = nbrq\ncastlingRookPiece = rlmo\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\n\n# Frozen roster-005 engine search priors, not measured material or prices.\n# Keep these in mind when editing a movement. Value 0 requests the engine's\n# automatic estimate. Quiet-heavy rook estimates otherwise distort exchanges.\npieceValueMg = a:189 c:773 d:762 e:984 f:1203 g:1663 h:1277 i:1506 j:1858 l:1584 m:1904 o:1904 s:2771 t:3738 u:3738\npieceValueEg = a:206 c:808 d:808 e:1105 f:1352 g:1877 h:1252 i:1506 j:1903 l:1636 m:1959 o:1932 s:2833 t:4155 u:3875\n\ntwoBoards = false\ngating = true\nseirawanGating = true\npieceDrops = false\ncapturesToHand = false\ndropRegionWhite = *1\ndropRegionBlack = *8\n# No reserve by default, so only ordinary castling rights are needed.\nstartFen = rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1\n\n\n[Expanded:LevelupChess]\n# Pawn - L1 * Squire * green. A quiet diagonal EP-target visit stays quiet.\ncustomPiece1 = a:imfnDmKceF\n# Pawn - L2 * Orthogonal pawn (new test) * yellow\ncustomPiece2 = c:mW2ceF2\n# Pawn - L3 * Horseman * red\ncustomPiece3 = d:imfnDmfWfceFsNfN\n\n# Knight - L1 * Scout * green\ncustomPiece4 = e:NmQ\n# Knight - L2 * Jouster (new vertical-zebra test) * yellow\n# NvZ is intentional here; the previously tested forward-half form is NfhZ.\ncustomPiece5 = f:NvZ\n# Knight - L3 * Unicorn * red\ncustomPiece6 = g:NC\n\n# Bishop - L1 * Abbot * green\ncustomPiece7 = h:BD\n# Bishop - L2 * Templar * yellow\ncustomPiece8 = i:BsR\n# Bishop - L3 * Inquisitor * red\ncustomPiece9 = j:BvW2vnN\n\n# Rook - L1 * Phantom * green: quiet bishop slides and quiet queen hops.\ncustomPiece10 = l:RmBgmQ0\n# Rook - L2 * Arbalest * yellow: knight captures except tall backward ones.\ncustomPiece11 = m:RcsNcfN\n# Rook - L3 * Cataphract * red\ncustomPiece12 = o:RsCfC\n\n# Queen - L1 * Huntress * green\ncustomPiece13 = s:QfN\n# Queen - L2 * Enchantress * yellow\ncustomPiece14 = t:QcC\n# Queen - L3 * Nemesis * red\ncustomPiece15 = u:QsHsCsZG\n\n# Same letters/roles as the parent; repeat them so edits remain easy to audit.\npawnTypes = pacd\nenPassantTypes = pacd\npromotionPieceTypes = nbrq\ncastlingRookPiece = rlmo\n# c/f are new experiments: clear their inherited priors to automatic estimates.\npieceValueMg = a:503 c:0 d:762 e:972 f:0 g:1663 h:1480 i:1782 j:1742 l:1716 m:1904 o:2240 s:2771 t:3738 u:3772\npieceValueEg = a:592 c:0 d:808 e:1093 f:0 g:1877 h:1302 i:1756 j:1769 l:1636 m:1959 o:2413 s:2833 t:4155 u:3470\n\n\n# Independent parent avoids duplicate inherited letters and orphaned pieces.\n[Experimental:chess]\n# Pawn - L3 test * Returning Herald * silver (not the current L2 Herald)\ncustomPiece1 = a:fQ2bmQ2\n# Knight - L3 test * Hippogriff * silver\ncustomPiece2 = c:NZ\n# Bishop - L3 test * Archbishop * silver\ncustomPiece3 = d:BN\n# Rook - L3 test * Chancellor * silver\ncustomPiece4 = e:RN\n# Queen companion test * nonroyal king steps * silver\ncustomPiece5 = f:K\n\n# Pawn - L9 test * God pawn * gold\ncustomPiece6 = g:mWmHmNceFceAceDceCifmnD\n# Knight - L9 test * gold\ncustomPiece7 = h:NCZA\n# Bishop - L9 test * Blasphemy * gold\ncustomPiece8 = i:BWAGNZ\n# Rook - L9 test * gold\ncustomPiece9 = j:RNAZ\n# Queen - L9 test * The Sun * gold\ncustomPiece10 = l:QNCZ\n\npieceToCharTable = -\npawnTypes = pag\nenPassantTypes = pag\npromotionPieceTypes = nbrq\ncastlingRookPiece = rej\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\ntwoBoards = false\ngating = true\nseirawanGating = true\npieceDrops = false\ncapturesToHand = false\ndropRegionWhite = *1\ndropRegionBlack = *8\n# New experimental bodies use automatic engine values, not the parent priors.\nstartFen = rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1\n# To gate the nonroyal companion, add [Ff] after the board and use\n# KQBCDFGkqbcdfg rights. It never replaces the ordinary royal king.\n\n\n# Independent parent prevents board pawn/rook roles from attaching to grants.\n[Grants:chess]\n# King - L1 test * Ferz grant * blue\ncustomPiece1 = a:FimfnD\n# King - L2 test * Starfish grant * green\ncustomPiece4 = e:fsNbNfD\n# King - L3 test * Warden grant * yellow\ncustomPiece6 = g:WD\n# King - L4 test * Manticore grant * orange\ncustomPiece7 = h:bhNfK2\n# King - L5 test * King/Dabbaba grant * red\ncustomPiece10 = m:KD\n# King - L6 test * Rank 0 (unlimited vertical range) * purple\ncustomPiece13 = w:FvW0sNsC\n# King - L6 test * Rank 1 (one vertical step) * purple\ncustomPiece11 = o:FvW1sNsC\n# King - L6 test * Rank 2 (one/two clear vertical squares) * purple\ncustomPiece12 = t:FvW2sNsC\n# King - L7 test * Princess grant * bronze\ncustomPiece14 = u:KN\n# King - L8 test * Archbishop grant * silver\ncustomPiece15 = v:BN\n# King - L9 test * Queen grant * gold\ncustomPiece17 = x:Q\n\npieceToCharTable = -\npawnTypes = p\nenPassantTypes = p\npromotionPieceTypes = nbrq\ncastlingRookPiece = r\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\ntwoBoards = false\ngating = true\nseirawanGating = true\npieceDrops = false\ncapturesToHand = false\ndropRegionWhite = *1\ndropRegionBlack = *8\n# One grant per side, Ferz by default. Change A/a to another defined letter.\n# [Ww], [Oo] or [Tt] selects one Rank alternative; these are mutually exclusive\n# choices in the balance studies. Checking gates remain legal.\nstartFen = rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR[Aa] w KQBCDFGkqbcdfg - 0 1\n"
+  },
+  "settings": {
+    "nodes": 40000,
+    "skill": 20,
+    "threads": 1,
+    "hashMb": 32,
+    "maxPlies": 400
+  },
+  "selectedGrants": [
+    {
+      "id": "king.roster-revision-selected-a-l1@1",
+      "key": "selected-a",
+      "letter": "a",
+      "legacyType": "a",
+      "legacySlot": 1,
+      "family": "king",
+      "level": 1,
+      "label": "Ferz",
+      "movement": "FimfnD",
+      "baselineId": "king.roster-study-a-l1@1"
+    },
+    {
+      "id": "king.roster-revision-selected-e-l2@1",
+      "key": "selected-e",
+      "letter": "e",
+      "legacyType": "e",
+      "legacySlot": 4,
+      "family": "king",
+      "level": 2,
+      "label": "Starfish",
+      "movement": "fsNbNfD",
+      "baselineId": "king.roster-study-e-l2@1"
+    },
+    {
+      "id": "king.roster-revision-selected-g-l3@1",
+      "key": "selected-g",
+      "letter": "g",
+      "legacyType": "g",
+      "legacySlot": 6,
+      "family": "king",
+      "level": 3,
+      "label": "Warden",
+      "movement": "WD",
+      "baselineId": "king.roster-study-g-l3@1"
+    },
+    {
+      "id": "king.roster-revision-selected-h-l4@1",
+      "key": "selected-h",
+      "letter": "h",
+      "legacyType": "h",
+      "legacySlot": 7,
+      "family": "king",
+      "level": 4,
+      "label": "Manticore",
+      "movement": "bhNfK2",
+      "baselineId": "king.roster-study-h-l4@1"
+    },
+    {
+      "id": "king.roster-revision-selected-m-l5@1",
+      "key": "selected-m",
+      "letter": "m",
+      "legacyType": "m",
+      "legacySlot": 10,
+      "family": "king",
+      "level": 5,
+      "label": "King/Dabbaba",
+      "movement": "KD",
+      "baselineId": "king.roster-study-m-l5@1"
+    },
+    {
+      "id": "king.roster-revision-selected-u-l7@1",
+      "key": "selected-u",
+      "letter": "u",
+      "legacyType": "u",
+      "legacySlot": 14,
+      "family": "king",
+      "level": 7,
+      "label": "Princess",
+      "movement": "KN",
+      "baselineId": "king.roster-study-t-l7@1"
+    },
+    {
+      "id": "king.roster-revision-selected-v-l8@1",
+      "key": "selected-v",
+      "letter": "v",
+      "legacyType": "v",
+      "legacySlot": 15,
+      "family": "king",
+      "level": 8,
+      "label": "Archbishop",
+      "movement": "BN",
+      "baselineId": "king.roster-study-v-l8@1"
+    },
+    {
+      "id": "king.roster-revision-selected-x-l9@1",
+      "key": "selected-x",
+      "letter": "x",
+      "legacyType": "x",
+      "legacySlot": 17,
+      "family": "king",
+      "level": 9,
+      "label": "Queen",
+      "movement": "Q",
+      "baselineId": "king.roster-study-x-l9@1"
+    }
+  ],
+  "rankTrials": [
+    {
+      "id": "king.roster-revision-rank0@1",
+      "key": "rank-0",
+      "letter": "w",
+      "legacyType": "w",
+      "legacySlot": 13,
+      "family": "king",
+      "level": 6,
+      "label": "Rank 0 (unlimited)",
+      "rankRange": 0,
+      "movement": "FvW0sNsC"
+    },
+    {
+      "id": "king.roster-revision-rank1@1",
+      "key": "rank-1",
+      "letter": "o",
+      "legacyType": "o",
+      "legacySlot": 11,
+      "family": "king",
+      "level": 6,
+      "label": "Rank 1",
+      "rankRange": 1,
+      "movement": "FvW1sNsC"
+    },
+    {
+      "id": "king.roster-revision-rank2@1",
+      "key": "rank-2",
+      "letter": "t",
+      "legacyType": "t",
+      "legacySlot": 12,
+      "family": "king",
+      "level": 6,
+      "label": "Rank 2",
+      "rankRange": 2,
+      "movement": "FvW2sNsC"
+    }
+  ],
+  "goldTrials": [
+    {
+      "id": "pawn.roster-revision-gold-g@1",
+      "key": "gold-pawn",
+      "letter": "g",
+      "legacyType": "g",
+      "legacySlot": 6,
+      "family": "pawn",
+      "level": 9,
+      "label": "God pawn revised",
+      "movement": "mWmHmNceFceAceDceCifmnD"
+    },
+    {
+      "id": "knight.roster-revision-gold-h@1",
+      "key": "gold-knight",
+      "letter": "h",
+      "legacyType": "h",
+      "legacySlot": 7,
+      "family": "knight",
+      "level": 9,
+      "label": "Gold knight revised",
+      "movement": "NCZA"
+    },
+    {
+      "id": "bishop.roster-revision-gold-i@1",
+      "key": "gold-bishop",
+      "letter": "i",
+      "legacyType": "i",
+      "legacySlot": 8,
+      "family": "bishop",
+      "level": 9,
+      "label": "Blasphemy revised",
+      "movement": "BWAGNZ"
+    },
+    {
+      "id": "rook.roster-revision-gold-j@1",
+      "key": "gold-rook",
+      "letter": "j",
+      "legacyType": "j",
+      "legacySlot": 9,
+      "family": "rook",
+      "level": 9,
+      "label": "Gold rook revised",
+      "movement": "RNAZ"
+    },
+    {
+      "id": "queen.roster-revision-gold-l@1",
+      "key": "gold-queen",
+      "letter": "l",
+      "legacyType": "l",
+      "legacySlot": 10,
+      "family": "queen",
+      "level": 9,
+      "label": "The Sun revised",
+      "movement": "QNCZ"
+    }
+  ],
+  "priors": {
+    "king.roster-revision-selected-a-l1@1": {
+      "mg": 373,
+      "eg": 416
+    },
+    "king.roster-revision-selected-e-l2@1": {
+      "mg": 470,
+      "eg": 525
+    },
+    "king.roster-revision-selected-g-l3@1": {
+      "mg": 773,
+      "eg": 866
+    },
+    "king.roster-revision-selected-h-l4@1": {
+      "mg": 717,
+      "eg": 772
+    },
+    "king.roster-revision-selected-m-l5@1": {
+      "mg": 1203,
+      "eg": 1352
+    },
+    "king.roster-revision-selected-u-l7@1": {
+      "mg": 1663,
+      "eg": 1877
+    },
+    "king.roster-revision-selected-v-l8@1": {
+      "mg": 1987,
+      "eg": 2042
+    },
+    "king.roster-revision-selected-x-l9@1": {
+      "mg": 2590,
+      "eg": 2590
+    },
+    "king.roster-revision-rank0@1": {
+      "mg": 1945,
+      "eg": 2140
+    },
+    "king.roster-revision-rank1@1": {
+      "mg": 1466,
+      "eg": 1668
+    },
+    "king.roster-revision-rank2@1": {
+      "mg": 1539,
+      "eg": 1741
+    },
+    "pawn.roster-revision-gold-g@1": {
+      "mg": 1987,
+      "eg": 2211
+    },
+    "knight.roster-revision-gold-h@1": {
+      "mg": 3242,
+      "eg": 3704
+    },
+    "bishop.roster-revision-gold-i@1": {
+      "mg": 4928,
+      "eg": 5396
+    },
+    "rook.roster-revision-gold-j@1": {
+      "mg": 3944,
+      "eg": 4370
+    },
+    "queen.roster-revision-gold-l@1": {
+      "mg": 6522,
+      "eg": 7057
+    }
+  },
+  "focusOpenings": [
+    {
+      "id": "roster-case-01",
+      "moves": [
+        "e2e3",
+        "e7e6"
+      ]
+    },
+    {
+      "id": "roster-case-02",
+      "moves": [
+        "d2d3",
+        "d7d6"
+      ]
+    },
+    {
+      "id": "roster-case-03",
+      "moves": [
+        "b2b3",
+        "b7b6"
+      ]
+    },
+    {
+      "id": "roster-case-04",
+      "moves": [
+        "a2a3",
+        "a7a6"
+      ]
+    },
+    {
+      "id": "roster-case-05",
+      "moves": [
+        "h2h3",
+        "h7h6"
+      ]
+    },
+    {
+      "id": "roster-case-06",
+      "moves": [
+        "b2b4",
+        "b7b5"
+      ]
+    },
+    {
+      "id": "roster-case-07",
+      "moves": [
+        "e2e4",
+        "e7e5",
+        "d2d3",
+        "d7d6"
+      ]
+    },
+    {
+      "id": "roster-case-08",
+      "moves": [
+        "e2e4",
+        "e7e5",
+        "g2g3",
+        "g7g6"
+      ]
+    },
+    {
+      "id": "roster-case-09",
+      "moves": [
+        "d2d4",
+        "d7d5",
+        "e2e3",
+        "e7e6"
+      ]
+    },
+    {
+      "id": "roster-case-10",
+      "moves": [
+        "d2d4",
+        "d7d5",
+        "g2g3",
+        "g7g6"
+      ]
+    },
+    {
+      "id": "roster-case-11",
+      "moves": [
+        "g2g3",
+        "g7g6",
+        "e2e3",
+        "e7e6"
+      ]
+    },
+    {
+      "id": "roster-case-12",
+      "moves": [
+        "g2g3",
+        "g7g6",
+        "d2d3",
+        "d7d6"
+      ]
+    },
+    {
+      "id": "roster-case-13",
+      "moves": [
+        "b2b3",
+        "b7b6",
+        "e2e3",
+        "e7e6"
+      ]
+    },
+    {
+      "id": "roster-case-14",
+      "moves": [
+        "a2a3",
+        "a7a6",
+        "d2d3",
+        "d7d6"
+      ]
+    },
+    {
+      "id": "roster-case-15",
+      "moves": [
+        "h2h3",
+        "h7h6",
+        "e2e3",
+        "e7e6"
+      ]
+    },
+    {
+      "id": "roster-case-16",
+      "moves": [
+        "e2e3",
+        "e7e6",
+        "d2d3",
+        "d7d6"
+      ]
+    }
+  ],
+  "confirmationOpenings": [
+    {
+      "id": "confirmation-case-01",
+      "moves": [
+        "e2e4",
+        "e7e5",
+        "d2d3",
+        "d7d6",
+        "g2g3",
+        "g7g6"
+      ]
+    },
+    {
+      "id": "confirmation-case-02",
+      "moves": [
+        "e2e4",
+        "e7e5",
+        "d2d3",
+        "d7d6",
+        "b2b3",
+        "b7b6"
+      ]
+    },
+    {
+      "id": "confirmation-case-03",
+      "moves": [
+        "d2d4",
+        "d7d5",
+        "e2e3",
+        "e7e6",
+        "g2g3",
+        "g7g6"
+      ]
+    },
+    {
+      "id": "confirmation-case-04",
+      "moves": [
+        "d2d4",
+        "d7d5",
+        "e2e3",
+        "e7e6",
+        "b2b3",
+        "b7b6"
+      ]
+    },
+    {
+      "id": "confirmation-case-05",
+      "moves": [
+        "g2g3",
+        "g7g6",
+        "e2e3",
+        "e7e6",
+        "b2b3",
+        "b7b6"
+      ]
+    },
+    {
+      "id": "confirmation-case-06",
+      "moves": [
+        "g2g3",
+        "g7g6",
+        "d2d3",
+        "d7d6",
+        "b2b3",
+        "b7b6"
+      ]
+    },
+    {
+      "id": "confirmation-case-07",
+      "moves": [
+        "a2a3",
+        "a7a6",
+        "e2e3",
+        "e7e6",
+        "g2g3",
+        "g7g6"
+      ]
+    },
+    {
+      "id": "confirmation-case-08",
+      "moves": [
+        "h2h3",
+        "h7h6",
+        "d2d3",
+        "d7d6",
+        "g2g3",
+        "g7g6"
+      ]
+    },
+    {
+      "id": "confirmation-case-09",
+      "moves": [
+        "a2a4",
+        "a7a5",
+        "e2e3",
+        "e7e6"
+      ]
+    },
+    {
+      "id": "confirmation-case-10",
+      "moves": [
+        "h2h4",
+        "h7h5",
+        "d2d3",
+        "d7d6"
+      ]
+    },
+    {
+      "id": "confirmation-case-11",
+      "moves": [
+        "b2b4",
+        "b7b5",
+        "e2e3",
+        "e7e6"
+      ]
+    },
+    {
+      "id": "confirmation-case-12",
+      "moves": [
+        "b2b4",
+        "b7b5",
+        "d2d3",
+        "d7d6"
+      ]
+    },
+    {
+      "id": "confirmation-case-13",
+      "moves": [
+        "e2e4",
+        "e7e5",
+        "h2h3",
+        "h7h6"
+      ]
+    },
+    {
+      "id": "confirmation-case-14",
+      "moves": [
+        "d2d4",
+        "d7d5",
+        "a2a3",
+        "a7a6"
+      ]
+    },
+    {
+      "id": "confirmation-case-15",
+      "moves": [
+        "e2e3",
+        "e7e6",
+        "h2h4",
+        "h7h5"
+      ]
+    },
+    {
+      "id": "confirmation-case-16",
+      "moves": [
+        "d2d3",
+        "d7d6",
+        "a2a4",
+        "a7a5"
+      ]
+    }
+  ],
+  "query": {
+    "schemaVersion": 1,
+    "format": "levelup-static-revision-values-query",
+    "reviewedOn": "2026-12-02",
+    "enginePath": "/workspace/LevelUpChess/node_modules/.cache/levelup-native-values/stockfish",
+    "engineSha256": "8ccde8596fb88aa7fbbf1020cc5afa52ef9d1887764275ea8e627ba0227e4f1e",
+    "config": "[revision-value-0:chess]\ncustomPiece1 = a:FvW0sNsC\npieceToCharTable = -\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\n\n[revision-value-1:chess]\ncustomPiece1 = a:FvW1sNsC\npieceToCharTable = -\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\n\n[revision-value-2:chess]\ncustomPiece1 = a:FvW2sNsC\npieceToCharTable = -\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\n\n[revision-value-3:chess]\ncustomPiece1 = a:mWmHmNceFceAceDceCifmnD\npieceToCharTable = -\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\npawnTypes = pa\nenPassantTypes = pa\npromotionPieceTypes = nbrq\n\n[revision-value-4:chess]\ncustomPiece1 = a:NCZA\npieceToCharTable = -\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\n\n[revision-value-5:chess]\ncustomPiece1 = a:BWAGNZ\npieceToCharTable = -\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\n\n[revision-value-6:chess]\ncustomPiece1 = a:RNAZ\npieceToCharTable = -\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\n\n[revision-value-7:chess]\ncustomPiece1 = a:QNCZ\npieceToCharTable = -\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\n",
+    "configSha256": "e7c1f1004feb186e45fdd67bb0be74b788dca8dae013a0b19d204054517146e4",
+    "method": "Native levelupvalues only, no manual overrides or strength searches; God pawn uses canonical ifmnD with pawn/en-passant roles and ordinary promotions. All movement positions checked with native and private browser WASM.",
+    "rows": [
+      {
+        "movement": "FvW0sNsC",
+        "variant": "revision-value-0",
+        "diagnosticVersion": 1,
+        "white": {
+          "rawMg": 1945,
+          "rawEg": 2140,
+          "captureMg": 1945,
+          "captureEg": 2140,
+          "evalMg": 1945,
+          "evalEg": 2140
+        },
+        "black": {
+          "rawMg": 1945,
+          "rawEg": 2140,
+          "captureMg": 1945,
+          "captureEg": 2140,
+          "evalMg": 1945,
+          "evalEg": 2140
+        }
+      },
+      {
+        "movement": "FvW1sNsC",
+        "variant": "revision-value-1",
+        "diagnosticVersion": 1,
+        "white": {
+          "rawMg": 1466,
+          "rawEg": 1668,
+          "captureMg": 1466,
+          "captureEg": 1668,
+          "evalMg": 1466,
+          "evalEg": 1668
+        },
+        "black": {
+          "rawMg": 1466,
+          "rawEg": 1668,
+          "captureMg": 1466,
+          "captureEg": 1668,
+          "evalMg": 1466,
+          "evalEg": 1668
+        }
+      },
+      {
+        "movement": "FvW2sNsC",
+        "variant": "revision-value-2",
+        "diagnosticVersion": 1,
+        "white": {
+          "rawMg": 1539,
+          "rawEg": 1741,
+          "captureMg": 1539,
+          "captureEg": 1741,
+          "evalMg": 1539,
+          "evalEg": 1741
+        },
+        "black": {
+          "rawMg": 1539,
+          "rawEg": 1741,
+          "captureMg": 1539,
+          "captureEg": 1741,
+          "evalMg": 1539,
+          "evalEg": 1741
+        }
+      },
+      {
+        "movement": "mWmHmNceFceAceDceCifmnD",
+        "variant": "revision-value-3",
+        "diagnosticVersion": 1,
+        "white": {
+          "rawMg": 1987,
+          "rawEg": 2211,
+          "captureMg": 1987,
+          "captureEg": 2211,
+          "evalMg": 1987,
+          "evalEg": 2211
+        },
+        "black": {
+          "rawMg": 1987,
+          "rawEg": 2211,
+          "captureMg": 1987,
+          "captureEg": 2211,
+          "evalMg": 1987,
+          "evalEg": 2211
+        }
+      },
+      {
+        "movement": "NCZA",
+        "variant": "revision-value-4",
+        "diagnosticVersion": 1,
+        "white": {
+          "rawMg": 3242,
+          "rawEg": 3704,
+          "captureMg": 3242,
+          "captureEg": 3704,
+          "evalMg": 3242,
+          "evalEg": 3704
+        },
+        "black": {
+          "rawMg": 3242,
+          "rawEg": 3704,
+          "captureMg": 3242,
+          "captureEg": 3704,
+          "evalMg": 3242,
+          "evalEg": 3704
+        }
+      },
+      {
+        "movement": "BWAGNZ",
+        "variant": "revision-value-5",
+        "diagnosticVersion": 1,
+        "white": {
+          "rawMg": 4928,
+          "rawEg": 5396,
+          "captureMg": 4928,
+          "captureEg": 5396,
+          "evalMg": 4928,
+          "evalEg": 5396
+        },
+        "black": {
+          "rawMg": 4928,
+          "rawEg": 5396,
+          "captureMg": 4928,
+          "captureEg": 5396,
+          "evalMg": 4928,
+          "evalEg": 5396
+        }
+      },
+      {
+        "movement": "RNAZ",
+        "variant": "revision-value-6",
+        "diagnosticVersion": 1,
+        "white": {
+          "rawMg": 3944,
+          "rawEg": 4370,
+          "captureMg": 3944,
+          "captureEg": 4370,
+          "evalMg": 3944,
+          "evalEg": 4370
+        },
+        "black": {
+          "rawMg": 3944,
+          "rawEg": 4370,
+          "captureMg": 3944,
+          "captureEg": 4370,
+          "evalMg": 3944,
+          "evalEg": 4370
+        }
+      },
+      {
+        "movement": "QNCZ",
+        "variant": "revision-value-7",
+        "diagnosticVersion": 1,
+        "white": {
+          "rawMg": 6522,
+          "rawEg": 7057,
+          "captureMg": 6522,
+          "captureEg": 7057,
+          "evalMg": 6522,
+          "evalEg": 7057
+        },
+        "black": {
+          "rawMg": 6522,
+          "rawEg": 7057,
+          "captureMg": 6522,
+          "captureEg": 7057,
+          "evalMg": 6522,
+          "evalEg": 7057
+        }
+      }
+    ]
+  },
+  "retainedPriorSource": {
+    "file": "experiments/designs/roster-study-001.json",
+    "sha256": "1ae0955c7b16d2263682f5452f22c6461d78c801ad64b16ebd40409f170e42a3"
+  },
+  "policy": "Stage 1 screens three new rank shapes at L6 on the earlier sixteen cases; stage 2 requires an explicit rank choice and confirms nine selected grants on sixteen fresh cases. Five revised gold movements reuse earlier cases for comparison. No old design or outcome is relabeled. All priors are fixed search inputs, not material estimates. W0 means unlimited vertical range."
+}

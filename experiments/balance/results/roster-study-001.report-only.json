@@ -1,0 +1,973 @@
+{
+  "schemaVersion": 1,
+  "format": "reported-roster-study-results-001",
+  "reviewedOn": "2026-12-02",
+  "scope": "Report-only consistency review of two pasted tables. No games.jsonl or original owned manifests were uploaded for these runs; histories, legality, engine invocation and first-search diagnostics cannot be independently replayed or attested. No new searches or games.",
+  "studies": {
+    "grants": {
+      "source": {
+        "fileName": "Pasted text.txt",
+        "rawBytes": 34426,
+        "sha256": "5960bcbf99988ed315010e8443046e3b59c31ef500163de53f745257b22e8537"
+      },
+      "reportedIdentity": {
+        "runId": "271f4ce4-9ca9-4a08-845d-d12b770fa76e",
+        "planId": "grant-roster-study-001",
+        "planHash": "39fda22663c8e1353329bb566ad32e500c438b7c439e177268c7074da5080192",
+        "engineSha256": "848ad74c3fbc2684e57b42c581ee94e93e5ed832fb536846a37f9dddebbb8b16"
+      },
+      "finalizedGames": 2720,
+      "scheduledGames": 2720,
+      "scoredGames": 2712,
+      "completePairs": 1356,
+      "reportedStatuses": {
+        "truncated": 4,
+        "aborted": 0,
+        "error": 0,
+        "historicalErrors": 0
+      },
+      "inferredCompletedGames": 2716,
+      "inferredExcludedCompletedPartners": 4,
+      "incompletePairGroups": [
+        "Forward Cavalier",
+        "H grant",
+        "Manticore",
+        "Archbishop"
+      ],
+      "openingCoverage": [
+        {
+          "id": "roster-case-01",
+          "forcedMoves": [
+            "e2e3",
+            "e7e6"
+          ],
+          "completePairs": 85,
+          "scheduledPairs": 85
+        },
+        {
+          "id": "roster-case-02",
+          "forcedMoves": [
+            "d2d3",
+            "d7d6"
+          ],
+          "completePairs": 85,
+          "scheduledPairs": 85
+        },
+        {
+          "id": "roster-case-03",
+          "forcedMoves": [
+            "b2b3",
+            "b7b6"
+          ],
+          "completePairs": 85,
+          "scheduledPairs": 85
+        },
+        {
+          "id": "roster-case-04",
+          "forcedMoves": [
+            "a2a3",
+            "a7a6"
+          ],
+          "completePairs": 84,
+          "scheduledPairs": 85
+        },
+        {
+          "id": "roster-case-05",
+          "forcedMoves": [
+            "h2h3",
+            "h7h6"
+          ],
+          "completePairs": 84,
+          "scheduledPairs": 85
+        },
+        {
+          "id": "roster-case-06",
+          "forcedMoves": [
+            "b2b4",
+            "b7b5"
+          ],
+          "completePairs": 85,
+          "scheduledPairs": 85
+        },
+        {
+          "id": "roster-case-07",
+          "forcedMoves": [
+            "e2e4",
+            "e7e5",
+            "d2d3",
+            "d7d6"
+          ],
+          "completePairs": 84,
+          "scheduledPairs": 85
+        },
+        {
+          "id": "roster-case-08",
+          "forcedMoves": [
+            "e2e4",
+            "e7e5",
+            "g2g3",
+            "g7g6"
+          ],
+          "completePairs": 85,
+          "scheduledPairs": 85
+        },
+        {
+          "id": "roster-case-09",
+          "forcedMoves": [
+            "d2d4",
+            "d7d5",
+            "e2e3",
+            "e7e6"
+          ],
+          "completePairs": 85,
+          "scheduledPairs": 85
+        },
+        {
+          "id": "roster-case-10",
+          "forcedMoves": [
+            "d2d4",
+            "d7d5",
+            "g2g3",
+            "g7g6"
+          ],
+          "completePairs": 84,
+          "scheduledPairs": 85
+        },
+        {
+          "id": "roster-case-11",
+          "forcedMoves": [
+            "g2g3",
+            "g7g6",
+            "e2e3",
+            "e7e6"
+          ],
+          "completePairs": 85,
+          "scheduledPairs": 85
+        },
+        {
+          "id": "roster-case-12",
+          "forcedMoves": [
+            "g2g3",
+            "g7g6",
+            "d2d3",
+            "d7d6"
+          ],
+          "completePairs": 85,
+          "scheduledPairs": 85
+        },
+        {
+          "id": "roster-case-13",
+          "forcedMoves": [
+            "b2b3",
+            "b7b6",
+            "e2e3",
+            "e7e6"
+          ],
+          "completePairs": 85,
+          "scheduledPairs": 85
+        },
+        {
+          "id": "roster-case-14",
+          "forcedMoves": [
+            "a2a3",
+            "a7a6",
+            "d2d3",
+            "d7d6"
+          ],
+          "completePairs": 85,
+          "scheduledPairs": 85
+        },
+        {
+          "id": "roster-case-15",
+          "forcedMoves": [
+            "h2h3",
+            "h7h6",
+            "e2e3",
+            "e7e6"
+          ],
+          "completePairs": 85,
+          "scheduledPairs": 85
+        },
+        {
+          "id": "roster-case-16",
+          "forcedMoves": [
+            "e2e3",
+            "e7e6",
+            "d2d3",
+            "d7d6"
+          ],
+          "completePairs": 85,
+          "scheduledPairs": 85
+        }
+      ],
+      "groups": [
+        {
+          "label": "Ferz",
+          "cost": 1,
+          "family": null,
+          "wins": 54,
+          "draws": 60,
+          "losses": 46,
+          "scoredGames": 160,
+          "fullScore": 0.525,
+          "availableScore": 0.525,
+          "recomputedScore": 0.525,
+          "completePairs": 80,
+          "scheduledPairs": 80,
+          "whiteScore": 0.5125,
+          "blackScore": 0.5375,
+          "deployedGames": 152,
+          "meanEntryPly": 45.9,
+          "medianEntryPly": 45.0,
+          "movement": "FimfnD"
+        },
+        {
+          "label": "Forward Cavalier",
+          "cost": 1,
+          "family": null,
+          "wins": 123,
+          "draws": 22,
+          "losses": 13,
+          "scoredGames": 158,
+          "fullScore": null,
+          "availableScore": 0.8481000000000001,
+          "recomputedScore": 0.8481012658227848,
+          "completePairs": 79,
+          "scheduledPairs": 80,
+          "whiteScore": 0.8418000000000001,
+          "blackScore": 0.8543999999999999,
+          "deployedGames": 157,
+          "meanEntryPly": 27.4,
+          "medianEntryPly": 25.0,
+          "reportedMissingPairFullScoreBounds": {
+            "missingGames": 2,
+            "min": 0.8375,
+            "max": 0.85,
+            "interpretation": "Arithmetic best/worst bounds for excluded legs only, not a confidence interval or prediction."
+          },
+          "movement": "fhNfW"
+        },
+        {
+          "label": "H grant",
+          "cost": 2,
+          "family": null,
+          "wins": 56,
+          "draws": 59,
+          "losses": 43,
+          "scoredGames": 158,
+          "fullScore": null,
+          "availableScore": 0.5411,
+          "recomputedScore": 0.5411392405063291,
+          "completePairs": 79,
+          "scheduledPairs": 80,
+          "whiteScore": 0.5506,
+          "blackScore": 0.5316,
+          "deployedGames": 155,
+          "meanEntryPly": 42.1,
+          "medianEntryPly": 42.0,
+          "reportedMissingPairFullScoreBounds": {
+            "missingGames": 2,
+            "min": 0.534375,
+            "max": 0.546875,
+            "interpretation": "Arithmetic best/worst bounds for excluded legs only, not a confidence interval or prediction."
+          },
+          "movement": "FsW"
+        },
+        {
+          "label": "Starfish",
+          "cost": 2,
+          "family": null,
+          "wins": 47,
+          "draws": 48,
+          "losses": 65,
+          "scoredGames": 160,
+          "fullScore": 0.44380000000000003,
+          "availableScore": 0.44380000000000003,
+          "recomputedScore": 0.44375,
+          "completePairs": 80,
+          "scheduledPairs": 80,
+          "whiteScore": 0.44380000000000003,
+          "blackScore": 0.44380000000000003,
+          "deployedGames": 157,
+          "meanEntryPly": 38.6,
+          "medianEntryPly": 39.0,
+          "movement": "fsNbNfD"
+        },
+        {
+          "label": "Camel",
+          "cost": 3,
+          "family": null,
+          "wins": 51,
+          "draws": 44,
+          "losses": 65,
+          "scoredGames": 160,
+          "fullScore": 0.45630000000000004,
+          "availableScore": 0.45630000000000004,
+          "recomputedScore": 0.45625,
+          "completePairs": 80,
+          "scheduledPairs": 80,
+          "whiteScore": 0.5313,
+          "blackScore": 0.38130000000000003,
+          "deployedGames": 159,
+          "meanEntryPly": 23.0,
+          "medianEntryPly": 19.0,
+          "movement": "C"
+        },
+        {
+          "label": "Warden",
+          "cost": 3,
+          "family": null,
+          "wins": 58,
+          "draws": 49,
+          "losses": 53,
+          "scoredGames": 160,
+          "fullScore": 0.5156000000000001,
+          "availableScore": 0.5156000000000001,
+          "recomputedScore": 0.515625,
+          "completePairs": 80,
+          "scheduledPairs": 80,
+          "whiteScore": 0.525,
+          "blackScore": 0.5063,
+          "deployedGames": 159,
+          "meanEntryPly": 34.1,
+          "medianEntryPly": 34.0,
+          "movement": "WD"
+        },
+        {
+          "label": "Manticore",
+          "cost": 4,
+          "family": null,
+          "wins": 64,
+          "draws": 34,
+          "losses": 60,
+          "scoredGames": 158,
+          "fullScore": null,
+          "availableScore": 0.5127,
+          "recomputedScore": 0.5126582278481012,
+          "completePairs": 79,
+          "scheduledPairs": 80,
+          "whiteScore": 0.5379999999999999,
+          "blackScore": 0.48729999999999996,
+          "deployedGames": 156,
+          "meanEntryPly": 21.6,
+          "medianEntryPly": 18.0,
+          "reportedMissingPairFullScoreBounds": {
+            "missingGames": 2,
+            "min": 0.50625,
+            "max": 0.51875,
+            "interpretation": "Arithmetic best/worst bounds for excluded legs only, not a confidence interval or prediction."
+          },
+          "movement": "bhNfK2"
+        },
+        {
+          "label": "Rank grant",
+          "cost": 4,
+          "family": null,
+          "wins": 57,
+          "draws": 36,
+          "losses": 67,
+          "scoredGames": 160,
+          "fullScore": 0.46880000000000005,
+          "availableScore": 0.46880000000000005,
+          "recomputedScore": 0.46875,
+          "completePairs": 80,
+          "scheduledPairs": 80,
+          "whiteScore": 0.4813,
+          "blackScore": 0.45630000000000004,
+          "deployedGames": 158,
+          "meanEntryPly": 37.1,
+          "medianEntryPly": 35.0,
+          "movement": "FvWsN"
+        },
+        {
+          "label": "Knight/Dabbaba",
+          "cost": 5,
+          "family": null,
+          "wins": 64,
+          "draws": 37,
+          "losses": 59,
+          "scoredGames": 160,
+          "fullScore": 0.5156000000000001,
+          "availableScore": 0.5156000000000001,
+          "recomputedScore": 0.515625,
+          "completePairs": 80,
+          "scheduledPairs": 80,
+          "whiteScore": 0.5625,
+          "blackScore": 0.46880000000000005,
+          "deployedGames": 158,
+          "meanEntryPly": 25.5,
+          "medianEntryPly": 22.5,
+          "movement": "ND"
+        },
+        {
+          "label": "King/Dabbaba",
+          "cost": 5,
+          "family": null,
+          "wins": 69,
+          "draws": 37,
+          "losses": 54,
+          "scoredGames": 160,
+          "fullScore": 0.5468999999999999,
+          "availableScore": 0.5468999999999999,
+          "recomputedScore": 0.546875,
+          "completePairs": 80,
+          "scheduledPairs": 80,
+          "whiteScore": 0.5938,
+          "blackScore": 0.5,
+          "deployedGames": 160,
+          "meanEntryPly": 25.3,
+          "medianEntryPly": 24.0,
+          "movement": "KD"
+        },
+        {
+          "label": "Knight/diagonal",
+          "cost": 6,
+          "family": null,
+          "wins": 105,
+          "draws": 20,
+          "losses": 35,
+          "scoredGames": 160,
+          "fullScore": 0.7188,
+          "availableScore": 0.7188,
+          "recomputedScore": 0.71875,
+          "completePairs": 80,
+          "scheduledPairs": 80,
+          "whiteScore": 0.7813,
+          "blackScore": 0.6563,
+          "deployedGames": 159,
+          "meanEntryPly": 20.0,
+          "medianEntryPly": 18.0,
+          "movement": "NFA"
+        },
+        {
+          "label": "Two-step king",
+          "cost": 6,
+          "family": null,
+          "wins": 48,
+          "draws": 29,
+          "losses": 83,
+          "scoredGames": 160,
+          "fullScore": 0.3906,
+          "availableScore": 0.3906,
+          "recomputedScore": 0.390625,
+          "completePairs": 80,
+          "scheduledPairs": 80,
+          "whiteScore": 0.4188,
+          "blackScore": 0.3625,
+          "deployedGames": 158,
+          "meanEntryPly": 19.5,
+          "medianEntryPly": 18.0,
+          "movement": "K2"
+        },
+        {
+          "label": "Princess",
+          "cost": 7,
+          "family": null,
+          "wins": 65,
+          "draws": 40,
+          "losses": 55,
+          "scoredGames": 160,
+          "fullScore": 0.5313,
+          "availableScore": 0.5313,
+          "recomputedScore": 0.53125,
+          "completePairs": 80,
+          "scheduledPairs": 80,
+          "whiteScore": 0.5375,
+          "blackScore": 0.525,
+          "deployedGames": 159,
+          "meanEntryPly": 19.7,
+          "medianEntryPly": 18.0,
+          "movement": "KN"
+        },
+        {
+          "label": "King/two-jump",
+          "cost": 7,
+          "family": null,
+          "wins": 59,
+          "draws": 37,
+          "losses": 64,
+          "scoredGames": 160,
+          "fullScore": 0.4844,
+          "availableScore": 0.4844,
+          "recomputedScore": 0.484375,
+          "completePairs": 80,
+          "scheduledPairs": 80,
+          "whiteScore": 0.4875,
+          "blackScore": 0.4813,
+          "deployedGames": 160,
+          "meanEntryPly": 20.4,
+          "medianEntryPly": 19.0,
+          "movement": "KDA"
+        },
+        {
+          "label": "Archbishop",
+          "cost": 8,
+          "family": null,
+          "wins": 55,
+          "draws": 28,
+          "losses": 75,
+          "scoredGames": 158,
+          "fullScore": null,
+          "availableScore": 0.43670000000000003,
+          "recomputedScore": 0.43670886075949367,
+          "completePairs": 79,
+          "scheduledPairs": 80,
+          "whiteScore": 0.5127,
+          "blackScore": 0.3608,
+          "deployedGames": 158,
+          "meanEntryPly": 17.2,
+          "medianEntryPly": 15.0,
+          "reportedMissingPairFullScoreBounds": {
+            "missingGames": 2,
+            "min": 0.43125,
+            "max": 0.44375,
+            "interpretation": "Arithmetic best/worst bounds for excluded legs only, not a confidence interval or prediction."
+          },
+          "movement": "BN"
+        },
+        {
+          "label": "Chancellor",
+          "cost": 8,
+          "family": null,
+          "wins": 68,
+          "draws": 37,
+          "losses": 55,
+          "scoredGames": 160,
+          "fullScore": 0.5406,
+          "availableScore": 0.5406,
+          "recomputedScore": 0.540625,
+          "completePairs": 80,
+          "scheduledPairs": 80,
+          "whiteScore": 0.5625,
+          "blackScore": 0.5188,
+          "deployedGames": 160,
+          "meanEntryPly": 16.6,
+          "medianEntryPly": 14.0,
+          "movement": "RN"
+        },
+        {
+          "label": "Queen",
+          "cost": 9,
+          "family": null,
+          "wins": 62,
+          "draws": 28,
+          "losses": 70,
+          "scoredGames": 160,
+          "fullScore": 0.475,
+          "availableScore": 0.475,
+          "recomputedScore": 0.475,
+          "completePairs": 80,
+          "scheduledPairs": 80,
+          "whiteScore": 0.525,
+          "blackScore": 0.425,
+          "deployedGames": 159,
+          "meanEntryPly": 18.0,
+          "medianEntryPly": 16.0,
+          "movement": "Q"
+        }
+      ],
+      "checks": [
+        "top-row W/D/L totals match scored pair counts",
+        "displayed score rounding within 0.005 percentage point",
+        "displayed physical-color mean matches total score rounding",
+        "five opponent W/D/L subtotals match each design",
+        "sixteen case W/D/L subtotals match each design",
+        "global case-pair coverage matches scored total"
+      ]
+    },
+    "level9": {
+      "source": {
+        "fileName": "Pasted text.txt",
+        "rawBytes": 11673,
+        "sha256": "8fd32462109f77d945be6548a43be0910a15b809d54e2e84c2a1c0f9b3308f02"
+      },
+      "reportedIdentity": {
+        "runId": "ef664f25-cefe-45b4-8dfb-67e371e3cd0e",
+        "planId": "level9-roster-study-001",
+        "planHash": "c40d849e715944ee4a7b4515c8db9b25f8c3ab59c94efde2a970711695eed11e",
+        "engineSha256": "848ad74c3fbc2684e57b42c581ee94e93e5ed832fb536846a37f9dddebbb8b16"
+      },
+      "finalizedGames": 800,
+      "scheduledGames": 800,
+      "scoredGames": 800,
+      "completePairs": 400,
+      "reportedStatuses": {
+        "truncated": 0,
+        "aborted": 0,
+        "error": 0,
+        "historicalErrors": 0
+      },
+      "inferredCompletedGames": 800,
+      "inferredExcludedCompletedPartners": 0,
+      "incompletePairGroups": [],
+      "openingCoverage": [
+        {
+          "id": "roster-case-01",
+          "forcedMoves": [
+            "e2e3",
+            "e7e6"
+          ],
+          "completePairs": 25,
+          "scheduledPairs": 25
+        },
+        {
+          "id": "roster-case-02",
+          "forcedMoves": [
+            "d2d3",
+            "d7d6"
+          ],
+          "completePairs": 25,
+          "scheduledPairs": 25
+        },
+        {
+          "id": "roster-case-03",
+          "forcedMoves": [
+            "b2b3",
+            "b7b6"
+          ],
+          "completePairs": 25,
+          "scheduledPairs": 25
+        },
+        {
+          "id": "roster-case-04",
+          "forcedMoves": [
+            "a2a3",
+            "a7a6"
+          ],
+          "completePairs": 25,
+          "scheduledPairs": 25
+        },
+        {
+          "id": "roster-case-05",
+          "forcedMoves": [
+            "h2h3",
+            "h7h6"
+          ],
+          "completePairs": 25,
+          "scheduledPairs": 25
+        },
+        {
+          "id": "roster-case-06",
+          "forcedMoves": [
+            "b2b4",
+            "b7b5"
+          ],
+          "completePairs": 25,
+          "scheduledPairs": 25
+        },
+        {
+          "id": "roster-case-07",
+          "forcedMoves": [
+            "e2e4",
+            "e7e5",
+            "d2d3",
+            "d7d6"
+          ],
+          "completePairs": 25,
+          "scheduledPairs": 25
+        },
+        {
+          "id": "roster-case-08",
+          "forcedMoves": [
+            "e2e4",
+            "e7e5",
+            "g2g3",
+            "g7g6"
+          ],
+          "completePairs": 25,
+          "scheduledPairs": 25
+        },
+        {
+          "id": "roster-case-09",
+          "forcedMoves": [
+            "d2d4",
+            "d7d5",
+            "e2e3",
+            "e7e6"
+          ],
+          "completePairs": 25,
+          "scheduledPairs": 25
+        },
+        {
+          "id": "roster-case-10",
+          "forcedMoves": [
+            "d2d4",
+            "d7d5",
+            "g2g3",
+            "g7g6"
+          ],
+          "completePairs": 25,
+          "scheduledPairs": 25
+        },
+        {
+          "id": "roster-case-11",
+          "forcedMoves": [
+            "g2g3",
+            "g7g6",
+            "e2e3",
+            "e7e6"
+          ],
+          "completePairs": 25,
+          "scheduledPairs": 25
+        },
+        {
+          "id": "roster-case-12",
+          "forcedMoves": [
+            "g2g3",
+            "g7g6",
+            "d2d3",
+            "d7d6"
+          ],
+          "completePairs": 25,
+          "scheduledPairs": 25
+        },
+        {
+          "id": "roster-case-13",
+          "forcedMoves": [
+            "b2b3",
+            "b7b6",
+            "e2e3",
+            "e7e6"
+          ],
+          "completePairs": 25,
+          "scheduledPairs": 25
+        },
+        {
+          "id": "roster-case-14",
+          "forcedMoves": [
+            "a2a3",
+            "a7a6",
+            "d2d3",
+            "d7d6"
+          ],
+          "completePairs": 25,
+          "scheduledPairs": 25
+        },
+        {
+          "id": "roster-case-15",
+          "forcedMoves": [
+            "h2h3",
+            "h7h6",
+            "e2e3",
+            "e7e6"
+          ],
+          "completePairs": 25,
+          "scheduledPairs": 25
+        },
+        {
+          "id": "roster-case-16",
+          "forcedMoves": [
+            "e2e3",
+            "e7e6",
+            "d2d3",
+            "d7d6"
+          ],
+          "completePairs": 25,
+          "scheduledPairs": 25
+        }
+      ],
+      "groups": [
+        {
+          "label": "God pawn",
+          "cost": 9,
+          "family": "pawn",
+          "wins": 93,
+          "draws": 21,
+          "losses": 46,
+          "scoredGames": 160,
+          "fullScore": 0.6469,
+          "availableScore": 0.6469,
+          "recomputedScore": 0.646875,
+          "completePairs": 80,
+          "scheduledPairs": 80,
+          "whiteScore": 0.725,
+          "blackScore": 0.5688,
+          "searchPrior": {
+            "mg": 2680,
+            "eg": 3050
+          },
+          "movement": "mWmHmNmZceFceAceGceDceCifmnD"
+        },
+        {
+          "label": "Gold knight",
+          "cost": 9,
+          "family": "knight",
+          "wins": 141,
+          "draws": 5,
+          "losses": 14,
+          "scoredGames": 160,
+          "fullScore": 0.8969,
+          "availableScore": 0.8969,
+          "recomputedScore": 0.896875,
+          "completePairs": 80,
+          "scheduledPairs": 80,
+          "whiteScore": 0.9813,
+          "blackScore": 0.8125,
+          "searchPrior": {
+            "mg": 4479,
+            "eg": 5159
+          },
+          "movement": "NHCZGA"
+        },
+        {
+          "label": "Blasphemy",
+          "cost": 9,
+          "family": "bishop",
+          "wins": 50,
+          "draws": 23,
+          "losses": 87,
+          "scoredGames": 160,
+          "fullScore": 0.38439999999999996,
+          "availableScore": 0.38439999999999996,
+          "recomputedScore": 0.384375,
+          "completePairs": 80,
+          "scheduledPairs": 80,
+          "whiteScore": 0.4938,
+          "blackScore": 0.275,
+          "searchPrior": {
+            "mg": 3637,
+            "eg": 3910
+          },
+          "movement": "BWNZ"
+        },
+        {
+          "label": "Gold rook",
+          "cost": 9,
+          "family": "rook",
+          "wins": 6,
+          "draws": 3,
+          "losses": 151,
+          "scoredGames": 160,
+          "fullScore": 0.046900000000000004,
+          "availableScore": 0.046900000000000004,
+          "recomputedScore": 0.046875,
+          "completePairs": 80,
+          "scheduledPairs": 80,
+          "whiteScore": 0.08130000000000001,
+          "blackScore": 0.0125,
+          "searchPrior": {
+            "mg": 3339,
+            "eg": 3670
+          },
+          "movement": "RNFA"
+        },
+        {
+          "label": "The Sun",
+          "cost": 9,
+          "family": "queen",
+          "wins": 14,
+          "draws": 19,
+          "losses": 127,
+          "scoredGames": 160,
+          "fullScore": 0.1469,
+          "availableScore": 0.1469,
+          "recomputedScore": 0.146875,
+          "completePairs": 80,
+          "scheduledPairs": 80,
+          "whiteScore": 0.1875,
+          "blackScore": 0.1063,
+          "searchPrior": {
+            "mg": 5043,
+            "eg": 5356
+          },
+          "movement": "QCZ"
+        }
+      ],
+      "checks": [
+        "top-row W/D/L totals match scored pair counts",
+        "displayed score rounding within 0.005 percentage point",
+        "displayed physical-color mean matches total score rounding",
+        "five opponent W/D/L subtotals match each design",
+        "sixteen case W/D/L subtotals match each design",
+        "global case-pair coverage matches scored total"
+      ]
+    }
+  },
+  "selectedUnchangedGrants": [
+    {
+      "label": "Ferz",
+      "trialCost": 1,
+      "score": 0.525,
+      "fullCoverage": true
+    },
+    {
+      "label": "Starfish",
+      "trialCost": 2,
+      "score": 0.44380000000000003,
+      "fullCoverage": true
+    },
+    {
+      "label": "Warden",
+      "trialCost": 3,
+      "score": 0.5156000000000001,
+      "fullCoverage": true
+    },
+    {
+      "label": "Manticore",
+      "trialCost": 4,
+      "score": 0.5127,
+      "fullCoverage": false
+    },
+    {
+      "label": "King/Dabbaba",
+      "trialCost": 5,
+      "score": 0.5468999999999999,
+      "fullCoverage": true
+    },
+    {
+      "label": "Princess",
+      "trialCost": 7,
+      "score": 0.5313,
+      "fullCoverage": true
+    },
+    {
+      "label": "Archbishop",
+      "trialCost": 8,
+      "score": 0.43670000000000003,
+      "fullCoverage": false
+    },
+    {
+      "label": "Queen",
+      "trialCost": 9,
+      "score": 0.475,
+      "fullCoverage": true
+    }
+  ],
+  "rankFocus": {
+    "previousMovement": "FvWsN",
+    "previousTrialCost": 4,
+    "previousScore": 0.4688,
+    "requestedTrialCost": 6,
+    "candidates": [
+      "FvW0sNsC",
+      "FvW1sNsC",
+      "FvW2sNsC"
+    ],
+    "notationInterpretationPendingSeparateEngineChecks": "Each adds four wide camel directions to the old F+vertical-W+wide-N core. W0 means an unbounded vertical rider, W1 one-square vertical steps, and W2 a clear line of one or two squares; 0 is not zero movement.",
+    "interpretation": "This is both a movement revision and a new trial cost, not merely repricing the old rank grant. Separate immutable identities are required."
+  },
+  "interpretation": [
+    "The eight selected unchanged grants report scores from 43.67% to 54.69%; each can be retained as a provisional design choice. Scores use different cost baskets and are not a cross-cost ranking.",
+    "Four grant truncations exclude exactly four complete-color pairs (eight legs); the report implies four completed partners are also excluded. Do not turn these into draws or rerun the entire study merely to repair them.",
+    "The old level-six candidates straddle the desired strength: NFA 71.88% and K2 39.06%. A new rank-grant spectrum is a useful focused test.",
+    "The level-nine screen provides clear directional signals: knight 89.69% and God pawn 64.69% are strong, bishop 38.44% weak, rook 4.69% and queen 14.69% very weak under this declared engine policy. Revised movements are reasonable experiments, not proven fixes.",
+    "The revised rook removes adjacent diagonal F captures while adding Z jumps; a larger direction count does not guarantee a buff in useful contacts or play.",
+    "No precise confidence intervals are justified from these aggregate pasted tables; legal histories and execution settings remain unverified."
+  ],
+  "archivedSources": [
+    {
+      "uploadedFileId": "file_00000000e71c820a9dc979fe095ecc2e",
+      "file": "roster-study-001.gold.pasted-report.txt.gz",
+      "rawBytes": 11673,
+      "rawSha256": "8fd32462109f77d945be6548a43be0910a15b809d54e2e84c2a1c0f9b3308f02",
+      "archiveSha256": "64e4a006eb74688dc47fe14bf03b3ec7a87de3d56cefbcc86a1c1594104d8bfc"
+    },
+    {
+      "uploadedFileId": "file_00000000f2dc820aa1c465d4975a538e",
+      "file": "roster-study-001.grants.pasted-report.txt.gz",
+      "rawBytes": 34426,
+      "rawSha256": "5960bcbf99988ed315010e8443046e3b59c31ef500163de53f745257b22e8537",
+      "archiveSha256": "c508e66165355844f186e9dbc82b57046182beef7e41fc97d29e4c1d881be8c0"
+    }
+  ]
+}

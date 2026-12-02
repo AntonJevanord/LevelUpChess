@@ -12,7 +12,8 @@ meanings; a letter cannot be carried between libraries without checking it.
 
 `Grants` starts with one blue Ferz grant per side, `[Aa]`. Change the pocket
 letters to try another design: `[Ee]` selects Starfish, `[Hh]` Manticore, and
-`[Tt]` the KN grant. Keep the additional `KQBCDFGkqbcdfg` development-gate
+`[Uu]` the KN grant. `[Ww]`, `[Oo]` and `[Tt]` select the three L6 Rank tests.
+Keep the additional `KQBCDFGkqbcdfg` development-gate
 rights. A grant enters as its original back-rank piece develops; passing that
 opportunity loses the gate. Checking gates are allowed and captures disappear.
 
@@ -41,14 +42,17 @@ estimates. Revisit an override whenever you change the associated movement.
 
 ## Design choices retained
 
-Starfish is labeled L2, and `fhNfW` is your new L1 forward-knight hypothesis.
-Neither price has been tested. Retaining four forward knight jumps after
-`fhNfF` scored 82.5% at L2 does not establish that the new form fits L1.
+The lower grant choices follow the user's current selection. The pasted
+larger run reports L1 Ferz at 52.50% and L2 Starfish at 44.38%; these are
+basket scores, not final prices. The three new L6 shapes need their own focus.
 
-The F placeholders now contain simple full-movement candidates: NFA/K2 at L6,
-KN/KDA at L7, BN/RN at L8 and Q at L9. These are exploratory suggestions;
-their costs are not frozen. `K` in a custom definition is nonroyal, so the
-ordinary king remains the checkmate target.
+The current selection has one grant per cost, except three L6 Rank candidates.
+They add wide camel jumps and vary vertical range: W0 is unlimited, W1 is one
+step and W2 is one/two clear squares. KN, BN and Q occupy trial costs 7, 8 and 9.
+The gold pawn, knight, bishop, rook and queen contain the user's revised forms.
+These costs remain hypotheses. `K` in a custom definition is nonroyal, so the
+ordinary king remains the checkmate target. See the
+[staged follow-ups](../../docs/roster-revision-studies.md) for the frozen studies.
 
 ## Check edits
 
