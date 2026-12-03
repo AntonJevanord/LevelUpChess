@@ -104,9 +104,34 @@ neither is currently an expanded playable option or a confirmed release pick.
 
 ## King grants
 
-Keep one design at each numbered cost. Settle release packages at costs 1–6
-before choosing an initial trio, for example 1/3/6. Costs 7–9 are a later goal,
-bringing the catalogue to 39 upgrades. Historical movement candidates are:
+The current working gated roster uses these names at numbered costs 1–9.
+The [name manifest](../experiments/designs/grant-names-001.json) maps each name
+to its exact selected identity. Names do not settle balance or choose the
+initial release trio. Preserve one grant per cost and keep color separate from
+price.
+
+| Cost | Public name | Selected research ID | Movement | Working color |
+| --- | --- | --- | --- | --- |
+| 1 | Vizier | `king.roster-revision-selected-a-l1@1` | `FimfnD` | Blue |
+| 2 | Harrier | `king.roster-revision-selected-e-l2@1` | `fsNbNfD` | Green |
+| 3 | Warden | `king.roster-revision-selected-g-l3@1` | `WD` | Yellow |
+| 4 | Manticore | `king.roster-revision-selected-h-l4@1` | `bhNfK2` | Orange |
+| 5 | Bastion | `king.roster-revision-selected-m-l5@1` | `KD` | Red |
+| 6 | Chimera | `king.grant-six-directional-slider@1` | `KfBbR` | Purple |
+| 7 | Centaur | `king.roster-revision-selected-u-l7@1` | `KN` | Bronze |
+| 8 | Archbishop | `king.roster-revision-selected-v-l8@1` | `BN` | Silver |
+| 9 | Queen | `king.roster-revision-selected-x-l9@1` | `Q` | Gold |
+
+Chimera is the selected L6 Directional slider; Harrier was tested as Starfish,
+Bastion as King/Dabbaba and Centaur as Princess. Historical reports retain
+those labels and their immutable movement identities.
+
+### Historical research drop grants
+
+The site's existing research library uses the older identities below. Its
+movements and some costs differ from the gated working roster. Do not apply
+the new names by cost to this table: for example, its L6 `K2` is not Chimera,
+and its L8 `KN` is not Archbishop.
 
 | Cost | Working name | Research ID | Movement | Research color |
 | --- | --- | --- | --- | --- |
@@ -120,8 +145,7 @@ bringing the catalogue to 39 upgrades. Historical movement candidates are:
 | 8 | Princess grant | `king.reserve-princess@1` | `KN` | Gold |
 | 9 | True Queen grant | `king.reserve-true-queen@1` | `Q` | Silver |
 
-These are existing research identities, not locked release designs under new
-deployment rules. Public names for grants other than Warden remain open. The
-initial release need not include all costs 1–3; later waves can fill missing
-lower-cost grants while adding 7/8/9. Preserve the old reference rules and
-colors when testing separate release packages.
+These remain historical research identities under their original deployment
+rules. The initial release need not include all costs 1–3; later waves can fill
+missing lower-cost grants while adding 7/8/9. Preserve old reference rules,
+labels and colors when testing separate release packages.

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "gated-grant-names-001",
+  "namedOn": "2026-12-03",
+  "scope": "Presentation names for the current working Seirawan grant roster, keyed by immutable design ID. Costs and movement rules are retained. Historical research grants, source labels and archived reports keep their own identities.",
+  "sources": [
+    {
+      "file": "experiments/designs/roster-revision-001.json",
+      "sha256": "c549998e689011b42a58878bf714a0f47b43a187b70aefb6c659d9d39fbdc483"
+    },
+    {
+      "file": "experiments/designs/grant-six-selection-001.json",
+      "sha256": "96c301fc961378db61496e5bb4331cc1b8d542ee547910c98b1936c9e74e9030"
+    }
+  ],
+  "grants": [
+    {
+      "cost": 1,
+      "name": "Vizier",
+      "designId": "king.roster-revision-selected-a-l1@1",
+      "family": "king",
+      "movement": "FimfnD",
+      "sandboxLetter": "a"
+    },
+    {
+      "cost": 2,
+      "name": "Harrier",
+      "designId": "king.roster-revision-selected-e-l2@1",
+      "family": "king",
+      "movement": "fsNbNfD",
+      "sandboxLetter": "e"
+    },
+    {
+      "cost": 3,
+      "name": "Warden",
+      "designId": "king.roster-revision-selected-g-l3@1",
+      "family": "king",
+      "movement": "WD",
+      "sandboxLetter": "g"
+    },
+    {
+      "cost": 4,
+      "name": "Manticore",
+      "designId": "king.roster-revision-selected-h-l4@1",
+      "family": "king",
+      "movement": "bhNfK2",
+      "sandboxLetter": "h"
+    },
+    {
+      "cost": 5,
+      "name": "Bastion",
+      "designId": "king.roster-revision-selected-m-l5@1",
+      "family": "king",
+      "movement": "KD",
+      "sandboxLetter": "m"
+    },
+    {
+      "cost": 6,
+      "name": "Chimera",
+      "designId": "king.grant-six-directional-slider@1",
+      "family": "king",
+      "movement": "KfBbR",
+      "sandboxLetter": "c"
+    },
+    {
+      "cost": 7,
+      "name": "Centaur",
+      "designId": "king.roster-revision-selected-u-l7@1",
+      "family": "king",
+      "movement": "KN",
+      "sandboxLetter": "u"
+    },
+    {
+      "cost": 8,
+      "name": "Archbishop",
+      "designId": "king.roster-revision-selected-v-l8@1",
+      "family": "king",
+      "movement": "BN",
+      "sandboxLetter": "v"
+    },
+    {
+      "cost": 9,
+      "name": "Queen",
+      "designId": "king.roster-revision-selected-x-l9@1",
+      "family": "king",
+      "movement": "Q",
+      "sandboxLetter": "x"
+    }
+  ]
+}

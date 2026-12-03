@@ -141,6 +141,7 @@ tests-unit/fixtures/playable-v19-before-six-pawn-sha256.json text eol=lf
 experiments/designs/grant-six-followup-001.json text eol=lf
 experiments/designs/grant-six-baseline-001.json text eol=lf
 experiments/designs/grant-six-selection-001.json text eol=lf
+experiments/designs/grant-names-001.json text eol=lf
 experiments/balance/results/grant-six-followup-001.*.json text eol=lf
 experiments/balance/results/grant-six-followup-001.*.md text eol=lf
 experiments/balance/results/grant-six-followup-001.*.gz -text

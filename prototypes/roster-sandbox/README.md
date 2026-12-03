@@ -10,11 +10,24 @@ The three board libraries start with ordinary armies. Replace standard pieces
 in their FEN with the desired custom letters. Each section assigns its own
 meanings; a letter cannot be carried between libraries without checking it.
 
-`Grants` starts with one blue Ferz grant per side, `[Aa]`. Change the pocket
-letters to try another design: `[Ee]` selects Starfish, `[Hh]` Manticore, and
-`[Uu]` the KN grant. **`[Cc]` selects the working L6 Directional slider,
-`KfBbR`**, in purple. `[Ww]`, `[Oo]` and `[Tt]` retain the three experimental
-L6 Rank alternatives.
+`Grants` starts with one blue Vizier per side, `[Aa]`. Change the pocket
+letters to select another grant from the current working roster:
+
+| Cost | Name | Movement | Pocket | Color |
+| --- | --- | --- | --- | --- |
+| 1 | Vizier | `FimfnD` | `[Aa]` | Blue |
+| 2 | Harrier | `fsNbNfD` | `[Ee]` | Green |
+| 3 | Warden | `WD` | `[Gg]` | Yellow |
+| 4 | Manticore | `bhNfK2` | `[Hh]` | Orange |
+| 5 | Bastion | `KD` | `[Mm]` | Red |
+| 6 | Chimera | `KfBbR` | `[Cc]` | Purple |
+| 7 | Centaur | `KN` | `[Uu]` | Bronze |
+| 8 | Archbishop | `BN` | `[Vv]` | Silver |
+| 9 | Queen | `Q` | `[Xx]` | Gold |
+
+The [name manifest](../../experiments/designs/grant-names-001.json) maps these
+labels to exact selected identities. `[Ww]`, `[Oo]` and `[Tt]` retain the three
+experimental L6 Rank alternatives.
 Keep the additional `KQBCDFGkqbcdfg` development-gate
 rights. A grant enters as its original back-rank piece develops; passing that
 opportunity loses the gate. Checking gates are allowed and captures disappear.
@@ -47,12 +60,12 @@ an override whenever you change the associated movement.
 ## Design choices retained
 
 The lower grant choices and their numbered costs remain provisional. The
-working selection has one grant per cost; the L6 Directional slider was chosen
+working selection has one grant per cost; the L6 Chimera was chosen
 after its complete 160-game follow-up scored **52.81%**. It takes ordinary
 nonroyal king steps, slides forward on bishop diagonals and slides straight
 backward like a rook. All sliding paths can be blocked.
 
-| Opposing upgrades | Directional slider score |
+| Opposing upgrades | Chimera score |
 | --- | ---: |
 | Ranger + Pegasus | 50.00% |
 | Pegasus + Crusader | 60.94% |
@@ -64,7 +77,8 @@ Each matchup contains 32 games. This is a design selection on that declared
 basket, not universal balance: the Amazon + Ranger weakness remains visible.
 The retained experimental Rank alternatives add wide camel jumps and vary
 vertical range: W0 is unlimited, W1 is one step and W2 is one/two clear squares.
-KN, BN and Q occupy trial costs 7, 8 and 9.
+Centaur, Archbishop and Queen occupy trial costs 7, 8 and 9. Reports keep their
+original research labels, including Directional slider for Chimera.
 The gold pawn, knight, bishop, rook and queen contain the user's revised forms.
 These costs remain hypotheses. `K` in a custom definition is nonroyal, so the
 ordinary king remains the checkmate target. See the
