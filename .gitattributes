@@ -8,6 +8,9 @@ experiments/designs/grant-followup-values-001.json text eol=lf
 experiments/designs/roster-study-001.json text eol=lf
 experiments/designs/roster-revision-001.json text eol=lf
 experiments/balance/results/roster-study-001.report-only.json text eol=lf
+experiments/balance/results/rank-confirmation-001.*.json text eol=lf
+experiments/balance/results/rank-confirmation-001.*.md text eol=lf
+experiments/balance/results/rank-confirmation-001.*.gz -text
 experiments/balance/results/seirawan-followup-001.*.json text eol=lf
 experiments/balance/results/seirawan-followup-001.*.md text eol=lf
 experiments/balance/results/seirawan-designs-001.*.json text eol=lf

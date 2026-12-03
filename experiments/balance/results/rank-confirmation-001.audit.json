@@ -1,0 +1,1822 @@
+{
+  "schemaVersion": 1,
+  "format": "rank-roster-revision-forensic-audit-001",
+  "sourceCodeCommit": "531bc8da476ecf255ecd02f3a24434bd01c1be5d",
+  "reviewedOn": "2026-12-03",
+  "validationScope": [
+    "Declared schedule and immutable profile/registry identities",
+    "Start/final FEN and exact SAN history replay",
+    "Seirawan gate events, remaining rights and reserves",
+    "Opening prefix, quiet-position diagnostics and first-search record derivation",
+    "Terminal outcome/result/reason",
+    "Latest-attempt complete same-opening color-pair scoring"
+  ],
+  "originalOwnedRuntimeProvenanceVerified": false,
+  "rank1": {
+    "wins": 95,
+    "draws": 78,
+    "losses": 147,
+    "games": 320,
+    "score": 0.41875,
+    "comparisons": [
+      {
+        "label": "Ranger + Pegasus",
+        "focus": 0.40625,
+        "confirmation": 0.40625,
+        "wins": 13,
+        "draws": 26,
+        "losses": 25,
+        "games": 64,
+        "score": 0.40625
+      },
+      {
+        "label": "Pegasus + Crusader",
+        "focus": 0.5625,
+        "confirmation": 0.53125,
+        "wins": 29,
+        "draws": 12,
+        "losses": 23,
+        "games": 64,
+        "score": 0.546875
+      },
+      {
+        "label": "Crusader + Vanguard",
+        "focus": 0.5625,
+        "confirmation": 0.5,
+        "wins": 23,
+        "draws": 22,
+        "losses": 19,
+        "games": 64,
+        "score": 0.53125
+      },
+      {
+        "label": "Vanguard + Amazon",
+        "focus": 0.4375,
+        "confirmation": 0.34375,
+        "wins": 20,
+        "draws": 10,
+        "losses": 34,
+        "games": 64,
+        "score": 0.390625
+      },
+      {
+        "label": "Amazon + Ranger",
+        "focus": 0.28125,
+        "confirmation": 0.15625,
+        "wins": 10,
+        "draws": 8,
+        "losses": 46,
+        "games": 64,
+        "score": 0.21875
+      }
+    ],
+    "commonPostPrefixPositions": 0
+  },
+  "results": [
+    {
+      "role": "focus",
+      "originalRuntimeManifestUploaded": false,
+      "reconstruction": "Published code plans, not the missing original runtime; journals replay against matching profile and registry identities.",
+      "planId": "rank-grant-study-001",
+      "planHash": "dc89e80d4fb284771b9a4a7b3759b081b61921784fa7c0ff64f9b0e329ae138b",
+      "runId": "cec417e9-4f9e-42db-a05c-6bb17354c13b",
+      "engineSha256": "848ad74c3fbc2684e57b42c581ee94e93e5ed832fb536846a37f9dddebbb8b16",
+      "source": {
+        "journal": {
+          "bytes": 2002399,
+          "sha256": "45f933c36509316b9089902f84238c5eb0a69dfa7e06291310279bd8d5fbadf2"
+        },
+        "report": {
+          "bytes": 10658,
+          "sha256": "4e81f2479d0f0cc22b84f8f64c2e649a8865a32836a6c8db3faebe82dfc030d4"
+        }
+      },
+      "validatedRecords": 483,
+      "replayedPlies": 69029,
+      "distinctIds": 480,
+      "scheduledGames": 480,
+      "incompleteTailBytes": 0,
+      "validJsonTail": false,
+      "tailIdentity": null,
+      "missingScheduledGames": [],
+      "reportExactAfterNewlineNormalization": true,
+      "finalizedGames": 480,
+      "scoredGames": 478,
+      "latestOutcomes": {
+        "completed": 479,
+        "truncated": 1,
+        "aborted": 0,
+        "error": 0
+      },
+      "historicalErrors": 0,
+      "groups": [
+        {
+          "id": "l6-rank-0",
+          "movement": "FvW0sNsC",
+          "cost": 6,
+          "complete": true,
+          "wins": 115,
+          "draws": 20,
+          "losses": 25,
+          "score": 0.78125,
+          "availableScore": 0.78125,
+          "whiteScore": 0.81875,
+          "blackScore": 0.74375,
+          "coverage": {
+            "represented": 80,
+            "total": 80
+          },
+          "deployments": 160,
+          "meanEntryPly": 16.225,
+          "medianEntryPly": 14.5,
+          "comparisons": [
+            {
+              "id": "cc209c687fab468d58e8f",
+              "label": "Ranger + Pegasus",
+              "kind": "cyclic-l3-l3",
+              "complete": true,
+              "wins": 20,
+              "draws": 7,
+              "losses": 5,
+              "score": 0.734375,
+              "availableScore": 0.734375,
+              "whiteScore": 0.71875,
+              "blackScore": 0.75,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "ca1f666c04d84613c8298",
+              "label": "Pegasus + Crusader",
+              "kind": "cyclic-l3-l3",
+              "complete": true,
+              "wins": 27,
+              "draws": 3,
+              "losses": 2,
+              "score": 0.890625,
+              "availableScore": 0.890625,
+              "whiteScore": 0.90625,
+              "blackScore": 0.875,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "caea5cf263fdf8df1f4f1",
+              "label": "Crusader + Vanguard",
+              "kind": "cyclic-l3-l3",
+              "complete": true,
+              "wins": 28,
+              "draws": 3,
+              "losses": 1,
+              "score": 0.921875,
+              "availableScore": 0.921875,
+              "whiteScore": 0.96875,
+              "blackScore": 0.875,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "c17cb18ee3042b5ec3bd4",
+              "label": "Vanguard + Amazon",
+              "kind": "cyclic-l3-l3",
+              "complete": true,
+              "wins": 20,
+              "draws": 4,
+              "losses": 8,
+              "score": 0.6875,
+              "availableScore": 0.6875,
+              "whiteScore": 0.75,
+              "blackScore": 0.625,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "c127c79996e4643cdbcda",
+              "label": "Amazon + Ranger",
+              "kind": "cyclic-l3-l3",
+              "complete": true,
+              "wins": 20,
+              "draws": 3,
+              "losses": 9,
+              "score": 0.671875,
+              "availableScore": 0.671875,
+              "whiteScore": 0.75,
+              "blackScore": 0.59375,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            }
+          ]
+        },
+        {
+          "id": "l6-rank-1",
+          "movement": "FvW1sNsC",
+          "cost": 6,
+          "complete": true,
+          "wins": 51,
+          "draws": 42,
+          "losses": 67,
+          "score": 0.45,
+          "availableScore": 0.45,
+          "whiteScore": 0.48125,
+          "blackScore": 0.41875,
+          "coverage": {
+            "represented": 80,
+            "total": 80
+          },
+          "deployments": 160,
+          "meanEntryPly": 24.525,
+          "medianEntryPly": 23,
+          "comparisons": [
+            {
+              "id": "cf532694129e7a6281b16",
+              "label": "Ranger + Pegasus",
+              "kind": "cyclic-l3-l3",
+              "complete": true,
+              "wins": 6,
+              "draws": 14,
+              "losses": 12,
+              "score": 0.40625,
+              "availableScore": 0.40625,
+              "whiteScore": 0.40625,
+              "blackScore": 0.40625,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "c14c930b57775791faf26",
+              "label": "Pegasus + Crusader",
+              "kind": "cyclic-l3-l3",
+              "complete": true,
+              "wins": 14,
+              "draws": 8,
+              "losses": 10,
+              "score": 0.5625,
+              "availableScore": 0.5625,
+              "whiteScore": 0.59375,
+              "blackScore": 0.53125,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "cbadf4c14b329ce10d355",
+              "label": "Crusader + Vanguard",
+              "kind": "cyclic-l3-l3",
+              "complete": true,
+              "wins": 13,
+              "draws": 10,
+              "losses": 9,
+              "score": 0.5625,
+              "availableScore": 0.5625,
+              "whiteScore": 0.65625,
+              "blackScore": 0.46875,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "c2daf92736952263ebb07",
+              "label": "Vanguard + Amazon",
+              "kind": "cyclic-l3-l3",
+              "complete": true,
+              "wins": 11,
+              "draws": 6,
+              "losses": 15,
+              "score": 0.4375,
+              "availableScore": 0.4375,
+              "whiteScore": 0.4375,
+              "blackScore": 0.4375,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "c892cd5c9499c21af4a8e",
+              "label": "Amazon + Ranger",
+              "kind": "cyclic-l3-l3",
+              "complete": true,
+              "wins": 7,
+              "draws": 4,
+              "losses": 21,
+              "score": 0.28125,
+              "availableScore": 0.28125,
+              "whiteScore": 0.3125,
+              "blackScore": 0.25,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            }
+          ]
+        },
+        {
+          "id": "l6-rank-2",
+          "movement": "FvW2sNsC",
+          "cost": 6,
+          "complete": false,
+          "wins": 54,
+          "draws": 52,
+          "losses": 52,
+          "score": null,
+          "availableScore": 0.5063291139240507,
+          "whiteScore": 0.5949367088607594,
+          "blackScore": 0.4177215189873418,
+          "coverage": {
+            "represented": 79,
+            "total": 80
+          },
+          "deployments": 158,
+          "meanEntryPly": 23.639240506329113,
+          "medianEntryPly": 21,
+          "comparisons": [
+            {
+              "id": "cee40ab012f2a0ca46b67",
+              "label": "Ranger + Pegasus",
+              "kind": "cyclic-l3-l3",
+              "complete": true,
+              "wins": 7,
+              "draws": 17,
+              "losses": 8,
+              "score": 0.484375,
+              "availableScore": 0.484375,
+              "whiteScore": 0.5625,
+              "blackScore": 0.40625,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "c4a1683975ad7f420e549",
+              "label": "Pegasus + Crusader",
+              "kind": "cyclic-l3-l3",
+              "complete": true,
+              "wins": 12,
+              "draws": 10,
+              "losses": 10,
+              "score": 0.53125,
+              "availableScore": 0.53125,
+              "whiteScore": 0.75,
+              "blackScore": 0.3125,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "c5314e9568f182b44c32e",
+              "label": "Crusader + Vanguard",
+              "kind": "cyclic-l3-l3",
+              "complete": true,
+              "wins": 20,
+              "draws": 8,
+              "losses": 4,
+              "score": 0.75,
+              "availableScore": 0.75,
+              "whiteScore": 0.78125,
+              "blackScore": 0.71875,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "c382995a8b65c8b0d911d",
+              "label": "Vanguard + Amazon",
+              "kind": "cyclic-l3-l3",
+              "complete": true,
+              "wins": 7,
+              "draws": 11,
+              "losses": 14,
+              "score": 0.390625,
+              "availableScore": 0.390625,
+              "whiteScore": 0.4375,
+              "blackScore": 0.34375,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "c0c999bdd984fbb5d795a",
+              "label": "Amazon + Ranger",
+              "kind": "cyclic-l3-l3",
+              "complete": false,
+              "wins": 8,
+              "draws": 6,
+              "losses": 16,
+              "score": null,
+              "availableScore": 0.36666666666666664,
+              "whiteScore": 0.43333333333333335,
+              "blackScore": 0.3,
+              "coverage": {
+                "represented": 15,
+                "total": 16
+              }
+            }
+          ]
+        }
+      ],
+      "rank1": {
+        "groupId": "l6-rank-1",
+        "records": 160,
+        "engineHashes": [
+          "848ad74c3fbc2684e57b42c581ee94e93e5ed832fb536846a37f9dddebbb8b16"
+        ],
+        "profileHashes": [
+          "d1024ada8455564d8cad9fcfb898b5ba3c5d3199f1dd5dd794e73d84d69f4e25"
+        ],
+        "registryHashes": [
+          "88eea002a114287394b79fc293774df36c8ed776569de2262d51bc173078e765"
+        ],
+        "startingPositions": [
+          "rfbqkbnr/pphppppp/8/8/8/8/PPPPPPPP/RNBQKBNR[O] w KQBCDFGkq - 0 1",
+          "rfmqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR[O] w KQBCDFGkq - 0 1",
+          "rnbqkbnr/pppppppp/8/8/8/8/PPHPPPPP/RFBQKBNR[o] w KQkqbcdfg - 0 1",
+          "rnbqkbnr/pppppppp/8/8/8/8/PPHPPPPP/RNBUKBNR[o] w KQkqbcdfg - 0 1",
+          "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RFMQKBNR[o] w KQkqbcdfg - 0 1",
+          "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/XNBUKBNR[o] w KQkqbcdfg - 0 1",
+          "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/XNMQKBNR[o] w KQkqbcdfg - 0 1",
+          "rnbukbnr/pphppppp/8/8/8/8/PPPPPPPP/RNBQKBNR[O] w KQBCDFGkq - 0 1",
+          "xnbukbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR[O] w KQBCDFGkq - 0 1",
+          "xnmqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR[O] w KQBCDFGkq - 0 1"
+        ],
+        "openingPositions": [
+          "rfbqkbnr/1ph1pppp/p2p4/8/8/P2P4/1PP1PPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfbqkbnr/1phppppp/p7/8/8/P7/1PPPPPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfbqkbnr/p1hp1ppp/1p2p3/8/8/1P2P3/P1PP1PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfbqkbnr/p1hppppp/1p6/8/8/1P6/P1PPPPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfbqkbnr/p1hppppp/8/1p6/1P6/8/P1PPPPPP/RNBQKBNR[O] w KQBCDFGkq b6",
+          "rfbqkbnr/pph1pp1p/3p2p1/8/8/3P2P1/PPP1PP1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfbqkbnr/pph1pp1p/6p1/3p4/3P4/6P1/PPP1PP1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfbqkbnr/pph1pppp/3p4/8/8/3P4/PPP1PPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfbqkbnr/pph2ppp/3p4/4p3/4P3/3P4/PPP2PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfbqkbnr/pph2ppp/3pp3/8/8/3PP3/PPP2PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfbqkbnr/pph2ppp/4p3/3p4/3P4/4P3/PPP2PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfbqkbnr/pphp1p1p/4p1p1/8/8/4P1P1/PPPP1P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfbqkbnr/pphp1p1p/6p1/4p3/4P3/6P1/PPPP1P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfbqkbnr/pphp1pp1/4p2p/8/8/4P2P/PPPP1PP1/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfbqkbnr/pphp1ppp/4p3/8/8/4P3/PPPP1PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfbqkbnr/pphpppp1/7p/8/8/7P/PPPPPPP1/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfmqkbnr/1pp1pppp/p2p4/8/8/P2P4/1PP1PPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfmqkbnr/1ppppppp/p7/8/8/P7/1PPPPPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfmqkbnr/p1pp1ppp/1p2p3/8/8/1P2P3/P1PP1PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfmqkbnr/p1pppppp/1p6/8/8/1P6/P1PPPPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfmqkbnr/p1pppppp/8/1p6/1P6/8/P1PPPPPP/RNBQKBNR[O] w KQBCDFGkq b6",
+          "rfmqkbnr/ppp1pp1p/3p2p1/8/8/3P2P1/PPP1PP1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfmqkbnr/ppp1pp1p/6p1/3p4/3P4/6P1/PPP1PP1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfmqkbnr/ppp1pppp/3p4/8/8/3P4/PPP1PPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfmqkbnr/ppp2ppp/3p4/4p3/4P3/3P4/PPP2PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfmqkbnr/ppp2ppp/3pp3/8/8/3PP3/PPP2PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfmqkbnr/ppp2ppp/4p3/3p4/3P4/4P3/PPP2PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfmqkbnr/pppp1p1p/4p1p1/8/8/4P1P1/PPPP1P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfmqkbnr/pppp1p1p/6p1/4p3/4P3/6P1/PPPP1P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfmqkbnr/pppp1pp1/4p2p/8/8/4P2P/PPPP1PP1/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfmqkbnr/pppp1ppp/4p3/8/8/4P3/PPPP1PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfmqkbnr/ppppppp1/7p/8/8/7P/PPPPPPP1/RNBQKBNR[O] w KQBCDFGkq -",
+          "rnbqkbnr/1pp1pppp/p2p4/8/8/P2P4/1PH1PPPP/RFBQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/1pp1pppp/p2p4/8/8/P2P4/1PH1PPPP/RNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/1pp1pppp/p2p4/8/8/P2P4/1PP1PPPP/RFMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/1pp1pppp/p2p4/8/8/P2P4/1PP1PPPP/XNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/1pp1pppp/p2p4/8/8/P2P4/1PP1PPPP/XNMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/1ppppppp/p7/8/8/P7/1PHPPPPP/RFBQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/1ppppppp/p7/8/8/P7/1PHPPPPP/RNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/1ppppppp/p7/8/8/P7/1PPPPPPP/RFMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/1ppppppp/p7/8/8/P7/1PPPPPPP/XNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/1ppppppp/p7/8/8/P7/1PPPPPPP/XNMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1pp1ppp/1p2p3/8/8/1P2P3/P1HP1PPP/RFBQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1pp1ppp/1p2p3/8/8/1P2P3/P1HP1PPP/RNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1pp1ppp/1p2p3/8/8/1P2P3/P1PP1PPP/RFMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1pp1ppp/1p2p3/8/8/1P2P3/P1PP1PPP/XNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1pp1ppp/1p2p3/8/8/1P2P3/P1PP1PPP/XNMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1pppppp/1p6/8/8/1P6/P1HPPPPP/RFBQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1pppppp/1p6/8/8/1P6/P1HPPPPP/RNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1pppppp/1p6/8/8/1P6/P1PPPPPP/RFMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1pppppp/1p6/8/8/1P6/P1PPPPPP/XNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1pppppp/1p6/8/8/1P6/P1PPPPPP/XNMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1pppppp/8/1p6/1P6/8/P1HPPPPP/RFBQKBNR[o] w KQkqbcdfg b6",
+          "rnbqkbnr/p1pppppp/8/1p6/1P6/8/P1HPPPPP/RNBUKBNR[o] w KQkqbcdfg b6",
+          "rnbqkbnr/p1pppppp/8/1p6/1P6/8/P1PPPPPP/RFMQKBNR[o] w KQkqbcdfg b6",
+          "rnbqkbnr/p1pppppp/8/1p6/1P6/8/P1PPPPPP/XNBUKBNR[o] w KQkqbcdfg b6",
+          "rnbqkbnr/p1pppppp/8/1p6/1P6/8/P1PPPPPP/XNMQKBNR[o] w KQkqbcdfg b6",
+          "rnbqkbnr/ppp1pp1p/3p2p1/8/8/3P2P1/PPH1PP1P/RFBQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp1pp1p/3p2p1/8/8/3P2P1/PPH1PP1P/RNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp1pp1p/3p2p1/8/8/3P2P1/PPP1PP1P/RFMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp1pp1p/3p2p1/8/8/3P2P1/PPP1PP1P/XNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp1pp1p/3p2p1/8/8/3P2P1/PPP1PP1P/XNMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp1pp1p/6p1/3p4/3P4/6P1/PPH1PP1P/RFBQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp1pp1p/6p1/3p4/3P4/6P1/PPH1PP1P/RNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp1pp1p/6p1/3p4/3P4/6P1/PPP1PP1P/RFMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp1pp1p/6p1/3p4/3P4/6P1/PPP1PP1P/XNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp1pp1p/6p1/3p4/3P4/6P1/PPP1PP1P/XNMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp1pppp/3p4/8/8/3P4/PPH1PPPP/RFBQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp1pppp/3p4/8/8/3P4/PPH1PPPP/RNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp1pppp/3p4/8/8/3P4/PPP1PPPP/RFMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp1pppp/3p4/8/8/3P4/PPP1PPPP/XNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp1pppp/3p4/8/8/3P4/PPP1PPPP/XNMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp2ppp/3p4/4p3/4P3/3P4/PPH2PPP/RFBQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp2ppp/3p4/4p3/4P3/3P4/PPH2PPP/RNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp2ppp/3p4/4p3/4P3/3P4/PPP2PPP/RFMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp2ppp/3p4/4p3/4P3/3P4/PPP2PPP/XNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp2ppp/3p4/4p3/4P3/3P4/PPP2PPP/XNMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp2ppp/3pp3/8/8/3PP3/PPH2PPP/RFBQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp2ppp/3pp3/8/8/3PP3/PPH2PPP/RNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp2ppp/3pp3/8/8/3PP3/PPP2PPP/RFMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp2ppp/3pp3/8/8/3PP3/PPP2PPP/XNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp2ppp/3pp3/8/8/3PP3/PPP2PPP/XNMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp2ppp/4p3/3p4/3P4/4P3/PPH2PPP/RFBQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp2ppp/4p3/3p4/3P4/4P3/PPH2PPP/RNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp2ppp/4p3/3p4/3P4/4P3/PPP2PPP/RFMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp2ppp/4p3/3p4/3P4/4P3/PPP2PPP/XNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp2ppp/4p3/3p4/3P4/4P3/PPP2PPP/XNMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/pppp1p1p/4p1p1/8/8/4P1P1/PPHP1P1P/RFBQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/pppp1p1p/4p1p1/8/8/4P1P1/PPHP1P1P/RNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/pppp1p1p/4p1p1/8/8/4P1P1/PPPP1P1P/RFMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/pppp1p1p/4p1p1/8/8/4P1P1/PPPP1P1P/XNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/pppp1p1p/4p1p1/8/8/4P1P1/PPPP1P1P/XNMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/pppp1p1p/6p1/4p3/4P3/6P1/PPHP1P1P/RFBQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/pppp1p1p/6p1/4p3/4P3/6P1/PPHP1P1P/RNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/pppp1p1p/6p1/4p3/4P3/6P1/PPPP1P1P/RFMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/pppp1p1p/6p1/4p3/4P3/6P1/PPPP1P1P/XNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/pppp1p1p/6p1/4p3/4P3/6P1/PPPP1P1P/XNMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/pppp1pp1/4p2p/8/8/4P2P/PPHP1PP1/RFBQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/pppp1pp1/4p2p/8/8/4P2P/PPHP1PP1/RNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/pppp1pp1/4p2p/8/8/4P2P/PPPP1PP1/RFMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/pppp1pp1/4p2p/8/8/4P2P/PPPP1PP1/XNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/pppp1pp1/4p2p/8/8/4P2P/PPPP1PP1/XNMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/pppp1ppp/4p3/8/8/4P3/PPHP1PPP/RFBQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/pppp1ppp/4p3/8/8/4P3/PPHP1PPP/RNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/pppp1ppp/4p3/8/8/4P3/PPPP1PPP/RFMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/pppp1ppp/4p3/8/8/4P3/PPPP1PPP/XNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/pppp1ppp/4p3/8/8/4P3/PPPP1PPP/XNMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppppppp1/7p/8/8/7P/PPHPPPP1/RFBQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppppppp1/7p/8/8/7P/PPHPPPP1/RNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppppppp1/7p/8/8/7P/PPPPPPP1/RFMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppppppp1/7p/8/8/7P/PPPPPPP1/XNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppppppp1/7p/8/8/7P/PPPPPPP1/XNMQKBNR[o] w KQkqbcdfg -",
+          "rnbukbnr/1ph1pppp/p2p4/8/8/P2P4/1PP1PPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rnbukbnr/1phppppp/p7/8/8/P7/1PPPPPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rnbukbnr/p1hp1ppp/1p2p3/8/8/1P2P3/P1PP1PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rnbukbnr/p1hppppp/1p6/8/8/1P6/P1PPPPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rnbukbnr/p1hppppp/8/1p6/1P6/8/P1PPPPPP/RNBQKBNR[O] w KQBCDFGkq b6",
+          "rnbukbnr/pph1pp1p/3p2p1/8/8/3P2P1/PPP1PP1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "rnbukbnr/pph1pp1p/6p1/3p4/3P4/6P1/PPP1PP1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "rnbukbnr/pph1pppp/3p4/8/8/3P4/PPP1PPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rnbukbnr/pph2ppp/3p4/4p3/4P3/3P4/PPP2PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rnbukbnr/pph2ppp/3pp3/8/8/3PP3/PPP2PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rnbukbnr/pph2ppp/4p3/3p4/3P4/4P3/PPP2PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rnbukbnr/pphp1p1p/4p1p1/8/8/4P1P1/PPPP1P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "rnbukbnr/pphp1p1p/6p1/4p3/4P3/6P1/PPPP1P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "rnbukbnr/pphp1pp1/4p2p/8/8/4P2P/PPPP1PP1/RNBQKBNR[O] w KQBCDFGkq -",
+          "rnbukbnr/pphp1ppp/4p3/8/8/4P3/PPPP1PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rnbukbnr/pphpppp1/7p/8/8/7P/PPPPPPP1/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnbukbnr/1pp1pppp/p2p4/8/8/P2P4/1PP1PPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnbukbnr/1ppppppp/p7/8/8/P7/1PPPPPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnbukbnr/p1pp1ppp/1p2p3/8/8/1P2P3/P1PP1PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnbukbnr/p1pppppp/1p6/8/8/1P6/P1PPPPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnbukbnr/p1pppppp/8/1p6/1P6/8/P1PPPPPP/RNBQKBNR[O] w KQBCDFGkq b6",
+          "xnbukbnr/ppp1pp1p/3p2p1/8/8/3P2P1/PPP1PP1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnbukbnr/ppp1pp1p/6p1/3p4/3P4/6P1/PPP1PP1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnbukbnr/ppp1pppp/3p4/8/8/3P4/PPP1PPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnbukbnr/ppp2ppp/3p4/4p3/4P3/3P4/PPP2PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnbukbnr/ppp2ppp/3pp3/8/8/3PP3/PPP2PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnbukbnr/ppp2ppp/4p3/3p4/3P4/4P3/PPP2PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnbukbnr/pppp1p1p/4p1p1/8/8/4P1P1/PPPP1P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnbukbnr/pppp1p1p/6p1/4p3/4P3/6P1/PPPP1P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnbukbnr/pppp1pp1/4p2p/8/8/4P2P/PPPP1PP1/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnbukbnr/pppp1ppp/4p3/8/8/4P3/PPPP1PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnbukbnr/ppppppp1/7p/8/8/7P/PPPPPPP1/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnmqkbnr/1pp1pppp/p2p4/8/8/P2P4/1PP1PPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnmqkbnr/1ppppppp/p7/8/8/P7/1PPPPPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnmqkbnr/p1pp1ppp/1p2p3/8/8/1P2P3/P1PP1PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnmqkbnr/p1pppppp/1p6/8/8/1P6/P1PPPPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnmqkbnr/p1pppppp/8/1p6/1P6/8/P1PPPPPP/RNBQKBNR[O] w KQBCDFGkq b6",
+          "xnmqkbnr/ppp1pp1p/3p2p1/8/8/3P2P1/PPP1PP1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnmqkbnr/ppp1pp1p/6p1/3p4/3P4/6P1/PPP1PP1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnmqkbnr/ppp1pppp/3p4/8/8/3P4/PPP1PPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnmqkbnr/ppp2ppp/3p4/4p3/4P3/3P4/PPP2PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnmqkbnr/ppp2ppp/3pp3/8/8/3PP3/PPP2PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnmqkbnr/ppp2ppp/4p3/3p4/3P4/4P3/PPP2PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnmqkbnr/pppp1p1p/4p1p1/8/8/4P1P1/PPPP1P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnmqkbnr/pppp1p1p/6p1/4p3/4P3/6P1/PPPP1P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnmqkbnr/pppp1pp1/4p2p/8/8/4P2P/PPPP1PP1/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnmqkbnr/pppp1ppp/4p3/8/8/4P3/PPPP1PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnmqkbnr/ppppppp1/7p/8/8/7P/PPPPPPP1/RNBQKBNR[O] w KQBCDFGkq -"
+        ]
+      }
+    },
+    {
+      "role": "confirmation",
+      "originalRuntimeManifestUploaded": false,
+      "reconstruction": "Published code plans, not the missing original runtime; journals replay against matching profile and registry identities.",
+      "planId": "grant-confirmation-001-rank1",
+      "planHash": "3196b7aa64e508422bc4a97aaac9d67fe088b502ff9572dd06f2484860faf1bb",
+      "runId": "a00ea918-2750-4d86-a3d2-4f78ca13d34f",
+      "engineSha256": "848ad74c3fbc2684e57b42c581ee94e93e5ed832fb536846a37f9dddebbb8b16",
+      "source": {
+        "journal": {
+          "bytes": 6194879,
+          "sha256": "12e65e1f3b31fa59c535e415856c4d1c44535b4e305548c36b1af1de7100b249"
+        },
+        "report": {
+          "bytes": 26299,
+          "sha256": "a559d500afa0bad0d20cd7eb6d5fc34fd2b24943fa50d6b583f19f55f29adeae"
+        }
+      },
+      "validatedRecords": 1439,
+      "replayedPlies": 216357,
+      "distinctIds": 1439,
+      "scheduledGames": 1440,
+      "incompleteTailBytes": 0,
+      "validJsonTail": false,
+      "tailIdentity": null,
+      "missingScheduledGames": [
+        {
+          "id": "c07869da07f49f546ae65_confirmation-case-13_w",
+          "groupId": "l4-selected-h",
+          "openingId": "confirmation-case-13",
+          "color": "w",
+          "comparisonId": "c07869da07f49f546ae65",
+          "opponent": "Halberdier + Amazon"
+        }
+      ],
+      "reportExactAfterNewlineNormalization": false,
+      "finalizedGames": 1439,
+      "scoredGames": 1428,
+      "latestOutcomes": {
+        "completed": 1434,
+        "truncated": 5,
+        "aborted": 0,
+        "error": 0
+      },
+      "historicalErrors": 0,
+      "groups": [
+        {
+          "id": "l1-selected-a",
+          "movement": "FimfnD",
+          "cost": 1,
+          "complete": false,
+          "wins": 62,
+          "draws": 54,
+          "losses": 38,
+          "score": null,
+          "availableScore": 0.577922077922078,
+          "whiteScore": 0.577922077922078,
+          "blackScore": 0.577922077922078,
+          "coverage": {
+            "represented": 77,
+            "total": 80
+          },
+          "deployments": 152,
+          "meanEntryPly": 44.64473684210526,
+          "medianEntryPly": 44,
+          "comparisons": [
+            {
+              "id": "ccee6568645e76b22528e",
+              "label": "Strider",
+              "kind": "single-l1",
+              "complete": false,
+              "wins": 21,
+              "draws": 7,
+              "losses": 0,
+              "score": null,
+              "availableScore": 0.875,
+              "whiteScore": 0.8928571428571429,
+              "blackScore": 0.8571428571428571,
+              "coverage": {
+                "represented": 14,
+                "total": 16
+              }
+            },
+            {
+              "id": "cbfafccb20cc4531ef7ed",
+              "label": "Cavalier",
+              "kind": "single-l1",
+              "complete": true,
+              "wins": 9,
+              "draws": 12,
+              "losses": 11,
+              "score": 0.46875,
+              "availableScore": 0.46875,
+              "whiteScore": 0.375,
+              "blackScore": 0.5625,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "c1ebfd739f31223fb7d98",
+              "label": "Acolyte",
+              "kind": "single-l1",
+              "complete": false,
+              "wins": 7,
+              "draws": 13,
+              "losses": 10,
+              "score": null,
+              "availableScore": 0.45,
+              "whiteScore": 0.5333333333333333,
+              "blackScore": 0.36666666666666664,
+              "coverage": {
+                "represented": 15,
+                "total": 16
+              }
+            },
+            {
+              "id": "c602f5eeef1f7bdc9e6be",
+              "label": "Halberdier",
+              "kind": "single-l1",
+              "complete": true,
+              "wins": 11,
+              "draws": 7,
+              "losses": 14,
+              "score": 0.453125,
+              "availableScore": 0.453125,
+              "whiteScore": 0.53125,
+              "blackScore": 0.375,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "cd3c93113db6afbf25f50",
+              "label": "Duchess",
+              "kind": "single-l1",
+              "complete": true,
+              "wins": 14,
+              "draws": 15,
+              "losses": 3,
+              "score": 0.671875,
+              "availableScore": 0.671875,
+              "whiteScore": 0.59375,
+              "blackScore": 0.75,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            }
+          ]
+        },
+        {
+          "id": "l2-selected-e",
+          "movement": "fsNbNfD",
+          "cost": 2,
+          "complete": true,
+          "wins": 36,
+          "draws": 58,
+          "losses": 66,
+          "score": 0.40625,
+          "availableScore": 0.40625,
+          "whiteScore": 0.4,
+          "blackScore": 0.4125,
+          "coverage": {
+            "represented": 80,
+            "total": 80
+          },
+          "deployments": 158,
+          "meanEntryPly": 38.9746835443038,
+          "medianEntryPly": 38.5,
+          "comparisons": [
+            {
+              "id": "cdfe4243aa5d12013a70c",
+              "label": "Flanker",
+              "kind": "single-l2",
+              "complete": true,
+              "wins": 9,
+              "draws": 14,
+              "losses": 9,
+              "score": 0.5,
+              "availableScore": 0.5,
+              "whiteScore": 0.4375,
+              "blackScore": 0.5625,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "c2b849f0ff76b33e8a42b",
+              "label": "Nightrider",
+              "kind": "single-l2",
+              "complete": true,
+              "wins": 6,
+              "draws": 9,
+              "losses": 17,
+              "score": 0.328125,
+              "availableScore": 0.328125,
+              "whiteScore": 0.21875,
+              "blackScore": 0.4375,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "c4255466270d878bd5fa2",
+              "label": "Prelate",
+              "kind": "single-l2",
+              "complete": true,
+              "wins": 4,
+              "draws": 13,
+              "losses": 15,
+              "score": 0.328125,
+              "availableScore": 0.328125,
+              "whiteScore": 0.40625,
+              "blackScore": 0.25,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "cfbacde17dcad963ba450",
+              "label": "Wayfarer",
+              "kind": "single-l2",
+              "complete": true,
+              "wins": 9,
+              "draws": 8,
+              "losses": 15,
+              "score": 0.40625,
+              "availableScore": 0.40625,
+              "whiteScore": 0.4375,
+              "blackScore": 0.375,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "caa90d36d74731cc95590",
+              "label": "Matriarch",
+              "kind": "single-l2",
+              "complete": true,
+              "wins": 8,
+              "draws": 14,
+              "losses": 10,
+              "score": 0.46875,
+              "availableScore": 0.46875,
+              "whiteScore": 0.5,
+              "blackScore": 0.4375,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            }
+          ]
+        },
+        {
+          "id": "l3-selected-g",
+          "movement": "WD",
+          "cost": 3,
+          "complete": false,
+          "wins": 55,
+          "draws": 46,
+          "losses": 57,
+          "score": null,
+          "availableScore": 0.4936708860759494,
+          "whiteScore": 0.4936708860759494,
+          "blackScore": 0.4936708860759494,
+          "coverage": {
+            "represented": 79,
+            "total": 80
+          },
+          "deployments": 155,
+          "meanEntryPly": 32.05161290322581,
+          "medianEntryPly": 31,
+          "comparisons": [
+            {
+              "id": "cb995f358b4e3a5ccf56c",
+              "label": "Ranger",
+              "kind": "single-l3",
+              "complete": true,
+              "wins": 10,
+              "draws": 12,
+              "losses": 10,
+              "score": 0.5,
+              "availableScore": 0.5,
+              "whiteScore": 0.5625,
+              "blackScore": 0.4375,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "cd0ecd6ce778e8bce46e6",
+              "label": "Pegasus",
+              "kind": "single-l3",
+              "complete": true,
+              "wins": 8,
+              "draws": 8,
+              "losses": 16,
+              "score": 0.375,
+              "availableScore": 0.375,
+              "whiteScore": 0.3125,
+              "blackScore": 0.4375,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "c28e445f1480104e57fc6",
+              "label": "Crusader",
+              "kind": "single-l3",
+              "complete": true,
+              "wins": 10,
+              "draws": 9,
+              "losses": 13,
+              "score": 0.453125,
+              "availableScore": 0.453125,
+              "whiteScore": 0.5,
+              "blackScore": 0.40625,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "c16f398e4ef0710391fd5",
+              "label": "Vanguard",
+              "kind": "single-l3",
+              "complete": false,
+              "wins": 13,
+              "draws": 10,
+              "losses": 7,
+              "score": null,
+              "availableScore": 0.6,
+              "whiteScore": 0.5333333333333333,
+              "blackScore": 0.6666666666666666,
+              "coverage": {
+                "represented": 15,
+                "total": 16
+              }
+            },
+            {
+              "id": "ce638711dcc7a09e5f8fb",
+              "label": "Amazon",
+              "kind": "single-l3",
+              "complete": true,
+              "wins": 14,
+              "draws": 7,
+              "losses": 11,
+              "score": 0.546875,
+              "availableScore": 0.546875,
+              "whiteScore": 0.5625,
+              "blackScore": 0.53125,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            }
+          ]
+        },
+        {
+          "id": "l4-selected-h",
+          "movement": "bhNfK2",
+          "cost": 4,
+          "complete": false,
+          "wins": 68,
+          "draws": 40,
+          "losses": 48,
+          "score": null,
+          "availableScore": 0.5641025641025641,
+          "whiteScore": 0.5641025641025641,
+          "blackScore": 0.5641025641025641,
+          "coverage": {
+            "represented": 78,
+            "total": 80
+          },
+          "deployments": 156,
+          "meanEntryPly": 23.615384615384617,
+          "medianEntryPly": 21,
+          "comparisons": [
+            {
+              "id": "ca6b23a460c13c74526a6",
+              "label": "Strider + Pegasus",
+              "kind": "cyclic-l1-l3",
+              "complete": true,
+              "wins": 12,
+              "draws": 11,
+              "losses": 9,
+              "score": 0.546875,
+              "availableScore": 0.546875,
+              "whiteScore": 0.5,
+              "blackScore": 0.59375,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "c2dbc7da51fe1176fd524",
+              "label": "Cavalier + Crusader",
+              "kind": "cyclic-l1-l3",
+              "complete": true,
+              "wins": 16,
+              "draws": 4,
+              "losses": 12,
+              "score": 0.5625,
+              "availableScore": 0.5625,
+              "whiteScore": 0.53125,
+              "blackScore": 0.59375,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "c1bebe7ac252abb3001a6",
+              "label": "Acolyte + Vanguard",
+              "kind": "cyclic-l1-l3",
+              "complete": true,
+              "wins": 16,
+              "draws": 7,
+              "losses": 9,
+              "score": 0.609375,
+              "availableScore": 0.609375,
+              "whiteScore": 0.75,
+              "blackScore": 0.46875,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "c07869da07f49f546ae65",
+              "label": "Halberdier + Amazon",
+              "kind": "cyclic-l1-l3",
+              "complete": false,
+              "wins": 10,
+              "draws": 8,
+              "losses": 12,
+              "score": null,
+              "availableScore": 0.4666666666666667,
+              "whiteScore": 0.4666666666666667,
+              "blackScore": 0.4666666666666667,
+              "coverage": {
+                "represented": 15,
+                "total": 16
+              }
+            },
+            {
+              "id": "c5e9dc8942010fbafe695",
+              "label": "Duchess + Ranger",
+              "kind": "cyclic-l1-l3",
+              "complete": false,
+              "wins": 14,
+              "draws": 10,
+              "losses": 6,
+              "score": null,
+              "availableScore": 0.6333333333333333,
+              "whiteScore": 0.5666666666666667,
+              "blackScore": 0.7,
+              "coverage": {
+                "represented": 15,
+                "total": 16
+              }
+            }
+          ]
+        },
+        {
+          "id": "l5-selected-m",
+          "movement": "KD",
+          "cost": 5,
+          "complete": true,
+          "wins": 70,
+          "draws": 34,
+          "losses": 56,
+          "score": 0.54375,
+          "availableScore": 0.54375,
+          "whiteScore": 0.5625,
+          "blackScore": 0.525,
+          "coverage": {
+            "represented": 80,
+            "total": 80
+          },
+          "deployments": 159,
+          "meanEntryPly": 25.427672955974842,
+          "medianEntryPly": 23,
+          "comparisons": [
+            {
+              "id": "c37c3a47f49c9910625a0",
+              "label": "Flanker + Pegasus",
+              "kind": "cyclic-l2-l3",
+              "complete": true,
+              "wins": 8,
+              "draws": 13,
+              "losses": 11,
+              "score": 0.453125,
+              "availableScore": 0.453125,
+              "whiteScore": 0.53125,
+              "blackScore": 0.375,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "cd0e9ac97c438c75ad03e",
+              "label": "Nightrider + Crusader",
+              "kind": "cyclic-l2-l3",
+              "complete": true,
+              "wins": 14,
+              "draws": 6,
+              "losses": 12,
+              "score": 0.53125,
+              "availableScore": 0.53125,
+              "whiteScore": 0.53125,
+              "blackScore": 0.53125,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "ca33a02f6b57c6f91fbeb",
+              "label": "Prelate + Vanguard",
+              "kind": "cyclic-l2-l3",
+              "complete": true,
+              "wins": 22,
+              "draws": 4,
+              "losses": 6,
+              "score": 0.75,
+              "availableScore": 0.75,
+              "whiteScore": 0.71875,
+              "blackScore": 0.78125,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "cdf2216fa3f152f633152",
+              "label": "Wayfarer + Amazon",
+              "kind": "cyclic-l2-l3",
+              "complete": true,
+              "wins": 10,
+              "draws": 5,
+              "losses": 17,
+              "score": 0.390625,
+              "availableScore": 0.390625,
+              "whiteScore": 0.46875,
+              "blackScore": 0.3125,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "caaaddf6769ecd9453e2b",
+              "label": "Matriarch + Ranger",
+              "kind": "cyclic-l2-l3",
+              "complete": true,
+              "wins": 16,
+              "draws": 6,
+              "losses": 10,
+              "score": 0.59375,
+              "availableScore": 0.59375,
+              "whiteScore": 0.5625,
+              "blackScore": 0.625,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            }
+          ]
+        },
+        {
+          "id": "l6-rank-1",
+          "movement": "FvW1sNsC",
+          "cost": 6,
+          "complete": true,
+          "wins": 44,
+          "draws": 36,
+          "losses": 80,
+          "score": 0.3875,
+          "availableScore": 0.3875,
+          "whiteScore": 0.44375,
+          "blackScore": 0.33125,
+          "coverage": {
+            "represented": 80,
+            "total": 80
+          },
+          "deployments": 158,
+          "meanEntryPly": 23.354430379746834,
+          "medianEntryPly": 22,
+          "comparisons": [
+            {
+              "id": "c06fe49209cc2b23d197a",
+              "label": "Ranger + Pegasus",
+              "kind": "cyclic-l3-l3",
+              "complete": true,
+              "wins": 7,
+              "draws": 12,
+              "losses": 13,
+              "score": 0.40625,
+              "availableScore": 0.40625,
+              "whiteScore": 0.46875,
+              "blackScore": 0.34375,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "c177c9d1e611835d56f7a",
+              "label": "Pegasus + Crusader",
+              "kind": "cyclic-l3-l3",
+              "complete": true,
+              "wins": 15,
+              "draws": 4,
+              "losses": 13,
+              "score": 0.53125,
+              "availableScore": 0.53125,
+              "whiteScore": 0.5625,
+              "blackScore": 0.5,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "cd9c8ec3c728d0593e549",
+              "label": "Crusader + Vanguard",
+              "kind": "cyclic-l3-l3",
+              "complete": true,
+              "wins": 10,
+              "draws": 12,
+              "losses": 10,
+              "score": 0.5,
+              "availableScore": 0.5,
+              "whiteScore": 0.59375,
+              "blackScore": 0.40625,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "cfdc8d11d9fe07cd484ee",
+              "label": "Vanguard + Amazon",
+              "kind": "cyclic-l3-l3",
+              "complete": true,
+              "wins": 9,
+              "draws": 4,
+              "losses": 19,
+              "score": 0.34375,
+              "availableScore": 0.34375,
+              "whiteScore": 0.375,
+              "blackScore": 0.3125,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "cf5ddf73d8cbdf45759da",
+              "label": "Amazon + Ranger",
+              "kind": "cyclic-l3-l3",
+              "complete": true,
+              "wins": 3,
+              "draws": 4,
+              "losses": 25,
+              "score": 0.15625,
+              "availableScore": 0.15625,
+              "whiteScore": 0.21875,
+              "blackScore": 0.09375,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            }
+          ]
+        },
+        {
+          "id": "l7-selected-u",
+          "movement": "KN",
+          "cost": 7,
+          "complete": true,
+          "wins": 71,
+          "draws": 31,
+          "losses": 58,
+          "score": 0.540625,
+          "availableScore": 0.540625,
+          "whiteScore": 0.6,
+          "blackScore": 0.48125,
+          "coverage": {
+            "represented": 80,
+            "total": 80
+          },
+          "deployments": 159,
+          "meanEntryPly": 19.32075471698113,
+          "medianEntryPly": 16,
+          "comparisons": [
+            {
+              "id": "cbbe0a1e308bdd96ee385",
+              "label": "Strider + Pegasus + Crusader",
+              "kind": "cyclic-l1-l3-l3",
+              "complete": true,
+              "wins": 13,
+              "draws": 9,
+              "losses": 10,
+              "score": 0.546875,
+              "availableScore": 0.546875,
+              "whiteScore": 0.625,
+              "blackScore": 0.46875,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "c31c55f436d136b668d03",
+              "label": "Cavalier + Crusader + Vanguard",
+              "kind": "cyclic-l1-l3-l3",
+              "complete": true,
+              "wins": 17,
+              "draws": 5,
+              "losses": 10,
+              "score": 0.609375,
+              "availableScore": 0.609375,
+              "whiteScore": 0.84375,
+              "blackScore": 0.375,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "c2f24e32790e0ff484f2e",
+              "label": "Acolyte + Vanguard + Amazon",
+              "kind": "cyclic-l1-l3-l3",
+              "complete": true,
+              "wins": 13,
+              "draws": 7,
+              "losses": 12,
+              "score": 0.515625,
+              "availableScore": 0.515625,
+              "whiteScore": 0.4375,
+              "blackScore": 0.59375,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "c958d3ba69fe514817413",
+              "label": "Halberdier + Amazon + Ranger",
+              "kind": "cyclic-l1-l3-l3",
+              "complete": true,
+              "wins": 17,
+              "draws": 4,
+              "losses": 11,
+              "score": 0.59375,
+              "availableScore": 0.59375,
+              "whiteScore": 0.59375,
+              "blackScore": 0.59375,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "ce7b51b93baed831bc400",
+              "label": "Duchess + Ranger + Pegasus",
+              "kind": "cyclic-l1-l3-l3",
+              "complete": true,
+              "wins": 11,
+              "draws": 6,
+              "losses": 15,
+              "score": 0.4375,
+              "availableScore": 0.4375,
+              "whiteScore": 0.5,
+              "blackScore": 0.375,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            }
+          ]
+        },
+        {
+          "id": "l8-selected-v",
+          "movement": "BN",
+          "cost": 8,
+          "complete": true,
+          "wins": 49,
+          "draws": 42,
+          "losses": 69,
+          "score": 0.4375,
+          "availableScore": 0.4375,
+          "whiteScore": 0.4625,
+          "blackScore": 0.4125,
+          "coverage": {
+            "represented": 80,
+            "total": 80
+          },
+          "deployments": 160,
+          "meanEntryPly": 16.15,
+          "medianEntryPly": 14,
+          "comparisons": [
+            {
+              "id": "cd20f68b8a991d553e477",
+              "label": "Flanker + Pegasus + Crusader",
+              "kind": "cyclic-l2-l3-l3",
+              "complete": true,
+              "wins": 13,
+              "draws": 12,
+              "losses": 7,
+              "score": 0.59375,
+              "availableScore": 0.59375,
+              "whiteScore": 0.625,
+              "blackScore": 0.5625,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "cdf0f9383a6327767ae9d",
+              "label": "Nightrider + Crusader + Vanguard",
+              "kind": "cyclic-l2-l3-l3",
+              "complete": true,
+              "wins": 12,
+              "draws": 9,
+              "losses": 11,
+              "score": 0.515625,
+              "availableScore": 0.515625,
+              "whiteScore": 0.5625,
+              "blackScore": 0.46875,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "c612c08505b9dd8ee869f",
+              "label": "Prelate + Vanguard + Amazon",
+              "kind": "cyclic-l2-l3-l3",
+              "complete": true,
+              "wins": 10,
+              "draws": 5,
+              "losses": 17,
+              "score": 0.390625,
+              "availableScore": 0.390625,
+              "whiteScore": 0.34375,
+              "blackScore": 0.4375,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "cc09ac75a5f297334d6af",
+              "label": "Wayfarer + Amazon + Ranger",
+              "kind": "cyclic-l2-l3-l3",
+              "complete": true,
+              "wins": 6,
+              "draws": 6,
+              "losses": 20,
+              "score": 0.28125,
+              "availableScore": 0.28125,
+              "whiteScore": 0.28125,
+              "blackScore": 0.28125,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "c88d013f888c3fffea3b7",
+              "label": "Matriarch + Ranger + Pegasus",
+              "kind": "cyclic-l2-l3-l3",
+              "complete": true,
+              "wins": 8,
+              "draws": 10,
+              "losses": 14,
+              "score": 0.40625,
+              "availableScore": 0.40625,
+              "whiteScore": 0.5,
+              "blackScore": 0.3125,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            }
+          ]
+        },
+        {
+          "id": "l9-selected-x",
+          "movement": "Q",
+          "cost": 9,
+          "complete": true,
+          "wins": 53,
+          "draws": 24,
+          "losses": 83,
+          "score": 0.40625,
+          "availableScore": 0.40625,
+          "whiteScore": 0.41875,
+          "blackScore": 0.39375,
+          "coverage": {
+            "represented": 80,
+            "total": 80
+          },
+          "deployments": 160,
+          "meanEntryPly": 19.075,
+          "medianEntryPly": 17,
+          "comparisons": [
+            {
+              "id": "ce1da30a2b628623640d3",
+              "label": "Ranger + Pegasus + Crusader",
+              "kind": "cyclic-l3-l3-l3",
+              "complete": true,
+              "wins": 8,
+              "draws": 8,
+              "losses": 16,
+              "score": 0.375,
+              "availableScore": 0.375,
+              "whiteScore": 0.375,
+              "blackScore": 0.375,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "c59f697f62074453c2ee7",
+              "label": "Pegasus + Crusader + Vanguard",
+              "kind": "cyclic-l3-l3-l3",
+              "complete": true,
+              "wins": 12,
+              "draws": 3,
+              "losses": 17,
+              "score": 0.421875,
+              "availableScore": 0.421875,
+              "whiteScore": 0.46875,
+              "blackScore": 0.375,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "c091f85aec6e37138bb80",
+              "label": "Crusader + Vanguard + Amazon",
+              "kind": "cyclic-l3-l3-l3",
+              "complete": true,
+              "wins": 16,
+              "draws": 5,
+              "losses": 11,
+              "score": 0.578125,
+              "availableScore": 0.578125,
+              "whiteScore": 0.46875,
+              "blackScore": 0.6875,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "ca11b00e7bed599028397",
+              "label": "Vanguard + Amazon + Ranger",
+              "kind": "cyclic-l3-l3-l3",
+              "complete": true,
+              "wins": 9,
+              "draws": 3,
+              "losses": 20,
+              "score": 0.328125,
+              "availableScore": 0.328125,
+              "whiteScore": 0.34375,
+              "blackScore": 0.3125,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            },
+            {
+              "id": "c45e3d257f5d70fb69281",
+              "label": "Amazon + Ranger + Pegasus",
+              "kind": "cyclic-l3-l3-l3",
+              "complete": true,
+              "wins": 8,
+              "draws": 5,
+              "losses": 19,
+              "score": 0.328125,
+              "availableScore": 0.328125,
+              "whiteScore": 0.4375,
+              "blackScore": 0.21875,
+              "coverage": {
+                "represented": 16,
+                "total": 16
+              }
+            }
+          ]
+        }
+      ],
+      "rank1": {
+        "groupId": "l6-rank-1",
+        "records": 160,
+        "engineHashes": [
+          "848ad74c3fbc2684e57b42c581ee94e93e5ed832fb536846a37f9dddebbb8b16"
+        ],
+        "profileHashes": [
+          "d1024ada8455564d8cad9fcfb898b5ba3c5d3199f1dd5dd794e73d84d69f4e25"
+        ],
+        "registryHashes": [
+          "88eea002a114287394b79fc293774df36c8ed776569de2262d51bc173078e765"
+        ],
+        "startingPositions": [
+          "rfbqkbnr/pphppppp/8/8/8/8/PPPPPPPP/RNBQKBNR[O] w KQBCDFGkq - 0 1",
+          "rfmqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR[O] w KQBCDFGkq - 0 1",
+          "rnbqkbnr/pppppppp/8/8/8/8/PPHPPPPP/RFBQKBNR[o] w KQkqbcdfg - 0 1",
+          "rnbqkbnr/pppppppp/8/8/8/8/PPHPPPPP/RNBUKBNR[o] w KQkqbcdfg - 0 1",
+          "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RFMQKBNR[o] w KQkqbcdfg - 0 1",
+          "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/XNBUKBNR[o] w KQkqbcdfg - 0 1",
+          "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/XNMQKBNR[o] w KQkqbcdfg - 0 1",
+          "rnbukbnr/pphppppp/8/8/8/8/PPPPPPPP/RNBQKBNR[O] w KQBCDFGkq - 0 1",
+          "xnbukbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR[O] w KQBCDFGkq - 0 1",
+          "xnmqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR[O] w KQBCDFGkq - 0 1"
+        ],
+        "openingPositions": [
+          "rfbqkbnr/1ph1pppp/3p4/p7/P7/3P4/1PP1PPPP/RNBQKBNR[O] w KQBCDFGkq a6",
+          "rfbqkbnr/1ph1pppp/p7/3p4/3P4/P7/1PP1PPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfbqkbnr/1php1p1p/p3p1p1/8/8/P3P1P1/1PPP1P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfbqkbnr/1php1ppp/4p3/p7/P7/4P3/1PPP1PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfbqkbnr/p1h1pp1p/1p1p2p1/8/8/1P1P2P1/P1P1PP1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfbqkbnr/p1h1pppp/3p4/1p6/1P6/3P4/P1P1PPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfbqkbnr/p1h2ppp/1p1p4/4p3/4P3/1P1P4/P1P2PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfbqkbnr/p1h2ppp/1p2p3/3p4/3P4/1P2P3/P1P2PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfbqkbnr/p1hp1p1p/1p2p1p1/8/8/1P2P1P1/P1PP1P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfbqkbnr/p1hp1ppp/4p3/1p6/1P6/4P3/P1PP1PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfbqkbnr/pph1pp2/3p2pp/8/8/3P2PP/PPP1PP2/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfbqkbnr/pph1ppp1/3p4/7p/7P/3P4/PPP1PPP1/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfbqkbnr/pph2p1p/3p2p1/4p3/4P3/3P2P1/PPP2P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfbqkbnr/pph2p1p/4p1p1/3p4/3P4/4P1P1/PPP2P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfbqkbnr/pphp1pp1/4p3/7p/7P/4P3/PPPP1PP1/RNBQKBNR[O] w KQBCDFGkq h6",
+          "rfbqkbnr/pphp1pp1/7p/4p3/4P3/7P/PPPP1PP1/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfmqkbnr/1pp1pppp/3p4/p7/P7/3P4/1PP1PPPP/RNBQKBNR[O] w KQBCDFGkq a6",
+          "rfmqkbnr/1pp1pppp/p7/3p4/3P4/P7/1PP1PPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfmqkbnr/1ppp1p1p/p3p1p1/8/8/P3P1P1/1PPP1P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfmqkbnr/1ppp1ppp/4p3/p7/P7/4P3/1PPP1PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfmqkbnr/p1p1pp1p/1p1p2p1/8/8/1P1P2P1/P1P1PP1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfmqkbnr/p1p1pppp/3p4/1p6/1P6/3P4/P1P1PPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfmqkbnr/p1p2ppp/1p1p4/4p3/4P3/1P1P4/P1P2PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfmqkbnr/p1p2ppp/1p2p3/3p4/3P4/1P2P3/P1P2PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfmqkbnr/p1pp1p1p/1p2p1p1/8/8/1P2P1P1/P1PP1P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfmqkbnr/p1pp1ppp/4p3/1p6/1P6/4P3/P1PP1PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfmqkbnr/ppp1pp2/3p2pp/8/8/3P2PP/PPP1PP2/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfmqkbnr/ppp1ppp1/3p4/7p/7P/3P4/PPP1PPP1/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfmqkbnr/ppp2p1p/3p2p1/4p3/4P3/3P2P1/PPP2P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfmqkbnr/ppp2p1p/4p1p1/3p4/3P4/4P1P1/PPP2P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "rfmqkbnr/pppp1pp1/4p3/7p/7P/4P3/PPPP1PP1/RNBQKBNR[O] w KQBCDFGkq h6",
+          "rfmqkbnr/pppp1pp1/7p/4p3/4P3/7P/PPPP1PP1/RNBQKBNR[O] w KQBCDFGkq -",
+          "rnbqkbnr/1pp1pppp/3p4/p7/P7/3P4/1PH1PPPP/RFBQKBNR[o] w KQkqbcdfg a6",
+          "rnbqkbnr/1pp1pppp/3p4/p7/P7/3P4/1PH1PPPP/RNBUKBNR[o] w KQkqbcdfg a6",
+          "rnbqkbnr/1pp1pppp/3p4/p7/P7/3P4/1PP1PPPP/RFMQKBNR[o] w KQkqbcdfg a6",
+          "rnbqkbnr/1pp1pppp/3p4/p7/P7/3P4/1PP1PPPP/XNBUKBNR[o] w KQkqbcdfg a6",
+          "rnbqkbnr/1pp1pppp/3p4/p7/P7/3P4/1PP1PPPP/XNMQKBNR[o] w KQkqbcdfg a6",
+          "rnbqkbnr/1pp1pppp/p7/3p4/3P4/P7/1PH1PPPP/RFBQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/1pp1pppp/p7/3p4/3P4/P7/1PH1PPPP/RNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/1pp1pppp/p7/3p4/3P4/P7/1PP1PPPP/RFMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/1pp1pppp/p7/3p4/3P4/P7/1PP1PPPP/XNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/1pp1pppp/p7/3p4/3P4/P7/1PP1PPPP/XNMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/1ppp1p1p/p3p1p1/8/8/P3P1P1/1PHP1P1P/RFBQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/1ppp1p1p/p3p1p1/8/8/P3P1P1/1PHP1P1P/RNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/1ppp1p1p/p3p1p1/8/8/P3P1P1/1PPP1P1P/RFMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/1ppp1p1p/p3p1p1/8/8/P3P1P1/1PPP1P1P/XNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/1ppp1p1p/p3p1p1/8/8/P3P1P1/1PPP1P1P/XNMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/1ppp1ppp/4p3/p7/P7/4P3/1PHP1PPP/RFBQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/1ppp1ppp/4p3/p7/P7/4P3/1PHP1PPP/RNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/1ppp1ppp/4p3/p7/P7/4P3/1PPP1PPP/RFMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/1ppp1ppp/4p3/p7/P7/4P3/1PPP1PPP/XNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/1ppp1ppp/4p3/p7/P7/4P3/1PPP1PPP/XNMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1p1pp1p/1p1p2p1/8/8/1P1P2P1/P1H1PP1P/RFBQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1p1pp1p/1p1p2p1/8/8/1P1P2P1/P1H1PP1P/RNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1p1pp1p/1p1p2p1/8/8/1P1P2P1/P1P1PP1P/RFMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1p1pp1p/1p1p2p1/8/8/1P1P2P1/P1P1PP1P/XNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1p1pp1p/1p1p2p1/8/8/1P1P2P1/P1P1PP1P/XNMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1p1pppp/3p4/1p6/1P6/3P4/P1H1PPPP/RFBQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1p1pppp/3p4/1p6/1P6/3P4/P1H1PPPP/RNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1p1pppp/3p4/1p6/1P6/3P4/P1P1PPPP/RFMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1p1pppp/3p4/1p6/1P6/3P4/P1P1PPPP/XNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1p1pppp/3p4/1p6/1P6/3P4/P1P1PPPP/XNMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1p2ppp/1p1p4/4p3/4P3/1P1P4/P1H2PPP/RFBQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1p2ppp/1p1p4/4p3/4P3/1P1P4/P1H2PPP/RNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1p2ppp/1p1p4/4p3/4P3/1P1P4/P1P2PPP/RFMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1p2ppp/1p1p4/4p3/4P3/1P1P4/P1P2PPP/XNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1p2ppp/1p1p4/4p3/4P3/1P1P4/P1P2PPP/XNMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1p2ppp/1p2p3/3p4/3P4/1P2P3/P1H2PPP/RFBQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1p2ppp/1p2p3/3p4/3P4/1P2P3/P1H2PPP/RNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1p2ppp/1p2p3/3p4/3P4/1P2P3/P1P2PPP/RFMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1p2ppp/1p2p3/3p4/3P4/1P2P3/P1P2PPP/XNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1p2ppp/1p2p3/3p4/3P4/1P2P3/P1P2PPP/XNMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1pp1p1p/1p2p1p1/8/8/1P2P1P1/P1HP1P1P/RFBQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1pp1p1p/1p2p1p1/8/8/1P2P1P1/P1HP1P1P/RNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1pp1p1p/1p2p1p1/8/8/1P2P1P1/P1PP1P1P/RFMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1pp1p1p/1p2p1p1/8/8/1P2P1P1/P1PP1P1P/XNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1pp1p1p/1p2p1p1/8/8/1P2P1P1/P1PP1P1P/XNMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1pp1ppp/4p3/1p6/1P6/4P3/P1HP1PPP/RFBQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1pp1ppp/4p3/1p6/1P6/4P3/P1HP1PPP/RNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1pp1ppp/4p3/1p6/1P6/4P3/P1PP1PPP/RFMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1pp1ppp/4p3/1p6/1P6/4P3/P1PP1PPP/XNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/p1pp1ppp/4p3/1p6/1P6/4P3/P1PP1PPP/XNMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp1pp2/3p2pp/8/8/3P2PP/PPH1PP2/RFBQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp1pp2/3p2pp/8/8/3P2PP/PPH1PP2/RNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp1pp2/3p2pp/8/8/3P2PP/PPP1PP2/RFMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp1pp2/3p2pp/8/8/3P2PP/PPP1PP2/XNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp1pp2/3p2pp/8/8/3P2PP/PPP1PP2/XNMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp1ppp1/3p4/7p/7P/3P4/PPH1PPP1/RFBQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp1ppp1/3p4/7p/7P/3P4/PPH1PPP1/RNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp1ppp1/3p4/7p/7P/3P4/PPP1PPP1/RFMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp1ppp1/3p4/7p/7P/3P4/PPP1PPP1/XNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp1ppp1/3p4/7p/7P/3P4/PPP1PPP1/XNMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp2p1p/3p2p1/4p3/4P3/3P2P1/PPH2P1P/RFBQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp2p1p/3p2p1/4p3/4P3/3P2P1/PPH2P1P/RNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp2p1p/3p2p1/4p3/4P3/3P2P1/PPP2P1P/RFMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp2p1p/3p2p1/4p3/4P3/3P2P1/PPP2P1P/XNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp2p1p/3p2p1/4p3/4P3/3P2P1/PPP2P1P/XNMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp2p1p/4p1p1/3p4/3P4/4P1P1/PPH2P1P/RFBQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp2p1p/4p1p1/3p4/3P4/4P1P1/PPH2P1P/RNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp2p1p/4p1p1/3p4/3P4/4P1P1/PPP2P1P/RFMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp2p1p/4p1p1/3p4/3P4/4P1P1/PPP2P1P/XNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/ppp2p1p/4p1p1/3p4/3P4/4P1P1/PPP2P1P/XNMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/pppp1pp1/4p3/7p/7P/4P3/PPHP1PP1/RFBQKBNR[o] w KQkqbcdfg h6",
+          "rnbqkbnr/pppp1pp1/4p3/7p/7P/4P3/PPHP1PP1/RNBUKBNR[o] w KQkqbcdfg h6",
+          "rnbqkbnr/pppp1pp1/4p3/7p/7P/4P3/PPPP1PP1/RFMQKBNR[o] w KQkqbcdfg h6",
+          "rnbqkbnr/pppp1pp1/4p3/7p/7P/4P3/PPPP1PP1/XNBUKBNR[o] w KQkqbcdfg h6",
+          "rnbqkbnr/pppp1pp1/4p3/7p/7P/4P3/PPPP1PP1/XNMQKBNR[o] w KQkqbcdfg h6",
+          "rnbqkbnr/pppp1pp1/7p/4p3/4P3/7P/PPHP1PP1/RFBQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/pppp1pp1/7p/4p3/4P3/7P/PPHP1PP1/RNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/pppp1pp1/7p/4p3/4P3/7P/PPPP1PP1/RFMQKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/pppp1pp1/7p/4p3/4P3/7P/PPPP1PP1/XNBUKBNR[o] w KQkqbcdfg -",
+          "rnbqkbnr/pppp1pp1/7p/4p3/4P3/7P/PPPP1PP1/XNMQKBNR[o] w KQkqbcdfg -",
+          "rnbukbnr/1ph1pppp/3p4/p7/P7/3P4/1PP1PPPP/RNBQKBNR[O] w KQBCDFGkq a6",
+          "rnbukbnr/1ph1pppp/p7/3p4/3P4/P7/1PP1PPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rnbukbnr/1php1p1p/p3p1p1/8/8/P3P1P1/1PPP1P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "rnbukbnr/1php1ppp/4p3/p7/P7/4P3/1PPP1PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rnbukbnr/p1h1pp1p/1p1p2p1/8/8/1P1P2P1/P1P1PP1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "rnbukbnr/p1h1pppp/3p4/1p6/1P6/3P4/P1P1PPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rnbukbnr/p1h2ppp/1p1p4/4p3/4P3/1P1P4/P1P2PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rnbukbnr/p1h2ppp/1p2p3/3p4/3P4/1P2P3/P1P2PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rnbukbnr/p1hp1p1p/1p2p1p1/8/8/1P2P1P1/P1PP1P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "rnbukbnr/p1hp1ppp/4p3/1p6/1P6/4P3/P1PP1PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "rnbukbnr/pph1pp2/3p2pp/8/8/3P2PP/PPP1PP2/RNBQKBNR[O] w KQBCDFGkq -",
+          "rnbukbnr/pph1ppp1/3p4/7p/7P/3P4/PPP1PPP1/RNBQKBNR[O] w KQBCDFGkq -",
+          "rnbukbnr/pph2p1p/3p2p1/4p3/4P3/3P2P1/PPP2P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "rnbukbnr/pph2p1p/4p1p1/3p4/3P4/4P1P1/PPP2P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "rnbukbnr/pphp1pp1/4p3/7p/7P/4P3/PPPP1PP1/RNBQKBNR[O] w KQBCDFGkq h6",
+          "rnbukbnr/pphp1pp1/7p/4p3/4P3/7P/PPPP1PP1/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnbukbnr/1pp1pppp/3p4/p7/P7/3P4/1PP1PPPP/RNBQKBNR[O] w KQBCDFGkq a6",
+          "xnbukbnr/1pp1pppp/p7/3p4/3P4/P7/1PP1PPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnbukbnr/1ppp1p1p/p3p1p1/8/8/P3P1P1/1PPP1P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnbukbnr/1ppp1ppp/4p3/p7/P7/4P3/1PPP1PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnbukbnr/p1p1pp1p/1p1p2p1/8/8/1P1P2P1/P1P1PP1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnbukbnr/p1p1pppp/3p4/1p6/1P6/3P4/P1P1PPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnbukbnr/p1p2ppp/1p1p4/4p3/4P3/1P1P4/P1P2PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnbukbnr/p1p2ppp/1p2p3/3p4/3P4/1P2P3/P1P2PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnbukbnr/p1pp1p1p/1p2p1p1/8/8/1P2P1P1/P1PP1P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnbukbnr/p1pp1ppp/4p3/1p6/1P6/4P3/P1PP1PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnbukbnr/ppp1pp2/3p2pp/8/8/3P2PP/PPP1PP2/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnbukbnr/ppp1ppp1/3p4/7p/7P/3P4/PPP1PPP1/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnbukbnr/ppp2p1p/3p2p1/4p3/4P3/3P2P1/PPP2P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnbukbnr/ppp2p1p/4p1p1/3p4/3P4/4P1P1/PPP2P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnbukbnr/pppp1pp1/4p3/7p/7P/4P3/PPPP1PP1/RNBQKBNR[O] w KQBCDFGkq h6",
+          "xnbukbnr/pppp1pp1/7p/4p3/4P3/7P/PPPP1PP1/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnmqkbnr/1pp1pppp/3p4/p7/P7/3P4/1PP1PPPP/RNBQKBNR[O] w KQBCDFGkq a6",
+          "xnmqkbnr/1pp1pppp/p7/3p4/3P4/P7/1PP1PPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnmqkbnr/1ppp1p1p/p3p1p1/8/8/P3P1P1/1PPP1P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnmqkbnr/1ppp1ppp/4p3/p7/P7/4P3/1PPP1PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnmqkbnr/p1p1pp1p/1p1p2p1/8/8/1P1P2P1/P1P1PP1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnmqkbnr/p1p1pppp/3p4/1p6/1P6/3P4/P1P1PPPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnmqkbnr/p1p2ppp/1p1p4/4p3/4P3/1P1P4/P1P2PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnmqkbnr/p1p2ppp/1p2p3/3p4/3P4/1P2P3/P1P2PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnmqkbnr/p1pp1p1p/1p2p1p1/8/8/1P2P1P1/P1PP1P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnmqkbnr/p1pp1ppp/4p3/1p6/1P6/4P3/P1PP1PPP/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnmqkbnr/ppp1pp2/3p2pp/8/8/3P2PP/PPP1PP2/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnmqkbnr/ppp1ppp1/3p4/7p/7P/3P4/PPP1PPP1/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnmqkbnr/ppp2p1p/3p2p1/4p3/4P3/3P2P1/PPP2P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnmqkbnr/ppp2p1p/4p1p1/3p4/3P4/4P1P1/PPP2P1P/RNBQKBNR[O] w KQBCDFGkq -",
+          "xnmqkbnr/pppp1pp1/4p3/7p/7P/4P3/PPPP1PP1/RNBQKBNR[O] w KQBCDFGkq h6",
+          "xnmqkbnr/pppp1pp1/7p/4p3/4P3/7P/PPPP1PP1/RNBQKBNR[O] w KQBCDFGkq -"
+        ]
+      }
+    }
+  ]
+}
