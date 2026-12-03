@@ -137,3 +137,6 @@ tests-unit/fixtures/playable-v19-before-selection-sha256.json text eol=lf
 experiments/designs/v19-roster-004.json text eol=lf
 experiments/designs/v19-panel-values-004.json text eol=lf
 tests-unit/fixtures/playable-v19-before-six-pawn-sha256.json text eol=lf
+
+experiments/designs/grant-six-followup-001.json text eol=lf
+experiments/designs/grant-six-baseline-001.json text eol=lf

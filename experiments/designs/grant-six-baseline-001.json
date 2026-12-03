@@ -1,0 +1,1723 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-grant-six-baseline-001",
+  "reviewedOn": "2026-12-03",
+  "scope": "Frozen descriptive Rank 1 outcomes reused from the independently replayed confirmation journal. No new games, material fit or original owned-runtime provenance attestation.",
+  "source": {
+    "sourceCodeCommit": "531bc8da476ecf255ecd02f3a24434bd01c1be5d",
+    "runId": "a00ea918-2750-4d86-a3d2-4f78ca13d34f",
+    "planId": "grant-confirmation-001-rank1",
+    "planHash": "3196b7aa64e508422bc4a97aaac9d67fe088b502ff9572dd06f2484860faf1bb",
+    "engineSha256": "848ad74c3fbc2684e57b42c581ee94e93e5ed832fb536846a37f9dddebbb8b16",
+    "journal": {
+      "file": "experiments/balance/results/rank-confirmation-001.confirmation.games.jsonl.gz",
+      "rawBytes": 6194879,
+      "sha256": "12e65e1f3b31fa59c535e415856c4d1c44535b4e305548c36b1af1de7100b249"
+    },
+    "audit": {
+      "file": "experiments/balance/results/rank-confirmation-001.audit.json",
+      "sha256": "6a5a4f7c196dd6e2ab8583acdc30a26077660c6db0ee240bce37efb415bb3c9d"
+    },
+    "originalOwnedRuntimeManifestUploaded": false
+  },
+  "settings": {
+    "nodes": 40000,
+    "skill": 20,
+    "threads": 1,
+    "hashMb": 32,
+    "maxPlies": 400
+  },
+  "deployment": {
+    "id": "levelup-seirawan-grants-001",
+    "originalBackRankOnly": true,
+    "optionalOnDeparture": true,
+    "standaloneDrops": false,
+    "capturesToHand": false,
+    "checkingGates": true,
+    "oneGrantPerArmy": true,
+    "ordinaryRoyalKing": true,
+    "forcedOpeningMoves": 0
+  },
+  "grant": {
+    "id": "king.roster-revision-rank1@1",
+    "key": "rank-1",
+    "letter": "o",
+    "legacyType": "o",
+    "legacySlot": 11,
+    "family": "king",
+    "level": 6,
+    "label": "Rank 1",
+    "rankRange": 1,
+    "movement": "FvW1sNsC",
+    "cost": 6,
+    "searchPrior": {
+      "mg": 1466,
+      "eg": 1668
+    },
+    "priorStatus": "frozen-native-movement-heuristic"
+  },
+  "profileHash": "d1024ada8455564d8cad9fcfb898b5ba3c5d3199f1dd5dd794e73d84d69f4e25",
+  "registryHash": "88eea002a114287394b79fc293774df36c8ed776569de2262d51bc173078e765",
+  "boardDefinitions": [
+    {
+      "id": "bishop.blue@3",
+      "family": "bishop",
+      "level": 1,
+      "revision": 3,
+      "movement": "BsW",
+      "legacyType": "e",
+      "legacySlot": 4,
+      "placement": "replace",
+      "roles": {
+        "pawn": false,
+        "castlingRook": false,
+        "enPassant": false
+      },
+      "inheritLegacyProbes": false
+    },
+    {
+      "id": "bishop.orange@2",
+      "family": "bishop",
+      "level": 2,
+      "revision": 2,
+      "movement": "BvN",
+      "legacyType": "c",
+      "legacySlot": 2,
+      "placement": "replace",
+      "roles": {
+        "pawn": false,
+        "castlingRook": false,
+        "enPassant": false
+      },
+      "inheritLegacyProbes": false
+    },
+    {
+      "id": "bishop.purple@13",
+      "family": "bishop",
+      "level": 3,
+      "revision": 13,
+      "movement": "BsR2nsN",
+      "legacyType": "m",
+      "legacySlot": 22,
+      "placement": "replace",
+      "roles": {
+        "pawn": false,
+        "castlingRook": false,
+        "enPassant": false
+      }
+    },
+    {
+      "id": "knight.level3-nad@1",
+      "family": "knight",
+      "level": 3,
+      "revision": 1,
+      "movement": "NAD",
+      "legacyType": "f",
+      "legacySlot": 5,
+      "placement": "replace",
+      "roles": {
+        "pawn": false,
+        "castlingRook": false,
+        "enPassant": false
+      },
+      "inheritLegacyProbes": false
+    },
+    {
+      "id": "knight.nightrider-level2@1",
+      "family": "knight",
+      "level": 2,
+      "revision": 1,
+      "movement": "N0",
+      "legacyType": "d",
+      "legacySlot": 3,
+      "placement": "replace",
+      "roles": {
+        "pawn": false,
+        "castlingRook": false,
+        "enPassant": false
+      },
+      "inheritLegacyProbes": false
+    },
+    {
+      "id": "knight.wazzap@1",
+      "family": "knight",
+      "level": 1,
+      "revision": 1,
+      "movement": "NW",
+      "legacyType": "a",
+      "legacySlot": 1,
+      "placement": "replace",
+      "roles": {
+        "pawn": false,
+        "castlingRook": false,
+        "enPassant": false
+      },
+      "inheritLegacyProbes": false
+    },
+    {
+      "id": "pawn.blue@5",
+      "family": "pawn",
+      "level": 1,
+      "revision": 5,
+      "movement": "fmW2fceF2",
+      "legacyType": "e",
+      "legacySlot": 4,
+      "placement": "replace",
+      "roles": {
+        "pawn": true,
+        "castlingRook": false,
+        "enPassant": true
+      },
+      "inheritLegacyProbes": false
+    },
+    {
+      "id": "pawn.purple@13",
+      "family": "pawn",
+      "level": 3,
+      "revision": 13,
+      "movement": "mRcfB",
+      "legacyType": "d",
+      "legacySlot": 3,
+      "placement": "replace",
+      "roles": {
+        "pawn": true,
+        "castlingRook": false,
+        "enPassant": true
+      },
+      "inheritLegacyProbes": false
+    },
+    {
+      "id": "pawn.rank-current@1",
+      "family": "pawn",
+      "level": 2,
+      "revision": 1,
+      "movement": "ifmnDmfWfceFsR",
+      "legacyType": "a",
+      "legacySlot": 1,
+      "placement": "replace",
+      "roles": {
+        "pawn": true,
+        "castlingRook": false,
+        "enPassant": true
+      },
+      "inheritLegacyProbes": false
+    },
+    {
+      "id": "queen.level1-wide-forward-knight@1",
+      "family": "queen",
+      "level": 1,
+      "revision": 1,
+      "movement": "QfsN",
+      "legacyType": "a",
+      "legacySlot": 1,
+      "placement": "replace",
+      "roles": {
+        "pawn": false,
+        "castlingRook": false,
+        "enPassant": false
+      },
+      "inheritLegacyProbes": false
+    },
+    {
+      "id": "queen.level2-side-knight-side-dabbaba-alfil@1",
+      "family": "queen",
+      "level": 2,
+      "revision": 1,
+      "movement": "QsDsNA",
+      "legacyType": "c",
+      "legacySlot": 2,
+      "placement": "replace",
+      "roles": {
+        "pawn": false,
+        "castlingRook": false,
+        "enPassant": false
+      },
+      "inheritLegacyProbes": false
+    },
+    {
+      "id": "queen.purple@1",
+      "family": "queen",
+      "level": 3,
+      "revision": 1,
+      "movement": "QN",
+      "legacyType": "u",
+      "legacySlot": 8,
+      "placement": "replace",
+      "roles": {
+        "pawn": false,
+        "castlingRook": false,
+        "enPassant": false
+      }
+    },
+    {
+      "id": "rook.blue@3",
+      "family": "rook",
+      "level": 1,
+      "revision": 3,
+      "movement": "RceF",
+      "legacyType": "e",
+      "legacySlot": 4,
+      "placement": "replace",
+      "roles": {
+        "pawn": false,
+        "castlingRook": true,
+        "enPassant": false
+      },
+      "inheritLegacyProbes": false
+    },
+    {
+      "id": "rook.orange@2",
+      "family": "rook",
+      "level": 2,
+      "revision": 2,
+      "movement": "RmFmDmAmHmGmNmCmZ",
+      "legacyType": "c",
+      "legacySlot": 2,
+      "placement": "replace",
+      "roles": {
+        "pawn": false,
+        "castlingRook": true,
+        "enPassant": false
+      },
+      "inheritLegacyProbes": false
+    },
+    {
+      "id": "rook.purple@10",
+      "family": "rook",
+      "level": 3,
+      "revision": 10,
+      "movement": "RfB",
+      "legacyType": "x",
+      "legacySlot": 18,
+      "placement": "replace",
+      "roles": {
+        "pawn": false,
+        "castlingRook": true,
+        "enPassant": false
+      }
+    }
+  ],
+  "openings": [
+    {
+      "id": "confirmation-case-01",
+      "moves": [
+        "e2e4",
+        "e7e5",
+        "d2d3",
+        "d7d6",
+        "g2g3",
+        "g7g6"
+      ]
+    },
+    {
+      "id": "confirmation-case-02",
+      "moves": [
+        "e2e4",
+        "e7e5",
+        "d2d3",
+        "d7d6",
+        "b2b3",
+        "b7b6"
+      ]
+    },
+    {
+      "id": "confirmation-case-03",
+      "moves": [
+        "d2d4",
+        "d7d5",
+        "e2e3",
+        "e7e6",
+        "g2g3",
+        "g7g6"
+      ]
+    },
+    {
+      "id": "confirmation-case-04",
+      "moves": [
+        "d2d4",
+        "d7d5",
+        "e2e3",
+        "e7e6",
+        "b2b3",
+        "b7b6"
+      ]
+    },
+    {
+      "id": "confirmation-case-05",
+      "moves": [
+        "g2g3",
+        "g7g6",
+        "e2e3",
+        "e7e6",
+        "b2b3",
+        "b7b6"
+      ]
+    },
+    {
+      "id": "confirmation-case-06",
+      "moves": [
+        "g2g3",
+        "g7g6",
+        "d2d3",
+        "d7d6",
+        "b2b3",
+        "b7b6"
+      ]
+    },
+    {
+      "id": "confirmation-case-07",
+      "moves": [
+        "a2a3",
+        "a7a6",
+        "e2e3",
+        "e7e6",
+        "g2g3",
+        "g7g6"
+      ]
+    },
+    {
+      "id": "confirmation-case-08",
+      "moves": [
+        "h2h3",
+        "h7h6",
+        "d2d3",
+        "d7d6",
+        "g2g3",
+        "g7g6"
+      ]
+    },
+    {
+      "id": "confirmation-case-09",
+      "moves": [
+        "a2a4",
+        "a7a5",
+        "e2e3",
+        "e7e6"
+      ]
+    },
+    {
+      "id": "confirmation-case-10",
+      "moves": [
+        "h2h4",
+        "h7h5",
+        "d2d3",
+        "d7d6"
+      ]
+    },
+    {
+      "id": "confirmation-case-11",
+      "moves": [
+        "b2b4",
+        "b7b5",
+        "e2e3",
+        "e7e6"
+      ]
+    },
+    {
+      "id": "confirmation-case-12",
+      "moves": [
+        "b2b4",
+        "b7b5",
+        "d2d3",
+        "d7d6"
+      ]
+    },
+    {
+      "id": "confirmation-case-13",
+      "moves": [
+        "e2e4",
+        "e7e5",
+        "h2h3",
+        "h7h6"
+      ]
+    },
+    {
+      "id": "confirmation-case-14",
+      "moves": [
+        "d2d4",
+        "d7d5",
+        "a2a3",
+        "a7a6"
+      ]
+    },
+    {
+      "id": "confirmation-case-15",
+      "moves": [
+        "e2e3",
+        "e7e6",
+        "h2h4",
+        "h7h5"
+      ]
+    },
+    {
+      "id": "confirmation-case-16",
+      "moves": [
+        "d2d3",
+        "d7d6",
+        "a2a4",
+        "a7a5"
+      ]
+    }
+  ],
+  "opponents": [
+    {
+      "label": "Ranger + Pegasus",
+      "kind": "cyclic-l3-l3",
+      "boardArmy": {
+        "upgrades": {
+          "b1": "knight.level3-nad@1",
+          "c2": "pawn.purple@13"
+        },
+        "remove": [],
+        "reserve": []
+      },
+      "boardPieces": [
+        {
+          "label": "Ranger",
+          "id": "pawn.purple@13",
+          "family": "pawn",
+          "level": 3
+        },
+        {
+          "label": "Pegasus",
+          "id": "knight.level3-nad@1",
+          "family": "knight",
+          "level": 3
+        }
+      ]
+    },
+    {
+      "label": "Pegasus + Crusader",
+      "kind": "cyclic-l3-l3",
+      "boardArmy": {
+        "upgrades": {
+          "c1": "bishop.purple@13",
+          "b1": "knight.level3-nad@1"
+        },
+        "remove": [],
+        "reserve": []
+      },
+      "boardPieces": [
+        {
+          "label": "Pegasus",
+          "id": "knight.level3-nad@1",
+          "family": "knight",
+          "level": 3
+        },
+        {
+          "label": "Crusader",
+          "id": "bishop.purple@13",
+          "family": "bishop",
+          "level": 3
+        }
+      ]
+    },
+    {
+      "label": "Crusader + Vanguard",
+      "kind": "cyclic-l3-l3",
+      "boardArmy": {
+        "upgrades": {
+          "c1": "bishop.purple@13",
+          "a1": "rook.purple@10"
+        },
+        "remove": [],
+        "reserve": []
+      },
+      "boardPieces": [
+        {
+          "label": "Crusader",
+          "id": "bishop.purple@13",
+          "family": "bishop",
+          "level": 3
+        },
+        {
+          "label": "Vanguard",
+          "id": "rook.purple@10",
+          "family": "rook",
+          "level": 3
+        }
+      ]
+    },
+    {
+      "label": "Vanguard + Amazon",
+      "kind": "cyclic-l3-l3",
+      "boardArmy": {
+        "upgrades": {
+          "d1": "queen.purple@1",
+          "a1": "rook.purple@10"
+        },
+        "remove": [],
+        "reserve": []
+      },
+      "boardPieces": [
+        {
+          "label": "Vanguard",
+          "id": "rook.purple@10",
+          "family": "rook",
+          "level": 3
+        },
+        {
+          "label": "Amazon",
+          "id": "queen.purple@1",
+          "family": "queen",
+          "level": 3
+        }
+      ]
+    },
+    {
+      "label": "Amazon + Ranger",
+      "kind": "cyclic-l3-l3",
+      "boardArmy": {
+        "upgrades": {
+          "c2": "pawn.purple@13",
+          "d1": "queen.purple@1"
+        },
+        "remove": [],
+        "reserve": []
+      },
+      "boardPieces": [
+        {
+          "label": "Amazon",
+          "id": "queen.purple@1",
+          "family": "queen",
+          "level": 3
+        },
+        {
+          "label": "Ranger",
+          "id": "pawn.purple@13",
+          "family": "pawn",
+          "level": 3
+        }
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "opponent": "Ranger + Pegasus",
+      "openingId": "confirmation-case-01",
+      "white": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-01_w",
+        "result": "1-0",
+        "points": 1
+      },
+      "black": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-01_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Ranger + Pegasus",
+      "openingId": "confirmation-case-02",
+      "white": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-02_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-02_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Ranger + Pegasus",
+      "openingId": "confirmation-case-03",
+      "white": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-03_w",
+        "result": "1/2-1/2",
+        "points": 0.5
+      },
+      "black": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-03_b",
+        "result": "1/2-1/2",
+        "points": 0.5
+      }
+    },
+    {
+      "opponent": "Ranger + Pegasus",
+      "openingId": "confirmation-case-04",
+      "white": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-04_w",
+        "result": "1/2-1/2",
+        "points": 0.5
+      },
+      "black": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-04_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Ranger + Pegasus",
+      "openingId": "confirmation-case-05",
+      "white": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-05_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-05_b",
+        "result": "0-1",
+        "points": 1
+      }
+    },
+    {
+      "opponent": "Ranger + Pegasus",
+      "openingId": "confirmation-case-06",
+      "white": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-06_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-06_b",
+        "result": "1/2-1/2",
+        "points": 0.5
+      }
+    },
+    {
+      "opponent": "Ranger + Pegasus",
+      "openingId": "confirmation-case-07",
+      "white": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-07_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-07_b",
+        "result": "1/2-1/2",
+        "points": 0.5
+      }
+    },
+    {
+      "opponent": "Ranger + Pegasus",
+      "openingId": "confirmation-case-08",
+      "white": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-08_w",
+        "result": "1-0",
+        "points": 1
+      },
+      "black": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-08_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Ranger + Pegasus",
+      "openingId": "confirmation-case-09",
+      "white": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-09_w",
+        "result": "1-0",
+        "points": 1
+      },
+      "black": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-09_b",
+        "result": "1/2-1/2",
+        "points": 0.5
+      }
+    },
+    {
+      "opponent": "Ranger + Pegasus",
+      "openingId": "confirmation-case-10",
+      "white": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-10_w",
+        "result": "1-0",
+        "points": 1
+      },
+      "black": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-10_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Ranger + Pegasus",
+      "openingId": "confirmation-case-11",
+      "white": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-11_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-11_b",
+        "result": "0-1",
+        "points": 1
+      }
+    },
+    {
+      "opponent": "Ranger + Pegasus",
+      "openingId": "confirmation-case-12",
+      "white": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-12_w",
+        "result": "1/2-1/2",
+        "points": 0.5
+      },
+      "black": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-12_b",
+        "result": "1/2-1/2",
+        "points": 0.5
+      }
+    },
+    {
+      "opponent": "Ranger + Pegasus",
+      "openingId": "confirmation-case-13",
+      "white": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-13_w",
+        "result": "1/2-1/2",
+        "points": 0.5
+      },
+      "black": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-13_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Ranger + Pegasus",
+      "openingId": "confirmation-case-14",
+      "white": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-14_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-14_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Ranger + Pegasus",
+      "openingId": "confirmation-case-15",
+      "white": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-15_w",
+        "result": "1/2-1/2",
+        "points": 0.5
+      },
+      "black": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-15_b",
+        "result": "1/2-1/2",
+        "points": 0.5
+      }
+    },
+    {
+      "opponent": "Ranger + Pegasus",
+      "openingId": "confirmation-case-16",
+      "white": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-16_w",
+        "result": "1-0",
+        "points": 1
+      },
+      "black": {
+        "id": "c06fe49209cc2b23d197a_confirmation-case-16_b",
+        "result": "1/2-1/2",
+        "points": 0.5
+      }
+    },
+    {
+      "opponent": "Pegasus + Crusader",
+      "openingId": "confirmation-case-01",
+      "white": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-01_w",
+        "result": "1-0",
+        "points": 1
+      },
+      "black": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-01_b",
+        "result": "0-1",
+        "points": 1
+      }
+    },
+    {
+      "opponent": "Pegasus + Crusader",
+      "openingId": "confirmation-case-02",
+      "white": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-02_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-02_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Pegasus + Crusader",
+      "openingId": "confirmation-case-03",
+      "white": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-03_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-03_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Pegasus + Crusader",
+      "openingId": "confirmation-case-04",
+      "white": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-04_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-04_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Pegasus + Crusader",
+      "openingId": "confirmation-case-05",
+      "white": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-05_w",
+        "result": "1-0",
+        "points": 1
+      },
+      "black": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-05_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Pegasus + Crusader",
+      "openingId": "confirmation-case-06",
+      "white": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-06_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-06_b",
+        "result": "0-1",
+        "points": 1
+      }
+    },
+    {
+      "opponent": "Pegasus + Crusader",
+      "openingId": "confirmation-case-07",
+      "white": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-07_w",
+        "result": "1-0",
+        "points": 1
+      },
+      "black": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-07_b",
+        "result": "0-1",
+        "points": 1
+      }
+    },
+    {
+      "opponent": "Pegasus + Crusader",
+      "openingId": "confirmation-case-08",
+      "white": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-08_w",
+        "result": "1/2-1/2",
+        "points": 0.5
+      },
+      "black": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-08_b",
+        "result": "0-1",
+        "points": 1
+      }
+    },
+    {
+      "opponent": "Pegasus + Crusader",
+      "openingId": "confirmation-case-09",
+      "white": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-09_w",
+        "result": "1/2-1/2",
+        "points": 0.5
+      },
+      "black": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-09_b",
+        "result": "0-1",
+        "points": 1
+      }
+    },
+    {
+      "opponent": "Pegasus + Crusader",
+      "openingId": "confirmation-case-10",
+      "white": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-10_w",
+        "result": "1/2-1/2",
+        "points": 0.5
+      },
+      "black": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-10_b",
+        "result": "0-1",
+        "points": 1
+      }
+    },
+    {
+      "opponent": "Pegasus + Crusader",
+      "openingId": "confirmation-case-11",
+      "white": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-11_w",
+        "result": "1-0",
+        "points": 1
+      },
+      "black": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-11_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Pegasus + Crusader",
+      "openingId": "confirmation-case-12",
+      "white": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-12_w",
+        "result": "1/2-1/2",
+        "points": 0.5
+      },
+      "black": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-12_b",
+        "result": "0-1",
+        "points": 1
+      }
+    },
+    {
+      "opponent": "Pegasus + Crusader",
+      "openingId": "confirmation-case-13",
+      "white": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-13_w",
+        "result": "1-0",
+        "points": 1
+      },
+      "black": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-13_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Pegasus + Crusader",
+      "openingId": "confirmation-case-14",
+      "white": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-14_w",
+        "result": "1-0",
+        "points": 1
+      },
+      "black": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-14_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Pegasus + Crusader",
+      "openingId": "confirmation-case-15",
+      "white": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-15_w",
+        "result": "1-0",
+        "points": 1
+      },
+      "black": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-15_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Pegasus + Crusader",
+      "openingId": "confirmation-case-16",
+      "white": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-16_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "c177c9d1e611835d56f7a_confirmation-case-16_b",
+        "result": "0-1",
+        "points": 1
+      }
+    },
+    {
+      "opponent": "Crusader + Vanguard",
+      "openingId": "confirmation-case-01",
+      "white": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-01_w",
+        "result": "1-0",
+        "points": 1
+      },
+      "black": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-01_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Crusader + Vanguard",
+      "openingId": "confirmation-case-02",
+      "white": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-02_w",
+        "result": "1-0",
+        "points": 1
+      },
+      "black": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-02_b",
+        "result": "0-1",
+        "points": 1
+      }
+    },
+    {
+      "opponent": "Crusader + Vanguard",
+      "openingId": "confirmation-case-03",
+      "white": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-03_w",
+        "result": "1-0",
+        "points": 1
+      },
+      "black": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-03_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Crusader + Vanguard",
+      "openingId": "confirmation-case-04",
+      "white": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-04_w",
+        "result": "1/2-1/2",
+        "points": 0.5
+      },
+      "black": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-04_b",
+        "result": "1/2-1/2",
+        "points": 0.5
+      }
+    },
+    {
+      "opponent": "Crusader + Vanguard",
+      "openingId": "confirmation-case-05",
+      "white": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-05_w",
+        "result": "1/2-1/2",
+        "points": 0.5
+      },
+      "black": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-05_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Crusader + Vanguard",
+      "openingId": "confirmation-case-06",
+      "white": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-06_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-06_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Crusader + Vanguard",
+      "openingId": "confirmation-case-07",
+      "white": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-07_w",
+        "result": "1-0",
+        "points": 1
+      },
+      "black": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-07_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Crusader + Vanguard",
+      "openingId": "confirmation-case-08",
+      "white": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-08_w",
+        "result": "1/2-1/2",
+        "points": 0.5
+      },
+      "black": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-08_b",
+        "result": "1/2-1/2",
+        "points": 0.5
+      }
+    },
+    {
+      "opponent": "Crusader + Vanguard",
+      "openingId": "confirmation-case-09",
+      "white": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-09_w",
+        "result": "1/2-1/2",
+        "points": 0.5
+      },
+      "black": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-09_b",
+        "result": "0-1",
+        "points": 1
+      }
+    },
+    {
+      "opponent": "Crusader + Vanguard",
+      "openingId": "confirmation-case-10",
+      "white": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-10_w",
+        "result": "1-0",
+        "points": 1
+      },
+      "black": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-10_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Crusader + Vanguard",
+      "openingId": "confirmation-case-11",
+      "white": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-11_w",
+        "result": "1/2-1/2",
+        "points": 0.5
+      },
+      "black": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-11_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Crusader + Vanguard",
+      "openingId": "confirmation-case-12",
+      "white": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-12_w",
+        "result": "1-0",
+        "points": 1
+      },
+      "black": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-12_b",
+        "result": "1/2-1/2",
+        "points": 0.5
+      }
+    },
+    {
+      "opponent": "Crusader + Vanguard",
+      "openingId": "confirmation-case-13",
+      "white": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-13_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-13_b",
+        "result": "0-1",
+        "points": 1
+      }
+    },
+    {
+      "opponent": "Crusader + Vanguard",
+      "openingId": "confirmation-case-14",
+      "white": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-14_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-14_b",
+        "result": "1/2-1/2",
+        "points": 0.5
+      }
+    },
+    {
+      "opponent": "Crusader + Vanguard",
+      "openingId": "confirmation-case-15",
+      "white": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-15_w",
+        "result": "1/2-1/2",
+        "points": 0.5
+      },
+      "black": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-15_b",
+        "result": "0-1",
+        "points": 1
+      }
+    },
+    {
+      "opponent": "Crusader + Vanguard",
+      "openingId": "confirmation-case-16",
+      "white": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-16_w",
+        "result": "1/2-1/2",
+        "points": 0.5
+      },
+      "black": {
+        "id": "cd9c8ec3c728d0593e549_confirmation-case-16_b",
+        "result": "1/2-1/2",
+        "points": 0.5
+      }
+    },
+    {
+      "opponent": "Vanguard + Amazon",
+      "openingId": "confirmation-case-01",
+      "white": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-01_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-01_b",
+        "result": "0-1",
+        "points": 1
+      }
+    },
+    {
+      "opponent": "Vanguard + Amazon",
+      "openingId": "confirmation-case-02",
+      "white": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-02_w",
+        "result": "1-0",
+        "points": 1
+      },
+      "black": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-02_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Vanguard + Amazon",
+      "openingId": "confirmation-case-03",
+      "white": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-03_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-03_b",
+        "result": "0-1",
+        "points": 1
+      }
+    },
+    {
+      "opponent": "Vanguard + Amazon",
+      "openingId": "confirmation-case-04",
+      "white": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-04_w",
+        "result": "1/2-1/2",
+        "points": 0.5
+      },
+      "black": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-04_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Vanguard + Amazon",
+      "openingId": "confirmation-case-05",
+      "white": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-05_w",
+        "result": "1-0",
+        "points": 1
+      },
+      "black": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-05_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Vanguard + Amazon",
+      "openingId": "confirmation-case-06",
+      "white": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-06_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-06_b",
+        "result": "1/2-1/2",
+        "points": 0.5
+      }
+    },
+    {
+      "opponent": "Vanguard + Amazon",
+      "openingId": "confirmation-case-07",
+      "white": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-07_w",
+        "result": "1/2-1/2",
+        "points": 0.5
+      },
+      "black": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-07_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Vanguard + Amazon",
+      "openingId": "confirmation-case-08",
+      "white": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-08_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-08_b",
+        "result": "1/2-1/2",
+        "points": 0.5
+      }
+    },
+    {
+      "opponent": "Vanguard + Amazon",
+      "openingId": "confirmation-case-09",
+      "white": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-09_w",
+        "result": "1-0",
+        "points": 1
+      },
+      "black": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-09_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Vanguard + Amazon",
+      "openingId": "confirmation-case-10",
+      "white": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-10_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-10_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Vanguard + Amazon",
+      "openingId": "confirmation-case-11",
+      "white": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-11_w",
+        "result": "1-0",
+        "points": 1
+      },
+      "black": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-11_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Vanguard + Amazon",
+      "openingId": "confirmation-case-12",
+      "white": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-12_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-12_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Vanguard + Amazon",
+      "openingId": "confirmation-case-13",
+      "white": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-13_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-13_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Vanguard + Amazon",
+      "openingId": "confirmation-case-14",
+      "white": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-14_w",
+        "result": "1-0",
+        "points": 1
+      },
+      "black": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-14_b",
+        "result": "0-1",
+        "points": 1
+      }
+    },
+    {
+      "opponent": "Vanguard + Amazon",
+      "openingId": "confirmation-case-15",
+      "white": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-15_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-15_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Vanguard + Amazon",
+      "openingId": "confirmation-case-16",
+      "white": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-16_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "cfdc8d11d9fe07cd484ee_confirmation-case-16_b",
+        "result": "0-1",
+        "points": 1
+      }
+    },
+    {
+      "opponent": "Amazon + Ranger",
+      "openingId": "confirmation-case-01",
+      "white": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-01_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-01_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Amazon + Ranger",
+      "openingId": "confirmation-case-02",
+      "white": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-02_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-02_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Amazon + Ranger",
+      "openingId": "confirmation-case-03",
+      "white": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-03_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-03_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Amazon + Ranger",
+      "openingId": "confirmation-case-04",
+      "white": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-04_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-04_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Amazon + Ranger",
+      "openingId": "confirmation-case-05",
+      "white": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-05_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-05_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Amazon + Ranger",
+      "openingId": "confirmation-case-06",
+      "white": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-06_w",
+        "result": "1-0",
+        "points": 1
+      },
+      "black": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-06_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Amazon + Ranger",
+      "openingId": "confirmation-case-07",
+      "white": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-07_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-07_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Amazon + Ranger",
+      "openingId": "confirmation-case-08",
+      "white": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-08_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-08_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Amazon + Ranger",
+      "openingId": "confirmation-case-09",
+      "white": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-09_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-09_b",
+        "result": "1/2-1/2",
+        "points": 0.5
+      }
+    },
+    {
+      "opponent": "Amazon + Ranger",
+      "openingId": "confirmation-case-10",
+      "white": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-10_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-10_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Amazon + Ranger",
+      "openingId": "confirmation-case-11",
+      "white": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-11_w",
+        "result": "1/2-1/2",
+        "points": 0.5
+      },
+      "black": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-11_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Amazon + Ranger",
+      "openingId": "confirmation-case-12",
+      "white": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-12_w",
+        "result": "1/2-1/2",
+        "points": 0.5
+      },
+      "black": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-12_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Amazon + Ranger",
+      "openingId": "confirmation-case-13",
+      "white": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-13_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-13_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Amazon + Ranger",
+      "openingId": "confirmation-case-14",
+      "white": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-14_w",
+        "result": "1/2-1/2",
+        "points": 0.5
+      },
+      "black": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-14_b",
+        "result": "1-0",
+        "points": 0
+      }
+    },
+    {
+      "opponent": "Amazon + Ranger",
+      "openingId": "confirmation-case-15",
+      "white": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-15_w",
+        "result": "1-0",
+        "points": 1
+      },
+      "black": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-15_b",
+        "result": "0-1",
+        "points": 1
+      }
+    },
+    {
+      "opponent": "Amazon + Ranger",
+      "openingId": "confirmation-case-16",
+      "white": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-16_w",
+        "result": "0-1",
+        "points": 0
+      },
+      "black": {
+        "id": "cf5ddf73d8cbdf45759da_confirmation-case-16_b",
+        "result": "1-0",
+        "points": 0
+      }
+    }
+  ],
+  "summary": {
+    "games": 160,
+    "wins": 44,
+    "draws": 36,
+    "losses": 80,
+    "score": 0.3875
+  }
+}

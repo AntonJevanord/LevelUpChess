@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "id": "grant-six-followup-source-001",
+  "reviewedOn": "2026-12-03",
+  "settings": {
+    "nodes": 40000,
+    "skill": 20,
+    "threads": 1,
+    "hashMb": 32,
+    "maxPlies": 400
+  },
+  "trials": [
+    {
+      "id": "king.grant-six-nhw@1",
+      "key": "nhw",
+      "letter": "o",
+      "legacyType": "o",
+      "legacySlot": 11,
+      "family": "king",
+      "level": 6,
+      "label": "Knight / three-step",
+      "movement": "NHW"
+    },
+    {
+      "id": "king.grant-six-directional-slider@1",
+      "key": "directional-slider",
+      "letter": "o",
+      "legacyType": "o",
+      "legacySlot": 11,
+      "family": "king",
+      "level": 6,
+      "label": "Directional slider",
+      "movement": "KfBbR"
+    },
+    {
+      "id": "king.grant-six-rotated-rank@1",
+      "key": "rotated-rank",
+      "letter": "o",
+      "legacyType": "o",
+      "legacySlot": 11,
+      "family": "king",
+      "level": 6,
+      "label": "Rotated Rank",
+      "movement": "FsWvNvC"
+    },
+    {
+      "id": "king.grant-six-rank-side-hop@1",
+      "key": "rank-side-hop",
+      "letter": "o",
+      "legacyType": "o",
+      "legacySlot": 11,
+      "family": "king",
+      "level": 6,
+      "label": "Rank / side hop",
+      "movement": "FvWsNsCsH"
+    },
+    {
+      "id": "king.roster-revision-rank2@1",
+      "key": "rank-2",
+      "letter": "t",
+      "legacyType": "t",
+      "legacySlot": 12,
+      "family": "king",
+      "level": 6,
+      "label": "Rank 2",
+      "rankRange": 2,
+      "movement": "FvW2sNsC"
+    }
+  ],
+  "priors": {
+    "king.grant-six-nhw@1": {
+      "mg": 1663,
+      "eg": 1877
+    },
+    "king.grant-six-directional-slider@1": {
+      "mg": 1722,
+      "eg": 1816
+    },
+    "king.grant-six-rotated-rank@1": {
+      "mg": 1429,
+      "eg": 1610
+    },
+    "king.grant-six-rank-side-hop@1": {
+      "mg": 1663,
+      "eg": 1877
+    },
+    "king.roster-revision-rank2@1": {
+      "mg": 1539,
+      "eg": 1741
+    }
+  },
+  "retainedSource": {
+    "file": "experiments/designs/roster-revision-001.json",
+    "sha256": "c549998e689011b42a58878bf714a0f47b43a187b70aefb6c659d9d39fbdc483"
+  },
+  "baselineSource": {
+    "file": "experiments/designs/grant-six-baseline-001.json",
+    "sha256": "ca1858251d711cdb61e03dbe374653fcbfdd54428cf79d9622bdad860f0b1d4d"
+  },
+  "query": {
+    "schemaVersion": 1,
+    "format": "levelup-static-grant-six-values-query",
+    "reviewedOn": "2026-12-03",
+    "engineSha256": "8ccde8596fb88aa7fbbf1020cc5afa52ef9d1887764275ea8e627ba0227e4f1e",
+    "sourceProbeSha256": "2daef5ce64f8ef5fc4b91863328da1772d91eea1a0ed6c0de66345f4f3bdb137",
+    "config": "[grant-six-0:chess]\ncustomPiece1 = a:NHW\npieceToCharTable = -\n\n[grant-six-1:chess]\ncustomPiece1 = a:KfBbR\npieceToCharTable = -\n\n[grant-six-2:chess]\ncustomPiece1 = a:FsWvNvC\npieceToCharTable = -\n\n[grant-six-3:chess]\ncustomPiece1 = a:FvWsNsCsH\npieceToCharTable = -\n\n[grant-six-4:chess]\ncustomPiece1 = a:FvW2sNsC\npieceToCharTable = -\n",
+    "configSha256": "bd8c5e43714835ab8e9abc72654284292ce8d04840e4e079d049cc184e487022",
+    "geometryCases": 234,
+    "rows": [
+      {
+        "movement": "NHW",
+        "rawMg": 1663,
+        "rawEg": 1877,
+        "clear": [
+          "a4",
+          "b3",
+          "b5",
+          "c2",
+          "c4",
+          "c6",
+          "d1",
+          "d3",
+          "d5",
+          "d7",
+          "e2",
+          "e4",
+          "e6",
+          "f3",
+          "f5",
+          "g4"
+        ],
+        "clearCount": 16,
+        "blocked": [
+          "a4",
+          "b3",
+          "b5",
+          "c2",
+          "c6",
+          "d1",
+          "d7",
+          "e2",
+          "e6",
+          "f3",
+          "f5",
+          "g4"
+        ],
+        "blockedCount": 12
+      },
+      {
+        "movement": "KfBbR",
+        "rawMg": 1722,
+        "rawEg": 1816,
+        "clear": [
+          "a7",
+          "b6",
+          "c3",
+          "c4",
+          "c5",
+          "d1",
+          "d2",
+          "d3",
+          "d5",
+          "e3",
+          "e4",
+          "e5",
+          "f6",
+          "g7",
+          "h8"
+        ],
+        "clearCount": 15,
+        "blocked": [],
+        "blockedCount": 0
+      },
+      {
+        "movement": "FsWvNvC",
+        "rawMg": 1429,
+        "rawEg": 1610,
+        "clear": [
+          "c1",
+          "c2",
+          "c3",
+          "c4",
+          "c5",
+          "c6",
+          "c7",
+          "e1",
+          "e2",
+          "e3",
+          "e4",
+          "e5",
+          "e6",
+          "e7"
+        ],
+        "clearCount": 14,
+        "blocked": [
+          "c1",
+          "c2",
+          "c6",
+          "c7",
+          "e1",
+          "e2",
+          "e6",
+          "e7"
+        ],
+        "blockedCount": 8
+      },
+      {
+        "movement": "FvWsNsCsH",
+        "rawMg": 1663,
+        "rawEg": 1877,
+        "clear": [
+          "a3",
+          "a4",
+          "a5",
+          "b3",
+          "b5",
+          "c3",
+          "c5",
+          "d3",
+          "d5",
+          "e3",
+          "e5",
+          "f3",
+          "f5",
+          "g3",
+          "g4",
+          "g5"
+        ],
+        "clearCount": 16,
+        "blocked": [
+          "a3",
+          "a4",
+          "a5",
+          "b3",
+          "b5",
+          "f3",
+          "f5",
+          "g3",
+          "g4",
+          "g5"
+        ],
+        "blockedCount": 10
+      },
+      {
+        "movement": "FvW2sNsC",
+        "rawMg": 1539,
+        "rawEg": 1741,
+        "clear": [
+          "a3",
+          "a5",
+          "b3",
+          "b5",
+          "c3",
+          "c5",
+          "d2",
+          "d3",
+          "d5",
+          "d6",
+          "e3",
+          "e5",
+          "f3",
+          "f5",
+          "g3",
+          "g5"
+        ],
+        "clearCount": 16,
+        "blocked": [
+          "a3",
+          "a5",
+          "b3",
+          "b5",
+          "f3",
+          "f5",
+          "g3",
+          "g5"
+        ],
+        "blockedCount": 8
+      }
+    ],
+    "method": "Native static levelupvalues diagnostics with no overrides or strength searches; independent clear, blocked, capture and both-color native/private-browser movement checks. Values are search priors, not fitted material estimates."
+  },
+  "policy": "Five L6 movement hypotheses use the sixteen already-declared confirmation cases and unchanged five two-L3 opponent packages. Rank 2 keeps its existing immutable definition and prior; the four other movements get new research identities. Archived Rank 1 results are comparison context only and are never replayed as new games or pooled under a changed design."
+}
