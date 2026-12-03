@@ -1,0 +1,686 @@
+{
+  "schemaVersion": 1,
+  "id": "six-point-shared-openings-v20-001",
+  "policy": "Case 0 is the untouched starting position. Other cases are shared mirrored quiet ordinary-pawn pushes on a/b/d/f/h files only. No c/e/g pawn is forced, as those homes can hold upgrades. All cases preserve reserve contents and original back-rank gate rights. Deliberate related prefixes are not independent random openings.",
+  "safePawnFiles": [
+    "a",
+    "b",
+    "d",
+    "f",
+    "h"
+  ],
+  "upgradedPawnHomes": [
+    "c2",
+    "e2",
+    "g2"
+  ],
+  "openings": [
+    {
+      "id": "start",
+      "label": "Untouched start",
+      "moves": []
+    },
+    {
+      "id": "army-case-01",
+      "label": "Shared pawn case 01",
+      "moves": [
+        "b2b3",
+        "b7b6"
+      ]
+    },
+    {
+      "id": "army-case-02",
+      "label": "Shared pawn case 02",
+      "moves": [
+        "a2a3",
+        "a7a6",
+        "f2f4",
+        "f7f5"
+      ]
+    },
+    {
+      "id": "army-case-03",
+      "label": "Shared pawn case 03",
+      "moves": [
+        "b2b4",
+        "b7b5",
+        "f2f4",
+        "f7f5",
+        "h2h4",
+        "h7h5"
+      ]
+    },
+    {
+      "id": "army-case-04",
+      "label": "Shared pawn case 04",
+      "moves": [
+        "d2d4",
+        "d7d5"
+      ]
+    },
+    {
+      "id": "army-case-05",
+      "label": "Shared pawn case 05",
+      "moves": [
+        "b2b4",
+        "b7b5",
+        "h2h4",
+        "h7h5"
+      ]
+    },
+    {
+      "id": "army-case-06",
+      "label": "Shared pawn case 06",
+      "moves": [
+        "b2b3",
+        "b7b6",
+        "d2d3",
+        "d7d6",
+        "h2h4",
+        "h7h5"
+      ]
+    },
+    {
+      "id": "army-case-07",
+      "label": "Shared pawn case 07",
+      "moves": [
+        "d2d3",
+        "d7d6"
+      ]
+    },
+    {
+      "id": "army-case-08",
+      "label": "Shared pawn case 08",
+      "moves": [
+        "a2a4",
+        "a7a5",
+        "b2b4",
+        "b7b5"
+      ]
+    },
+    {
+      "id": "army-case-09",
+      "label": "Shared pawn case 09",
+      "moves": [
+        "a2a3",
+        "a7a6",
+        "d2d3",
+        "d7d6",
+        "f2f3",
+        "f7f6"
+      ]
+    },
+    {
+      "id": "army-case-10",
+      "label": "Shared pawn case 10",
+      "moves": [
+        "h2h4",
+        "h7h5"
+      ]
+    },
+    {
+      "id": "army-case-11",
+      "label": "Shared pawn case 11",
+      "moves": [
+        "a2a3",
+        "a7a6",
+        "d2d3",
+        "d7d6"
+      ]
+    },
+    {
+      "id": "army-case-12",
+      "label": "Shared pawn case 12",
+      "moves": [
+        "d2d3",
+        "d7d6",
+        "f2f4",
+        "f7f5",
+        "h2h4",
+        "h7h5"
+      ]
+    },
+    {
+      "id": "army-case-13",
+      "label": "Shared pawn case 13",
+      "moves": [
+        "a2a4",
+        "a7a5"
+      ]
+    },
+    {
+      "id": "army-case-14",
+      "label": "Shared pawn case 14",
+      "moves": [
+        "d2d4",
+        "d7d5",
+        "f2f4",
+        "f7f5"
+      ]
+    },
+    {
+      "id": "army-case-15",
+      "label": "Shared pawn case 15",
+      "moves": [
+        "d2d4",
+        "d7d5",
+        "f2f4",
+        "f7f5",
+        "h2h4",
+        "h7h5"
+      ]
+    },
+    {
+      "id": "army-case-16",
+      "label": "Shared pawn case 16",
+      "moves": [
+        "f2f3",
+        "f7f6"
+      ]
+    },
+    {
+      "id": "army-case-17",
+      "label": "Shared pawn case 17",
+      "moves": [
+        "b2b4",
+        "b7b5",
+        "f2f3",
+        "f7f6"
+      ]
+    },
+    {
+      "id": "army-case-18",
+      "label": "Shared pawn case 18",
+      "moves": [
+        "a2a3",
+        "a7a6",
+        "d2d4",
+        "d7d5",
+        "h2h3",
+        "h7h6"
+      ]
+    },
+    {
+      "id": "army-case-19",
+      "label": "Shared pawn case 19",
+      "moves": [
+        "a2a3",
+        "a7a6"
+      ]
+    },
+    {
+      "id": "army-case-20",
+      "label": "Shared pawn case 20",
+      "moves": [
+        "a2a4",
+        "a7a5",
+        "f2f3",
+        "f7f6"
+      ]
+    },
+    {
+      "id": "army-case-21",
+      "label": "Shared pawn case 21",
+      "moves": [
+        "a2a3",
+        "a7a6",
+        "b2b3",
+        "b7b6",
+        "h2h3",
+        "h7h6"
+      ]
+    },
+    {
+      "id": "army-case-22",
+      "label": "Shared pawn case 22",
+      "moves": [
+        "f2f4",
+        "f7f5"
+      ]
+    },
+    {
+      "id": "army-case-23",
+      "label": "Shared pawn case 23",
+      "moves": [
+        "a2a3",
+        "a7a6",
+        "b2b4",
+        "b7b5"
+      ]
+    },
+    {
+      "id": "army-case-24",
+      "label": "Shared pawn case 24",
+      "moves": [
+        "a2a4",
+        "a7a5",
+        "d2d3",
+        "d7d6",
+        "h2h4",
+        "h7h5"
+      ]
+    },
+    {
+      "id": "army-case-25",
+      "label": "Shared pawn case 25",
+      "moves": [
+        "b2b4",
+        "b7b5"
+      ]
+    },
+    {
+      "id": "army-case-26",
+      "label": "Shared pawn case 26",
+      "moves": [
+        "a2a4",
+        "a7a5",
+        "d2d4",
+        "d7d5"
+      ]
+    },
+    {
+      "id": "army-case-27",
+      "label": "Shared pawn case 27",
+      "moves": [
+        "a2a3",
+        "a7a6",
+        "f2f4",
+        "f7f5",
+        "h2h3",
+        "h7h6"
+      ]
+    },
+    {
+      "id": "army-case-28",
+      "label": "Shared pawn case 28",
+      "moves": [
+        "h2h3",
+        "h7h6"
+      ]
+    },
+    {
+      "id": "army-case-29",
+      "label": "Shared pawn case 29",
+      "moves": [
+        "d2d3",
+        "d7d6",
+        "f2f3",
+        "f7f6"
+      ]
+    },
+    {
+      "id": "army-case-30",
+      "label": "Shared pawn case 30",
+      "moves": [
+        "b2b4",
+        "b7b5",
+        "d2d3",
+        "d7d6",
+        "h2h3",
+        "h7h6"
+      ]
+    },
+    {
+      "id": "army-case-31",
+      "label": "Shared pawn case 31",
+      "moves": [
+        "d2d3",
+        "d7d6",
+        "f2f4",
+        "f7f5"
+      ]
+    },
+    {
+      "id": "army-case-32",
+      "label": "Shared pawn case 32",
+      "moves": [
+        "a2a4",
+        "a7a5",
+        "b2b4",
+        "b7b5",
+        "d2d4",
+        "d7d5"
+      ]
+    },
+    {
+      "id": "army-case-33",
+      "label": "Shared pawn case 33",
+      "moves": [
+        "a2a4",
+        "a7a5",
+        "d2d3",
+        "d7d6"
+      ]
+    },
+    {
+      "id": "army-case-34",
+      "label": "Shared pawn case 34",
+      "moves": [
+        "b2b3",
+        "b7b6",
+        "d2d3",
+        "d7d6",
+        "f2f4",
+        "f7f5"
+      ]
+    },
+    {
+      "id": "army-case-35",
+      "label": "Shared pawn case 35",
+      "moves": [
+        "d2d4",
+        "d7d5",
+        "h2h3",
+        "h7h6"
+      ]
+    },
+    {
+      "id": "army-case-36",
+      "label": "Shared pawn case 36",
+      "moves": [
+        "a2a4",
+        "a7a5",
+        "b2b3",
+        "b7b6",
+        "d2d3",
+        "d7d6"
+      ]
+    },
+    {
+      "id": "army-case-37",
+      "label": "Shared pawn case 37",
+      "moves": [
+        "d2d4",
+        "d7d5",
+        "h2h4",
+        "h7h5"
+      ]
+    },
+    {
+      "id": "army-case-38",
+      "label": "Shared pawn case 38",
+      "moves": [
+        "a2a4",
+        "a7a5",
+        "b2b4",
+        "b7b5",
+        "d2d3",
+        "d7d6"
+      ]
+    },
+    {
+      "id": "army-case-39",
+      "label": "Shared pawn case 39",
+      "moves": [
+        "f2f4",
+        "f7f5",
+        "h2h4",
+        "h7h5"
+      ]
+    },
+    {
+      "id": "army-case-40",
+      "label": "Shared pawn case 40",
+      "moves": [
+        "a2a3",
+        "a7a6",
+        "d2d4",
+        "d7d5",
+        "f2f4",
+        "f7f5"
+      ]
+    },
+    {
+      "id": "army-case-41",
+      "label": "Shared pawn case 41",
+      "moves": [
+        "b2b3",
+        "b7b6",
+        "d2d3",
+        "d7d6"
+      ]
+    },
+    {
+      "id": "army-case-42",
+      "label": "Shared pawn case 42",
+      "moves": [
+        "a2a4",
+        "a7a5",
+        "f2f3",
+        "f7f6",
+        "h2h3",
+        "h7h6"
+      ]
+    },
+    {
+      "id": "army-case-43",
+      "label": "Shared pawn case 43",
+      "moves": [
+        "b2b4",
+        "b7b5",
+        "h2h3",
+        "h7h6"
+      ]
+    },
+    {
+      "id": "army-case-44",
+      "label": "Shared pawn case 44",
+      "moves": [
+        "a2a4",
+        "a7a5",
+        "b2b4",
+        "b7b5",
+        "h2h3",
+        "h7h6"
+      ]
+    },
+    {
+      "id": "army-case-45",
+      "label": "Shared pawn case 45",
+      "moves": [
+        "b2b4",
+        "b7b5",
+        "f2f4",
+        "f7f5"
+      ]
+    },
+    {
+      "id": "army-case-46",
+      "label": "Shared pawn case 46",
+      "moves": [
+        "a2a3",
+        "a7a6",
+        "f2f3",
+        "f7f6",
+        "h2h3",
+        "h7h6"
+      ]
+    },
+    {
+      "id": "army-case-47",
+      "label": "Shared pawn case 47",
+      "moves": [
+        "a2a3",
+        "a7a6",
+        "h2h3",
+        "h7h6"
+      ]
+    },
+    {
+      "id": "army-case-48",
+      "label": "Shared pawn case 48",
+      "moves": [
+        "b2b3",
+        "b7b6",
+        "f2f3",
+        "f7f6",
+        "h2h3",
+        "h7h6"
+      ]
+    },
+    {
+      "id": "army-case-49",
+      "label": "Shared pawn case 49",
+      "moves": [
+        "b2b3",
+        "b7b6",
+        "f2f3",
+        "f7f6"
+      ]
+    },
+    {
+      "id": "army-case-50",
+      "label": "Shared pawn case 50",
+      "moves": [
+        "a2a4",
+        "a7a5",
+        "d2d4",
+        "d7d5",
+        "f2f3",
+        "f7f6"
+      ]
+    },
+    {
+      "id": "army-case-51",
+      "label": "Shared pawn case 51",
+      "moves": [
+        "f2f4",
+        "f7f5",
+        "h2h3",
+        "h7h6"
+      ]
+    },
+    {
+      "id": "army-case-52",
+      "label": "Shared pawn case 52",
+      "moves": [
+        "b2b3",
+        "b7b6",
+        "f2f4",
+        "f7f5",
+        "h2h4",
+        "h7h5"
+      ]
+    },
+    {
+      "id": "army-case-53",
+      "label": "Shared pawn case 53",
+      "moves": [
+        "a2a4",
+        "a7a5",
+        "h2h3",
+        "h7h6"
+      ]
+    },
+    {
+      "id": "army-case-54",
+      "label": "Shared pawn case 54",
+      "moves": [
+        "a2a3",
+        "a7a6",
+        "b2b4",
+        "b7b5",
+        "d2d3",
+        "d7d6"
+      ]
+    },
+    {
+      "id": "army-case-55",
+      "label": "Shared pawn case 55",
+      "moves": [
+        "a2a3",
+        "a7a6",
+        "b2b3",
+        "b7b6"
+      ]
+    },
+    {
+      "id": "army-case-56",
+      "label": "Shared pawn case 56",
+      "moves": [
+        "a2a4",
+        "a7a5",
+        "b2b3",
+        "b7b6",
+        "h2h4",
+        "h7h5"
+      ]
+    },
+    {
+      "id": "army-case-57",
+      "label": "Shared pawn case 57",
+      "moves": [
+        "f2f3",
+        "f7f6",
+        "h2h3",
+        "h7h6"
+      ]
+    },
+    {
+      "id": "army-case-58",
+      "label": "Shared pawn case 58",
+      "moves": [
+        "d2d4",
+        "d7d5",
+        "f2f3",
+        "f7f6",
+        "h2h3",
+        "h7h6"
+      ]
+    },
+    {
+      "id": "army-case-59",
+      "label": "Shared pawn case 59",
+      "moves": [
+        "a2a3",
+        "a7a6",
+        "h2h4",
+        "h7h5"
+      ]
+    },
+    {
+      "id": "army-case-60",
+      "label": "Shared pawn case 60",
+      "moves": [
+        "a2a3",
+        "a7a6",
+        "b2b3",
+        "b7b6",
+        "f2f3",
+        "f7f6"
+      ]
+    },
+    {
+      "id": "army-case-61",
+      "label": "Shared pawn case 61",
+      "moves": [
+        "d2d3",
+        "d7d6",
+        "h2h3",
+        "h7h6"
+      ]
+    },
+    {
+      "id": "army-case-62",
+      "label": "Shared pawn case 62",
+      "moves": [
+        "b2b4",
+        "b7b5",
+        "d2d4",
+        "d7d5",
+        "h2h4",
+        "h7h5"
+      ]
+    },
+    {
+      "id": "army-case-63",
+      "label": "Shared pawn case 63",
+      "moves": [
+        "b2b4",
+        "b7b5",
+        "d2d3",
+        "d7d6"
+      ]
+    }
+  ]
+}

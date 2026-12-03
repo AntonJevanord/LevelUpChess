@@ -2,6 +2,10 @@
 
 Chess with upgradeable pieces. Build an army within a shared budget, then play locally or against Fairy Stockfish. Purchase costs equal the displayed levels; they are not material values.
 
+Version **20** begins from the [version-19 closeout](docs/version19-closeout.md).
+The [version-20 guide](docs/version20.md) covers the six-point army panel and
+separate full-family puzzle collection. Playable Seirawan grants are included.
+
 ## Play locally
 
 Download `index.html` and open it in Chrome, Edge or Firefox. It contains the board, styles and rules; two local players need no server or internet connection. Open the downloaded file directly if a chat preview restricts interaction.

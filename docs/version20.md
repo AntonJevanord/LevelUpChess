@@ -1,0 +1,134 @@
+# Version 20
+
+Branch **`version_20`** begins at the **`v0.19.24`** closeout. The selected
+grants are already playable: the Seirawan launch roster uses Vizier (1, blue),
+Manticore (4, orange) and Chimera (6, purple); workshops offer all nine.
+
+## Six-point army panel
+
+The experiment uses the fifteen selected board designs and working gated
+grants at costs 1–6. The recipe is one L1 + one L2 + one L3, or one L4 king
+grant + one nonking L2, one L5 king grant + one nonking L1, or the L6 grant.
+Normal starting capacity excludes three knights/bishops/rooks and multiple
+queens or king purchases. This gives **181 + 5 + 5 + 1 = 192 armies**.
+
+Each unordered opponent pair receives both colors. Reciprocal matrix cells
+reuse those games. There are **18,336 matchups and 36,672 games per case**,
+without automatic mirror controls. This is a large experiment; use bounded
+invocations if useful. No games are required merely to inspect the declaration.
+
+| Total cases | Competitive games |
+| ---: | ---: |
+| 1 | 36,672 |
+| 8 | 293,376 |
+| 16 | 586,752 |
+| 32 | 1,173,504 |
+| 64 | 2,347,008 |
+
+The first case is the untouched initial position. Later totals retain that
+case and add shared short ordinary-pawn prefixes. Upgraded pawns occupy c/e/g
+files, while prefixes use ordinary a/b/d/f/h pawns. When a family is bought
+more than once, the higher-cost piece takes its first declared home. Placements
+are fixed in this experiment; no claim of placement-independent values is made.
+
+All games use **40,000 nodes, Skill 20, one thread and 32 MiB hash**. A shared
+queue assigns complete color pairs to free workers; each worker uses one
+engine. Twenty-two shared profiles cover the possible grant unions with at
+most seventeen custom types per profile. Native movement/value preflight
+checks every profile; each actual army prefix is checked before its search.
+This is not an exhaustive preflight of millions of future games.
+
+```powershell
+git fetch origin
+git switch version_20
+git pull --ff-only
+npm.cmd ci
+npm.cmd run balance:v20:armies -- --check
+npm.cmd run balance:v20:armies -- --out balance-results/v20-six-point --jobs 3 --openings 1
+```
+
+For a short first session, add `--stop-after-pairs 10`: it bounds this
+invocation, retaining the complete frozen schedule for later resume. It is
+not a ten-pair substitute for the panel. Resume the untouched-start pass:
+
+```powershell
+npm.cmd run balance:v20:armies -- --resume balance-results/v20-six-point
+```
+
+After reviewing a completed pass, use the same directory and `--openings 8`,
+then 16/32/64 if useful. The number is the total case target. Never use `--out`
+to extend an existing run. Resume requires the same executable and owned code.
+
+**q / Ctrl+C** stops now; **g** finishes active games; **p** finishes active
+color pairs. Every game is appended and flushed. An interrupted game restarts;
+completed games remain. There are no per-ply checkpoints. Keep the entire
+output directory, including `runtime/`, profiles and `army-panel.json`.
+
+`progress.json` refreshes every ten records. Full JSON, Markdown and CSV
+reports refresh every thousand records and on exit to limit USB-disk writes.
+After stopping, rebuild reports without engines or searches:
+
+```powershell
+npm.cmd run balance:v20:armies -- --report balance-results/v20-six-point
+```
+
+`matrix.csv` contains reciprocal army scores; `cells.csv` adds W/D/L, color
+splits and paired coverage. Only complete same-case color pairs score.
+Partial scores have unequal opponent coverage and cannot rank the roster
+reliably. Equal-budget outcomes describe armies in this protocol, not material
+values or individual piece Elo. Material fitting needs a separate adapter and
+unequal-budget/ordinary-army anchors.
+
+## Full-family puzzle pilot
+
+The default collector upgrades **all four starting knights to Pegasus**.
+Both sides otherwise use normal armies, with no reserves. It collects
+**104 games** on eight shared cases: Skill 4/8/12/16/20 equal-strength cohorts,
+plus each weaker skill against 20 in both colors. Collection uses 20k nodes;
+weaker engine play only nominates positions for later strong analysis.
+
+```powershell
+npm.cmd run puzzles:collect -- --piece Pegasus --check
+npm.cmd run puzzles:collect -- --out puzzle-results/pegasus-source --jobs 3
+npm.cmd run puzzles:collect -- --resume puzzle-results/pegasus-source
+```
+
+Run one collection at a time alongside interactive play, or reduce workers.
+Mixed-strength games use two engines per worker. Stop with q/g/p as above.
+Use `--report DIRECTORY` for an offline collection summary. A different launch
+board piece can be requested with `--piece NAME`; preflight its family and
+prefixes first. Collection games never enter balance scores or material fits.
+
+After collection stops, feed its exact owned histories into the existing miner:
+
+```powershell
+npm.cmd run puzzles:mine -- --run puzzle-results/pegasus-source --out puzzle-results/pegasus-puzzles --min-moves 2 --max-moves 3 --variant-share 90 --max-games 104
+```
+
+The miner also accepts the earlier original/expanded panels through repeated
+`--run` arguments. Keep source directories unchanged while mining. Strong
+screening and bounded mate/material certificates remain mandatory. Variant-free
+roots are excluded; upgraded movement is tested against ordinary-family
+counterfactuals, including stationary tactical support. The target mix remains
+90% variant-specific and 10% ordinary tactics when enough verified candidates
+exist. Import the resulting `puzzles.json` through **Menu → Puzzles**.
+
+Compare verified yield and analysis cost across collection cohorts before
+scaling. Mining the new army-panel format needs its own future source adapter;
+the initial version-20 adapter accepts the dedicated family collector only.
+
+## Verification of the initial tools
+
+The initial version passes **24 focused tests** covering recipes, paired and
+physical-color scores, whole-pair scheduling, q/g/p, owned-runtime resume,
+engine identity, partial tails, interrupted report files and puzzle-source
+validation. Native preflight passed **4,545 checks across all 22 profiles**;
+the Pegasus collector passed 135 movement and eight opening checks. A bounded
+two-game native protocol run produced 252 legal plies and two grant gates;
+its histories replayed into the offline report. These smoke games are not
+strength evidence and are not included in the declared user experiment.
+
+Version-19 gameplay passed all 275 browser tests and the final six gated UI
+checks. The broad 2,367-test unit run found five older fixture failures; the
+corrected affected files then passed all 46 rechecks. The frozen scientific
+balance bundle remains unchanged.

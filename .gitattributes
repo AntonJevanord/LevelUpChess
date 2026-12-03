@@ -145,3 +145,7 @@ experiments/designs/grant-names-001.json text eol=lf
 experiments/balance/results/grant-six-followup-001.*.json text eol=lf
 experiments/balance/results/grant-six-followup-001.*.md text eol=lf
 experiments/balance/results/grant-six-followup-001.*.gz -text
+
+# Frozen version-20 army declarations retain portable bytes.
+experiments/designs/v20-army-selection-001.json text eol=lf
+experiments/balance/v20-army-openings-001.json text eol=lf

@@ -122,6 +122,7 @@ function expanded(root, owner, overlay) {
 
 function loadPuzzleSources(directory) {
   const root = path.resolve(directory); ordinary(root, true); inactive(root);
+  if (fs.existsSync(path.join(root, 'collection-runtime.json'))) return require('./collection-sources').loadCollectionSources(root);
   const owner = json(path.join(root, 'panel-runtime.json'));
   if (owner.schemaVersion !== 1 || owner.format !== 'levelup-v19-panel-runtime-owner'
     || !['level1', 'level2', 'level3'].includes(owner.study) || !/^runtime\/[a-z0-9-]+$/.test(owner.directory || '')

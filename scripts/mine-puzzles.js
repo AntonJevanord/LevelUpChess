@@ -8,14 +8,15 @@ const DEFAULTS = Object.freeze({ minMoves: 2, maxMoves: 3, goals: ['mate', 'mate
   maxGames: 400, maxPositions: 1200, maxPuzzles: 30, positionsPerGame: 12,
   nodes: 320000, proofNodes: 500000, proofMs: 15000, timeoutMs: 60000,
   minimumGain: 200, settlePlies: 4 });
-const HELP = `Mine longer mates and material tactics from completed version-19 panels
+const HELP = `Mine longer mates and material tactics from completed panels or puzzle collections
 
   npm.cmd run puzzles:mine -- --run PANEL --out NEW_DIRECTORY
   npm.cmd run puzzles:mine -- --run PANEL --out NEW_DIRECTORY --goals mate --min-moves 3 --max-moves 4
   npm.cmd run puzzles:mine -- --run PANEL --resume OUTPUT_DIRECTORY
   npm.cmd run puzzles:mine -- --run PANEL --check
 
-Repeat --run for several original/expanded panels. Sources stay read only;
+Repeat --run for original/expanded panels or full-family puzzle collections.
+Sources stay read only;
 stop their workers first. Reused games retain their original profiles.
 
 New-run options:

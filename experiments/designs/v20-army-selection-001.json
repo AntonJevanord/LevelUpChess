@@ -1,0 +1,605 @@
+{
+  "schemaVersion": 1,
+  "id": "six-point-army-roster-v20-001",
+  "scope": "Frozen six-cost army recipe roster. Purchase levels, game outcomes and heuristic engine search values are distinct.",
+  "sources": [
+    {
+      "file": "experiments/designs/grant-names-001.json",
+      "sha256": "7937907694aeff0f6693059aa824a047c2275affd41777ba78325fc6278c3c39"
+    },
+    {
+      "file": "experiments/designs/roster-revision-001.json",
+      "sha256": "c549998e689011b42a58878bf714a0f47b43a187b70aefb6c659d9d39fbdc483"
+    },
+    {
+      "file": "experiments/designs/grant-six-followup-001.json",
+      "sha256": "781ae91c91f0312c6705b5e2ce421732d09196f219a06a16b7aa173a3c124b02"
+    },
+    {
+      "file": "experiments/designs/grant-six-selection-001.json",
+      "sha256": "96c301fc961378db61496e5bb4331cc1b8d542ee547910c98b1936c9e74e9030"
+    },
+    {
+      "file": "experiments/designs/v19-roster-005.json",
+      "sha256": "d783c56718408dfe874f0ed2d57f4f73bcfe3323386d18dd6cf924a0abd1282a"
+    },
+    {
+      "file": "experiments/designs/v19-panel-values-005.json",
+      "sha256": "4bef262c4a6c4e9308c55056e47e759d23c82fb07e37347b0a54629174a57974"
+    }
+  ],
+  "board": [
+    {
+      "label": "Strider",
+      "id": "pawn.blue@5",
+      "family": "pawn",
+      "level": 1,
+      "prior": {
+        "mg": 189,
+        "eg": 206
+      },
+      "movement": "fmW2fceF2",
+      "definition": {
+        "id": "pawn.blue@5",
+        "family": "pawn",
+        "level": 1,
+        "revision": 5,
+        "movement": "fmW2fceF2",
+        "legacyType": "e",
+        "legacySlot": 4,
+        "placement": "replace",
+        "roles": {
+          "pawn": true,
+          "castlingRook": false,
+          "enPassant": true
+        },
+        "inheritLegacyProbes": false
+      }
+    },
+    {
+      "label": "Cavalier",
+      "id": "knight.wazzap@1",
+      "family": "knight",
+      "level": 1,
+      "prior": {
+        "mg": 984,
+        "eg": 1105
+      },
+      "movement": "NW",
+      "definition": {
+        "id": "knight.wazzap@1",
+        "family": "knight",
+        "level": 1,
+        "revision": 1,
+        "movement": "NW",
+        "legacyType": "a",
+        "legacySlot": 1,
+        "placement": "replace",
+        "roles": {
+          "pawn": false,
+          "castlingRook": false,
+          "enPassant": false
+        },
+        "inheritLegacyProbes": false
+      }
+    },
+    {
+      "label": "Acolyte",
+      "id": "bishop.blue@3",
+      "family": "bishop",
+      "level": 1,
+      "prior": {
+        "mg": 1277,
+        "eg": 1252
+      },
+      "movement": "BsW",
+      "definition": {
+        "id": "bishop.blue@3",
+        "family": "bishop",
+        "level": 1,
+        "revision": 3,
+        "movement": "BsW",
+        "legacyType": "e",
+        "legacySlot": 4,
+        "placement": "replace",
+        "roles": {
+          "pawn": false,
+          "castlingRook": false,
+          "enPassant": false
+        },
+        "inheritLegacyProbes": false
+      }
+    },
+    {
+      "label": "Halberdier",
+      "id": "rook.blue@3",
+      "family": "rook",
+      "level": 1,
+      "prior": {
+        "mg": 1584,
+        "eg": 1636
+      },
+      "movement": "RceF",
+      "definition": {
+        "id": "rook.blue@3",
+        "family": "rook",
+        "level": 1,
+        "revision": 3,
+        "movement": "RceF",
+        "legacyType": "e",
+        "legacySlot": 4,
+        "placement": "replace",
+        "roles": {
+          "pawn": false,
+          "castlingRook": true,
+          "enPassant": false
+        },
+        "inheritLegacyProbes": false
+      }
+    },
+    {
+      "label": "Duchess",
+      "id": "queen.level1-wide-forward-knight@1",
+      "family": "queen",
+      "level": 1,
+      "prior": {
+        "mg": 2771,
+        "eg": 2833
+      },
+      "movement": "QfsN",
+      "definition": {
+        "id": "queen.level1-wide-forward-knight@1",
+        "family": "queen",
+        "level": 1,
+        "revision": 1,
+        "movement": "QfsN",
+        "legacyType": "a",
+        "legacySlot": 1,
+        "placement": "replace",
+        "roles": {
+          "pawn": false,
+          "castlingRook": false,
+          "enPassant": false
+        },
+        "inheritLegacyProbes": false
+      }
+    },
+    {
+      "label": "Flanker",
+      "id": "pawn.rank-current@1",
+      "family": "pawn",
+      "level": 2,
+      "prior": {
+        "mg": 773,
+        "eg": 808
+      },
+      "movement": "ifmnDmfWfceFsR",
+      "definition": {
+        "id": "pawn.rank-current@1",
+        "family": "pawn",
+        "level": 2,
+        "revision": 1,
+        "movement": "ifmnDmfWfceFsR",
+        "legacyType": "a",
+        "legacySlot": 1,
+        "placement": "replace",
+        "roles": {
+          "pawn": true,
+          "castlingRook": false,
+          "enPassant": true
+        },
+        "inheritLegacyProbes": false
+      }
+    },
+    {
+      "label": "Nightrider",
+      "id": "knight.nightrider-level2@1",
+      "family": "knight",
+      "level": 2,
+      "prior": {
+        "mg": 1203,
+        "eg": 1352
+      },
+      "movement": "N0",
+      "definition": {
+        "id": "knight.nightrider-level2@1",
+        "family": "knight",
+        "level": 2,
+        "revision": 1,
+        "movement": "N0",
+        "legacyType": "d",
+        "legacySlot": 3,
+        "placement": "replace",
+        "roles": {
+          "pawn": false,
+          "castlingRook": false,
+          "enPassant": false
+        },
+        "inheritLegacyProbes": false
+      }
+    },
+    {
+      "label": "Prelate",
+      "id": "bishop.orange@2",
+      "family": "bishop",
+      "level": 2,
+      "prior": {
+        "mg": 1506,
+        "eg": 1506
+      },
+      "movement": "BvN",
+      "definition": {
+        "id": "bishop.orange@2",
+        "family": "bishop",
+        "level": 2,
+        "revision": 2,
+        "movement": "BvN",
+        "legacyType": "c",
+        "legacySlot": 2,
+        "placement": "replace",
+        "roles": {
+          "pawn": false,
+          "castlingRook": false,
+          "enPassant": false
+        },
+        "inheritLegacyProbes": false
+      }
+    },
+    {
+      "label": "Wayfarer",
+      "id": "rook.orange@2",
+      "family": "rook",
+      "level": 2,
+      "prior": {
+        "mg": 1904,
+        "eg": 1959
+      },
+      "movement": "RmFmDmAmHmGmNmCmZ",
+      "definition": {
+        "id": "rook.orange@2",
+        "family": "rook",
+        "level": 2,
+        "revision": 2,
+        "movement": "RmFmDmAmHmGmNmCmZ",
+        "legacyType": "c",
+        "legacySlot": 2,
+        "placement": "replace",
+        "roles": {
+          "pawn": false,
+          "castlingRook": true,
+          "enPassant": false
+        },
+        "inheritLegacyProbes": false
+      }
+    },
+    {
+      "label": "Matriarch",
+      "id": "queen.level2-side-knight-side-dabbaba-alfil@1",
+      "family": "queen",
+      "level": 2,
+      "prior": {
+        "mg": 3738,
+        "eg": 4155
+      },
+      "movement": "QsDsNA",
+      "definition": {
+        "id": "queen.level2-side-knight-side-dabbaba-alfil@1",
+        "family": "queen",
+        "level": 2,
+        "revision": 1,
+        "movement": "QsDsNA",
+        "legacyType": "c",
+        "legacySlot": 2,
+        "placement": "replace",
+        "roles": {
+          "pawn": false,
+          "castlingRook": false,
+          "enPassant": false
+        },
+        "inheritLegacyProbes": false
+      }
+    },
+    {
+      "label": "Ranger",
+      "id": "pawn.purple@13",
+      "family": "pawn",
+      "level": 3,
+      "prior": {
+        "mg": 762,
+        "eg": 808
+      },
+      "movement": "mRcfB",
+      "definition": {
+        "id": "pawn.purple@13",
+        "family": "pawn",
+        "level": 3,
+        "revision": 13,
+        "movement": "mRcfB",
+        "legacyType": "d",
+        "legacySlot": 3,
+        "placement": "replace",
+        "roles": {
+          "pawn": true,
+          "castlingRook": false,
+          "enPassant": true
+        },
+        "inheritLegacyProbes": false
+      }
+    },
+    {
+      "label": "Pegasus",
+      "id": "knight.level3-nad@1",
+      "family": "knight",
+      "level": 3,
+      "prior": {
+        "mg": 1663,
+        "eg": 1877
+      },
+      "movement": "NAD",
+      "definition": {
+        "id": "knight.level3-nad@1",
+        "family": "knight",
+        "level": 3,
+        "revision": 1,
+        "movement": "NAD",
+        "legacyType": "f",
+        "legacySlot": 5,
+        "placement": "replace",
+        "roles": {
+          "pawn": false,
+          "castlingRook": false,
+          "enPassant": false
+        },
+        "inheritLegacyProbes": false
+      }
+    },
+    {
+      "label": "Crusader",
+      "id": "bishop.purple@13",
+      "family": "bishop",
+      "level": 3,
+      "prior": {
+        "mg": 1858,
+        "eg": 1903
+      },
+      "movement": "BsR2nsN",
+      "definition": {
+        "id": "bishop.purple@13",
+        "family": "bishop",
+        "level": 3,
+        "revision": 13,
+        "movement": "BsR2nsN",
+        "legacyType": "m",
+        "legacySlot": 22,
+        "placement": "replace",
+        "roles": {
+          "pawn": false,
+          "castlingRook": false,
+          "enPassant": false
+        }
+      }
+    },
+    {
+      "label": "Vanguard",
+      "id": "rook.purple@10",
+      "family": "rook",
+      "level": 3,
+      "prior": {
+        "mg": 1904,
+        "eg": 1932
+      },
+      "movement": "RfB",
+      "definition": {
+        "id": "rook.purple@10",
+        "family": "rook",
+        "level": 3,
+        "revision": 10,
+        "movement": "RfB",
+        "legacyType": "x",
+        "legacySlot": 18,
+        "placement": "replace",
+        "roles": {
+          "pawn": false,
+          "castlingRook": true,
+          "enPassant": false
+        }
+      }
+    },
+    {
+      "label": "Amazon",
+      "id": "queen.purple@1",
+      "family": "queen",
+      "level": 3,
+      "prior": {
+        "mg": 3738,
+        "eg": 3875
+      },
+      "movement": "QN",
+      "definition": {
+        "id": "queen.purple@1",
+        "family": "queen",
+        "level": 3,
+        "revision": 1,
+        "movement": "QN",
+        "legacyType": "u",
+        "legacySlot": 8,
+        "placement": "replace",
+        "roles": {
+          "pawn": false,
+          "castlingRook": false,
+          "enPassant": false
+        }
+      }
+    }
+  ],
+  "grants": [
+    {
+      "id": "king.roster-revision-selected-a-l1@1",
+      "label": "Vizier",
+      "family": "king",
+      "level": 1,
+      "cost": 1,
+      "movement": "FimfnD",
+      "prior": {
+        "mg": 373,
+        "eg": 416
+      },
+      "definition": {
+        "id": "king.roster-revision-selected-a-l1@1",
+        "family": "king",
+        "level": 1,
+        "revision": 1,
+        "movement": "FimfnD",
+        "legacyType": "a",
+        "legacySlot": 1,
+        "placement": "reserve",
+        "roles": {
+          "pawn": false,
+          "castlingRook": false,
+          "enPassant": false
+        },
+        "inheritLegacyProbes": false
+      }
+    },
+    {
+      "id": "king.roster-revision-selected-e-l2@1",
+      "label": "Harrier",
+      "family": "king",
+      "level": 2,
+      "cost": 2,
+      "movement": "fsNbNfD",
+      "prior": {
+        "mg": 470,
+        "eg": 525
+      },
+      "definition": {
+        "id": "king.roster-revision-selected-e-l2@1",
+        "family": "king",
+        "level": 2,
+        "revision": 1,
+        "movement": "fsNbNfD",
+        "legacyType": "e",
+        "legacySlot": 4,
+        "placement": "reserve",
+        "roles": {
+          "pawn": false,
+          "castlingRook": false,
+          "enPassant": false
+        },
+        "inheritLegacyProbes": false
+      }
+    },
+    {
+      "id": "king.roster-revision-selected-g-l3@1",
+      "label": "Warden",
+      "family": "king",
+      "level": 3,
+      "cost": 3,
+      "movement": "WD",
+      "prior": {
+        "mg": 773,
+        "eg": 866
+      },
+      "definition": {
+        "id": "king.roster-revision-selected-g-l3@1",
+        "family": "king",
+        "level": 3,
+        "revision": 1,
+        "movement": "WD",
+        "legacyType": "g",
+        "legacySlot": 6,
+        "placement": "reserve",
+        "roles": {
+          "pawn": false,
+          "castlingRook": false,
+          "enPassant": false
+        },
+        "inheritLegacyProbes": false
+      }
+    },
+    {
+      "id": "king.roster-revision-selected-h-l4@1",
+      "label": "Manticore",
+      "family": "king",
+      "level": 4,
+      "cost": 4,
+      "movement": "bhNfK2",
+      "prior": {
+        "mg": 717,
+        "eg": 772
+      },
+      "definition": {
+        "id": "king.roster-revision-selected-h-l4@1",
+        "family": "king",
+        "level": 4,
+        "revision": 1,
+        "movement": "bhNfK2",
+        "legacyType": "h",
+        "legacySlot": 7,
+        "placement": "reserve",
+        "roles": {
+          "pawn": false,
+          "castlingRook": false,
+          "enPassant": false
+        },
+        "inheritLegacyProbes": false
+      }
+    },
+    {
+      "id": "king.roster-revision-selected-m-l5@1",
+      "label": "Bastion",
+      "family": "king",
+      "level": 5,
+      "cost": 5,
+      "movement": "KD",
+      "prior": {
+        "mg": 1203,
+        "eg": 1352
+      },
+      "definition": {
+        "id": "king.roster-revision-selected-m-l5@1",
+        "family": "king",
+        "level": 5,
+        "revision": 1,
+        "movement": "KD",
+        "legacyType": "m",
+        "legacySlot": 10,
+        "placement": "reserve",
+        "roles": {
+          "pawn": false,
+          "castlingRook": false,
+          "enPassant": false
+        },
+        "inheritLegacyProbes": false
+      }
+    },
+    {
+      "id": "king.grant-six-directional-slider@1",
+      "label": "Chimera",
+      "family": "king",
+      "level": 6,
+      "cost": 6,
+      "movement": "KfBbR",
+      "prior": {
+        "mg": 1722,
+        "eg": 1816
+      },
+      "definition": {
+        "id": "king.grant-six-directional-slider@1",
+        "family": "king",
+        "level": 6,
+        "revision": 1,
+        "movement": "KfBbR",
+        "legacyType": "o",
+        "legacySlot": 11,
+        "placement": "reserve",
+        "roles": {
+          "pawn": false,
+          "castlingRook": false,
+          "enPassant": false
+        },
+        "inheritLegacyProbes": false
+      }
+    }
+  ]
+}
