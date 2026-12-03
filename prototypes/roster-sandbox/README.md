@@ -12,7 +12,9 @@ meanings; a letter cannot be carried between libraries without checking it.
 
 `Grants` starts with one blue Ferz grant per side, `[Aa]`. Change the pocket
 letters to try another design: `[Ee]` selects Starfish, `[Hh]` Manticore, and
-`[Uu]` the KN grant. `[Ww]`, `[Oo]` and `[Tt]` select the three L6 Rank tests.
+`[Uu]` the KN grant. **`[Cc]` selects the working L6 Directional slider,
+`KfBbR`**, in purple. `[Ww]`, `[Oo]` and `[Tt]` retain the three experimental
+L6 Rank alternatives.
 Keep the additional `KQBCDFGkqbcdfg` development-gate
 rights. A grant enters as its original back-rank piece develops; passing that
 opportunity loses the gate. Checking gates are allowed and captures disappear.
@@ -37,18 +39,32 @@ capture en passant. All declared pawns promote to ordinary Q/R/B/N pieces.
 Known board designs retain their frozen roster-005 MG/EG search priors,
 especially important for the quiet-heavy rooks. These are not measured material
 values. The two new Expanded tests use `0` to clear inherited overrides and
-request automatic estimates. Experimental and Grants use native automatic
-estimates. Revisit an override whenever you change the associated movement.
+request automatic estimates. Experimental uses native automatic estimates.
+Grants retains automatic values except for the selected L6 `c`, whose
+controlled MG/EG prior is **1722/1816**, matching its follow-up study. Revisit
+an override whenever you change the associated movement.
 
 ## Design choices retained
 
-The lower grant choices follow the user's current selection. The pasted
-larger run reports L1 Ferz at 52.50% and L2 Starfish at 44.38%; these are
-basket scores, not final prices. The three new L6 shapes need their own focus.
+The lower grant choices and their numbered costs remain provisional. The
+working selection has one grant per cost; the L6 Directional slider was chosen
+after its complete 160-game follow-up scored **52.81%**. It takes ordinary
+nonroyal king steps, slides forward on bishop diagonals and slides straight
+backward like a rook. All sliding paths can be blocked.
 
-The current selection has one grant per cost, except three L6 Rank candidates.
-They add wide camel jumps and vary vertical range: W0 is unlimited, W1 is one
-step and W2 is one/two clear squares. KN, BN and Q occupy trial costs 7, 8 and 9.
+| Opposing upgrades | Directional slider score |
+| --- | ---: |
+| Ranger + Pegasus | 50.00% |
+| Pegasus + Crusader | 60.94% |
+| Crusader + Vanguard | 65.63% |
+| Vanguard + Amazon | 56.25% |
+| Amazon + Ranger | 31.25% |
+
+Each matchup contains 32 games. This is a design selection on that declared
+basket, not universal balance: the Amazon + Ranger weakness remains visible.
+The retained experimental Rank alternatives add wide camel jumps and vary
+vertical range: W0 is unlimited, W1 is one step and W2 is one/two clear squares.
+KN, BN and Q occupy trial costs 7, 8 and 9.
 The gold pawn, knight, bishop, rook and queen contain the user's revised forms.
 These costs remain hypotheses. `K` in a custom definition is nonroyal, so the
 ordinary king remains the checkmate target. See the

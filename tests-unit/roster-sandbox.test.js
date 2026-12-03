@@ -203,6 +203,51 @@ test('grants stay finite, nonroyal, nongrowing reserves with optional developmen
   });
 });
 
+test('the selected L6 Directional slider keeps its paths, controlled prior and ordinary royal king', () => {
+  const selected = customs('Grants').find(body => body.letter === 'c');
+  assert.deepEqual(selected, { slot: 'customPiece2', letter: 'c', movement: 'KfBbR' });
+  assert.equal(sections.Grants.pieceValueMg, 'c:1722', 'only the selected grant has an explicit MG override');
+  assert.equal(sections.Grants.pieceValueEg, 'c:1816', 'only the selected grant has an explicit EG override');
+  assert.deepEqual(customs('Grants').filter(body => ['w', 'o', 't'].includes(body.letter))
+    .map(body => [body.letter, body.movement]), [['w', 'FvW0sNsC'], ['o', 'FvW1sNsC'], ['t', 'FvW2sNsC']]);
+  const expected = 'a7 b6 c3 c4 c5 d1 d2 d3 d5 e3 e4 e5 f6 g7 h8'.split(' ').sort();
+  for (const black of [false, true]) {
+    const s = black ? reflect : square => square;
+    boardAt('Grants', position({ a1: 'K', h7: 'k', d4: 'C' }, black), 'selected L6 directional movement', (_board, moves) => {
+      const destinations = moves.filter(move => move.startsWith(s('d4')))
+        .map(move => black ? reflect(move.slice(2, 4)) : move.slice(2, 4)).sort();
+      assert.deepEqual(destinations, expected);
+    });
+    for (const occupant of ['P', 'p']) {
+      boardAt('Grants', position({ a1: 'K', h7: 'k', d4: 'C', c5: occupant, e5: occupant, d3: occupant }, black),
+        `selected L6 ${occupant === 'P' ? 'friendly' : 'enemy'} path blockers`, (_board, moves) => {
+          for (const target of ['b6', 'a7', 'f6', 'g7', 'h8', 'd2', 'd1']) assert.ok(!moves.includes(s('d4') + s(target)));
+          for (const target of ['c5', 'e5', 'd3']) assert.equal(moves.includes(s('d4') + s(target)), occupant === 'p');
+          assert.ok(moves.includes(s('d4') + s('d5')), 'ordinary king steps remain available');
+        });
+    }
+    boardAt('Grants', position({ b1: 'N', e1: 'K', e8: 'k' }, black, { rights: 'B', pocket: 'C' }),
+      'selected L6 optional gate', (board, moves) => {
+        const develop = s('b1') + s('c3');
+        assert.ok(moves.includes(develop)); assert.ok(moves.includes(develop + 'c'));
+        assert.ok(!moves.some(move => move.includes('@')));
+        assert.ok(board.push(develop + 'c'));
+        assert.equal(pieceMap(board.fen()).get(s('b1')), black ? 'c' : 'C');
+        assert.equal(pieceMap(board.fen()).get(s('e1')), black ? 'k' : 'K');
+        assert.equal(pocketLetters(board.fen()), ''); assert.equal(board.fen().split(' ')[2], '-');
+        remember('Grants', board, 'after selected L6 gate');
+      });
+    const capture = position({ h1: 'K', h8: 'k', e2: 'C', e3: 'r' }, black).split(' ');
+    capture[1] = black ? 'w' : 'b';
+    boardAt('Grants', capture.join(' '), 'selected L6 remains capturable and nonroyal', (board, moves) => {
+      assert.ok(moves.includes(s('e3') + s('e2'))); assert.ok(board.push(s('e3') + s('e2')));
+      assert.equal(pieceMap(board.fen()).get(s('h1')), black ? 'k' : 'K');
+      assert.equal(pieceMap(board.fen()).get(s('e2')), black ? 'R' : 'r');
+      assert.equal(pocketLetters(board.fen()), ''); remember('Grants', board, 'after selected L6 capture');
+    });
+  }
+});
+
 test('native and browser rules agree on all custom shapes and role/gating fixtures', { timeout: 120000 }, async t => {
   const executable = process.env.FAIRY_STOCKFISH_PATH || path.join(ROOT, process.platform === 'win32'
     ? 'stockfish/fairy-stockfish-levelup_x86-64.exe' : 'node_modules/.cache/levelup-native-values/stockfish');
@@ -217,6 +262,13 @@ test('native and browser rules agree on all custom shapes and role/gating fixtur
     const engine = new UciEngine({ path: executable, variantPath: FILE, variant: name, options: { threads: 1, hash: 16 } });
     try {
       await engine.start();
+      if (name === 'Grants') {
+        const values = await engine.pieceValues();
+        for (const letter of ['C', 'c']) {
+          for (const key of ['rawMg', 'captureMg', 'evalMg']) assert.equal(values.pieces[letter][key], 1722);
+          for (const key of ['rawEg', 'captureEg', 'evalEg']) assert.equal(values.pieces[letter][key], 1816);
+        }
+      }
       for (const fixture of fixtures.values()) if (fixture.variant === name) {
         const board = new raw.Board(name, fixture.fen, false);
         try { assert.deepEqual(await engine.perft({ fen: board.fen() }), board.legalMoves().split(' ').filter(Boolean).sort(), `${name}: ${fixture.label}`); checked++; }

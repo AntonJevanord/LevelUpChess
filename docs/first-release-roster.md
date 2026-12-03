@@ -81,6 +81,12 @@ evidence separate; no movement changes are approved by this launch proposal.
 
 ## What remains to validate
 
+The working cost-six grant is now the **Directional slider `KfBbR`**, selected
+after its complete 160-game gated test at 52.81% and the user's preference for
+a king-step core. Its Amazon + Ranger weakness remains part of the
+[selection review](../experiments/balance/results/grant-six-followup-001.review.md).
+The initial launch trio and the remaining grant costs still need their review.
+
 - **Strider:** 42.51% across the expanded L1 roster. Its simple identity is
   appealing, but check whether it delivers enough value in mixed armies.
 - **Herald and knight alternatives:** use matched selected-roster baskets

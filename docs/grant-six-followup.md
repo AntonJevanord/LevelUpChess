@@ -1,5 +1,12 @@
 # Level-six grant follow-up
 
+The user selected **Directional slider `KfBbR`** for the working cost-six
+grant after its complete 160-game result at **52.81%**. The overall run was
+interrupted; the selected candidate's coverage is complete. See the
+[result review](../experiments/balance/results/grant-six-followup-001.review.md)
+and [selection receipt](../experiments/designs/grant-six-selection-001.json).
+The commands below retain the original study for historical run/report use.
+
 Compare five cost-six hypotheses on the sixteen confirmation cases already
 used for Rank 1. The study schedules **800 new games**: five grants × five
 two-L3 opponent packages × sixteen cases × both colors. Each grant gets 160

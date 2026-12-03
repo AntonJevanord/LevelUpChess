@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "gated-grant-six-selection-001",
+  "selectedOn": "2026-12-03",
+  "status": "selected-for-working-roster",
+  "selectedBy": "user",
+  "designId": "king.grant-six-directional-slider@1",
+  "family": "king",
+  "cost": 6,
+  "label": "Directional slider",
+  "movement": "KfBbR",
+  "placement": "reserve",
+  "searchPrior": {
+    "mg": 1722,
+    "eg": 1816
+  },
+  "deployment": {
+    "policy": "levelup-seirawan-grants-001",
+    "ordinaryRoyalKing": true,
+    "finiteNonroyalGrant": true,
+    "optionalOnOriginalBackRankDeparture": true,
+    "standaloneDrops": false,
+    "capturesToHand": false
+  },
+  "decision": "Select the king-step directional slider for cost six, based on the complete candidate result and the user preference for a recognizably king-based upgrade. This is not an automatic statistical ranking or universal balance claim.",
+  "source": {
+    "sourceCodeCommit": "8a7c37d4b6173b0ec71e08d3977edfe824f3f2b4",
+    "declaration": {
+      "file": "experiments/designs/grant-six-followup-001.json",
+      "sha256": "781ae91c91f0312c6705b5e2ce421732d09196f219a06a16b7aa173a3c124b02"
+    },
+    "runId": "4a33374b-1868-4b31-9c57-1b51b627908a",
+    "planId": "grant-six-followup-001",
+    "planHash": "1372d80b861e73f3dd5ae454ef4777feffee813ca4e8c7fba4bec0f9194a38d9",
+    "engineSha256": "848ad74c3fbc2684e57b42c581ee94e93e5ed832fb536846a37f9dddebbb8b16",
+    "journal": {
+      "file": "experiments/balance/results/grant-six-followup-001.games.jsonl.gz",
+      "rawSha256": "d5905b6aa0bb44ff28a8e61049422201f6302f6522eff3c26dc6d2139b74fb7e"
+    },
+    "report": {
+      "file": "experiments/balance/results/grant-six-followup-001.uploaded-report.md.gz",
+      "rawSha256": "85eeb4de5d8961eb2c0a5798bee22c63654c34b613d5343808879d8ff293c503"
+    },
+    "originalOwnedRuntimeProvenanceVerified": false
+  },
+  "observed": {
+    "scoredGames": 160,
+    "completePairs": 80,
+    "scheduledPairs": 80,
+    "wins": 72,
+    "draws": 25,
+    "losses": 63,
+    "score": 0.528125,
+    "whiteScore": 0.60625,
+    "blackScore": 0.45,
+    "deployments": 160,
+    "meanEntryPly": 22.425,
+    "opponents": [
+      {
+        "label": "Ranger + Pegasus",
+        "games": 32,
+        "score": 0.5,
+        "whiteScore": 0.53125,
+        "blackScore": 0.46875
+      },
+      {
+        "label": "Pegasus + Crusader",
+        "games": 32,
+        "score": 0.609375,
+        "whiteScore": 0.6875,
+        "blackScore": 0.53125
+      },
+      {
+        "label": "Crusader + Vanguard",
+        "games": 32,
+        "score": 0.65625,
+        "whiteScore": 0.84375,
+        "blackScore": 0.46875
+      },
+      {
+        "label": "Vanguard + Amazon",
+        "games": 32,
+        "score": 0.5625,
+        "whiteScore": 0.65625,
+        "blackScore": 0.46875
+      },
+      {
+        "label": "Amazon + Ranger",
+        "games": 32,
+        "score": 0.3125,
+        "whiteScore": 0.3125,
+        "blackScore": 0.3125
+      }
+    ]
+  },
+  "remainingEvidence": "Amazon + Ranger remains unfavorable and Crusader + Vanguard favorable. Keep color, opening and package dependence visible in human play and later mixed-army validation; preserve earlier grants and owned studies unchanged."
+}

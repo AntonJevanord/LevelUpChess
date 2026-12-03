@@ -1,0 +1,1903 @@
+{
+  "schemaVersion": 1,
+  "format": "forensic-grant-six-followup-audit-001",
+  "reviewedOn": "2026-12-03",
+  "sourceCodeCommit": "8a7c37d4b6173b0ec71e08d3977edfe824f3f2b4",
+  "runId": "4a33374b-1868-4b31-9c57-1b51b627908a",
+  "planId": "grant-six-followup-001",
+  "planHash": "1372d80b861e73f3dd5ae454ef4777feffee813ca4e8c7fba4bec0f9194a38d9",
+  "engineSha256": "848ad74c3fbc2684e57b42c581ee94e93e5ed832fb536846a37f9dddebbb8b16",
+  "originalOwnedRuntimeProvenanceVerified": false,
+  "missingOriginalRuntimeManifest": true,
+  "reconstruction": "Published code plans and pinned historical Rank 1 source; not the missing original owned runtime. Plan and per-record profile/registry identities match.",
+  "source": {
+    "journal": {
+      "bytes": 3365973,
+      "sha256": "d5905b6aa0bb44ff28a8e61049422201f6302f6522eff3c26dc6d2139b74fb7e"
+    },
+    "report": {
+      "bytes": 19253,
+      "sha256": "85eeb4de5d8961eb2c0a5798bee22c63654c34b613d5343808879d8ff293c503"
+    }
+  },
+  "validatedRecords": 793,
+  "replayedPlies": 114676,
+  "uniqueScheduledRecords": 793,
+  "scheduledGames": 800,
+  "finalizedGames": 789,
+  "scoredGames": 782,
+  "latestOutcomes": {
+    "completed": 787,
+    "truncated": 2,
+    "aborted": 3,
+    "error": 1
+  },
+  "historicalErrors": 1,
+  "incompleteTailBytes": 0,
+  "reportExactAfterNewlineNormalization": true,
+  "missingScheduledGames": [
+    {
+      "id": "cfbf96a24bb28dc480eb4_confirmation-case-16_b",
+      "pairId": "cfbf96a24bb28dc480eb4_confirmation-case-16",
+      "groupId": "l6-rank-2",
+      "comparisonId": "cfbf96a24bb28dc480eb4",
+      "aColor": "b",
+      "openingId": "confirmation-case-16",
+      "openingMoves": [
+        "d2d3",
+        "d7d6",
+        "a2a4",
+        "a7a5"
+      ]
+    },
+    {
+      "id": "cbbdeb53209dea7f15451_confirmation-case-16_w",
+      "pairId": "cbbdeb53209dea7f15451_confirmation-case-16",
+      "groupId": "l6-rank-2",
+      "comparisonId": "cbbdeb53209dea7f15451",
+      "aColor": "w",
+      "openingId": "confirmation-case-16",
+      "openingMoves": [
+        "d2d3",
+        "d7d6",
+        "a2a4",
+        "a7a5"
+      ]
+    },
+    {
+      "id": "cbbdeb53209dea7f15451_confirmation-case-16_b",
+      "pairId": "cbbdeb53209dea7f15451_confirmation-case-16",
+      "groupId": "l6-rank-2",
+      "comparisonId": "cbbdeb53209dea7f15451",
+      "aColor": "b",
+      "openingId": "confirmation-case-16",
+      "openingMoves": [
+        "d2d3",
+        "d7d6",
+        "a2a4",
+        "a7a5"
+      ]
+    },
+    {
+      "id": "cf6c3004feac024c70aad_confirmation-case-16_w",
+      "pairId": "cf6c3004feac024c70aad_confirmation-case-16",
+      "groupId": "l6-rank-2",
+      "comparisonId": "cf6c3004feac024c70aad",
+      "aColor": "w",
+      "openingId": "confirmation-case-16",
+      "openingMoves": [
+        "d2d3",
+        "d7d6",
+        "a2a4",
+        "a7a5"
+      ]
+    },
+    {
+      "id": "cf6c3004feac024c70aad_confirmation-case-16_b",
+      "pairId": "cf6c3004feac024c70aad_confirmation-case-16",
+      "groupId": "l6-rank-2",
+      "comparisonId": "cf6c3004feac024c70aad",
+      "aColor": "b",
+      "openingId": "confirmation-case-16",
+      "openingMoves": [
+        "d2d3",
+        "d7d6",
+        "a2a4",
+        "a7a5"
+      ]
+    },
+    {
+      "id": "cbb97a44dc54cc6deb53f_confirmation-case-16_w",
+      "pairId": "cbb97a44dc54cc6deb53f_confirmation-case-16",
+      "groupId": "l6-rank-2",
+      "comparisonId": "cbb97a44dc54cc6deb53f",
+      "aColor": "w",
+      "openingId": "confirmation-case-16",
+      "openingMoves": [
+        "d2d3",
+        "d7d6",
+        "a2a4",
+        "a7a5"
+      ]
+    },
+    {
+      "id": "cbb97a44dc54cc6deb53f_confirmation-case-16_b",
+      "pairId": "cbb97a44dc54cc6deb53f_confirmation-case-16",
+      "groupId": "l6-rank-2",
+      "comparisonId": "cbb97a44dc54cc6deb53f",
+      "aColor": "b",
+      "openingId": "confirmation-case-16",
+      "openingMoves": [
+        "d2d3",
+        "d7d6",
+        "a2a4",
+        "a7a5"
+      ]
+    }
+  ],
+  "unfinishedRecords": [
+    {
+      "id": "cd359dd070b9d2f18c3bc_confirmation-case-16_b",
+      "groupId": "l6-rank-2",
+      "openingId": "confirmation-case-16",
+      "color": "b",
+      "status": "error",
+      "reason": "Engine operation timed out; match was not scored.",
+      "plies": 21
+    },
+    {
+      "id": "cfbf96a24bb28dc480eb4_confirmation-case-16_w",
+      "groupId": "l6-rank-2",
+      "openingId": "confirmation-case-16",
+      "color": "w",
+      "status": "aborted",
+      "reason": "Engine operation cancelled.",
+      "plies": 10
+    },
+    {
+      "id": "cbb97a44dc54cc6deb53f_confirmation-case-15_b",
+      "groupId": "l6-rank-2",
+      "openingId": "confirmation-case-15",
+      "color": "b",
+      "status": "aborted",
+      "reason": "Engine operation cancelled.",
+      "plies": 44
+    },
+    {
+      "id": "cbbdeb53209dea7f15451_confirmation-case-15_b",
+      "groupId": "l6-rank-2",
+      "openingId": "confirmation-case-15",
+      "color": "b",
+      "status": "aborted",
+      "reason": "Engine operation cancelled.",
+      "plies": 104
+    }
+  ],
+  "timing": {
+    "timedRecords": 793,
+    "totalMs": 25593416,
+    "meanMs": 32274.168978562422,
+    "medianMs": 30717,
+    "minMs": 5911,
+    "maxMs": 99627
+  },
+  "groups": [
+    {
+      "id": "l6-nhw",
+      "wins": 100,
+      "draws": 31,
+      "losses": 27,
+      "pairedGames": 158,
+      "availableScore": 0.7310126582278481,
+      "score": null,
+      "complete": false,
+      "coverage": {
+        "represented": 79,
+        "total": 80
+      },
+      "whiteScore": 0.7468354430379747,
+      "blackScore": 0.7151898734177216,
+      "deployments": 158,
+      "meanEntryPly": 16.664556962025316,
+      "medianEntryPly": 15,
+      "firstSearch": {
+        "source": "first-post-opening-search",
+        "perspective": "grant",
+        "recordedGames": 160,
+        "cpSamples": 135,
+        "meanGrantCp": 37.237037037037034,
+        "mateForGrant": 0,
+        "mateAgainstGrant": 0,
+        "boundedScores": 25,
+        "unavailable": 0,
+        "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+      },
+      "finalizedGames": 160,
+      "scheduledGames": 160,
+      "comparisons": [
+        {
+          "id": "cdf3c0a8cd25f2ce374fa",
+          "label": "Ranger + Pegasus",
+          "kind": "cyclic-l3-l3",
+          "wins": 18,
+          "draws": 6,
+          "losses": 8,
+          "pairedGames": 32,
+          "availableScore": 0.65625,
+          "score": 0.65625,
+          "complete": true,
+          "coverage": {
+            "represented": 16,
+            "total": 16
+          },
+          "whiteScore": 0.65625,
+          "blackScore": 0.65625,
+          "deployments": 32,
+          "meanEntryPly": 16.125,
+          "medianEntryPly": 15,
+          "firstSearch": {
+            "source": "first-post-opening-search",
+            "perspective": "grant",
+            "recordedGames": 32,
+            "cpSamples": 23,
+            "meanGrantCp": 128.95652173913044,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 9,
+            "unavailable": 0,
+            "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+          },
+          "finalizedGames": 32,
+          "scheduledGames": 32,
+          "timing": {
+            "timedRecords": 32,
+            "totalMs": 989892,
+            "meanMs": 30934.125,
+            "medianMs": 28315.5,
+            "minMs": 15473,
+            "maxMs": 57924
+          }
+        },
+        {
+          "id": "cded89f0e236adf7a97f3",
+          "label": "Pegasus + Crusader",
+          "kind": "cyclic-l3-l3",
+          "wins": 24,
+          "draws": 5,
+          "losses": 3,
+          "pairedGames": 32,
+          "availableScore": 0.828125,
+          "score": 0.828125,
+          "complete": true,
+          "coverage": {
+            "represented": 16,
+            "total": 16
+          },
+          "whiteScore": 0.875,
+          "blackScore": 0.78125,
+          "deployments": 32,
+          "meanEntryPly": 19.5,
+          "medianEntryPly": 18.5,
+          "firstSearch": {
+            "source": "first-post-opening-search",
+            "perspective": "grant",
+            "recordedGames": 32,
+            "cpSamples": 27,
+            "meanGrantCp": 26.40740740740741,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 5,
+            "unavailable": 0,
+            "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+          },
+          "finalizedGames": 32,
+          "scheduledGames": 32,
+          "timing": {
+            "timedRecords": 32,
+            "totalMs": 969072,
+            "meanMs": 30283.5,
+            "medianMs": 29503.5,
+            "minMs": 7697,
+            "maxMs": 58911
+          }
+        },
+        {
+          "id": "c8d223a7f0b39acb03531",
+          "label": "Crusader + Vanguard",
+          "kind": "cyclic-l3-l3",
+          "wins": 21,
+          "draws": 7,
+          "losses": 4,
+          "pairedGames": 32,
+          "availableScore": 0.765625,
+          "score": 0.765625,
+          "complete": true,
+          "coverage": {
+            "represented": 16,
+            "total": 16
+          },
+          "whiteScore": 0.8125,
+          "blackScore": 0.71875,
+          "deployments": 32,
+          "meanEntryPly": 16.4375,
+          "medianEntryPly": 14.5,
+          "firstSearch": {
+            "source": "first-post-opening-search",
+            "perspective": "grant",
+            "recordedGames": 32,
+            "cpSamples": 27,
+            "meanGrantCp": 56.407407407407405,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 5,
+            "unavailable": 0,
+            "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+          },
+          "finalizedGames": 32,
+          "scheduledGames": 32,
+          "timing": {
+            "timedRecords": 32,
+            "totalMs": 972983,
+            "meanMs": 30405.71875,
+            "medianMs": 29387,
+            "minMs": 11707,
+            "maxMs": 66756
+          }
+        },
+        {
+          "id": "c334376b3d0a26f5a917c",
+          "label": "Vanguard + Amazon",
+          "kind": "cyclic-l3-l3",
+          "wins": 21,
+          "draws": 6,
+          "losses": 5,
+          "pairedGames": 32,
+          "availableScore": 0.75,
+          "score": 0.75,
+          "complete": true,
+          "coverage": {
+            "represented": 16,
+            "total": 16
+          },
+          "whiteScore": 0.71875,
+          "blackScore": 0.78125,
+          "deployments": 32,
+          "meanEntryPly": 15.25,
+          "medianEntryPly": 13,
+          "firstSearch": {
+            "source": "first-post-opening-search",
+            "perspective": "grant",
+            "recordedGames": 32,
+            "cpSamples": 28,
+            "meanGrantCp": -8.107142857142858,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 4,
+            "unavailable": 0,
+            "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+          },
+          "finalizedGames": 32,
+          "scheduledGames": 32,
+          "timing": {
+            "timedRecords": 32,
+            "totalMs": 955035,
+            "meanMs": 29844.84375,
+            "medianMs": 28271.5,
+            "minMs": 9705,
+            "maxMs": 59820
+          }
+        },
+        {
+          "id": "c21329e5b925609075855",
+          "label": "Amazon + Ranger",
+          "kind": "cyclic-l3-l3",
+          "wins": 16,
+          "draws": 7,
+          "losses": 7,
+          "pairedGames": 30,
+          "availableScore": 0.65,
+          "score": null,
+          "complete": false,
+          "coverage": {
+            "represented": 15,
+            "total": 16
+          },
+          "whiteScore": 0.6666666666666666,
+          "blackScore": 0.6333333333333333,
+          "deployments": 30,
+          "meanEntryPly": 15.966666666666667,
+          "medianEntryPly": 16.5,
+          "firstSearch": {
+            "source": "first-post-opening-search",
+            "perspective": "grant",
+            "recordedGames": 32,
+            "cpSamples": 30,
+            "meanGrantCp": 1.7333333333333334,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 2,
+            "unavailable": 0,
+            "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+          },
+          "finalizedGames": 32,
+          "scheduledGames": 32,
+          "timing": {
+            "timedRecords": 32,
+            "totalMs": 914117,
+            "meanMs": 28566.15625,
+            "medianMs": 25536,
+            "minMs": 14367,
+            "maxMs": 85034
+          }
+        }
+      ],
+      "grant": {
+        "id": "king.grant-six-nhw@1",
+        "label": "Knight / three-step",
+        "movement": "NHW",
+        "cost": 6,
+        "searchPrior": {
+          "mg": 1663,
+          "eg": 1877
+        }
+      },
+      "timing": {
+        "timedRecords": 160,
+        "totalMs": 4801099,
+        "meanMs": 30006.86875,
+        "medianMs": 28398.5,
+        "minMs": 7697,
+        "maxMs": 85034
+      }
+    },
+    {
+      "id": "l6-directional-slider",
+      "wins": 72,
+      "draws": 25,
+      "losses": 63,
+      "pairedGames": 160,
+      "availableScore": 0.528125,
+      "score": 0.528125,
+      "complete": true,
+      "coverage": {
+        "represented": 80,
+        "total": 80
+      },
+      "whiteScore": 0.60625,
+      "blackScore": 0.45,
+      "deployments": 160,
+      "meanEntryPly": 22.425,
+      "medianEntryPly": 20.5,
+      "firstSearch": {
+        "source": "first-post-opening-search",
+        "perspective": "grant",
+        "recordedGames": 160,
+        "cpSamples": 132,
+        "meanGrantCp": 20.795454545454547,
+        "mateForGrant": 0,
+        "mateAgainstGrant": 0,
+        "boundedScores": 28,
+        "unavailable": 0,
+        "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+      },
+      "finalizedGames": 160,
+      "scheduledGames": 160,
+      "comparisons": [
+        {
+          "id": "c02d6879cfc7ed4b4b01b",
+          "label": "Ranger + Pegasus",
+          "kind": "cyclic-l3-l3",
+          "wins": 13,
+          "draws": 6,
+          "losses": 13,
+          "pairedGames": 32,
+          "availableScore": 0.5,
+          "score": 0.5,
+          "complete": true,
+          "coverage": {
+            "represented": 16,
+            "total": 16
+          },
+          "whiteScore": 0.53125,
+          "blackScore": 0.46875,
+          "deployments": 32,
+          "meanEntryPly": 20.875,
+          "medianEntryPly": 20,
+          "firstSearch": {
+            "source": "first-post-opening-search",
+            "perspective": "grant",
+            "recordedGames": 32,
+            "cpSamples": 23,
+            "meanGrantCp": 122,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 9,
+            "unavailable": 0,
+            "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+          },
+          "finalizedGames": 32,
+          "scheduledGames": 32,
+          "timing": {
+            "timedRecords": 32,
+            "totalMs": 1190664,
+            "meanMs": 37208.25,
+            "medianMs": 33740,
+            "minMs": 19151,
+            "maxMs": 72479
+          }
+        },
+        {
+          "id": "caf6615360d092b96beed",
+          "label": "Pegasus + Crusader",
+          "kind": "cyclic-l3-l3",
+          "wins": 16,
+          "draws": 7,
+          "losses": 9,
+          "pairedGames": 32,
+          "availableScore": 0.609375,
+          "score": 0.609375,
+          "complete": true,
+          "coverage": {
+            "represented": 16,
+            "total": 16
+          },
+          "whiteScore": 0.6875,
+          "blackScore": 0.53125,
+          "deployments": 32,
+          "meanEntryPly": 22.625,
+          "medianEntryPly": 19,
+          "firstSearch": {
+            "source": "first-post-opening-search",
+            "perspective": "grant",
+            "recordedGames": 32,
+            "cpSamples": 28,
+            "meanGrantCp": 21.5,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 4,
+            "unavailable": 0,
+            "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+          },
+          "finalizedGames": 32,
+          "scheduledGames": 32,
+          "timing": {
+            "timedRecords": 32,
+            "totalMs": 1205445,
+            "meanMs": 37670.15625,
+            "medianMs": 35619.5,
+            "minMs": 24001,
+            "maxMs": 71326
+          }
+        },
+        {
+          "id": "cddc3576f188a738d0595",
+          "label": "Crusader + Vanguard",
+          "kind": "cyclic-l3-l3",
+          "wins": 19,
+          "draws": 4,
+          "losses": 9,
+          "pairedGames": 32,
+          "availableScore": 0.65625,
+          "score": 0.65625,
+          "complete": true,
+          "coverage": {
+            "represented": 16,
+            "total": 16
+          },
+          "whiteScore": 0.84375,
+          "blackScore": 0.46875,
+          "deployments": 32,
+          "meanEntryPly": 19.5625,
+          "medianEntryPly": 17,
+          "firstSearch": {
+            "source": "first-post-opening-search",
+            "perspective": "grant",
+            "recordedGames": 32,
+            "cpSamples": 23,
+            "meanGrantCp": 24.17391304347826,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 9,
+            "unavailable": 0,
+            "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+          },
+          "finalizedGames": 32,
+          "scheduledGames": 32,
+          "timing": {
+            "timedRecords": 32,
+            "totalMs": 1051779,
+            "meanMs": 32868.09375,
+            "medianMs": 31482.5,
+            "minMs": 19227,
+            "maxMs": 72979
+          }
+        },
+        {
+          "id": "cebaac5aedf85bc671384",
+          "label": "Vanguard + Amazon",
+          "kind": "cyclic-l3-l3",
+          "wins": 15,
+          "draws": 6,
+          "losses": 11,
+          "pairedGames": 32,
+          "availableScore": 0.5625,
+          "score": 0.5625,
+          "complete": true,
+          "coverage": {
+            "represented": 16,
+            "total": 16
+          },
+          "whiteScore": 0.65625,
+          "blackScore": 0.46875,
+          "deployments": 32,
+          "meanEntryPly": 24.875,
+          "medianEntryPly": 25,
+          "firstSearch": {
+            "source": "first-post-opening-search",
+            "perspective": "grant",
+            "recordedGames": 32,
+            "cpSamples": 31,
+            "meanGrantCp": -46.45161290322581,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 1,
+            "unavailable": 0,
+            "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+          },
+          "finalizedGames": 32,
+          "scheduledGames": 32,
+          "timing": {
+            "timedRecords": 32,
+            "totalMs": 991728,
+            "meanMs": 30991.5,
+            "medianMs": 29496.5,
+            "minMs": 13999,
+            "maxMs": 62041
+          }
+        },
+        {
+          "id": "c7d6c5e1bf7a1399c0f3d",
+          "label": "Amazon + Ranger",
+          "kind": "cyclic-l3-l3",
+          "wins": 9,
+          "draws": 2,
+          "losses": 21,
+          "pairedGames": 32,
+          "availableScore": 0.3125,
+          "score": 0.3125,
+          "complete": true,
+          "coverage": {
+            "represented": 16,
+            "total": 16
+          },
+          "whiteScore": 0.3125,
+          "blackScore": 0.3125,
+          "deployments": 32,
+          "meanEntryPly": 24.1875,
+          "medianEntryPly": 23,
+          "firstSearch": {
+            "source": "first-post-opening-search",
+            "perspective": "grant",
+            "recordedGames": 32,
+            "cpSamples": 27,
+            "meanGrantCp": 8.185185185185185,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 5,
+            "unavailable": 0,
+            "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+          },
+          "finalizedGames": 32,
+          "scheduledGames": 32,
+          "timing": {
+            "timedRecords": 32,
+            "totalMs": 933295,
+            "meanMs": 29165.46875,
+            "medianMs": 27939,
+            "minMs": 11017,
+            "maxMs": 58026
+          }
+        }
+      ],
+      "grant": {
+        "id": "king.grant-six-directional-slider@1",
+        "label": "Directional slider",
+        "movement": "KfBbR",
+        "cost": 6,
+        "searchPrior": {
+          "mg": 1722,
+          "eg": 1816
+        }
+      },
+      "timing": {
+        "timedRecords": 160,
+        "totalMs": 5372911,
+        "meanMs": 33580.69375,
+        "medianMs": 31916.5,
+        "minMs": 11017,
+        "maxMs": 72979
+      }
+    },
+    {
+      "id": "l6-rotated-rank",
+      "wins": 60,
+      "draws": 44,
+      "losses": 56,
+      "pairedGames": 160,
+      "availableScore": 0.5125,
+      "score": 0.5125,
+      "complete": true,
+      "coverage": {
+        "represented": 80,
+        "total": 80
+      },
+      "whiteScore": 0.5,
+      "blackScore": 0.525,
+      "deployments": 160,
+      "meanEntryPly": 13.6375,
+      "medianEntryPly": 11,
+      "firstSearch": {
+        "source": "first-post-opening-search",
+        "perspective": "grant",
+        "recordedGames": 160,
+        "cpSamples": 122,
+        "meanGrantCp": -49.885245901639344,
+        "mateForGrant": 0,
+        "mateAgainstGrant": 0,
+        "boundedScores": 38,
+        "unavailable": 0,
+        "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+      },
+      "finalizedGames": 160,
+      "scheduledGames": 160,
+      "comparisons": [
+        {
+          "id": "c1a77cd2aefc0431bfe08",
+          "label": "Ranger + Pegasus",
+          "kind": "cyclic-l3-l3",
+          "wins": 5,
+          "draws": 17,
+          "losses": 10,
+          "pairedGames": 32,
+          "availableScore": 0.421875,
+          "score": 0.421875,
+          "complete": true,
+          "coverage": {
+            "represented": 16,
+            "total": 16
+          },
+          "whiteScore": 0.4375,
+          "blackScore": 0.40625,
+          "deployments": 32,
+          "meanEntryPly": 13.3125,
+          "medianEntryPly": 12.5,
+          "firstSearch": {
+            "source": "first-post-opening-search",
+            "perspective": "grant",
+            "recordedGames": 32,
+            "cpSamples": 27,
+            "meanGrantCp": 17.074074074074073,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 5,
+            "unavailable": 0,
+            "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+          },
+          "finalizedGames": 32,
+          "scheduledGames": 32,
+          "timing": {
+            "timedRecords": 32,
+            "totalMs": 1069698,
+            "meanMs": 33428.0625,
+            "medianMs": 33131,
+            "minMs": 19174,
+            "maxMs": 57389
+          }
+        },
+        {
+          "id": "c51f04211cb5904150421",
+          "label": "Pegasus + Crusader",
+          "kind": "cyclic-l3-l3",
+          "wins": 18,
+          "draws": 7,
+          "losses": 7,
+          "pairedGames": 32,
+          "availableScore": 0.671875,
+          "score": 0.671875,
+          "complete": true,
+          "coverage": {
+            "represented": 16,
+            "total": 16
+          },
+          "whiteScore": 0.75,
+          "blackScore": 0.59375,
+          "deployments": 32,
+          "meanEntryPly": 12.6875,
+          "medianEntryPly": 11,
+          "firstSearch": {
+            "source": "first-post-opening-search",
+            "perspective": "grant",
+            "recordedGames": 32,
+            "cpSamples": 22,
+            "meanGrantCp": -15.045454545454545,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 10,
+            "unavailable": 0,
+            "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+          },
+          "finalizedGames": 32,
+          "scheduledGames": 32,
+          "timing": {
+            "timedRecords": 32,
+            "totalMs": 1065445,
+            "meanMs": 33295.15625,
+            "medianMs": 33695.5,
+            "minMs": 16214,
+            "maxMs": 53821
+          }
+        },
+        {
+          "id": "c23c97b7d1554daa31aab",
+          "label": "Crusader + Vanguard",
+          "kind": "cyclic-l3-l3",
+          "wins": 16,
+          "draws": 10,
+          "losses": 6,
+          "pairedGames": 32,
+          "availableScore": 0.65625,
+          "score": 0.65625,
+          "complete": true,
+          "coverage": {
+            "represented": 16,
+            "total": 16
+          },
+          "whiteScore": 0.6875,
+          "blackScore": 0.625,
+          "deployments": 32,
+          "meanEntryPly": 12.0625,
+          "medianEntryPly": 9.5,
+          "firstSearch": {
+            "source": "first-post-opening-search",
+            "perspective": "grant",
+            "recordedGames": 32,
+            "cpSamples": 27,
+            "meanGrantCp": -35.74074074074074,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 5,
+            "unavailable": 0,
+            "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+          },
+          "finalizedGames": 32,
+          "scheduledGames": 32,
+          "timing": {
+            "timedRecords": 32,
+            "totalMs": 1029303,
+            "meanMs": 32165.71875,
+            "medianMs": 31414,
+            "minMs": 9172,
+            "maxMs": 71121
+          }
+        },
+        {
+          "id": "c6bca1cdcc8b660dfd47a",
+          "label": "Vanguard + Amazon",
+          "kind": "cyclic-l3-l3",
+          "wins": 9,
+          "draws": 6,
+          "losses": 17,
+          "pairedGames": 32,
+          "availableScore": 0.375,
+          "score": 0.375,
+          "complete": true,
+          "coverage": {
+            "represented": 16,
+            "total": 16
+          },
+          "whiteScore": 0.28125,
+          "blackScore": 0.46875,
+          "deployments": 32,
+          "meanEntryPly": 14.25,
+          "medianEntryPly": 12,
+          "firstSearch": {
+            "source": "first-post-opening-search",
+            "perspective": "grant",
+            "recordedGames": 32,
+            "cpSamples": 23,
+            "meanGrantCp": -155.65217391304347,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 9,
+            "unavailable": 0,
+            "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+          },
+          "finalizedGames": 32,
+          "scheduledGames": 32,
+          "timing": {
+            "timedRecords": 32,
+            "totalMs": 864469,
+            "meanMs": 27014.65625,
+            "medianMs": 24379.5,
+            "minMs": 10907,
+            "maxMs": 70489
+          }
+        },
+        {
+          "id": "c7b53ab5560322978a70e",
+          "label": "Amazon + Ranger",
+          "kind": "cyclic-l3-l3",
+          "wins": 12,
+          "draws": 4,
+          "losses": 16,
+          "pairedGames": 32,
+          "availableScore": 0.4375,
+          "score": 0.4375,
+          "complete": true,
+          "coverage": {
+            "represented": 16,
+            "total": 16
+          },
+          "whiteScore": 0.34375,
+          "blackScore": 0.53125,
+          "deployments": 32,
+          "meanEntryPly": 15.875,
+          "medianEntryPly": 13.5,
+          "firstSearch": {
+            "source": "first-post-opening-search",
+            "perspective": "grant",
+            "recordedGames": 32,
+            "cpSamples": 23,
+            "meanGrantCp": -72.65217391304348,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 9,
+            "unavailable": 0,
+            "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+          },
+          "finalizedGames": 32,
+          "scheduledGames": 32,
+          "timing": {
+            "timedRecords": 32,
+            "totalMs": 852490,
+            "meanMs": 26640.3125,
+            "medianMs": 28105.5,
+            "minMs": 9467,
+            "maxMs": 35052
+          }
+        }
+      ],
+      "grant": {
+        "id": "king.grant-six-rotated-rank@1",
+        "label": "Rotated Rank",
+        "movement": "FsWvNvC",
+        "cost": 6,
+        "searchPrior": {
+          "mg": 1429,
+          "eg": 1610
+        }
+      },
+      "timing": {
+        "timedRecords": 160,
+        "totalMs": 4881405,
+        "meanMs": 30508.78125,
+        "medianMs": 29308,
+        "minMs": 9172,
+        "maxMs": 71121
+      }
+    },
+    {
+      "id": "l6-rank-side-hop",
+      "wins": 51,
+      "draws": 47,
+      "losses": 60,
+      "pairedGames": 158,
+      "availableScore": 0.47151898734177217,
+      "score": null,
+      "complete": false,
+      "coverage": {
+        "represented": 79,
+        "total": 80
+      },
+      "whiteScore": 0.5506329113924051,
+      "blackScore": 0.3924050632911392,
+      "deployments": 156,
+      "meanEntryPly": 25.653846153846153,
+      "medianEntryPly": 25,
+      "firstSearch": {
+        "source": "first-post-opening-search",
+        "perspective": "grant",
+        "recordedGames": 160,
+        "cpSamples": 135,
+        "meanGrantCp": 10.103703703703705,
+        "mateForGrant": 0,
+        "mateAgainstGrant": 0,
+        "boundedScores": 25,
+        "unavailable": 0,
+        "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+      },
+      "finalizedGames": 160,
+      "scheduledGames": 160,
+      "comparisons": [
+        {
+          "id": "cc00290a3ce19a47de2b6",
+          "label": "Ranger + Pegasus",
+          "kind": "cyclic-l3-l3",
+          "wins": 9,
+          "draws": 11,
+          "losses": 10,
+          "pairedGames": 30,
+          "availableScore": 0.48333333333333334,
+          "score": null,
+          "complete": false,
+          "coverage": {
+            "represented": 15,
+            "total": 16
+          },
+          "whiteScore": 0.6,
+          "blackScore": 0.36666666666666664,
+          "deployments": 30,
+          "meanEntryPly": 20.433333333333334,
+          "medianEntryPly": 18.5,
+          "firstSearch": {
+            "source": "first-post-opening-search",
+            "perspective": "grant",
+            "recordedGames": 32,
+            "cpSamples": 24,
+            "meanGrantCp": 103.75,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 8,
+            "unavailable": 0,
+            "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+          },
+          "finalizedGames": 32,
+          "scheduledGames": 32,
+          "timing": {
+            "timedRecords": 32,
+            "totalMs": 1060375,
+            "meanMs": 33136.71875,
+            "medianMs": 31356,
+            "minMs": 20616,
+            "maxMs": 99627
+          }
+        },
+        {
+          "id": "c3cc46242f05921f1cf00",
+          "label": "Pegasus + Crusader",
+          "kind": "cyclic-l3-l3",
+          "wins": 12,
+          "draws": 14,
+          "losses": 6,
+          "pairedGames": 32,
+          "availableScore": 0.59375,
+          "score": 0.59375,
+          "complete": true,
+          "coverage": {
+            "represented": 16,
+            "total": 16
+          },
+          "whiteScore": 0.6875,
+          "blackScore": 0.5,
+          "deployments": 32,
+          "meanEntryPly": 28.6875,
+          "medianEntryPly": 29,
+          "firstSearch": {
+            "source": "first-post-opening-search",
+            "perspective": "grant",
+            "recordedGames": 32,
+            "cpSamples": 29,
+            "meanGrantCp": 16.655172413793103,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 3,
+            "unavailable": 0,
+            "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+          },
+          "finalizedGames": 32,
+          "scheduledGames": 32,
+          "timing": {
+            "timedRecords": 32,
+            "totalMs": 1093349,
+            "meanMs": 34167.15625,
+            "medianMs": 32843,
+            "minMs": 19262,
+            "maxMs": 56440
+          }
+        },
+        {
+          "id": "c484175d07a3e579c6546",
+          "label": "Crusader + Vanguard",
+          "kind": "cyclic-l3-l3",
+          "wins": 14,
+          "draws": 8,
+          "losses": 10,
+          "pairedGames": 32,
+          "availableScore": 0.5625,
+          "score": 0.5625,
+          "complete": true,
+          "coverage": {
+            "represented": 16,
+            "total": 16
+          },
+          "whiteScore": 0.625,
+          "blackScore": 0.5,
+          "deployments": 32,
+          "meanEntryPly": 26.9375,
+          "medianEntryPly": 27,
+          "firstSearch": {
+            "source": "first-post-opening-search",
+            "perspective": "grant",
+            "recordedGames": 32,
+            "cpSamples": 20,
+            "meanGrantCp": -0.65,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 12,
+            "unavailable": 0,
+            "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+          },
+          "finalizedGames": 32,
+          "scheduledGames": 32,
+          "timing": {
+            "timedRecords": 32,
+            "totalMs": 1180495,
+            "meanMs": 36890.46875,
+            "medianMs": 37948.5,
+            "minMs": 8614,
+            "maxMs": 60593
+          }
+        },
+        {
+          "id": "cf8a490b2b63b09d9f9a9",
+          "label": "Vanguard + Amazon",
+          "kind": "cyclic-l3-l3",
+          "wins": 12,
+          "draws": 5,
+          "losses": 15,
+          "pairedGames": 32,
+          "availableScore": 0.453125,
+          "score": 0.453125,
+          "complete": true,
+          "coverage": {
+            "represented": 16,
+            "total": 16
+          },
+          "whiteScore": 0.625,
+          "blackScore": 0.28125,
+          "deployments": 30,
+          "meanEntryPly": 25.766666666666666,
+          "medianEntryPly": 25,
+          "firstSearch": {
+            "source": "first-post-opening-search",
+            "perspective": "grant",
+            "recordedGames": 32,
+            "cpSamples": 31,
+            "meanGrantCp": -47.41935483870968,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 1,
+            "unavailable": 0,
+            "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+          },
+          "finalizedGames": 32,
+          "scheduledGames": 32,
+          "timing": {
+            "timedRecords": 32,
+            "totalMs": 958451,
+            "meanMs": 29951.59375,
+            "medianMs": 29079,
+            "minMs": 5911,
+            "maxMs": 60132
+          }
+        },
+        {
+          "id": "cc8ba94f94440f167cf89",
+          "label": "Amazon + Ranger",
+          "kind": "cyclic-l3-l3",
+          "wins": 4,
+          "draws": 9,
+          "losses": 19,
+          "pairedGames": 32,
+          "availableScore": 0.265625,
+          "score": 0.265625,
+          "complete": true,
+          "coverage": {
+            "represented": 16,
+            "total": 16
+          },
+          "whiteScore": 0.21875,
+          "blackScore": 0.3125,
+          "deployments": 32,
+          "meanEntryPly": 26.125,
+          "medianEntryPly": 25.5,
+          "firstSearch": {
+            "source": "first-post-opening-search",
+            "perspective": "grant",
+            "recordedGames": 32,
+            "cpSamples": 31,
+            "meanGrantCp": -4.064516129032258,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 1,
+            "unavailable": 0,
+            "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+          },
+          "finalizedGames": 32,
+          "scheduledGames": 32,
+          "timing": {
+            "timedRecords": 32,
+            "totalMs": 1084124,
+            "meanMs": 33878.875,
+            "medianMs": 31136.5,
+            "minMs": 15233,
+            "maxMs": 80944
+          }
+        }
+      ],
+      "grant": {
+        "id": "king.grant-six-rank-side-hop@1",
+        "label": "Rank / side hop",
+        "movement": "FvWsNsCsH",
+        "cost": 6,
+        "searchPrior": {
+          "mg": 1663,
+          "eg": 1877
+        }
+      },
+      "timing": {
+        "timedRecords": 160,
+        "totalMs": 5376794,
+        "meanMs": 33604.9625,
+        "medianMs": 32124,
+        "minMs": 5911,
+        "maxMs": 99627
+      }
+    },
+    {
+      "id": "l6-rank-2",
+      "wins": 53,
+      "draws": 33,
+      "losses": 60,
+      "pairedGames": 146,
+      "availableScore": 0.476027397260274,
+      "score": null,
+      "complete": false,
+      "coverage": {
+        "represented": 73,
+        "total": 80
+      },
+      "whiteScore": 0.541095890410959,
+      "blackScore": 0.410958904109589,
+      "deployments": 146,
+      "meanEntryPly": 20.705479452054796,
+      "medianEntryPly": 19,
+      "firstSearch": {
+        "source": "first-post-opening-search",
+        "perspective": "grant",
+        "recordedGames": 149,
+        "cpSamples": 116,
+        "meanGrantCp": -32.991379310344826,
+        "mateForGrant": 0,
+        "mateAgainstGrant": 0,
+        "boundedScores": 33,
+        "unavailable": 0,
+        "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+      },
+      "finalizedGames": 149,
+      "scheduledGames": 160,
+      "comparisons": [
+        {
+          "id": "cd359dd070b9d2f18c3bc",
+          "label": "Ranger + Pegasus",
+          "kind": "cyclic-l3-l3",
+          "wins": 9,
+          "draws": 8,
+          "losses": 13,
+          "pairedGames": 30,
+          "availableScore": 0.43333333333333335,
+          "score": null,
+          "complete": false,
+          "coverage": {
+            "represented": 15,
+            "total": 16
+          },
+          "whiteScore": 0.43333333333333335,
+          "blackScore": 0.43333333333333335,
+          "deployments": 30,
+          "meanEntryPly": 17.3,
+          "medianEntryPly": 18,
+          "firstSearch": {
+            "source": "first-post-opening-search",
+            "perspective": "grant",
+            "recordedGames": 31,
+            "cpSamples": 24,
+            "meanGrantCp": 28.5,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 7,
+            "unavailable": 0,
+            "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+          },
+          "finalizedGames": 31,
+          "scheduledGames": 32,
+          "timing": {
+            "timedRecords": 32,
+            "totalMs": 1074895,
+            "meanMs": 33590.46875,
+            "medianMs": 32785,
+            "minMs": 19685,
+            "maxMs": 56677
+          }
+        },
+        {
+          "id": "cfbf96a24bb28dc480eb4",
+          "label": "Pegasus + Crusader",
+          "kind": "cyclic-l3-l3",
+          "wins": 9,
+          "draws": 9,
+          "losses": 12,
+          "pairedGames": 30,
+          "availableScore": 0.45,
+          "score": null,
+          "complete": false,
+          "coverage": {
+            "represented": 15,
+            "total": 16
+          },
+          "whiteScore": 0.5666666666666667,
+          "blackScore": 0.3333333333333333,
+          "deployments": 30,
+          "meanEntryPly": 22.7,
+          "medianEntryPly": 19.5,
+          "firstSearch": {
+            "source": "first-post-opening-search",
+            "perspective": "grant",
+            "recordedGames": 30,
+            "cpSamples": 21,
+            "meanGrantCp": -21.857142857142858,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 9,
+            "unavailable": 0,
+            "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+          },
+          "finalizedGames": 30,
+          "scheduledGames": 32,
+          "timing": {
+            "timedRecords": 31,
+            "totalMs": 1088104,
+            "meanMs": 35100.12903225807,
+            "medianMs": 32416,
+            "minMs": 14477,
+            "maxMs": 85012
+          }
+        },
+        {
+          "id": "cbbdeb53209dea7f15451",
+          "label": "Crusader + Vanguard",
+          "kind": "cyclic-l3-l3",
+          "wins": 15,
+          "draws": 7,
+          "losses": 6,
+          "pairedGames": 28,
+          "availableScore": 0.6607142857142857,
+          "score": null,
+          "complete": false,
+          "coverage": {
+            "represented": 14,
+            "total": 16
+          },
+          "whiteScore": 0.75,
+          "blackScore": 0.5714285714285714,
+          "deployments": 28,
+          "meanEntryPly": 22.785714285714285,
+          "medianEntryPly": 20.5,
+          "firstSearch": {
+            "source": "first-post-opening-search",
+            "perspective": "grant",
+            "recordedGames": 29,
+            "cpSamples": 27,
+            "meanGrantCp": -34.25925925925926,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 2,
+            "unavailable": 0,
+            "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+          },
+          "finalizedGames": 29,
+          "scheduledGames": 32,
+          "timing": {
+            "timedRecords": 30,
+            "totalMs": 1112108,
+            "meanMs": 37070.26666666667,
+            "medianMs": 34148.5,
+            "minMs": 25148,
+            "maxMs": 71937
+          }
+        },
+        {
+          "id": "cf6c3004feac024c70aad",
+          "label": "Vanguard + Amazon",
+          "kind": "cyclic-l3-l3",
+          "wins": 11,
+          "draws": 4,
+          "losses": 15,
+          "pairedGames": 30,
+          "availableScore": 0.43333333333333335,
+          "score": null,
+          "complete": false,
+          "coverage": {
+            "represented": 15,
+            "total": 16
+          },
+          "whiteScore": 0.4,
+          "blackScore": 0.4666666666666667,
+          "deployments": 30,
+          "meanEntryPly": 22.233333333333334,
+          "medianEntryPly": 20,
+          "firstSearch": {
+            "source": "first-post-opening-search",
+            "perspective": "grant",
+            "recordedGames": 30,
+            "cpSamples": 21,
+            "meanGrantCp": -110.19047619047619,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 9,
+            "unavailable": 0,
+            "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+          },
+          "finalizedGames": 30,
+          "scheduledGames": 32,
+          "timing": {
+            "timedRecords": 30,
+            "totalMs": 924247,
+            "meanMs": 30808.233333333334,
+            "medianMs": 28493.5,
+            "minMs": 18105,
+            "maxMs": 61982
+          }
+        },
+        {
+          "id": "cbb97a44dc54cc6deb53f",
+          "label": "Amazon + Ranger",
+          "kind": "cyclic-l3-l3",
+          "wins": 9,
+          "draws": 5,
+          "losses": 14,
+          "pairedGames": 28,
+          "availableScore": 0.4107142857142857,
+          "score": null,
+          "complete": false,
+          "coverage": {
+            "represented": 14,
+            "total": 16
+          },
+          "whiteScore": 0.5714285714285714,
+          "blackScore": 0.25,
+          "deployments": 28,
+          "meanEntryPly": 18.5,
+          "medianEntryPly": 18.5,
+          "firstSearch": {
+            "source": "first-post-opening-search",
+            "perspective": "grant",
+            "recordedGames": 29,
+            "cpSamples": 23,
+            "meanGrantCp": -35.34782608695652,
+            "mateForGrant": 0,
+            "mateAgainstGrant": 0,
+            "boundedScores": 6,
+            "unavailable": 0,
+            "interpretation": "The first actual post-prefix search supplies this diagnostic, without another engine search. Only exact centipawn scores are averaged. Mates, bounds and unavailable scores remain separate. Search values do not adjudicate games or measure intrinsic material."
+          },
+          "finalizedGames": 29,
+          "scheduledGames": 32,
+          "timing": {
+            "timedRecords": 30,
+            "totalMs": 961853,
+            "meanMs": 32061.766666666666,
+            "medianMs": 29886.5,
+            "minMs": 19300,
+            "maxMs": 58516
+          }
+        }
+      ],
+      "grant": {
+        "id": "king.roster-revision-rank2@1",
+        "label": "Rank 2",
+        "movement": "FvW2sNsC",
+        "cost": 6,
+        "searchPrior": {
+          "mg": 1539,
+          "eg": 1741
+        }
+      },
+      "timing": {
+        "timedRecords": 153,
+        "totalMs": 5161207,
+        "meanMs": 33733.37908496732,
+        "medianMs": 32199,
+        "minMs": 14477,
+        "maxMs": 85012
+      }
+    }
+  ],
+  "historicalComparison": {
+    "source": {
+      "sourceCodeCommit": "531bc8da476ecf255ecd02f3a24434bd01c1be5d",
+      "runId": "a00ea918-2750-4d86-a3d2-4f78ca13d34f",
+      "planId": "grant-confirmation-001-rank1",
+      "planHash": "3196b7aa64e508422bc4a97aaac9d67fe088b502ff9572dd06f2484860faf1bb",
+      "engineSha256": "848ad74c3fbc2684e57b42c581ee94e93e5ed832fb536846a37f9dddebbb8b16",
+      "journal": {
+        "file": "experiments/balance/results/rank-confirmation-001.confirmation.games.jsonl.gz",
+        "rawBytes": 6194879,
+        "sha256": "12e65e1f3b31fa59c535e415856c4d1c44535b4e305548c36b1af1de7100b249"
+      },
+      "audit": {
+        "file": "experiments/balance/results/rank-confirmation-001.audit.json",
+        "sha256": "6a5a4f7c196dd6e2ab8583acdc30a26077660c6db0ee240bce37efb415bb3c9d"
+      },
+      "originalOwnedRuntimeManifestUploaded": false
+    },
+    "receipt": {
+      "file": "experiments/designs/grant-six-baseline-001.json",
+      "sha256": "ca1858251d711cdb61e03dbe374653fcbfdd54428cf79d9622bdad860f0b1d4d"
+    },
+    "historicalGames": 160,
+    "historicalScore": 0.3875,
+    "historicalPrior": {
+      "mg": 1466,
+      "eg": 1668
+    },
+    "sameEngine": true,
+    "groups": [
+      {
+        "groupId": "l6-nhw",
+        "label": "Knight / three-step",
+        "movement": "NHW",
+        "prior": {
+          "mg": 1663,
+          "eg": 1877
+        },
+        "sameGrantPrior": false,
+        "completePairs": 79,
+        "scheduledPairs": 80,
+        "candidateScore": 0.7310126582278481,
+        "baselineScore": 0.3924050632911392,
+        "difference": 0.3386075949367089,
+        "comparisons": [
+          {
+            "label": "Ranger + Pegasus",
+            "completePairs": 16,
+            "scheduledPairs": 16,
+            "candidatePoints": 21,
+            "baselinePoints": 13,
+            "candidateScore": 0.65625,
+            "baselineScore": 0.40625,
+            "difference": 0.25
+          },
+          {
+            "label": "Pegasus + Crusader",
+            "completePairs": 16,
+            "scheduledPairs": 16,
+            "candidatePoints": 26.5,
+            "baselinePoints": 17,
+            "candidateScore": 0.828125,
+            "baselineScore": 0.53125,
+            "difference": 0.296875
+          },
+          {
+            "label": "Crusader + Vanguard",
+            "completePairs": 16,
+            "scheduledPairs": 16,
+            "candidatePoints": 24.5,
+            "baselinePoints": 16,
+            "candidateScore": 0.765625,
+            "baselineScore": 0.5,
+            "difference": 0.265625
+          },
+          {
+            "label": "Vanguard + Amazon",
+            "completePairs": 16,
+            "scheduledPairs": 16,
+            "candidatePoints": 24,
+            "baselinePoints": 11,
+            "candidateScore": 0.75,
+            "baselineScore": 0.34375,
+            "difference": 0.40625
+          },
+          {
+            "label": "Amazon + Ranger",
+            "completePairs": 15,
+            "scheduledPairs": 16,
+            "candidatePoints": 19.5,
+            "baselinePoints": 5,
+            "candidateScore": 0.65,
+            "baselineScore": 0.16666666666666666,
+            "difference": 0.4833333333333334
+          }
+        ]
+      },
+      {
+        "groupId": "l6-directional-slider",
+        "label": "Directional slider",
+        "movement": "KfBbR",
+        "prior": {
+          "mg": 1722,
+          "eg": 1816
+        },
+        "sameGrantPrior": false,
+        "completePairs": 80,
+        "scheduledPairs": 80,
+        "candidateScore": 0.528125,
+        "baselineScore": 0.3875,
+        "difference": 0.14062499999999994,
+        "comparisons": [
+          {
+            "label": "Ranger + Pegasus",
+            "completePairs": 16,
+            "scheduledPairs": 16,
+            "candidatePoints": 16,
+            "baselinePoints": 13,
+            "candidateScore": 0.5,
+            "baselineScore": 0.40625,
+            "difference": 0.09375
+          },
+          {
+            "label": "Pegasus + Crusader",
+            "completePairs": 16,
+            "scheduledPairs": 16,
+            "candidatePoints": 19.5,
+            "baselinePoints": 17,
+            "candidateScore": 0.609375,
+            "baselineScore": 0.53125,
+            "difference": 0.078125
+          },
+          {
+            "label": "Crusader + Vanguard",
+            "completePairs": 16,
+            "scheduledPairs": 16,
+            "candidatePoints": 21,
+            "baselinePoints": 16,
+            "candidateScore": 0.65625,
+            "baselineScore": 0.5,
+            "difference": 0.15625
+          },
+          {
+            "label": "Vanguard + Amazon",
+            "completePairs": 16,
+            "scheduledPairs": 16,
+            "candidatePoints": 18,
+            "baselinePoints": 11,
+            "candidateScore": 0.5625,
+            "baselineScore": 0.34375,
+            "difference": 0.21875
+          },
+          {
+            "label": "Amazon + Ranger",
+            "completePairs": 16,
+            "scheduledPairs": 16,
+            "candidatePoints": 10,
+            "baselinePoints": 5,
+            "candidateScore": 0.3125,
+            "baselineScore": 0.15625,
+            "difference": 0.15625
+          }
+        ]
+      },
+      {
+        "groupId": "l6-rotated-rank",
+        "label": "Rotated Rank",
+        "movement": "FsWvNvC",
+        "prior": {
+          "mg": 1429,
+          "eg": 1610
+        },
+        "sameGrantPrior": false,
+        "completePairs": 80,
+        "scheduledPairs": 80,
+        "candidateScore": 0.5125,
+        "baselineScore": 0.3875,
+        "difference": 0.12499999999999994,
+        "comparisons": [
+          {
+            "label": "Ranger + Pegasus",
+            "completePairs": 16,
+            "scheduledPairs": 16,
+            "candidatePoints": 13.5,
+            "baselinePoints": 13,
+            "candidateScore": 0.421875,
+            "baselineScore": 0.40625,
+            "difference": 0.015625
+          },
+          {
+            "label": "Pegasus + Crusader",
+            "completePairs": 16,
+            "scheduledPairs": 16,
+            "candidatePoints": 21.5,
+            "baselinePoints": 17,
+            "candidateScore": 0.671875,
+            "baselineScore": 0.53125,
+            "difference": 0.140625
+          },
+          {
+            "label": "Crusader + Vanguard",
+            "completePairs": 16,
+            "scheduledPairs": 16,
+            "candidatePoints": 21,
+            "baselinePoints": 16,
+            "candidateScore": 0.65625,
+            "baselineScore": 0.5,
+            "difference": 0.15625
+          },
+          {
+            "label": "Vanguard + Amazon",
+            "completePairs": 16,
+            "scheduledPairs": 16,
+            "candidatePoints": 12,
+            "baselinePoints": 11,
+            "candidateScore": 0.375,
+            "baselineScore": 0.34375,
+            "difference": 0.03125
+          },
+          {
+            "label": "Amazon + Ranger",
+            "completePairs": 16,
+            "scheduledPairs": 16,
+            "candidatePoints": 14,
+            "baselinePoints": 5,
+            "candidateScore": 0.4375,
+            "baselineScore": 0.15625,
+            "difference": 0.28125
+          }
+        ]
+      },
+      {
+        "groupId": "l6-rank-side-hop",
+        "label": "Rank / side hop",
+        "movement": "FvWsNsCsH",
+        "prior": {
+          "mg": 1663,
+          "eg": 1877
+        },
+        "sameGrantPrior": false,
+        "completePairs": 79,
+        "scheduledPairs": 80,
+        "candidateScore": 0.47151898734177217,
+        "baselineScore": 0.3860759493670886,
+        "difference": 0.08544303797468356,
+        "comparisons": [
+          {
+            "label": "Ranger + Pegasus",
+            "completePairs": 15,
+            "scheduledPairs": 16,
+            "candidatePoints": 14.5,
+            "baselinePoints": 12,
+            "candidateScore": 0.48333333333333334,
+            "baselineScore": 0.4,
+            "difference": 0.08333333333333331
+          },
+          {
+            "label": "Pegasus + Crusader",
+            "completePairs": 16,
+            "scheduledPairs": 16,
+            "candidatePoints": 19,
+            "baselinePoints": 17,
+            "candidateScore": 0.59375,
+            "baselineScore": 0.53125,
+            "difference": 0.0625
+          },
+          {
+            "label": "Crusader + Vanguard",
+            "completePairs": 16,
+            "scheduledPairs": 16,
+            "candidatePoints": 18,
+            "baselinePoints": 16,
+            "candidateScore": 0.5625,
+            "baselineScore": 0.5,
+            "difference": 0.0625
+          },
+          {
+            "label": "Vanguard + Amazon",
+            "completePairs": 16,
+            "scheduledPairs": 16,
+            "candidatePoints": 14.5,
+            "baselinePoints": 11,
+            "candidateScore": 0.453125,
+            "baselineScore": 0.34375,
+            "difference": 0.109375
+          },
+          {
+            "label": "Amazon + Ranger",
+            "completePairs": 16,
+            "scheduledPairs": 16,
+            "candidatePoints": 8.5,
+            "baselinePoints": 5,
+            "candidateScore": 0.265625,
+            "baselineScore": 0.15625,
+            "difference": 0.109375
+          }
+        ]
+      },
+      {
+        "groupId": "l6-rank-2",
+        "label": "Rank 2",
+        "movement": "FvW2sNsC",
+        "prior": {
+          "mg": 1539,
+          "eg": 1741
+        },
+        "sameGrantPrior": false,
+        "completePairs": 73,
+        "scheduledPairs": 80,
+        "candidateScore": 0.476027397260274,
+        "baselineScore": 0.3698630136986301,
+        "difference": 0.10616438356164387,
+        "comparisons": [
+          {
+            "label": "Ranger + Pegasus",
+            "completePairs": 15,
+            "scheduledPairs": 16,
+            "candidatePoints": 13,
+            "baselinePoints": 11.5,
+            "candidateScore": 0.43333333333333335,
+            "baselineScore": 0.38333333333333336,
+            "difference": 0.04999999999999999
+          },
+          {
+            "label": "Pegasus + Crusader",
+            "completePairs": 15,
+            "scheduledPairs": 16,
+            "candidatePoints": 13.5,
+            "baselinePoints": 16,
+            "candidateScore": 0.45,
+            "baselineScore": 0.5333333333333333,
+            "difference": -0.08333333333333331
+          },
+          {
+            "label": "Crusader + Vanguard",
+            "completePairs": 14,
+            "scheduledPairs": 16,
+            "candidatePoints": 18.5,
+            "baselinePoints": 13.5,
+            "candidateScore": 0.6607142857142857,
+            "baselineScore": 0.48214285714285715,
+            "difference": 0.17857142857142855
+          },
+          {
+            "label": "Vanguard + Amazon",
+            "completePairs": 15,
+            "scheduledPairs": 16,
+            "candidatePoints": 13,
+            "baselinePoints": 10,
+            "candidateScore": 0.43333333333333335,
+            "baselineScore": 0.3333333333333333,
+            "difference": 0.10000000000000003
+          },
+          {
+            "label": "Amazon + Ranger",
+            "completePairs": 14,
+            "scheduledPairs": 16,
+            "candidatePoints": 11.5,
+            "baselinePoints": 3,
+            "candidateScore": 0.4107142857142857,
+            "baselineScore": 0.10714285714285714,
+            "difference": 0.30357142857142855
+          }
+        ]
+      }
+    ],
+    "interpretation": "Historical Rank 1 scores reuse only the same completed opponent/opening/color pairs as each candidate. During incomplete coverage, these subsets can differ between candidates and must not rank designs. Different movement priors are explicit search policies; gains are not isolated movement effects, material or confidence intervals. Engine-mismatched results retain descriptive rows but suppress gains. Historical outcomes are not appended to the new journal or counted as new games."
+  },
+  "validationScope": [
+    "Declared schedule and immutable profile/registry identities",
+    "Start/final FEN and exact SAN history replay",
+    "Seirawan gate events, remaining rights and reserves",
+    "Opening prefix, quiet-position diagnostics and first-search record derivation",
+    "Terminal outcome/result/reason",
+    "Latest-attempt complete same-opening color-pair scoring",
+    "Pinned historical Rank 1 comparison on each candidate matching completed pairs"
+  ]
+}
