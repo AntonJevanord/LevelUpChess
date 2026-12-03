@@ -3,7 +3,7 @@ import { VariantGame, VARIANT, PIECE_VARIANT, CURRENT_VARIANT, isPieceVariant, S
 import { pieceInfo, KNIGHT_LEVELS, KNIGHT_SLOTS, PIECE_LEVELS, PIECE_SLOTS, DEFAULT_PIECE_LEVELS, MAX_PIECE_BUDGET } from './piece-catalog';
 import { setupFromLevels, loadInitialSetup } from './knight-setup';
 import { pieceSetupFromLevels, loadPieceSetup } from './piece-setup';
-import { PLAYABLE_LIBRARIES, DESIGN_OPTIONS, getDesignOptions, getPlayableProfile, isExperimentalVariant, pieceInfoForProfile } from './design-options';
+import { PLAYABLE_LIBRARIES, DESIGN_OPTIONS, getDesignOptions, getPlayableProfile, isExperimentalVariant, pieceInfoForProfile, isGatedProfile } from './design-options';
 import { designSetupFromChoices, loadDesignSetup, designSlots, designBudgetLimit } from './design-setup';
 import { ChessClock, CLOCK_CONTROLS, formatClock } from './clock';
 import { SAVE_KEY, MAX_PGN_SIZE, parsePgn, exportPgn, makeSave, parseSave } from './saved-games';
@@ -29,6 +29,7 @@ let puzzleRequest = 0;
 let game = new Chess();
 const board = document.querySelector('#board');
 const promotion = document.querySelector('#promotion');
+const gateChoice = document.querySelector('#gate-choice');
 const restart = document.querySelector('#restart');
 let selected = null;
 let flipped = false;
@@ -75,6 +76,7 @@ const designOptions = new Map(DESIGN_OPTIONS.map(option => [option.id, option]))
 const currentDesignOption = id => getDesignOptions(game.variant).find(option => option.id === id) || designOptions.get(id);
 const isExperimental = isExperimentalVariant;
 const infoFor = type => game.profile ? pieceInfoForProfile(game.profile, type) : pieceInfo(type);
+const shortPieceName = type => infoFor(type).name.replace(/, level \d+$/, '');
 const designFor = type => game.profile?.definitionsByLetter[type];
 const setupProfile = () => getPlayableProfile(gameMode.value);
 const usesBoardSetup = () => Boolean(setupProfile()?.roles.reserveTypes?.length);
@@ -83,10 +85,15 @@ function designCosts(choices) {
   return { white: spent('w'), black: spent('b') };
 }
 function displaySan(san) {
-  if (!game.profile || !/^[A-Z]/.test(san) || /^O-O/.test(san)) return san;
-  const definition = designFor(san[0]?.toLowerCase());
-  if (!definition) return san;
-  return `${({ pawn: 'P', knight: 'N', bishop: 'B', rook: 'R', queen: 'Q', king: 'G' })[definition.family]}${definition.level}${san.slice(1)}`;
+  if (!game.profile) return san;
+  let display = san;
+  const definition = /^[A-Z]/.test(san) && !/^O-O/.test(san) && designFor(san[0]?.toLowerCase());
+  if (definition) display = `${({ pawn: 'P', knight: 'N', bishop: 'B', rook: 'R', queen: 'Q', king: 'G' })[definition.family]}${definition.level}${san.slice(1)}`;
+  if (isGatedProfile(game.profile)) display = display.replace(/\/([A-Z])([a-h][18])?([+#]?)$/, (match, type, square, check) => {
+    const grant = designFor(type.toLowerCase());
+    return grant ? `/G${grant.level}${square || ''}${check}` : match;
+  });
+  return display;
 }
 for (const family of [...Object.keys(PIECE_LEVELS), 'king']) {
   const group = document.createElement('div');
@@ -214,6 +221,7 @@ function updateSetup() {
   document.querySelector('#piece-upgrade-settings').hidden = !isPieceVariant(gameMode.value);
   document.querySelector('#experimental-settings').hidden = !isExperimental(gameMode.value);
   const boardSetup = usesBoardSetup();
+  const gated = isGatedProfile(setupProfile());
   if (!boardSetup) {
     editingSetup = false;
     setupSquare = null;
@@ -224,11 +232,18 @@ function updateSetup() {
   document.querySelector('#workshop-palette').hidden = !boardSetup;
   document.querySelector('#workshop-palette-help').hidden = !boardSetup;
   document.querySelector('#archive-palette').hidden = boardSetup;
-  document.querySelector('#experimental-library-help').textContent = boardSetup ? 'Each workshop shares Vanguard, Unicorn, Cruisader and Amazon, plus king grants. Other designs and prices are provisional.' : 'Choose named alternatives for the next game. Shared selections carry between libraries; unavailable choices reset.';
+  document.querySelector('#experimental-library-help').textContent = gated
+    ? 'The launch roster combines all three board tiers with Vizier, Manticore and Chimera. Each Seirawan tier workshop offers all nine grants.'
+    : boardSetup ? 'Each workshop shares Vanguard, Unicorn, Cruisader and Amazon, plus king grants. Other designs and prices are provisional.' : 'Choose named alternatives for the next game. Shared selections carry between libraries; unavailable choices reset.';
+  document.querySelector('#king-grant-costs').textContent = gated
+    ? 'King grants cost 1–9 points. Their colors are blue, green, yellow, orange, red, purple, bronze, silver and gold. Choose a Seirawan tier workshop to try all nine.'
+    : 'King grants cost 1–9 points. Their colors run blue/green, yellow/orange, red/purple, then teal, gold and silver.';
   const experimentalLimit = designBudgetLimit(setupProfile());
   experimentalBudget.max = String(experimentalLimit);
   document.querySelector('label[for=experimental-budget]').textContent = `Budget per side (1–${experimentalLimit})`;
-  document.querySelector('#experimental-help').textContent = boardSetup
+  document.querySelector('#experimental-help').textContent = gated
+    ? 'Click a piece, choose an upgrade, then Start game. The royal king stays. A king purchase adds a guard to reserve. Develop an original back-rank piece, then choose whether to deploy the guard on its vacated square. Declining loses that square’s gate.'
+    : boardSetup
     ? 'Click a piece, choose an upgrade, then Start game. King purchases grant a nonroyal reserve piece; the royal king stays. Drop on an empty square in your own half, without giving check. Captures do not refill reserves.'
     : 'Choices across all families apply to your next new game. Pair purchases cost their level once. Added pieces push your pawns forward within your half. Kings remain ordinary and royal.';
   armyResetSettings.hidden = !SUPPORTED_VARIANTS.includes(gameMode.value);
@@ -317,12 +332,14 @@ function renderSetupPicker() {
   document.querySelector('#setup-instructions').textContent = editingSetup ? 'Click a starting piece. Changes apply when you start a game.' : 'Edit your selections for the next game.';
   document.querySelector('#new-game').textContent = editingSetup ? 'Start game' : 'New game';
   document.querySelector('#board').classList.toggle('setup-board', editingSetup);
-  document.querySelector('#save-game').disabled = editingSetup;
+  document.querySelector('#save-game').disabled = editingSetup || Boolean(pending);
   if (!editingSetup) return;
   const slot = designSlots(setupProfile()).find(slot => slot.square === setupSquare);
   document.querySelector('#setup-piece-title').textContent = slot ? `${side(slot.color)} ${slot.family} · ${slot.square}` : 'Choose a piece';
   document.querySelector('#setup-picker-hint').textContent = slot?.family === 'king'
-    ? 'Your royal king stays and keeps castling. The guard starts in reserve: drop on an empty square in your half, without giving check.'
+    ? isGatedProfile(setupProfile())
+      ? 'Your royal king stays and keeps castling. Deploy the reserve guard as an original back-rank piece moves, or keep it for another gate. Castling can gate on the king’s or rook’s original square.'
+      : 'Your royal king stays and keeps castling. The guard starts in reserve: drop on an empty square in your half, without giving check.'
     : slot ? 'Choose an upgrade or return this piece to standard.' : 'Click a starting piece on the board to see its upgrades.';
   const list = document.querySelector('#setup-upgrades');
   list.replaceChildren();
@@ -367,6 +384,7 @@ function setupPieceAt(square) {
 
 function renderPockets() {
   const pockets = game.pockets?.();
+  const gated = isGatedProfile(game.profile);
   for (const [id, color] of [['pocket-top', flipped ? 'w' : 'b'], ['pocket-bottom', flipped ? 'b' : 'w']]) {
     const container = document.querySelector(`#${id}`);
     container.replaceChildren();
@@ -374,7 +392,7 @@ function renderPockets() {
     container.setAttribute('aria-label', `${side(color)} reserves`);
     if (container.hidden) continue;
     const label = document.createElement('span');
-    label.textContent = `${side(color)} reserve`;
+    label.textContent = `${side(color)} ${gated ? 'gate reserve' : 'reserve'}`;
     label.className = 'pocket-label';
     container.append(label);
     const entries = pockets?.[color] || [];
@@ -394,7 +412,7 @@ function renderPockets() {
       button.dataset.accent = info.accent;
       button.setAttribute('aria-label', `${side(color)} ${info.name}, ${entry.count} in reserve`);
       button.setAttribute('aria-pressed', String(selectedDrop === entry.type && color === game.turn()));
-      button.title = info.description;
+      button.title = gated ? `${info.description} Select this grant to highlight pieces that can deploy it while developing.` : info.description;
       const icon = document.createElement('span');
       icon.className = `piece pocket-icon ${color === 'w' ? 'white-piece' : 'black-piece'} upgraded ${info.accent}`;
       renderPieceIcon(icon, { ...info, color, symbol: info.symbols[color] });
@@ -467,6 +485,7 @@ function settleClock() {
     selected = null;
     pending = null;
     promotion.close();
+    gateChoice.close();
     const outcome = timeoutResult();
     game.setHeader('Result', outcome.result);
     game.setHeader('Termination', 'time forfeit');
@@ -504,6 +523,7 @@ function playMove(move) {
     selected = null;
     pending = null;
     promotion.close();
+    gateChoice.close();
     const outcome = timeoutResult();
     handledFlag = clock.expired;
     if (outcome) { game.setHeader('Result', outcome.result); game.setHeader('Termination', 'time forfeit'); }
@@ -515,6 +535,41 @@ function playMove(move) {
   boardAnnotations?.clear();
   clearInspection();
   return result;
+}
+
+function chooseGate(moves, square) {
+  pending = { kind: 'gate', square };
+  const options = document.querySelector('#gate-options');
+  options.replaceChildren();
+  for (const move of moves) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.dataset.gateUci = move.uci;
+    const title = document.createElement('strong');
+    const description = document.createElement('span');
+    if (move.gate) {
+      const info = infoFor(move.gate);
+      title.textContent = `Deploy ${shortPieceName(move.gate)} on ${move.gateSquare}`;
+      description.textContent = `${/^O-O/.test(move.san) ? 'Castle' : 'Develop'} and place your guard on ${move.gateSquare} in the same turn.`;
+      button.dataset.accent = info.accent;
+    } else {
+      title.textContent = 'Move without deploying';
+      description.textContent = 'Keep the guard in reserve. Gates spent by this move are lost.';
+    }
+    button.append(title, description);
+    button.onclick = () => {
+      if (!pending || pending.kind !== 'gate') return;
+      pending = null;
+      gateChoice.close();
+      playMove({ uci: move.uci });
+      selected = null;
+      selectedDrop = null;
+      render(square);
+    };
+    options.append(button);
+  }
+  render(square);
+  if (pending?.kind === 'gate' && !isFinished()) gateChoice.showModal();
 }
 
 function clearInspection() {
@@ -743,8 +798,14 @@ async function maybeEngineMove() {
       body: JSON.stringify({ fen, difficulty: difficulty.value, variant: game.variant || 'chess', ...(game.profile ? { profileHash: game.profile.hash, registryHash: game.profile.registryHash } : {}) }),
     });
     if (request !== generation || game.fen() !== fen) return;
-    if (typeof data.move !== 'string' || !/^(?:[a-h][1-8][a-h][1-8][qrbn]?|[A-Za-z]@[a-h][1-8])$/.test(data.move)) throw new Error('Engine returned an invalid move.');
-    const move = data.move[1] === '@' ? { drop: data.move[0].toLowerCase(), to: data.move.slice(2) } : { from: data.move.slice(0, 2), to: data.move.slice(2, 4), promotion: data.move[4] };
+    const validMove = isGatedProfile(game.profile)
+      ? typeof data.move === 'string' && /^[a-h][1-8][a-h][1-8][a-z]?$/.test(data.move)
+        && game.moves({ verbose: true }).some(move => move.uci === data.move)
+      : typeof data.move === 'string' && /^(?:[a-h][1-8][a-h][1-8][qrbn]?|[A-Za-z]@[a-h][1-8])$/.test(data.move);
+    if (!validMove) throw new Error('Engine returned an invalid move.');
+    const move = isGatedProfile(game.profile) ? { uci: data.move }
+      : data.move[1] === '@' ? { drop: data.move[0].toLowerCase(), to: data.move.slice(2) }
+        : { from: data.move.slice(0, 2), to: data.move.slice(2, 4), promotion: data.move[4] };
     if (!playMove(move)) return;
     engineBusy = false;
     if (stepping) {
@@ -796,8 +857,11 @@ function render(focusSquare) {
   const files = [...'abcdefgh'];
   const ranks = [...'87654321'];
   if (flipped) { files.reverse(); ranks.reverse(); }
-  const mayMove = !editingSetup && !inspectMode && !engineBusy && mayHumanPlay() && !isFinished() && canPlay();
-  const legal = !mayMove ? [] : selectedDrop ? game.moves({ drop: selectedDrop, verbose: true }) : selected ? game.moves({ square: selected, verbose: true }) : [];
+  const mayMove = !editingSetup && !inspectMode && !engineBusy && !pending && mayHumanPlay() && !isFinished() && canPlay();
+  const choosingGateSource = Boolean(selectedDrop && isGatedProfile(game.profile));
+  const eligibleGateSources = new Set(mayMove && choosingGateSource
+    ? game.moves({ verbose: true }).filter(move => move.gate === selectedDrop).map(move => move.from) : []);
+  const legal = !mayMove || choosingGateSource ? [] : selectedDrop ? game.moves({ drop: selectedDrop, verbose: true }) : selected ? game.moves({ square: selected, verbose: true }) : [];
   const guideSquare = editingSetup ? null : inspectedSquare || selected;
   if (guideSquare) requestPieceGuide(guideSquare);
   const quietGuide = new Set(inspectMode ? pieceGuide?.quiet || [] : legal.filter(move => !move.captured).map(move => move.to));
@@ -823,6 +887,7 @@ function render(focusSquare) {
     button.dataset.legal = String(legal.some(move => move.to === square));
     button.dataset.quiet = String(quietGuide.has(square));
     button.dataset.capture = String(captureGuide.has(square));
+    button.dataset.gateEligible = String(eligibleGateSources.has(square));
     const jumps = quietGuide.has(square) && jumpQuiet.has(square) || captureGuide.has(square) && jumpCapture.has(square);
     button.dataset.jump = String(jumps);
     button.setAttribute('aria-label', `${square}${piece ? ` ${side(piece.color)} ${displayInfo(piece.type).name}` : ' empty'}`);
@@ -907,6 +972,9 @@ function render(focusSquare) {
     : selectedPiece ? `${side(selectedPiece.color)} ${infoFor(selectedPiece.type).name} on ${guideSquare}.${description}`
       : puzzleSession && puzzleSession.state().status !== 'playing' ? 'Retry this puzzle or return to the puzzle library.'
         : isFinished() ? 'Start a new game or undo a move to keep playing.' : !canPlay() ? 'Start or resume the clock to continue playing.'
+        : choosingGateSource ? eligibleGateSources.size
+          ? `Select a highlighted original piece, then choose a destination and whether to deploy ${infoFor(selectedDrop).name}.`
+          : `No legal development gate is available for ${infoFor(selectedDrop).name} right now. Your guard remains in reserve.`
         : selectedDrop ? `Drop your ${infoFor(selectedDrop).name} on a highlighted empty square in your half. The drop cannot give check.`
           : 'Select a piece for legal moves. Use Inspect pieces to explore either army’s movement patterns.';
   document.querySelector('#piece-guide-status').textContent = inspectMode
@@ -943,7 +1011,8 @@ function render(focusSquare) {
     text.textContent = displaySan(move.san);
     if (game.profile) {
       const info = infoFor(move.piece);
-      const description = move.drop ? `${side(move.color)} drops ${info.name} on ${move.to}` : `${side(move.color)} ${info.name} from ${move.from} ${move.captured ? 'captures on' : 'to'} ${move.to}`;
+      const description = move.drop ? `${side(move.color)} drops ${info.name} on ${move.to}`
+        : `${side(move.color)} ${info.name} from ${move.from} ${move.captured ? 'captures on' : 'to'} ${move.to}${move.gate ? ` and deploys ${shortPieceName(move.gate)} on ${move.gateSquare}` : ''}`;
       text.title = description;
       text.setAttribute('aria-label', description);
     }
@@ -1002,9 +1071,13 @@ function selectSquare(square) {
   if (buildingGame || pending) return;
   const movable = !inspectMode && !engineBusy && !isFinished() && canPlay()
     && mayHumanPlay();
-  const moves = movable ? (selectedDrop ? game.moves({ drop: selectedDrop, verbose: true })
+  const moves = movable ? (selectedDrop ? isGatedProfile(game.profile) ? [] : game.moves({ drop: selectedDrop, verbose: true })
     : selected ? game.moves({ square: selected, verbose: true }) : []).filter(move => move.to === square) : [];
   if (moves.length) {
+    if (moves.some(move => move.gate)) {
+      chooseGate(moves, square);
+      return;
+    }
     if (moves.some(move => move.promotion)) {
       pending = { from: selected, to: square };
       const options = document.querySelector('#promotion-options');
@@ -1039,7 +1112,14 @@ function selectSquare(square) {
   render(square);
 }
 
-promotion.addEventListener('cancel', () => { pending = null; });
+promotion.addEventListener('cancel', () => { pending = null; render(); });
+gateChoice.addEventListener('cancel', () => { pending = null; render(); });
+document.querySelector('#gate-cancel').onclick = () => {
+  const square = pending?.square;
+  pending = null;
+  gateChoice.close();
+  render(square);
+};
 document.querySelector('#undo').onclick = () => {
   if (puzzleSession) return;
   cancelEngine();
@@ -1092,6 +1172,7 @@ async function newGame() {
     boardAnnotations?.clear();
     pending = null;
     promotion.close();
+    gateChoice.close();
     restart.close();
     updateSetup();
     if (isEngineMode(opponent.value)) engineMessage(opponent.value === 'selfplay' ? 'Self-play paused. Press Start or One move.' : connected ? `${engineName} connected.` : 'Connect the engine to begin.');
@@ -1222,6 +1303,7 @@ function applyGame(candidate) {
   selected = null;
   pending = null;
   promotion.close();
+  gateChoice.close();
   restart.close();
   if (candidate.settings) {
     opponent.value = candidate.settings.opponent;

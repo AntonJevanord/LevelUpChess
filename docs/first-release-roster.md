@@ -1,12 +1,12 @@
 # First public roster: proposal
 
 Start with **18 upgrades: fifteen board designs and three king grants**.
-Board pieces get one choice at each of levels 1–3. The initial grants may have
-different costs, for example 1, 3 and 6, chosen after costs 1–6 are settled.
+Board pieces get one choice at each of levels 1–3. The initial grants are
+**Vizier (1, blue), Manticore (4, orange) and Chimera (6, purple)**.
 Choose clear rules, useful counterplay and a manageable learning curve, then
 check the mixed armies. Keep the full research roster available for experiments.
-This document records a release proposal; it does not change playable rules,
-engine priors, reference baskets or completed reports.
+The version-19 Seirawan launch library makes this selection playable.
+Engine priors, reference baskets and completed reports retain their identities.
 
 ## Launch candidates
 
@@ -20,11 +20,12 @@ engine priors, reference baskets or completed reports.
 
 These are the user's current fifteen board choices.
 Strider, Acolyte, Duchess, Prelate and Matriarch are confirmed for the follow-up
-after grant selection. Three separately selected grants complete the eighteen
-slots; their launch costs need not be 1, 2 and 3. Apply the selected
-[Seirawan release deployment policy](grant-deployment-options.md) and settle all six
-lower-cost grant packages before selecting that trio. Upgrading a king purchases a nonroyal reserve piece;
-the ordinary royal king retains its moves, check rules and castling.
+after grant selection. Vizier, Manticore and Chimera complete the eighteen
+slots, matching the blue/orange/purple board palette. All nine grants remain
+in separate Seirawan workshops. Upgrading a king purchases a nonroyal reserve;
+the ordinary royal king retains its moves, check rules and castling. Deployment
+uses the [Seirawan policy](grant-deployment-options.md): gate onto an original
+back-rank piece's vacated home square during its first development move.
 
 This set has a useful teaching sequence: extend pawn movement, combine familiar
 steps with knights/bishops, introduce repeat knight leaps, then familiar
@@ -85,7 +86,7 @@ The working cost-six grant is now **Chimera `KfBbR`**, selected
 after its complete 160-game gated test at 52.81% and the user's preference for
 a king-step core. Its Amazon + Ranger weakness remains part of the
 [selection review](../experiments/balance/results/grant-six-followup-001.review.md).
-The initial launch trio and the remaining grant costs still need their review.
+The selected launch trio is playable; its mixed-army validation follows in version 20.
 
 - **Strider:** 42.51% across the expanded L1 roster. Its simple identity is
   appealing, but check whether it delivers enough value in mixed armies.
@@ -154,8 +155,8 @@ extra pawn/bishop/queen designs likewise retain their experimental identities.
 
 1. Filter/copy the existing cross-level evidence for these fifteen designs,
    keeping exact original mappings, priors and source identities.
-2. Test grants at costs 1–6 under the chosen Seirawan gating policy. Select
-   the initial three grants and their colors after that review; develop 7–9 later.
+2. Completed: select grants and implement all nine playable Seirawan costs.
+   Launch uses the blue, orange and purple grants at costs 1, 4 and 6.
 3. Run the [six-point recipe experiment](release-validation-plan.md) only
    after the grant packages and gated move handling are settled.
 4. Create the separate public roster and presentation aliases, including the

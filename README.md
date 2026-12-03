@@ -8,7 +8,7 @@ Download `index.html` and open it in Chrome, Edge or Firefox. It contains the bo
 
 Select a piece and a legal destination. Normal play shows only legal moves: gray dots for movement and gray rings for captures. **Inspect pieces** shows either army's complete movement pattern, ignoring blockers, pins and check: dots for movement, red rings for captures, and both for either. Inspect never plays a move. A small **↷** marks jumping or hopping destinations; hops still need a hurdle during play. Arrow keys move focus; Enter or Space selects.
 
-The side panel has **Game, Setup, Design and Files** tabs. Status and essential game controls stay visible across tabs. In Setup, choose a **Version 19 · Level 1, 2 or 3 roster** under Rules, then click a starting piece to choose an upgrade in the board's central ranks. Press **Start game** to apply the draft. **Edit armies** reopens setup; **Return to game** keeps the current game. **Clear White**, **Clear Black** and **Clear both** reset draft armies.
+The side panel has **Game, Setup, Design and Files** tabs. Status and essential game controls stay visible across tabs. In Setup, choose **Version 19 · Seirawan launch roster** under Rules, then click a starting piece to choose an upgrade in the board's central ranks. Press **Start game** to apply the draft. **Edit armies** reopens setup; **Return to game** keeps the current game. **Clear White**, **Clear Black** and **Clear both** reset draft armies.
 
 Right-click for a circle or right-drag for an arrow; repeat to remove a mark, or press Escape to clear marks. **Draw** enables tap/drag annotation on touch screens. Design offers four piece styles, four board palettes and an annotation color, with preferences remembered locally. See the [interface guide](docs/interface-v18.md).
 
@@ -16,14 +16,13 @@ Right-click for a circle or right-drag for an arrow; repeat to remove a mark, or
 
 The setup budget is 1–9 points per side. Choose **Level 1/2/3 roster · expanded** for 12, 15 and 13 designs, including five new alternatives with the colors of their original counterparts. The original **current** rosters and every earlier library retain their rules. The [version-19 guide](docs/version19.md) gives the roster, Windows branch-switch instructions and panel commands. Historical family workshops remain selectable for earlier mixed-tier setups.
 
-The [first public roster proposal](docs/first-release-roster.md) narrows launch
-to fifteen board upgrades and three grants, whose costs may be 1/3/6 rather
-than 1/2/3. The long-term target is 39: two choices per tier for each board
-family and one grant at each cost from 1–9. Settle costs 1–6 under the
-[release deployment policy](docs/grant-deployment-options.md) before selecting
-the initial grants; existing reserve rules remain research references. The
-[name index](docs/piece-names.md) maps the proposed public names to exact designs;
-current playable labels and running experiments retain their identities.
+The **Seirawan launch roster** contains fifteen board upgrades plus three
+king grants: **Vizier (1, blue), Manticore (4, orange), Chimera (6, purple)**.
+The **Seirawan grants · level 1/2/3 board roster** workshops offer all nine
+named grants alongside five board designs each. The launch profile fits all
+three board tiers in one army; workshops split the larger catalogue to respect
+the engine's custom-type limit. See the [version-19 closeout](docs/version19-closeout.md).
+The [release proposal](docs/first-release-roster.md) retains the path to 39 upgrades.
 
 The [cross-level panel](docs/v19-cross-level-panel.md) compares 106 L1+L2 teams
 with eleven L3 designs at 40k nodes. Grants and queen+queen teams are excluded;
@@ -44,7 +43,13 @@ rescore only the proposed fifteen board designs. Use `balance:v19:release`
 for the filtered archive and `balance:grants` for the separate Seirawan pilot.
 The six-point army count and targeted puzzle collection follow after review.
 
-Select the king during setup to buy one nonroyal reserve guard. Starting the game keeps the ordinary royal king and places the guard in reserve. Click a reserve piece, then a highlighted empty square in your own half. A drop spends a turn and cannot give check; captured pieces disappear rather than refill reserves. All ordinary king safety and castling rules still apply.
+Select the king during setup to purchase a nonroyal grant; the royal king
+stays on the board. In a **Seirawan** library, develop an original back-rank
+piece and choose whether to deploy the grant on its vacated home square.
+Declining spends that piece's gate opportunity. Castling offers either vacated
+home square when eligible. Deployment is part of the development move;
+captured grants disappear. The earlier research libraries retain their drop rules.
+
 
 ## Play Fairy Stockfish
 

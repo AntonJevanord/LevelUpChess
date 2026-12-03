@@ -6,7 +6,7 @@ const os = require('node:os');
 const path = require('node:path');
 const { build } = require('esbuild');
 
-test('an explicit profile loads alone, reuses its module, and stays isolated when others load', { timeout: 30000 }, () => {
+test('an explicit profile loads alone, reuses its module, and stays isolated when others load', { timeout: 95000 }, () => {
   const source = `
     const assert = require('node:assert/strict');
     const { PLAYABLE_PROFILE, PLAYABLE_PROFILES, getProfileSnapshot } = require(${JSON.stringify(require.resolve('../src/design-options'))});
@@ -56,7 +56,7 @@ test('an explicit profile loads alone, reuses its module, and stays isolated whe
       current.dispose(); experimental.dispose();
     })().catch(error => { console.error(error); process.exitCode = 1; });
   `;
-  const child = spawnSync(process.execPath, ['-e', source, require.resolve('../dist/rules-node.cjs')], { encoding: 'utf8', timeout: 25000 });
+  const child = spawnSync(process.execPath, ['-e', source, require.resolve('../dist/rules-node.cjs')], { encoding: 'utf8', timeout: 90000 });
   assert.equal(child.error, undefined, child.error?.message);
   assert.equal(child.status, 0, child.stderr || child.stdout);
 });

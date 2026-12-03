@@ -35,7 +35,16 @@ function designSetupFromChoices(input, budget, profile = PLAYABLE_PROFILE) {
   }
   if (costs.w > budget || costs.b > budget) throw new Error(`Budget exceeded: White ${costs.w}/${budget} · Black ${costs.b}/${budget}.`);
   const pieces = deployDesignArmies(profile, armies.w, armies.b);
-  const rights = [['K', 'h1'], ['Q', 'a1'], ['k', 'h8'], ['q', 'a8']].filter(([, square]) => profile.roles.castlingRooks.includes(pieces.get(square)?.toLowerCase())).map(([right]) => right).join('') || '-';
+  let rights = [['K', 'h1'], ['Q', 'a1'], ['k', 'h8'], ['q', 'a8']].filter(([, square]) => profile.roles.castlingRooks.includes(pieces.get(square)?.toLowerCase())).map(([right]) => right).join('');
+  if (profile.roles.seirawanGating) {
+    // K/Q already retain original rook gates. Other back-rank gates survive
+    // until their original piece leaves; each side's pocket is finite.
+    const white = [...(pieces.pocket || '')].some(piece => piece === piece.toUpperCase());
+    const black = [...(pieces.pocket || '')].some(piece => piece === piece.toLowerCase());
+    rights = (rights.includes('K') ? 'K' : '') + (rights.includes('Q') ? 'Q' : '') + (white ? 'BCDFG' : '')
+      + (rights.includes('k') ? 'k' : '') + (rights.includes('q') ? 'q' : '') + (black ? 'bcdfg' : '');
+  }
+  rights ||= '-';
   return { fen: placementFromMap(pieces) + ` w ${rights} - 0 1`, choices, budget, costs, white: costs.w, black: costs.b };
 }
 

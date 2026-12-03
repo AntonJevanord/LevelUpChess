@@ -25,7 +25,7 @@ function profileError(code) {
 
 function validateProfileIdentity(variant, { profileHash, registryHash } = {}) {
   const profile = playableProfiles.get(variant);
-  if (typeof variant === 'string' && /^levelup-design-[a-f0-9]{20}$/.test(variant) && !profile) throw profileError('PROFILE_MISMATCH');
+  if (typeof variant === 'string' && /^levelup-(?:design|gated)-[a-f0-9]{20}$/.test(variant) && !profile) throw profileError('PROFILE_MISMATCH');
   if (profile) {
     if (profileHash !== profile.hash || registryHash !== profile.registryHash) throw profileError('PROFILE_MISMATCH');
     try {
@@ -203,9 +203,13 @@ async function engineRequest(input = {}) {
         } else if (line.startsWith('bestmove ') && phase === 'search') {
           const move = line.split(/\s+/)[1];
           const drop = /^[A-Za-z]@[a-h][1-8]$/.test(move || '');
-          if (!drop && !/^[a-h][1-8][a-h][1-8][qrbn]?$/.test(move || '')) { finish(new Error('Engine returned no playable move.')); continue; }
+          const gated = Boolean(playableProfiles.get(variant)?.roles.seirawanGating);
+          const boardMove = gated ? /^[a-h][1-8][a-h][1-8][a-z]?$/ : /^[a-h][1-8][a-h][1-8][qrbn]?$/;
+          if (!drop && !boardMove.test(move || '')) { finish(new Error('Engine returned no playable move.')); continue; }
           try {
-            if (!position.move(drop ? { drop: move[0].toLowerCase(), to: move.slice(2) } : { from: move.slice(0, 2), to: move.slice(2, 4), promotion: move[4] })) throw new Error();
+            const request = gated ? { uci: move } : drop ? { drop: move[0].toLowerCase(), to: move.slice(2) }
+              : { from: move.slice(0, 2), to: move.slice(2, 4), promotion: move[4] };
+            if (!position.move(request)) throw new Error();
             finish(null, { name, move });
           } catch { finish(new Error('Engine returned an illegal move.')); }
         }

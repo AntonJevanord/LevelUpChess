@@ -110,6 +110,14 @@ function syntheticRunner(mode) {
     if (name === './uci') return { UciEngine: FakeEngine };
     if (name === './capabilities') return { checkCapabilities: async () => ({ probes: 1 }) };
     if (name === './evaluation') return { requireManualValues: async () => {} };
+    if (name === './opening-evaluation') {
+      const opening = actualRequire(name);
+      // The synthetic runner executes in a VM realm. Its literal limits have
+      // foreign prototypes; production checkpoint contexts share one realm.
+      return { ...opening, validateOpeningEvaluation(value, context) {
+        return opening.validateOpeningEvaluation(value, JSON.parse(JSON.stringify(context)));
+      } };
+    }
     if (name === 'node:module') return { createRequire: () => () => ({ createMatchRules: async () => rules }) };
     return actualRequire(name);
   };

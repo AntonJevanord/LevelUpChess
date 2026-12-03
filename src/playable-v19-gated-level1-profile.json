@@ -1,0 +1,1124 @@
+{
+  "schemaVersion": 1,
+  "variant": "levelup-gated-53d9ab0f5af82da13b60",
+  "config": "# Dynamic experiment profile. Meanings belong to the archived registry.\n[levelup-gated-53d9ab0f5af82da13b60:chess]\ncustomPiece1 = a:FimfnD\ncustomPiece2 = c:fsNbNfD\ncustomPiece3 = d:NW\ncustomPiece4 = e:BsW\ncustomPiece5 = f:fmW2fceF2\ncustomPiece6 = g:WD\ncustomPiece7 = h:bhNfK2\ncustomPiece8 = i:QfsN\ncustomPiece9 = j:RceF\ncustomPiece10 = m:KD\ncustomPiece11 = o:KfBbR\ncustomPiece14 = u:KN\ncustomPiece15 = v:BN\ncustomPiece17 = x:Q\npieceValueMg = e:1277 o:1722 a:373 c:470 g:773 h:717 m:1203 u:1663 v:1987 x:2590 d:984 f:189 i:2771 j:1584\npieceValueEg = e:1252 o:1816 a:416 c:525 g:866 h:772 m:1352 u:1877 v:2042 x:2590 d:1105 f:206 i:2833 j:1636\npieceToCharTable = -\ncastlingRookPiece = rj\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\npawnTypes = pf\nenPassantTypes = pf\npromotionPieceTypes = nbrq\n# Finite nonroyal Seirawan grants: optional same-turn gates; captures disappear.\ntwoBoards = false\npieceDrops = false\ncapturesToHand = false\nmustDrop = false\ndropChecks = false\ndropRegionWhite = *1\ndropRegionBlack = *8\nstartFen = rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1\n\n# Checking gates are legal; dropChecks=false affects standalone drops only.\ngating = true\nseirawanGating = true\n",
+  "registry": {
+    "schemaVersion": 1,
+    "definitions": [
+      {
+        "id": "bishop.blue@3",
+        "family": "bishop",
+        "level": 1,
+        "revision": 3,
+        "movement": "BsW",
+        "legacyType": "e",
+        "legacySlot": 4,
+        "placement": "replace",
+        "roles": {
+          "pawn": false,
+          "castlingRook": false,
+          "enPassant": false
+        },
+        "inheritLegacyProbes": false
+      },
+      {
+        "id": "king.grant-six-directional-slider@1",
+        "family": "king",
+        "level": 6,
+        "revision": 1,
+        "movement": "KfBbR",
+        "legacyType": "o",
+        "legacySlot": 11,
+        "placement": "reserve",
+        "roles": {
+          "pawn": false,
+          "castlingRook": false,
+          "enPassant": false
+        },
+        "inheritLegacyProbes": false
+      },
+      {
+        "id": "king.roster-revision-selected-a-l1@1",
+        "family": "king",
+        "level": 1,
+        "revision": 1,
+        "movement": "FimfnD",
+        "legacyType": "a",
+        "legacySlot": 1,
+        "placement": "reserve",
+        "roles": {
+          "pawn": false,
+          "castlingRook": false,
+          "enPassant": false
+        },
+        "inheritLegacyProbes": false
+      },
+      {
+        "id": "king.roster-revision-selected-e-l2@1",
+        "family": "king",
+        "level": 2,
+        "revision": 1,
+        "movement": "fsNbNfD",
+        "legacyType": "e",
+        "legacySlot": 4,
+        "placement": "reserve",
+        "roles": {
+          "pawn": false,
+          "castlingRook": false,
+          "enPassant": false
+        },
+        "inheritLegacyProbes": false
+      },
+      {
+        "id": "king.roster-revision-selected-g-l3@1",
+        "family": "king",
+        "level": 3,
+        "revision": 1,
+        "movement": "WD",
+        "legacyType": "g",
+        "legacySlot": 6,
+        "placement": "reserve",
+        "roles": {
+          "pawn": false,
+          "castlingRook": false,
+          "enPassant": false
+        },
+        "inheritLegacyProbes": false
+      },
+      {
+        "id": "king.roster-revision-selected-h-l4@1",
+        "family": "king",
+        "level": 4,
+        "revision": 1,
+        "movement": "bhNfK2",
+        "legacyType": "h",
+        "legacySlot": 7,
+        "placement": "reserve",
+        "roles": {
+          "pawn": false,
+          "castlingRook": false,
+          "enPassant": false
+        },
+        "inheritLegacyProbes": false
+      },
+      {
+        "id": "king.roster-revision-selected-m-l5@1",
+        "family": "king",
+        "level": 5,
+        "revision": 1,
+        "movement": "KD",
+        "legacyType": "m",
+        "legacySlot": 10,
+        "placement": "reserve",
+        "roles": {
+          "pawn": false,
+          "castlingRook": false,
+          "enPassant": false
+        },
+        "inheritLegacyProbes": false
+      },
+      {
+        "id": "king.roster-revision-selected-u-l7@1",
+        "family": "king",
+        "level": 7,
+        "revision": 1,
+        "movement": "KN",
+        "legacyType": "u",
+        "legacySlot": 14,
+        "placement": "reserve",
+        "roles": {
+          "pawn": false,
+          "castlingRook": false,
+          "enPassant": false
+        },
+        "inheritLegacyProbes": false
+      },
+      {
+        "id": "king.roster-revision-selected-v-l8@1",
+        "family": "king",
+        "level": 8,
+        "revision": 1,
+        "movement": "BN",
+        "legacyType": "v",
+        "legacySlot": 15,
+        "placement": "reserve",
+        "roles": {
+          "pawn": false,
+          "castlingRook": false,
+          "enPassant": false
+        },
+        "inheritLegacyProbes": false
+      },
+      {
+        "id": "king.roster-revision-selected-x-l9@1",
+        "family": "king",
+        "level": 9,
+        "revision": 1,
+        "movement": "Q",
+        "legacyType": "x",
+        "legacySlot": 17,
+        "placement": "reserve",
+        "roles": {
+          "pawn": false,
+          "castlingRook": false,
+          "enPassant": false
+        },
+        "inheritLegacyProbes": false
+      },
+      {
+        "id": "knight.wazzap@1",
+        "family": "knight",
+        "level": 1,
+        "revision": 1,
+        "movement": "NW",
+        "legacyType": "a",
+        "legacySlot": 1,
+        "placement": "replace",
+        "roles": {
+          "pawn": false,
+          "castlingRook": false,
+          "enPassant": false
+        },
+        "inheritLegacyProbes": false
+      },
+      {
+        "id": "pawn.blue@5",
+        "family": "pawn",
+        "level": 1,
+        "revision": 5,
+        "movement": "fmW2fceF2",
+        "legacyType": "e",
+        "legacySlot": 4,
+        "placement": "replace",
+        "roles": {
+          "pawn": true,
+          "castlingRook": false,
+          "enPassant": true
+        },
+        "inheritLegacyProbes": false
+      },
+      {
+        "id": "queen.level1-wide-forward-knight@1",
+        "family": "queen",
+        "level": 1,
+        "revision": 1,
+        "movement": "QfsN",
+        "legacyType": "a",
+        "legacySlot": 1,
+        "placement": "replace",
+        "roles": {
+          "pawn": false,
+          "castlingRook": false,
+          "enPassant": false
+        },
+        "inheritLegacyProbes": false
+      },
+      {
+        "id": "rook.blue@3",
+        "family": "rook",
+        "level": 1,
+        "revision": 3,
+        "movement": "RceF",
+        "legacyType": "e",
+        "legacySlot": 4,
+        "placement": "replace",
+        "roles": {
+          "pawn": false,
+          "castlingRook": true,
+          "enPassant": false
+        },
+        "inheritLegacyProbes": false
+      }
+    ],
+    "allocations": [
+      {
+        "id": "bishop.blue@3",
+        "letter": "e",
+        "slot": 4
+      },
+      {
+        "id": "king.grant-six-directional-slider@1",
+        "letter": "o",
+        "slot": 11
+      },
+      {
+        "id": "king.roster-revision-selected-a-l1@1",
+        "letter": "a",
+        "slot": 1
+      },
+      {
+        "id": "king.roster-revision-selected-e-l2@1",
+        "letter": "c",
+        "slot": 2
+      },
+      {
+        "id": "king.roster-revision-selected-g-l3@1",
+        "letter": "g",
+        "slot": 6
+      },
+      {
+        "id": "king.roster-revision-selected-h-l4@1",
+        "letter": "h",
+        "slot": 7
+      },
+      {
+        "id": "king.roster-revision-selected-m-l5@1",
+        "letter": "m",
+        "slot": 10
+      },
+      {
+        "id": "king.roster-revision-selected-u-l7@1",
+        "letter": "u",
+        "slot": 14
+      },
+      {
+        "id": "king.roster-revision-selected-v-l8@1",
+        "letter": "v",
+        "slot": 15
+      },
+      {
+        "id": "king.roster-revision-selected-x-l9@1",
+        "letter": "x",
+        "slot": 17
+      },
+      {
+        "id": "knight.wazzap@1",
+        "letter": "d",
+        "slot": 3
+      },
+      {
+        "id": "pawn.blue@5",
+        "letter": "f",
+        "slot": 5
+      },
+      {
+        "id": "queen.level1-wide-forward-knight@1",
+        "letter": "i",
+        "slot": 8
+      },
+      {
+        "id": "rook.blue@3",
+        "letter": "j",
+        "slot": 9
+      }
+    ],
+    "hash": "178186b73e3bf646ebc9e183a7caba04b69c411c72ff06e0eba9253d91e9f2ee"
+  },
+  "registryHash": "178186b73e3bf646ebc9e183a7caba04b69c411c72ff06e0eba9253d91e9f2ee",
+  "hash": "7f157403d49dabcf2357dcd7066c7230a581b5d7e7273cc0f5cc404f88301bb9",
+  "roles": {
+    "pawnTypes": [
+      "p",
+      "f"
+    ],
+    "enPassantTypes": [
+      "p",
+      "f"
+    ],
+    "castlingRooks": [
+      "r",
+      "j"
+    ],
+    "royalTypes": [
+      "k"
+    ],
+    "initialPawnLeaps": {
+      "p": 2
+    },
+    "initialLandingLeaps": {},
+    "reserveTypes": [
+      "a",
+      "c",
+      "g",
+      "h",
+      "m",
+      "o",
+      "u",
+      "v",
+      "x"
+    ],
+    "seirawanGating": true,
+    "gateHomeFamilies": {
+      "p": "pawn",
+      "n": "knight",
+      "b": "bishop",
+      "r": "rook",
+      "q": "queen",
+      "k": "king",
+      "e": "bishop",
+      "o": "king",
+      "a": "king",
+      "c": "king",
+      "g": "king",
+      "h": "king",
+      "m": "king",
+      "u": "king",
+      "v": "king",
+      "x": "king",
+      "d": "knight",
+      "f": "pawn",
+      "i": "queen",
+      "j": "rook"
+    }
+  },
+  "definitionsByLetter": {
+    "e": {
+      "id": "bishop.blue@3",
+      "family": "bishop",
+      "level": 1,
+      "revision": 3,
+      "movement": "BsW",
+      "legacyType": "e",
+      "legacySlot": 4,
+      "placement": "replace",
+      "roles": {
+        "pawn": false,
+        "castlingRook": false,
+        "enPassant": false
+      },
+      "inheritLegacyProbes": false
+    },
+    "o": {
+      "id": "king.grant-six-directional-slider@1",
+      "family": "king",
+      "level": 6,
+      "revision": 1,
+      "movement": "KfBbR",
+      "legacyType": "o",
+      "legacySlot": 11,
+      "placement": "reserve",
+      "roles": {
+        "pawn": false,
+        "castlingRook": false,
+        "enPassant": false
+      },
+      "inheritLegacyProbes": false
+    },
+    "a": {
+      "id": "king.roster-revision-selected-a-l1@1",
+      "family": "king",
+      "level": 1,
+      "revision": 1,
+      "movement": "FimfnD",
+      "legacyType": "a",
+      "legacySlot": 1,
+      "placement": "reserve",
+      "roles": {
+        "pawn": false,
+        "castlingRook": false,
+        "enPassant": false
+      },
+      "inheritLegacyProbes": false
+    },
+    "c": {
+      "id": "king.roster-revision-selected-e-l2@1",
+      "family": "king",
+      "level": 2,
+      "revision": 1,
+      "movement": "fsNbNfD",
+      "legacyType": "e",
+      "legacySlot": 4,
+      "placement": "reserve",
+      "roles": {
+        "pawn": false,
+        "castlingRook": false,
+        "enPassant": false
+      },
+      "inheritLegacyProbes": false
+    },
+    "g": {
+      "id": "king.roster-revision-selected-g-l3@1",
+      "family": "king",
+      "level": 3,
+      "revision": 1,
+      "movement": "WD",
+      "legacyType": "g",
+      "legacySlot": 6,
+      "placement": "reserve",
+      "roles": {
+        "pawn": false,
+        "castlingRook": false,
+        "enPassant": false
+      },
+      "inheritLegacyProbes": false
+    },
+    "h": {
+      "id": "king.roster-revision-selected-h-l4@1",
+      "family": "king",
+      "level": 4,
+      "revision": 1,
+      "movement": "bhNfK2",
+      "legacyType": "h",
+      "legacySlot": 7,
+      "placement": "reserve",
+      "roles": {
+        "pawn": false,
+        "castlingRook": false,
+        "enPassant": false
+      },
+      "inheritLegacyProbes": false
+    },
+    "m": {
+      "id": "king.roster-revision-selected-m-l5@1",
+      "family": "king",
+      "level": 5,
+      "revision": 1,
+      "movement": "KD",
+      "legacyType": "m",
+      "legacySlot": 10,
+      "placement": "reserve",
+      "roles": {
+        "pawn": false,
+        "castlingRook": false,
+        "enPassant": false
+      },
+      "inheritLegacyProbes": false
+    },
+    "u": {
+      "id": "king.roster-revision-selected-u-l7@1",
+      "family": "king",
+      "level": 7,
+      "revision": 1,
+      "movement": "KN",
+      "legacyType": "u",
+      "legacySlot": 14,
+      "placement": "reserve",
+      "roles": {
+        "pawn": false,
+        "castlingRook": false,
+        "enPassant": false
+      },
+      "inheritLegacyProbes": false
+    },
+    "v": {
+      "id": "king.roster-revision-selected-v-l8@1",
+      "family": "king",
+      "level": 8,
+      "revision": 1,
+      "movement": "BN",
+      "legacyType": "v",
+      "legacySlot": 15,
+      "placement": "reserve",
+      "roles": {
+        "pawn": false,
+        "castlingRook": false,
+        "enPassant": false
+      },
+      "inheritLegacyProbes": false
+    },
+    "x": {
+      "id": "king.roster-revision-selected-x-l9@1",
+      "family": "king",
+      "level": 9,
+      "revision": 1,
+      "movement": "Q",
+      "legacyType": "x",
+      "legacySlot": 17,
+      "placement": "reserve",
+      "roles": {
+        "pawn": false,
+        "castlingRook": false,
+        "enPassant": false
+      },
+      "inheritLegacyProbes": false
+    },
+    "d": {
+      "id": "knight.wazzap@1",
+      "family": "knight",
+      "level": 1,
+      "revision": 1,
+      "movement": "NW",
+      "legacyType": "a",
+      "legacySlot": 1,
+      "placement": "replace",
+      "roles": {
+        "pawn": false,
+        "castlingRook": false,
+        "enPassant": false
+      },
+      "inheritLegacyProbes": false
+    },
+    "f": {
+      "id": "pawn.blue@5",
+      "family": "pawn",
+      "level": 1,
+      "revision": 5,
+      "movement": "fmW2fceF2",
+      "legacyType": "e",
+      "legacySlot": 4,
+      "placement": "replace",
+      "roles": {
+        "pawn": true,
+        "castlingRook": false,
+        "enPassant": true
+      },
+      "inheritLegacyProbes": false
+    },
+    "i": {
+      "id": "queen.level1-wide-forward-knight@1",
+      "family": "queen",
+      "level": 1,
+      "revision": 1,
+      "movement": "QfsN",
+      "legacyType": "a",
+      "legacySlot": 1,
+      "placement": "replace",
+      "roles": {
+        "pawn": false,
+        "castlingRook": false,
+        "enPassant": false
+      },
+      "inheritLegacyProbes": false
+    },
+    "j": {
+      "id": "rook.blue@3",
+      "family": "rook",
+      "level": 1,
+      "revision": 3,
+      "movement": "RceF",
+      "legacyType": "e",
+      "legacySlot": 4,
+      "placement": "replace",
+      "roles": {
+        "pawn": false,
+        "castlingRook": true,
+        "enPassant": false
+      },
+      "inheritLegacyProbes": false
+    }
+  },
+  "capabilityProbes": [
+    {
+      "name": "bishop.blue@3: White open movement and range",
+      "fen": "8/7k/8/8/3E4/8/8/K7 w - - 0 1"
+    },
+    {
+      "name": "bishop.blue@3: Black open movement and range",
+      "fen": "k7/8/8/3e4/8/8/7K/8 b - - 0 1"
+    },
+    {
+      "name": "bishop.blue@3: White blocked movement and capture jumps",
+      "fen": "8/7k/1p1p1p2/3P4/1pPEPp2/3P4/3p4/K7 w - - 0 1"
+    },
+    {
+      "name": "bishop.blue@3: Black blocked movement and capture jumps",
+      "fen": "k7/3P4/3p4/1PpepP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+    },
+    {
+      "name": "king.grant-six-directional-slider@1: White open movement and range",
+      "fen": "8/7k/8/8/3O4/8/8/K7 w - - 0 1"
+    },
+    {
+      "name": "king.grant-six-directional-slider@1: Black open movement and range",
+      "fen": "k7/8/8/3o4/8/8/7K/8 b - - 0 1"
+    },
+    {
+      "name": "king.grant-six-directional-slider@1: White blocked movement and capture jumps",
+      "fen": "8/7k/1p1p1p2/3P4/1pPOPp2/3P4/3p4/K7 w - - 0 1"
+    },
+    {
+      "name": "king.grant-six-directional-slider@1: Black blocked movement and capture jumps",
+      "fen": "k7/3P4/3p4/1PpopP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-a-l1@1: White open movement and range",
+      "fen": "8/7k/8/8/3A4/8/8/K7 w - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-a-l1@1: Black open movement and range",
+      "fen": "k7/8/8/3a4/8/8/7K/8 b - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-a-l1@1: White blocked movement and capture jumps",
+      "fen": "8/7k/1p1p1p2/3P4/1pPAPp2/3P4/3p4/K7 w - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-a-l1@1: Black blocked movement and capture jumps",
+      "fen": "k7/3P4/3p4/1PpapP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-a-l1@1: White initial movement across home-rank blockers",
+      "fen": "8/7k/8/8/8/4p3/3P4/2PAP2K w - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-a-l1@1: Black initial movement across home-rank blockers",
+      "fen": "2pap2k/3p4/4P3/8/8/8/7K/8 b - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-e-l2@1: White open movement and range",
+      "fen": "8/7k/8/8/3C4/8/8/K7 w - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-e-l2@1: Black open movement and range",
+      "fen": "k7/8/8/3c4/8/8/7K/8 b - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-e-l2@1: White blocked movement and capture jumps",
+      "fen": "8/7k/1p1p1p2/3P4/1pPCPp2/3P4/3p4/K7 w - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-e-l2@1: Black blocked movement and capture jumps",
+      "fen": "k7/3P4/3p4/1PpcpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-g-l3@1: White open movement and range",
+      "fen": "8/7k/8/8/3G4/8/8/K7 w - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-g-l3@1: Black open movement and range",
+      "fen": "k7/8/8/3g4/8/8/7K/8 b - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-g-l3@1: White blocked movement and capture jumps",
+      "fen": "8/7k/1p1p1p2/3P4/1pPGPp2/3P4/3p4/K7 w - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-g-l3@1: Black blocked movement and capture jumps",
+      "fen": "k7/3P4/3p4/1PpgpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-h-l4@1: White open movement and range",
+      "fen": "8/7k/8/8/3H4/8/8/K7 w - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-h-l4@1: Black open movement and range",
+      "fen": "k7/8/8/3h4/8/8/7K/8 b - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-h-l4@1: White blocked movement and capture jumps",
+      "fen": "8/7k/1p1p1p2/3P4/1pPHPp2/3P4/3p4/K7 w - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-h-l4@1: Black blocked movement and capture jumps",
+      "fen": "k7/3P4/3p4/1PphpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-m-l5@1: White open movement and range",
+      "fen": "8/7k/8/8/3M4/8/8/K7 w - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-m-l5@1: Black open movement and range",
+      "fen": "k7/8/8/3m4/8/8/7K/8 b - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-m-l5@1: White blocked movement and capture jumps",
+      "fen": "8/7k/1p1p1p2/3P4/1pPMPp2/3P4/3p4/K7 w - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-m-l5@1: Black blocked movement and capture jumps",
+      "fen": "k7/3P4/3p4/1PpmpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-u-l7@1: White open movement and range",
+      "fen": "8/7k/8/8/3U4/8/8/K7 w - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-u-l7@1: Black open movement and range",
+      "fen": "k7/8/8/3u4/8/8/7K/8 b - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-u-l7@1: White blocked movement and capture jumps",
+      "fen": "8/7k/1p1p1p2/3P4/1pPUPp2/3P4/3p4/K7 w - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-u-l7@1: Black blocked movement and capture jumps",
+      "fen": "k7/3P4/3p4/1PpupP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-v-l8@1: White open movement and range",
+      "fen": "8/7k/8/8/3V4/8/8/K7 w - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-v-l8@1: Black open movement and range",
+      "fen": "k7/8/8/3v4/8/8/7K/8 b - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-v-l8@1: White blocked movement and capture jumps",
+      "fen": "8/7k/1p1p1p2/3P4/1pPVPp2/3P4/3p4/K7 w - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-v-l8@1: Black blocked movement and capture jumps",
+      "fen": "k7/3P4/3p4/1PpvpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-x-l9@1: White open movement and range",
+      "fen": "8/7k/8/8/3X4/8/8/K7 w - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-x-l9@1: Black open movement and range",
+      "fen": "k7/8/8/3x4/8/8/7K/8 b - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-x-l9@1: White blocked movement and capture jumps",
+      "fen": "8/7k/1p1p1p2/3P4/1pPXPp2/3P4/3p4/K7 w - - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-x-l9@1: Black blocked movement and capture jumps",
+      "fen": "k7/3P4/3p4/1PpxpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+    },
+    {
+      "name": "knight.wazzap@1: White open movement and range",
+      "fen": "8/7k/8/8/3D4/8/8/K7 w - - 0 1"
+    },
+    {
+      "name": "knight.wazzap@1: Black open movement and range",
+      "fen": "k7/8/8/3d4/8/8/7K/8 b - - 0 1"
+    },
+    {
+      "name": "knight.wazzap@1: White blocked movement and capture jumps",
+      "fen": "8/7k/1p1p1p2/3P4/1pPDPp2/3P4/3p4/K7 w - - 0 1"
+    },
+    {
+      "name": "knight.wazzap@1: Black blocked movement and capture jumps",
+      "fen": "k7/3P4/3p4/1PpdpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+    },
+    {
+      "name": "pawn.blue@5: White open movement and range",
+      "fen": "8/7k/8/8/3F4/8/8/K7 w - - 0 1"
+    },
+    {
+      "name": "pawn.blue@5: Black open movement and range",
+      "fen": "k7/8/8/3f4/8/8/7K/8 b - - 0 1"
+    },
+    {
+      "name": "pawn.blue@5: White blocked movement and capture jumps",
+      "fen": "8/7k/1p1p1p2/3P4/1pPFPp2/3P4/3p4/K7 w - - 0 1"
+    },
+    {
+      "name": "pawn.blue@5: Black blocked movement and capture jumps",
+      "fen": "k7/3P4/3p4/1PpfpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+    },
+    {
+      "name": "pawn.blue@5: White mandatory standard promotion",
+      "fen": "8/1F6/7k/8/8/8/8/K7 w - - 0 1"
+    },
+    {
+      "name": "pawn.blue@5: Black mandatory standard promotion",
+      "fen": "k7/8/8/8/8/7K/1f6/8 b - - 0 1"
+    },
+    {
+      "name": "pawn.blue@5: White standard forward en passant capture",
+      "fen": "7k/8/8/2Fp4/8/8/8/7K w - d6 0 1"
+    },
+    {
+      "name": "pawn.blue@5: Black standard forward en passant capture",
+      "fen": "7k/8/8/8/2fP4/8/8/7K b - d3 0 1"
+    },
+    {
+      "name": "pawn.blue@5: White repeatable clear double advance and two-square forward captures",
+      "fen": "7k/6p1/1p3p2/8/3F4/8/1p3p2/7K w - - 0 1"
+    },
+    {
+      "name": "pawn.blue@5: Black repeatable clear double advance and two-square forward captures",
+      "fen": "7k/1P3P2/8/3f4/8/1P3P2/6P1/7K b - - 0 1"
+    },
+    {
+      "name": "pawn.blue@5: White both two-square paths stop at intermediate blockers",
+      "fen": "7k/8/1p3p2/2PPP3/3F4/8/8/7K w - - 0 1"
+    },
+    {
+      "name": "pawn.blue@5: Black both two-square paths stop at intermediate blockers",
+      "fen": "7k/8/8/3f4/2ppp3/1P3P2/8/7K b - - 0 1"
+    },
+    {
+      "name": "queen.level1-wide-forward-knight@1: White open movement and range",
+      "fen": "8/7k/8/8/3I4/8/8/K7 w - - 0 1"
+    },
+    {
+      "name": "queen.level1-wide-forward-knight@1: Black open movement and range",
+      "fen": "k7/8/8/3i4/8/8/7K/8 b - - 0 1"
+    },
+    {
+      "name": "queen.level1-wide-forward-knight@1: White blocked movement and capture jumps",
+      "fen": "8/7k/1p1p1p2/3P4/1pPIPp2/3P4/3p4/K7 w - - 0 1"
+    },
+    {
+      "name": "queen.level1-wide-forward-knight@1: Black blocked movement and capture jumps",
+      "fen": "k7/3P4/3p4/1PpipP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+    },
+    {
+      "name": "rook.blue@3: White open movement and range",
+      "fen": "8/7k/8/8/3J4/8/8/K7 w - - 0 1"
+    },
+    {
+      "name": "rook.blue@3: Black open movement and range",
+      "fen": "k7/8/8/3j4/8/8/7K/8 b - - 0 1"
+    },
+    {
+      "name": "rook.blue@3: White blocked movement and capture jumps",
+      "fen": "8/7k/1p1p1p2/3P4/1pPJPp2/3P4/3p4/K7 w - - 0 1"
+    },
+    {
+      "name": "rook.blue@3: Black blocked movement and capture jumps",
+      "fen": "k7/3P4/3p4/1PpjpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+    },
+    {
+      "name": "rook.blue@3: White both castling sides",
+      "fen": "4k3/8/8/8/8/8/8/J3K2J w KQ - 0 1"
+    },
+    {
+      "name": "rook.blue@3: Black both castling sides",
+      "fen": "j3k2j/8/8/8/8/8/8/4K3 b kq - 0 1"
+    },
+    {
+      "name": "ordinary White king castling",
+      "fen": "r3k2r/8/8/8/8/8/8/R3K2R w KQkq - 0 1"
+    },
+    {
+      "name": "ordinary Black king castling",
+      "fen": "r3k2r/8/8/8/8/8/8/R3K2R b KQkq - 0 1"
+    },
+    {
+      "name": "king.grant-six-directional-slider@1: White development gate",
+      "fen": "4k3/8/8/8/8/8/8/1N2K3[O] w B - 0 1"
+    },
+    {
+      "name": "king.grant-six-directional-slider@1: Black development gate",
+      "fen": "1n2k3/8/8/8/8/8/8/4K3[o] b b - 0 1"
+    },
+    {
+      "name": "king.grant-six-directional-slider@1: ordinary and gated castling",
+      "fen": "r3k2r/8/8/8/8/8/8/R3K2R[Oo] w KQkq - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-a-l1@1: White development gate",
+      "fen": "4k3/8/8/8/8/8/8/1N2K3[A] w B - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-a-l1@1: Black development gate",
+      "fen": "1n2k3/8/8/8/8/8/8/4K3[a] b b - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-a-l1@1: ordinary and gated castling",
+      "fen": "r3k2r/8/8/8/8/8/8/R3K2R[Aa] w KQkq - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-e-l2@1: White development gate",
+      "fen": "4k3/8/8/8/8/8/8/1N2K3[C] w B - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-e-l2@1: Black development gate",
+      "fen": "1n2k3/8/8/8/8/8/8/4K3[c] b b - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-e-l2@1: ordinary and gated castling",
+      "fen": "r3k2r/8/8/8/8/8/8/R3K2R[Cc] w KQkq - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-g-l3@1: White development gate",
+      "fen": "4k3/8/8/8/8/8/8/1N2K3[G] w B - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-g-l3@1: Black development gate",
+      "fen": "1n2k3/8/8/8/8/8/8/4K3[g] b b - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-g-l3@1: ordinary and gated castling",
+      "fen": "r3k2r/8/8/8/8/8/8/R3K2R[Gg] w KQkq - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-h-l4@1: White development gate",
+      "fen": "4k3/8/8/8/8/8/8/1N2K3[H] w B - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-h-l4@1: Black development gate",
+      "fen": "1n2k3/8/8/8/8/8/8/4K3[h] b b - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-h-l4@1: ordinary and gated castling",
+      "fen": "r3k2r/8/8/8/8/8/8/R3K2R[Hh] w KQkq - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-m-l5@1: White development gate",
+      "fen": "4k3/8/8/8/8/8/8/1N2K3[M] w B - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-m-l5@1: Black development gate",
+      "fen": "1n2k3/8/8/8/8/8/8/4K3[m] b b - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-m-l5@1: ordinary and gated castling",
+      "fen": "r3k2r/8/8/8/8/8/8/R3K2R[Mm] w KQkq - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-u-l7@1: White development gate",
+      "fen": "4k3/8/8/8/8/8/8/1N2K3[U] w B - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-u-l7@1: Black development gate",
+      "fen": "1n2k3/8/8/8/8/8/8/4K3[u] b b - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-u-l7@1: ordinary and gated castling",
+      "fen": "r3k2r/8/8/8/8/8/8/R3K2R[Uu] w KQkq - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-v-l8@1: White development gate",
+      "fen": "4k3/8/8/8/8/8/8/1N2K3[V] w B - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-v-l8@1: Black development gate",
+      "fen": "1n2k3/8/8/8/8/8/8/4K3[v] b b - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-v-l8@1: ordinary and gated castling",
+      "fen": "r3k2r/8/8/8/8/8/8/R3K2R[Vv] w KQkq - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-x-l9@1: White development gate",
+      "fen": "4k3/8/8/8/8/8/8/1N2K3[X] w B - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-x-l9@1: Black development gate",
+      "fen": "1n2k3/8/8/8/8/8/8/4K3[x] b b - 0 1"
+    },
+    {
+      "name": "king.roster-revision-selected-x-l9@1: ordinary and gated castling",
+      "fen": "r3k2r/8/8/8/8/8/8/R3K2R[Xx] w KQkq - 0 1"
+    }
+  ],
+  "evaluation": {
+    "pieceValues": {
+      "bishop.blue@3": {
+        "mg": 1277,
+        "eg": 1252
+      },
+      "king.grant-six-directional-slider@1": {
+        "mg": 1722,
+        "eg": 1816
+      },
+      "king.roster-revision-selected-a-l1@1": {
+        "mg": 373,
+        "eg": 416
+      },
+      "king.roster-revision-selected-e-l2@1": {
+        "mg": 470,
+        "eg": 525
+      },
+      "king.roster-revision-selected-g-l3@1": {
+        "mg": 773,
+        "eg": 866
+      },
+      "king.roster-revision-selected-h-l4@1": {
+        "mg": 717,
+        "eg": 772
+      },
+      "king.roster-revision-selected-m-l5@1": {
+        "mg": 1203,
+        "eg": 1352
+      },
+      "king.roster-revision-selected-u-l7@1": {
+        "mg": 1663,
+        "eg": 1877
+      },
+      "king.roster-revision-selected-v-l8@1": {
+        "mg": 1987,
+        "eg": 2042
+      },
+      "king.roster-revision-selected-x-l9@1": {
+        "mg": 2590,
+        "eg": 2590
+      },
+      "knight.wazzap@1": {
+        "mg": 984,
+        "eg": 1105
+      },
+      "pawn.blue@5": {
+        "mg": 189,
+        "eg": 206
+      },
+      "queen.level1-wide-forward-knight@1": {
+        "mg": 2771,
+        "eg": 2833
+      },
+      "rook.blue@3": {
+        "mg": 1584,
+        "eg": 1636
+      }
+    }
+  },
+  "deployment": {
+    "id": "levelup-seirawan-grants-001",
+    "originalBackRankOnly": true,
+    "optionalOnDeparture": true,
+    "standaloneDrops": false,
+    "capturesToHand": false,
+    "checkingGates": true,
+    "oneGrantPerArmy": true,
+    "ordinaryRoyalKing": true,
+    "forcedOpeningMoves": 0
+  },
+  "presentation": {
+    "pawn.blue@5": {
+      "name": "Strider",
+      "accent": "blue",
+      "status": "accepted"
+    },
+    "knight.wazzap@1": {
+      "name": "Cavalier",
+      "accent": "blue",
+      "status": "accepted"
+    },
+    "bishop.blue@3": {
+      "name": "Acolyte",
+      "accent": "blue",
+      "status": "accepted"
+    },
+    "rook.blue@3": {
+      "name": "Halberdier",
+      "accent": "blue",
+      "status": "accepted"
+    },
+    "queen.level1-wide-forward-knight@1": {
+      "name": "Duchess",
+      "accent": "blue",
+      "status": "accepted"
+    },
+    "king.roster-revision-selected-a-l1@1": {
+      "name": "Vizier",
+      "accent": "blue",
+      "status": "working"
+    },
+    "king.roster-revision-selected-e-l2@1": {
+      "name": "Harrier",
+      "accent": "green",
+      "status": "working"
+    },
+    "king.roster-revision-selected-g-l3@1": {
+      "name": "Warden",
+      "accent": "yellow",
+      "status": "working"
+    },
+    "king.roster-revision-selected-h-l4@1": {
+      "name": "Manticore",
+      "accent": "orange",
+      "status": "working"
+    },
+    "king.roster-revision-selected-m-l5@1": {
+      "name": "Bastion",
+      "accent": "red",
+      "status": "working"
+    },
+    "king.grant-six-directional-slider@1": {
+      "name": "Chimera",
+      "accent": "purple",
+      "status": "working"
+    },
+    "king.roster-revision-selected-u-l7@1": {
+      "name": "Centaur",
+      "accent": "bronze",
+      "status": "working"
+    },
+    "king.roster-revision-selected-v-l8@1": {
+      "name": "Archbishop",
+      "accent": "silver",
+      "status": "working"
+    },
+    "king.roster-revision-selected-x-l9@1": {
+      "name": "Queen",
+      "accent": "gold",
+      "status": "working"
+    }
+  },
+  "libraryId": "v19-gated-level1"
+}

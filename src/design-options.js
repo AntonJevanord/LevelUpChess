@@ -43,6 +43,14 @@ const expandedV19Profiles = [
   require('./playable-v19-level2-expanded-profile.json'),
   require('./playable-v19-level3-expanded-profile.json'),
 ];
+const gatedV19Profiles = [
+  require('./playable-v19-gated-launch-profile.json'),
+  require('./playable-v19-gated-level1-profile.json'),
+  require('./playable-v19-gated-level2-profile.json'),
+  require('./playable-v19-gated-level3-profile.json'),
+];
+const gatedRoster = require('./gated-roster-v19');
+const isGatedProfile = profile => Boolean(profile?.roles?.seirawanGating);
 const { TIERS: V19_TIERS } = require('./designs-v19-selected');
 const { TIERS: V19_REVISED_TIERS } = require('./designs-v19-revised');
 const { TIERS: V19_CURRENT_TIERS } = require('./designs-v19-current');
@@ -61,7 +69,7 @@ function freeze(value) {
 }
 
 const PLAYABLE_PROFILE = freeze(compiled);
-const PLAYABLE_PROFILES = freeze([PLAYABLE_PROFILE, reference, alternatives, ...closeoutProfiles, ...currentProfiles, revisedPawnProfile, selectedPawnProfile, rosterProfile, confirmedProfile, selectedV18Profile, ...selectedV19Profiles, ...revisedV19Profiles, ...currentV19Profiles, panelReadyV19Profile, ...expandedV19Profiles]);
+const PLAYABLE_PROFILES = freeze([PLAYABLE_PROFILE, reference, alternatives, ...closeoutProfiles, ...currentProfiles, revisedPawnProfile, selectedPawnProfile, rosterProfile, confirmedProfile, selectedV18Profile, ...selectedV19Profiles, ...revisedV19Profiles, ...currentV19Profiles, panelReadyV19Profile, ...expandedV19Profiles, ...gatedV19Profiles]);
 const EXPERIMENTAL_VARIANT = PLAYABLE_PROFILE.variant;
 const EXPERIMENTAL_VARIANTS = freeze(PLAYABLE_PROFILES.map(profile => profile.variant));
 const PLAYABLE_LIBRARIES = freeze(libraries.map((library, index) => ({ id: library.id, name: library.name, variant: PLAYABLE_PROFILES[index].variant, ...(library.generation ? { generation: library.generation } : {}), ...(library.focusFamily ? { focusFamily: library.focusFamily } : {}), ...(library.edition ? { edition: library.edition } : {}), ...(library.superseded ? { superseded: true } : {}) })));
@@ -189,6 +197,8 @@ const metadata = {
   'queen.level2-side-knight-side-dabbaba-alfil@1': ['Sideways-diagonal queen', 'Normal queen moves. Also jump exactly two files sideways and zero, one or two ranks forward or backward, including captures and crossing intervening pieces.'],
   'queen.level3-side-threeleap-camel-zebra-tripper@1': ['Long sideways-diagonal queen', 'Normal queen moves. Also jump exactly three files sideways and zero, one, two or three ranks forward or backward, including captures and crossing intervening pieces.'],
 };
+const gatedGrantIds = new Set(gatedRoster.GRANTS.map(row => row.id));
+for (const grant of gatedRoster.GRANTS) metadata[grant.id] = [grant.name, gatedRoster.DESCRIPTIONS[grant.cost]];
 
 const additionalExperimentalIds = new Set(['pawn.bishop-step-current@1', 'pawn.rank-current@1',
   'bishop.vertical-blocked@1', 'pawn.queen-sideways@1', 'queen.xray-rook@1',
@@ -197,7 +207,9 @@ const additionalExperimentalIds = new Set(['pawn.bishop-step-current@1', 'pawn.r
 const definitions = [...new Map(PLAYABLE_PROFILES.flatMap(profile => profile.registry.definitions).map(definition => [definition.id, definition])).values()];
 const DESIGN_OPTIONS = freeze(definitions.map(definition => {
   const [name, movement] = metadata[definition.id];
-  const suffix = definition.placement === 'reserve' ? ' It starts in reserve; drop it on an empty square in your own four ranks as a turn. Checking drops are forbidden. Your ordinary royal king keeps its normal moves and castling.'
+  const suffix = definition.placement === 'reserve' ? gatedGrantIds.has(definition.id)
+    ? ' It starts in reserve; optionally place it on an original back-rank square as that piece develops, in the same turn. Declining a gate spends that opportunity. Checking gates are allowed. Your ordinary royal king remains royal and keeps normal castling.'
+    : ' It starts in reserve; drop it on an empty square in your own four ranks as a turn. Checking drops are forbidden. Your ordinary royal king keeps its normal moves and castling.'
     : definition.family === 'pawn' ? ' Promotes to a standard queen, rook, bishop, or knight.'
     : definition.family === 'rook' ? ' Can castle under the usual rules.' : '';
   return {
@@ -312,6 +324,7 @@ const v19Presentation = new Map([
 }));
 function optionInProfile(option, profile) {
   if (!option) return option;
+  if (isGatedProfile(profile)) return { ...option, ...profile.presentation?.[option.id] };
   const currentName = namedCurrentVariants.has(profile.variant) ? currentNames[option.id] : undefined;
   const currentV19 = v19Presentation.get(profile.variant)?.[option.id];
   if (currentV19) return { ...option, ...currentV19,
@@ -403,4 +416,4 @@ function decodeProfileSnapshot(encoded) {
   } catch { throw new Error('The experimental game profile is damaged or does not match this build.'); }
 }
 
-module.exports = { PLAYABLE_PROFILE, PLAYABLE_PROFILES, PLAYABLE_LIBRARIES, EXPERIMENTAL_VARIANT, EXPERIMENTAL_VARIANTS, DESIGN_OPTIONS, getPlayableProfile, getDesignOptions, isExperimentalVariant, pieceInfoForProfile, getProfileSnapshot, validateProfileSnapshot, encodeProfileSnapshot, decodeProfileSnapshot };
+module.exports = { PLAYABLE_PROFILE, PLAYABLE_PROFILES, PLAYABLE_LIBRARIES, EXPERIMENTAL_VARIANT, EXPERIMENTAL_VARIANTS, DESIGN_OPTIONS, getPlayableProfile, getDesignOptions, isExperimentalVariant, isGatedProfile, pieceInfoForProfile, getProfileSnapshot, validateProfileSnapshot, encodeProfileSnapshot, decodeProfileSnapshot };

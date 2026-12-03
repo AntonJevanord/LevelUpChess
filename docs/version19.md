@@ -19,6 +19,15 @@ selected fifteen board designs, tests Seirawan grants at costs 1–6, then
 prepares a 192-composition six-point recipe before targeted puzzle collection.
 These separate research tools retain existing playable and experiment rules.
 
+## Closeout
+
+Version **0.19.24** adds the selected nine named grants to playable Seirawan
+libraries. Choose **Seirawan launch roster** for all fifteen release board
+upgrades and the blue **Vizier (1)**, orange **Manticore (4)** and purple
+**Chimera (6)**. The three Seirawan tier workshops each offer all nine grants.
+Costs remain 1–9 independently of their colors. The [closeout guide](version19-closeout.md)
+explains gating, verified behavior and the version-20 handoff.
+
 ## Accepted roster
 
 The final choices are **NAD at L3**, and **NDmW, QcC and Free Boar BsR at L2**.
@@ -88,7 +97,7 @@ Separate libraries keep each profile below the engine's
 20-custom-type limit; each offers its tier's upgrades alongside ordinary pieces.
 Local two-player games also work by opening `index.html` directly.
 
-The existing setup budget is 1–9 points per army. Select a king to buy the
+In the earlier drop-based libraries, the setup budget is 1–9 points per army. Select a king to buy the
 tier's nonroyal reserve grant. Starting play keeps the ordinary royal king and
 places the grant in reserve. A drop spends a turn, must land in your own four
 ranks and cannot give check. Captures do not refill reserves. Save files and

@@ -12,8 +12,8 @@ const ROOT = path.resolve(__dirname, '../..');
 const CLOSEOUT = 'v0.17.23';
 const CATALOG = '../../src/design-catalog.js';
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
-function archived(file) {
-  return execFileSync('git', ['show', `${CLOSEOUT}:${file}`], {
+function archived(file, tag = CLOSEOUT) {
+  return execFileSync('git', ['show', `${tag}:${file}`], {
     cwd: ROOT, maxBuffer: 16 * 1024 * 1024,
   });
 }
@@ -34,13 +34,18 @@ function assertV17CloseoutIdentity(enginePath, baseline) {
     'Version 18 must not rebuild the historical balance bundle.');
   assert.equal(current.engineSha256, baseline.engineSha256,
     'The selected native executable must remain unchanged.');
-  assert.deepEqual(current.runnerSources.map(row => row.file), baseline.runnerSources.map(row => row.file),
-    'The current runner inventory must retain its declared sources.');
-  const changed = current.runnerSources.filter((row, index) => row.sha256 !== baseline.runnerSources[index].sha256);
+  // Later versions legitimately extend the live runner (for example, opening
+  // diagnostics). Verify the original activation against its published tag,
+  // rather than comparing today's runner with a version-18-only allowlist.
+  const activationSources = baseline.runnerSources.map(({ file }) => ({ file,
+    sha256: sha(archived(path.posix.normalize(path.posix.join('scripts/balance', file)), 'v0.18.0')
+      .toString('utf8').replace(/\r\n/g, '\n')),
+  }));
+  const changed = activationSources.filter((row, index) => row.sha256 !== baseline.runnerSources[index].sha256);
   assert.deepEqual(changed.map(row => row.file), [CATALOG],
-    'Only the explicitly activated version-18 catalog may differ from version 17.');
+    'Only the explicitly activated version-18 catalog may differ at the activation tag.');
   assert.notEqual(current.runnerSha256, baseline.runnerSha256,
-    'The live version-18 runner must not claim the original version-17 identity.');
+    'The live runner must not claim the original version-17 identity.');
   return current;
 }
 

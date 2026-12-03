@@ -147,6 +147,12 @@
     </div>
   </dialog>
   <dialog id="promotion"><h2>Choose your promotion</h2><p>Your pawn has earned a new role.</p><div id="promotion-options"></div></dialog>
+  <dialog id="gate-choice" aria-labelledby="gate-title" aria-describedby="gate-help">
+    <h2 id="gate-title">Deploy your grant?</h2>
+    <p id="gate-help">Your guard can enter as this piece develops. Choose where to deploy it, or keep it in reserve. Gates spent by this move are lost. The clock keeps running.</p>
+    <div id="gate-options" class="gate-options"></div>
+    <button id="gate-cancel" type="button">Cancel move</button>
+  </dialog>
   <dialog id="restart"><h2>Start a new game?</h2><p>This will clear the current board and move history.</p><div class="actions"><button id="cancel-restart">Keep playing</button><button id="confirm-restart" class="primary">Start new game</button></div></dialog>
   <dialog id="import-dialog" aria-labelledby="import-title">
     <h2 id="import-title">Import a game</h2><p>Paste standard or piece-upgrade PGN, or choose a .pgn file.</p>

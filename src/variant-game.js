@@ -10,7 +10,7 @@ import currentVariantConfig from '../variants/levelup-v5.ini';
 import designOptions from './design-options.js';
 import profileFen from './profile-fen.js';
 
-const { PLAYABLE_PROFILE, PLAYABLE_PROFILES, EXPERIMENTAL_VARIANTS, getPlayableProfile, isExperimentalVariant, getProfileSnapshot, pieceInfoForProfile, encodeProfileSnapshot, decodeProfileSnapshot } = designOptions;
+const { PLAYABLE_PROFILE, PLAYABLE_PROFILES, EXPERIMENTAL_VARIANTS, getPlayableProfile, isExperimentalVariant, isGatedProfile, getProfileSnapshot, pieceInfoForProfile, encodeProfileSnapshot, decodeProfileSnapshot } = designOptions;
 const { checkedBoard, pocketLetters } = profileFen;
 
 export const VARIANT = 'levelup-knight';
@@ -269,7 +269,8 @@ export class VariantGame {
     const pieces = boardPieces(before);
     const at = location => pieces[8 - Number(location[1])][location.charCodeAt(0) - 97];
     return this._board.legalMoves().split(' ').filter(Boolean)
-      .filter(uci => square === undefined || uci.slice(0, 2) === square)
+      .filter(uci => square === undefined || (isGatedProfile(this.profile) && /^O-O/.test(this._board.sanMove(uci))
+        ? square === (this.turn() === 'w' ? 'e1' : 'e8') : uci.slice(0, 2) === square))
       .filter(uci => drop === undefined || uci[1] === '@' && uci[0].toLowerCase() === drop.toLowerCase())
       .map(uci => {
         const san = this._board.sanMove(uci);
@@ -278,20 +279,25 @@ export class VariantGame {
           const type = uci[0].toLowerCase();
           return { color: this.turn(), piece: type, from: type + '@', to: uci.slice(2, 4), drop: type, uci, san, before, flags: 'd' };
         }
-        const from = uci.slice(0, 2);
-        const to = uci.slice(2, 4);
+        const rawFrom = uci.slice(0, 2), rawTo = uci.slice(2, 4);
+        const castling = /^O-O/.test(san);
+        const gated = isGatedProfile(this.profile) && uci.length === 5 && this.profile.roles.reserveTypes.includes(uci[4]);
+        const from = castling ? 'e' + (this.turn() === 'w' ? '1' : '8') : rawFrom;
+        const to = castling ? (/^O-O-O/.test(san) ? 'c' : 'g') + from[1] : rawTo;
         const piece = at(from);
-        let captured = at(to);
-        const promotion = uci[4];
-        const enPassant = !captured && this._board.isCapture(uci);
+        let captured = castling ? undefined : at(to);
+        const promotion = gated ? undefined : uci[4];
+        const enPassant = !castling && !captured && this._board.isCapture(uci);
         if (enPassant) captured = enPassantVictim(this._board, uci, pieces, piece.color);
         let flags = captured ? 'c' : 'n';
         if (enPassant) flags = 'e';
         else if (/^O-O/.test(san)) flags = /^O-O-O/.test(san) ? 'q' : 'k';
         else if (piece.type === 'p' && Math.abs(Number(from[1]) - Number(to[1])) === 2) flags = 'b';
         if (promotion) flags = flags.replace('n', '') + 'p';
+        if (gated) flags += 'g';
         return {
           color: piece.color, piece: piece.type, from, to, uci, san, before, flags,
+          ...(gated ? { gate: uci[4], gateSquare: rawFrom } : {}),
           ...(promotion ? { promotion } : {}),
           ...(captured ? { captured: captured.type } : {}),
         };
@@ -302,7 +308,10 @@ export class VariantGame {
     const legal = this.moves({ verbose: true });
     const move = typeof request === 'string'
       ? legal.find(candidate => candidate.san === canonicalSan(request) || candidate.uci === request)
-      : legal.find(candidate => (request?.drop ? candidate.drop === request.drop.toLowerCase() : candidate.from === request?.from) && candidate.to === request?.to && candidate.promotion === request?.promotion);
+      : typeof request?.uci === 'string' ? legal.find(candidate => candidate.uci === request.uci)
+        : legal.find(candidate => (request?.drop ? candidate.drop === request.drop.toLowerCase() : candidate.from === request?.from)
+          && candidate.to === request?.to && candidate.promotion === request?.promotion && candidate.gate === request?.gate
+          && (request?.gateSquare === undefined || candidate.gateSquare === request.gateSquare));
     if (!move) throw new Error('That move is not legal in this position.');
     const uci = move.uci;
     if (!this._board.push(uci)) throw new Error('The upgrade rules rejected that move.');

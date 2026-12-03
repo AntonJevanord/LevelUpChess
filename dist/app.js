@@ -39855,6 +39855,8523 @@
     }
   });
 
+  // src/playable-v19-gated-launch-profile.json
+  var require_playable_v19_gated_launch_profile = __commonJS({
+    "src/playable-v19-gated-launch-profile.json"(exports, module) {
+      module.exports = {
+        schemaVersion: 1,
+        variant: "levelup-gated-aa42fefbdca54126f693",
+        config: "# Dynamic experiment profile. Meanings belong to the archived registry.\n[levelup-gated-aa42fefbdca54126f693:chess]\ncustomPiece1 = a:FimfnD\ncustomPiece2 = c:BvN\ncustomPiece3 = d:N0\ncustomPiece4 = e:BsW\ncustomPiece5 = f:NAD\ncustomPiece6 = g:NW\ncustomPiece7 = h:bhNfK2\ncustomPiece8 = u:QN\ncustomPiece9 = i:fmW2fceF2\ncustomPiece10 = j:mRcfB\ncustomPiece11 = o:KfBbR\ncustomPiece12 = l:ifmnDmfWfceFsR\ncustomPiece13 = s:QfsN\ncustomPiece14 = t:QsDsNA\ncustomPiece15 = v:RceF\ncustomPiece16 = w:RmFmDmAmHmGmNmCmZ\ncustomPiece18 = x:RfB\ncustomPiece22 = m:BsR2nsN\npieceValueMg = e:1277 c:1506 m:1858 o:1722 a:373 h:717 f:1663 d:1203 g:984 i:189 j:762 l:773 s:2771 t:3738 u:3738 v:1584 w:1904 x:1904\npieceValueEg = e:1252 c:1506 m:1903 o:1816 a:416 h:772 f:1877 d:1352 g:1105 i:206 j:808 l:808 s:2833 t:4155 u:3875 v:1636 w:1959 x:1932\npieceToCharTable = -\ncastlingRookPiece = rvwx\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\npawnTypes = pijl\nenPassantTypes = pijl\npromotionPieceTypes = nbrq\n# Finite nonroyal Seirawan grants: optional same-turn gates; captures disappear.\ntwoBoards = false\npieceDrops = false\ncapturesToHand = false\nmustDrop = false\ndropChecks = false\ndropRegionWhite = *1\ndropRegionBlack = *8\nstartFen = rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1\n\n# Checking gates are legal; dropChecks=false affects standalone drops only.\ngating = true\nseirawanGating = true\n",
+        registry: {
+          schemaVersion: 1,
+          definitions: [
+            {
+              id: "bishop.blue@3",
+              family: "bishop",
+              level: 1,
+              revision: 3,
+              movement: "BsW",
+              legacyType: "e",
+              legacySlot: 4,
+              placement: "replace",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "bishop.orange@2",
+              family: "bishop",
+              level: 2,
+              revision: 2,
+              movement: "BvN",
+              legacyType: "c",
+              legacySlot: 2,
+              placement: "replace",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "bishop.purple@13",
+              family: "bishop",
+              level: 3,
+              revision: 13,
+              movement: "BsR2nsN",
+              legacyType: "m",
+              legacySlot: 22,
+              placement: "replace",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              }
+            },
+            {
+              id: "king.grant-six-directional-slider@1",
+              family: "king",
+              level: 6,
+              revision: 1,
+              movement: "KfBbR",
+              legacyType: "o",
+              legacySlot: 11,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "king.roster-revision-selected-a-l1@1",
+              family: "king",
+              level: 1,
+              revision: 1,
+              movement: "FimfnD",
+              legacyType: "a",
+              legacySlot: 1,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "king.roster-revision-selected-h-l4@1",
+              family: "king",
+              level: 4,
+              revision: 1,
+              movement: "bhNfK2",
+              legacyType: "h",
+              legacySlot: 7,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "knight.level3-nad@1",
+              family: "knight",
+              level: 3,
+              revision: 1,
+              movement: "NAD",
+              legacyType: "f",
+              legacySlot: 5,
+              placement: "replace",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "knight.nightrider-level2@1",
+              family: "knight",
+              level: 2,
+              revision: 1,
+              movement: "N0",
+              legacyType: "d",
+              legacySlot: 3,
+              placement: "replace",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "knight.wazzap@1",
+              family: "knight",
+              level: 1,
+              revision: 1,
+              movement: "NW",
+              legacyType: "a",
+              legacySlot: 1,
+              placement: "replace",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "pawn.blue@5",
+              family: "pawn",
+              level: 1,
+              revision: 5,
+              movement: "fmW2fceF2",
+              legacyType: "e",
+              legacySlot: 4,
+              placement: "replace",
+              roles: {
+                pawn: true,
+                castlingRook: false,
+                enPassant: true
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "pawn.purple@13",
+              family: "pawn",
+              level: 3,
+              revision: 13,
+              movement: "mRcfB",
+              legacyType: "d",
+              legacySlot: 3,
+              placement: "replace",
+              roles: {
+                pawn: true,
+                castlingRook: false,
+                enPassant: true
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "pawn.rank-current@1",
+              family: "pawn",
+              level: 2,
+              revision: 1,
+              movement: "ifmnDmfWfceFsR",
+              legacyType: "a",
+              legacySlot: 1,
+              placement: "replace",
+              roles: {
+                pawn: true,
+                castlingRook: false,
+                enPassant: true
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "queen.level1-wide-forward-knight@1",
+              family: "queen",
+              level: 1,
+              revision: 1,
+              movement: "QfsN",
+              legacyType: "a",
+              legacySlot: 1,
+              placement: "replace",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "queen.level2-side-knight-side-dabbaba-alfil@1",
+              family: "queen",
+              level: 2,
+              revision: 1,
+              movement: "QsDsNA",
+              legacyType: "c",
+              legacySlot: 2,
+              placement: "replace",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "queen.purple@1",
+              family: "queen",
+              level: 3,
+              revision: 1,
+              movement: "QN",
+              legacyType: "u",
+              legacySlot: 8,
+              placement: "replace",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              }
+            },
+            {
+              id: "rook.blue@3",
+              family: "rook",
+              level: 1,
+              revision: 3,
+              movement: "RceF",
+              legacyType: "e",
+              legacySlot: 4,
+              placement: "replace",
+              roles: {
+                pawn: false,
+                castlingRook: true,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "rook.orange@2",
+              family: "rook",
+              level: 2,
+              revision: 2,
+              movement: "RmFmDmAmHmGmNmCmZ",
+              legacyType: "c",
+              legacySlot: 2,
+              placement: "replace",
+              roles: {
+                pawn: false,
+                castlingRook: true,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "rook.purple@10",
+              family: "rook",
+              level: 3,
+              revision: 10,
+              movement: "RfB",
+              legacyType: "x",
+              legacySlot: 18,
+              placement: "replace",
+              roles: {
+                pawn: false,
+                castlingRook: true,
+                enPassant: false
+              }
+            }
+          ],
+          allocations: [
+            {
+              id: "bishop.blue@3",
+              letter: "e",
+              slot: 4
+            },
+            {
+              id: "bishop.orange@2",
+              letter: "c",
+              slot: 2
+            },
+            {
+              id: "bishop.purple@13",
+              letter: "m",
+              slot: 22
+            },
+            {
+              id: "king.grant-six-directional-slider@1",
+              letter: "o",
+              slot: 11
+            },
+            {
+              id: "king.roster-revision-selected-a-l1@1",
+              letter: "a",
+              slot: 1
+            },
+            {
+              id: "king.roster-revision-selected-h-l4@1",
+              letter: "h",
+              slot: 7
+            },
+            {
+              id: "knight.level3-nad@1",
+              letter: "f",
+              slot: 5
+            },
+            {
+              id: "knight.nightrider-level2@1",
+              letter: "d",
+              slot: 3
+            },
+            {
+              id: "knight.wazzap@1",
+              letter: "g",
+              slot: 6
+            },
+            {
+              id: "pawn.blue@5",
+              letter: "i",
+              slot: 9
+            },
+            {
+              id: "pawn.purple@13",
+              letter: "j",
+              slot: 10
+            },
+            {
+              id: "pawn.rank-current@1",
+              letter: "l",
+              slot: 12
+            },
+            {
+              id: "queen.level1-wide-forward-knight@1",
+              letter: "s",
+              slot: 13
+            },
+            {
+              id: "queen.level2-side-knight-side-dabbaba-alfil@1",
+              letter: "t",
+              slot: 14
+            },
+            {
+              id: "queen.purple@1",
+              letter: "u",
+              slot: 8
+            },
+            {
+              id: "rook.blue@3",
+              letter: "v",
+              slot: 15
+            },
+            {
+              id: "rook.orange@2",
+              letter: "w",
+              slot: 16
+            },
+            {
+              id: "rook.purple@10",
+              letter: "x",
+              slot: 18
+            }
+          ],
+          hash: "ad27b20826980d0e847acb24a34b15d5746bf14253bbeade47823f0778ef56ae"
+        },
+        registryHash: "ad27b20826980d0e847acb24a34b15d5746bf14253bbeade47823f0778ef56ae",
+        hash: "b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0",
+        roles: {
+          pawnTypes: [
+            "p",
+            "i",
+            "j",
+            "l"
+          ],
+          enPassantTypes: [
+            "p",
+            "i",
+            "j",
+            "l"
+          ],
+          castlingRooks: [
+            "r",
+            "v",
+            "w",
+            "x"
+          ],
+          royalTypes: [
+            "k"
+          ],
+          initialPawnLeaps: {
+            p: 2,
+            l: 2
+          },
+          initialLandingLeaps: {},
+          reserveTypes: [
+            "a",
+            "h",
+            "o"
+          ],
+          seirawanGating: true,
+          gateHomeFamilies: {
+            p: "pawn",
+            n: "knight",
+            b: "bishop",
+            r: "rook",
+            q: "queen",
+            k: "king",
+            e: "bishop",
+            c: "bishop",
+            m: "bishop",
+            o: "king",
+            a: "king",
+            h: "king",
+            f: "knight",
+            d: "knight",
+            g: "knight",
+            i: "pawn",
+            j: "pawn",
+            l: "pawn",
+            s: "queen",
+            t: "queen",
+            u: "queen",
+            v: "rook",
+            w: "rook",
+            x: "rook"
+          }
+        },
+        definitionsByLetter: {
+          e: {
+            id: "bishop.blue@3",
+            family: "bishop",
+            level: 1,
+            revision: 3,
+            movement: "BsW",
+            legacyType: "e",
+            legacySlot: 4,
+            placement: "replace",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          c: {
+            id: "bishop.orange@2",
+            family: "bishop",
+            level: 2,
+            revision: 2,
+            movement: "BvN",
+            legacyType: "c",
+            legacySlot: 2,
+            placement: "replace",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          m: {
+            id: "bishop.purple@13",
+            family: "bishop",
+            level: 3,
+            revision: 13,
+            movement: "BsR2nsN",
+            legacyType: "m",
+            legacySlot: 22,
+            placement: "replace",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            }
+          },
+          o: {
+            id: "king.grant-six-directional-slider@1",
+            family: "king",
+            level: 6,
+            revision: 1,
+            movement: "KfBbR",
+            legacyType: "o",
+            legacySlot: 11,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          a: {
+            id: "king.roster-revision-selected-a-l1@1",
+            family: "king",
+            level: 1,
+            revision: 1,
+            movement: "FimfnD",
+            legacyType: "a",
+            legacySlot: 1,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          h: {
+            id: "king.roster-revision-selected-h-l4@1",
+            family: "king",
+            level: 4,
+            revision: 1,
+            movement: "bhNfK2",
+            legacyType: "h",
+            legacySlot: 7,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          f: {
+            id: "knight.level3-nad@1",
+            family: "knight",
+            level: 3,
+            revision: 1,
+            movement: "NAD",
+            legacyType: "f",
+            legacySlot: 5,
+            placement: "replace",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          d: {
+            id: "knight.nightrider-level2@1",
+            family: "knight",
+            level: 2,
+            revision: 1,
+            movement: "N0",
+            legacyType: "d",
+            legacySlot: 3,
+            placement: "replace",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          g: {
+            id: "knight.wazzap@1",
+            family: "knight",
+            level: 1,
+            revision: 1,
+            movement: "NW",
+            legacyType: "a",
+            legacySlot: 1,
+            placement: "replace",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          i: {
+            id: "pawn.blue@5",
+            family: "pawn",
+            level: 1,
+            revision: 5,
+            movement: "fmW2fceF2",
+            legacyType: "e",
+            legacySlot: 4,
+            placement: "replace",
+            roles: {
+              pawn: true,
+              castlingRook: false,
+              enPassant: true
+            },
+            inheritLegacyProbes: false
+          },
+          j: {
+            id: "pawn.purple@13",
+            family: "pawn",
+            level: 3,
+            revision: 13,
+            movement: "mRcfB",
+            legacyType: "d",
+            legacySlot: 3,
+            placement: "replace",
+            roles: {
+              pawn: true,
+              castlingRook: false,
+              enPassant: true
+            },
+            inheritLegacyProbes: false
+          },
+          l: {
+            id: "pawn.rank-current@1",
+            family: "pawn",
+            level: 2,
+            revision: 1,
+            movement: "ifmnDmfWfceFsR",
+            legacyType: "a",
+            legacySlot: 1,
+            placement: "replace",
+            roles: {
+              pawn: true,
+              castlingRook: false,
+              enPassant: true
+            },
+            inheritLegacyProbes: false
+          },
+          s: {
+            id: "queen.level1-wide-forward-knight@1",
+            family: "queen",
+            level: 1,
+            revision: 1,
+            movement: "QfsN",
+            legacyType: "a",
+            legacySlot: 1,
+            placement: "replace",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          t: {
+            id: "queen.level2-side-knight-side-dabbaba-alfil@1",
+            family: "queen",
+            level: 2,
+            revision: 1,
+            movement: "QsDsNA",
+            legacyType: "c",
+            legacySlot: 2,
+            placement: "replace",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          u: {
+            id: "queen.purple@1",
+            family: "queen",
+            level: 3,
+            revision: 1,
+            movement: "QN",
+            legacyType: "u",
+            legacySlot: 8,
+            placement: "replace",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            }
+          },
+          v: {
+            id: "rook.blue@3",
+            family: "rook",
+            level: 1,
+            revision: 3,
+            movement: "RceF",
+            legacyType: "e",
+            legacySlot: 4,
+            placement: "replace",
+            roles: {
+              pawn: false,
+              castlingRook: true,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          w: {
+            id: "rook.orange@2",
+            family: "rook",
+            level: 2,
+            revision: 2,
+            movement: "RmFmDmAmHmGmNmCmZ",
+            legacyType: "c",
+            legacySlot: 2,
+            placement: "replace",
+            roles: {
+              pawn: false,
+              castlingRook: true,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          x: {
+            id: "rook.purple@10",
+            family: "rook",
+            level: 3,
+            revision: 10,
+            movement: "RfB",
+            legacyType: "x",
+            legacySlot: 18,
+            placement: "replace",
+            roles: {
+              pawn: false,
+              castlingRook: true,
+              enPassant: false
+            }
+          }
+        },
+        capabilityProbes: [
+          {
+            name: "bishop.blue@3: White open movement and range",
+            fen: "8/7k/8/8/3E4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "bishop.blue@3: Black open movement and range",
+            fen: "k7/8/8/3e4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "bishop.blue@3: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPEPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "bishop.blue@3: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpepP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "bishop.orange@2: White open movement and range",
+            fen: "8/7k/8/8/3C4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "bishop.orange@2: Black open movement and range",
+            fen: "k7/8/8/3c4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "bishop.orange@2: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPCPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "bishop.orange@2: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpcpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "bishop.purple@13: White open movement and range",
+            fen: "8/7k/8/8/3M4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "bishop.purple@13: Black open movement and range",
+            fen: "k7/8/8/3m4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "bishop.purple@13: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPMPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "bishop.purple@13: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpmpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "bishop.purple@13: White first sideways leg blocks both wide knight directions",
+            fen: "8/7k/8/5p2/2PMP3/1p6/8/K7 w - - 0 1"
+          },
+          {
+            name: "bishop.purple@13: Black first sideways leg blocks both wide knight directions",
+            fen: "k7/8/1P6/2pmp3/5P2/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "bishop.purple@13: White second sideways square is not the lame knight leg",
+            fen: "8/7k/8/5p2/1P1M1P2/1p6/8/K7 w - - 0 1"
+          },
+          {
+            name: "bishop.purple@13: Black second sideways square is not the lame knight leg",
+            fen: "k7/8/1P6/1p1m1p2/5P2/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "bishop.purple@13: White enemy first leg can be captured sideways but blocks knight continuation",
+            fen: "8/7k/8/5p2/3Mp3/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "bishop.purple@13: Black enemy first leg can be captured sideways but blocks knight continuation",
+            fen: "k7/8/8/3mP3/5P2/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "bishop.purple@13: White horizontal slides retain a two-square clear limit",
+            fen: "8/7k/8/8/p2M1p2/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "bishop.purple@13: Black horizontal slides retain a two-square clear limit",
+            fen: "k7/8/8/P2m1P2/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.grant-six-directional-slider@1: White open movement and range",
+            fen: "8/7k/8/8/3O4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.grant-six-directional-slider@1: Black open movement and range",
+            fen: "k7/8/8/3o4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.grant-six-directional-slider@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPOPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.grant-six-directional-slider@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpopP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: White open movement and range",
+            fen: "8/7k/8/8/3A4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: Black open movement and range",
+            fen: "k7/8/8/3a4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPAPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpapP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: White initial movement across home-rank blockers",
+            fen: "8/7k/8/8/8/4p3/3P4/2PAP2K w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: Black initial movement across home-rank blockers",
+            fen: "2pap2k/3p4/4P3/8/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-h-l4@1: White open movement and range",
+            fen: "8/7k/8/8/3H4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-h-l4@1: Black open movement and range",
+            fen: "k7/8/8/3h4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-h-l4@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPHPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-h-l4@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PphpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "knight.level3-nad@1: White open movement and range",
+            fen: "8/7k/8/8/3F4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "knight.level3-nad@1: Black open movement and range",
+            fen: "k7/8/8/3f4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "knight.level3-nad@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPFPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "knight.level3-nad@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpfpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "knight.nightrider-level2@1: White open movement and range",
+            fen: "8/7k/8/8/3D4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "knight.nightrider-level2@1: Black open movement and range",
+            fen: "k7/8/8/3d4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "knight.nightrider-level2@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPDPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "knight.nightrider-level2@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpdpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "knight.wazzap@1: White open movement and range",
+            fen: "8/7k/8/8/3G4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "knight.wazzap@1: Black open movement and range",
+            fen: "k7/8/8/3g4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "knight.wazzap@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPGPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "knight.wazzap@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpgpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "pawn.blue@5: White open movement and range",
+            fen: "8/7k/8/8/3I4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "pawn.blue@5: Black open movement and range",
+            fen: "k7/8/8/3i4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "pawn.blue@5: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPIPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "pawn.blue@5: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpipP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "pawn.blue@5: White mandatory standard promotion",
+            fen: "8/1I6/7k/8/8/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "pawn.blue@5: Black mandatory standard promotion",
+            fen: "k7/8/8/8/8/7K/1i6/8 b - - 0 1"
+          },
+          {
+            name: "pawn.blue@5: White standard forward en passant capture",
+            fen: "7k/8/8/2Ip4/8/8/8/7K w - d6 0 1"
+          },
+          {
+            name: "pawn.blue@5: Black standard forward en passant capture",
+            fen: "7k/8/8/8/2iP4/8/8/7K b - d3 0 1"
+          },
+          {
+            name: "pawn.blue@5: White repeatable clear double advance and two-square forward captures",
+            fen: "7k/6p1/1p3p2/8/3I4/8/1p3p2/7K w - - 0 1"
+          },
+          {
+            name: "pawn.blue@5: Black repeatable clear double advance and two-square forward captures",
+            fen: "7k/1P3P2/8/3i4/8/1P3P2/6P1/7K b - - 0 1"
+          },
+          {
+            name: "pawn.blue@5: White both two-square paths stop at intermediate blockers",
+            fen: "7k/8/1p3p2/2PPP3/3I4/8/8/7K w - - 0 1"
+          },
+          {
+            name: "pawn.blue@5: Black both two-square paths stop at intermediate blockers",
+            fen: "7k/8/8/3i4/2ppp3/1P3P2/8/7K b - - 0 1"
+          },
+          {
+            name: "pawn.purple@13: White open movement and range",
+            fen: "8/7k/8/8/3J4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "pawn.purple@13: Black open movement and range",
+            fen: "k7/8/8/3j4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "pawn.purple@13: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPJPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "pawn.purple@13: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpjpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "pawn.purple@13: White mandatory standard promotion",
+            fen: "8/1J6/7k/8/8/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "pawn.purple@13: Black mandatory standard promotion",
+            fen: "k7/8/8/8/8/7K/1j6/8 b - - 0 1"
+          },
+          {
+            name: "pawn.purple@13: White standard forward en passant capture",
+            fen: "7k/8/8/2Jp4/8/8/8/7K w - d6 0 1"
+          },
+          {
+            name: "pawn.purple@13: Black standard forward en passant capture",
+            fen: "7k/8/8/8/2jP4/8/8/7K b - d3 0 1"
+          },
+          {
+            name: "pawn.purple@13: White unlimited forward captures but quiet-only backward movement",
+            fen: "7k/p5p1/8/8/3J4/8/1p3p2/7K w - - 0 1"
+          },
+          {
+            name: "pawn.purple@13: Black unlimited forward captures but quiet-only backward movement",
+            fen: "7k/1P3P2/8/3j4/8/8/P5P1/7K b - - 0 1"
+          },
+          {
+            name: "pawn.purple@13: White forward diagonal captures require a clear path",
+            fen: "7k/8/1p3p2/2P1P3/3J4/8/8/7K w - - 0 1"
+          },
+          {
+            name: "pawn.purple@13: Black forward diagonal captures require a clear path",
+            fen: "7k/8/8/3j4/2p1p3/1P3P2/8/7K b - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: White open movement and range",
+            fen: "8/7k/8/8/3L4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: Black open movement and range",
+            fen: "k7/8/8/3l4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPLPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PplpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: White initial movement across home-rank blockers",
+            fen: "8/7k/8/8/8/2pPp3/3L4/7K w - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: Black initial movement across home-rank blockers",
+            fen: "7k/3l4/2PpP3/8/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: White mandatory standard promotion",
+            fen: "8/1L6/7k/8/8/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: Black mandatory standard promotion",
+            fen: "k7/8/8/8/8/7K/1l6/8 b - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: White bracket capture directions versus quiet movement",
+            fen: "8/7k/4p3/2pppp2/2pLp3/1pppp3/2p5/7K w - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: Black bracket capture directions versus quiet movement",
+            fen: "7k/2P5/1PPPP3/2PlP3/2PPPP2/4P3/7K/8 b - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: White bracket jumps and sliding paths around friendly blockers",
+            fen: "8/7k/5p2/2PPP1p1/2PLP3/p1PPP3/1p6/7K w - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: Black bracket jumps and sliding paths around friendly blockers",
+            fen: "7k/1P6/P1ppp3/2plp3/2ppp1P1/5P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: White bracket clear home double and capture range",
+            fen: "8/7k/8/8/5p2/2p5/3L4/7K w - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: Black bracket clear home double and capture range",
+            fen: "7k/3l4/2P5/5P2/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: White bracket home double blocked on its intermediate square",
+            fen: "8/7k/8/8/8/3Pp3/3L4/7K w - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: Black bracket home double blocked on its intermediate square",
+            fen: "7k/3l4/3pP3/8/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: White bracket actual en passant removal or quiet overlapping visit",
+            fen: "7k/8/8/2Lp4/8/8/8/7K w - d6 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: Black bracket actual en passant removal or quiet overlapping visit",
+            fen: "7k/8/8/8/2lP4/8/8/7K b - d3 0 1"
+          },
+          {
+            name: "queen.level1-wide-forward-knight@1: White open movement and range",
+            fen: "8/7k/8/8/3S4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "queen.level1-wide-forward-knight@1: Black open movement and range",
+            fen: "k7/8/8/3s4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "queen.level1-wide-forward-knight@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPSPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "queen.level1-wide-forward-knight@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpspP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "queen.level2-side-knight-side-dabbaba-alfil@1: White open movement and range",
+            fen: "8/7k/8/8/3T4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "queen.level2-side-knight-side-dabbaba-alfil@1: Black open movement and range",
+            fen: "k7/8/8/3t4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "queen.level2-side-knight-side-dabbaba-alfil@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPTPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "queen.level2-side-knight-side-dabbaba-alfil@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PptpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "queen.purple@1: White open movement and range",
+            fen: "8/7k/8/8/3U4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "queen.purple@1: Black open movement and range",
+            fen: "k7/8/8/3u4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "queen.purple@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPUPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "queen.purple@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpupP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "rook.blue@3: White open movement and range",
+            fen: "8/7k/8/8/3V4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "rook.blue@3: Black open movement and range",
+            fen: "k7/8/8/3v4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "rook.blue@3: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPVPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "rook.blue@3: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpvpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "rook.blue@3: White both castling sides",
+            fen: "4k3/8/8/8/8/8/8/V3K2V w KQ - 0 1"
+          },
+          {
+            name: "rook.blue@3: Black both castling sides",
+            fen: "v3k2v/8/8/8/8/8/8/4K3 b kq - 0 1"
+          },
+          {
+            name: "rook.orange@2: White open movement and range",
+            fen: "8/7k/8/8/3W4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "rook.orange@2: Black open movement and range",
+            fen: "k7/8/8/3w4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "rook.orange@2: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPWPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "rook.orange@2: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpwpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "rook.orange@2: White both castling sides",
+            fen: "4k3/8/8/8/8/8/8/W3K2W w KQ - 0 1"
+          },
+          {
+            name: "rook.orange@2: Black both castling sides",
+            fen: "w3k2w/8/8/8/8/8/8/4K3 b kq - 0 1"
+          },
+          {
+            name: "rook.purple@10: White open movement and range",
+            fen: "8/7k/8/8/3X4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "rook.purple@10: Black open movement and range",
+            fen: "k7/8/8/3x4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "rook.purple@10: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPXPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "rook.purple@10: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpxpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "rook.purple@10: White forward and backward diagonal ranges",
+            fen: "8/p5pk/8/8/3X4/8/1p3p2/K7 w - - 0 1"
+          },
+          {
+            name: "rook.purple@10: Black forward and backward diagonal ranges",
+            fen: "k7/1P3P2/8/3x4/8/8/P5PK/8 b - - 0 1"
+          },
+          {
+            name: "rook.purple@10: White diagonal slides cannot cross blockers",
+            fen: "8/7k/5p2/4P3/3X4/2p5/1p6/K7 w - - 0 1"
+          },
+          {
+            name: "rook.purple@10: Black diagonal slides cannot cross blockers",
+            fen: "k7/1P6/2P5/3x4/4p3/5P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "rook.purple@10: White both castling sides",
+            fen: "4k3/8/8/8/8/8/8/X3K2X w KQ - 0 1"
+          },
+          {
+            name: "rook.purple@10: Black both castling sides",
+            fen: "x3k2x/8/8/8/8/8/8/4K3 b kq - 0 1"
+          },
+          {
+            name: "ordinary White king castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R w KQkq - 0 1"
+          },
+          {
+            name: "ordinary Black king castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R b KQkq - 0 1"
+          },
+          {
+            name: "king.grant-six-directional-slider@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[O] w B - 0 1"
+          },
+          {
+            name: "king.grant-six-directional-slider@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[o] b b - 0 1"
+          },
+          {
+            name: "king.grant-six-directional-slider@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Oo] w KQkq - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[A] w B - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[a] b b - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Aa] w KQkq - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-h-l4@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[H] w B - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-h-l4@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[h] b b - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-h-l4@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Hh] w KQkq - 0 1"
+          }
+        ],
+        evaluation: {
+          pieceValues: {
+            "bishop.blue@3": {
+              mg: 1277,
+              eg: 1252
+            },
+            "bishop.orange@2": {
+              mg: 1506,
+              eg: 1506
+            },
+            "bishop.purple@13": {
+              mg: 1858,
+              eg: 1903
+            },
+            "king.grant-six-directional-slider@1": {
+              mg: 1722,
+              eg: 1816
+            },
+            "king.roster-revision-selected-a-l1@1": {
+              mg: 373,
+              eg: 416
+            },
+            "king.roster-revision-selected-h-l4@1": {
+              mg: 717,
+              eg: 772
+            },
+            "knight.level3-nad@1": {
+              mg: 1663,
+              eg: 1877
+            },
+            "knight.nightrider-level2@1": {
+              mg: 1203,
+              eg: 1352
+            },
+            "knight.wazzap@1": {
+              mg: 984,
+              eg: 1105
+            },
+            "pawn.blue@5": {
+              mg: 189,
+              eg: 206
+            },
+            "pawn.purple@13": {
+              mg: 762,
+              eg: 808
+            },
+            "pawn.rank-current@1": {
+              mg: 773,
+              eg: 808
+            },
+            "queen.level1-wide-forward-knight@1": {
+              mg: 2771,
+              eg: 2833
+            },
+            "queen.level2-side-knight-side-dabbaba-alfil@1": {
+              mg: 3738,
+              eg: 4155
+            },
+            "queen.purple@1": {
+              mg: 3738,
+              eg: 3875
+            },
+            "rook.blue@3": {
+              mg: 1584,
+              eg: 1636
+            },
+            "rook.orange@2": {
+              mg: 1904,
+              eg: 1959
+            },
+            "rook.purple@10": {
+              mg: 1904,
+              eg: 1932
+            }
+          }
+        },
+        deployment: {
+          id: "levelup-seirawan-grants-001",
+          originalBackRankOnly: true,
+          optionalOnDeparture: true,
+          standaloneDrops: false,
+          capturesToHand: false,
+          checkingGates: true,
+          oneGrantPerArmy: true,
+          ordinaryRoyalKing: true,
+          forcedOpeningMoves: 0
+        },
+        presentation: {
+          "pawn.blue@5": {
+            name: "Strider",
+            accent: "blue",
+            status: "accepted"
+          },
+          "knight.wazzap@1": {
+            name: "Cavalier",
+            accent: "blue",
+            status: "accepted"
+          },
+          "bishop.blue@3": {
+            name: "Acolyte",
+            accent: "blue",
+            status: "accepted"
+          },
+          "rook.blue@3": {
+            name: "Halberdier",
+            accent: "blue",
+            status: "accepted"
+          },
+          "queen.level1-wide-forward-knight@1": {
+            name: "Duchess",
+            accent: "blue",
+            status: "accepted"
+          },
+          "pawn.rank-current@1": {
+            name: "Flanker",
+            accent: "orange",
+            status: "accepted"
+          },
+          "knight.nightrider-level2@1": {
+            name: "Nightrider",
+            accent: "orange",
+            status: "accepted"
+          },
+          "bishop.orange@2": {
+            name: "Prelate",
+            accent: "orange",
+            status: "accepted"
+          },
+          "rook.orange@2": {
+            name: "Wayfarer",
+            accent: "orange",
+            status: "accepted"
+          },
+          "queen.level2-side-knight-side-dabbaba-alfil@1": {
+            name: "Matriarch",
+            accent: "orange",
+            status: "accepted"
+          },
+          "pawn.purple@13": {
+            name: "Ranger",
+            accent: "purple",
+            status: "accepted"
+          },
+          "knight.level3-nad@1": {
+            name: "Pegasus",
+            accent: "purple",
+            status: "accepted"
+          },
+          "bishop.purple@13": {
+            name: "Crusader",
+            accent: "purple",
+            status: "accepted"
+          },
+          "rook.purple@10": {
+            name: "Vanguard",
+            accent: "purple",
+            status: "accepted"
+          },
+          "queen.purple@1": {
+            name: "Amazon",
+            accent: "purple",
+            status: "accepted"
+          },
+          "king.roster-revision-selected-a-l1@1": {
+            name: "Vizier",
+            accent: "blue",
+            status: "working"
+          },
+          "king.roster-revision-selected-h-l4@1": {
+            name: "Manticore",
+            accent: "orange",
+            status: "working"
+          },
+          "king.grant-six-directional-slider@1": {
+            name: "Chimera",
+            accent: "purple",
+            status: "working"
+          }
+        },
+        libraryId: "v19-gated-launch"
+      };
+    }
+  });
+
+  // src/playable-v19-gated-level1-profile.json
+  var require_playable_v19_gated_level1_profile = __commonJS({
+    "src/playable-v19-gated-level1-profile.json"(exports, module) {
+      module.exports = {
+        schemaVersion: 1,
+        variant: "levelup-gated-53d9ab0f5af82da13b60",
+        config: "# Dynamic experiment profile. Meanings belong to the archived registry.\n[levelup-gated-53d9ab0f5af82da13b60:chess]\ncustomPiece1 = a:FimfnD\ncustomPiece2 = c:fsNbNfD\ncustomPiece3 = d:NW\ncustomPiece4 = e:BsW\ncustomPiece5 = f:fmW2fceF2\ncustomPiece6 = g:WD\ncustomPiece7 = h:bhNfK2\ncustomPiece8 = i:QfsN\ncustomPiece9 = j:RceF\ncustomPiece10 = m:KD\ncustomPiece11 = o:KfBbR\ncustomPiece14 = u:KN\ncustomPiece15 = v:BN\ncustomPiece17 = x:Q\npieceValueMg = e:1277 o:1722 a:373 c:470 g:773 h:717 m:1203 u:1663 v:1987 x:2590 d:984 f:189 i:2771 j:1584\npieceValueEg = e:1252 o:1816 a:416 c:525 g:866 h:772 m:1352 u:1877 v:2042 x:2590 d:1105 f:206 i:2833 j:1636\npieceToCharTable = -\ncastlingRookPiece = rj\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\npawnTypes = pf\nenPassantTypes = pf\npromotionPieceTypes = nbrq\n# Finite nonroyal Seirawan grants: optional same-turn gates; captures disappear.\ntwoBoards = false\npieceDrops = false\ncapturesToHand = false\nmustDrop = false\ndropChecks = false\ndropRegionWhite = *1\ndropRegionBlack = *8\nstartFen = rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1\n\n# Checking gates are legal; dropChecks=false affects standalone drops only.\ngating = true\nseirawanGating = true\n",
+        registry: {
+          schemaVersion: 1,
+          definitions: [
+            {
+              id: "bishop.blue@3",
+              family: "bishop",
+              level: 1,
+              revision: 3,
+              movement: "BsW",
+              legacyType: "e",
+              legacySlot: 4,
+              placement: "replace",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "king.grant-six-directional-slider@1",
+              family: "king",
+              level: 6,
+              revision: 1,
+              movement: "KfBbR",
+              legacyType: "o",
+              legacySlot: 11,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "king.roster-revision-selected-a-l1@1",
+              family: "king",
+              level: 1,
+              revision: 1,
+              movement: "FimfnD",
+              legacyType: "a",
+              legacySlot: 1,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "king.roster-revision-selected-e-l2@1",
+              family: "king",
+              level: 2,
+              revision: 1,
+              movement: "fsNbNfD",
+              legacyType: "e",
+              legacySlot: 4,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "king.roster-revision-selected-g-l3@1",
+              family: "king",
+              level: 3,
+              revision: 1,
+              movement: "WD",
+              legacyType: "g",
+              legacySlot: 6,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "king.roster-revision-selected-h-l4@1",
+              family: "king",
+              level: 4,
+              revision: 1,
+              movement: "bhNfK2",
+              legacyType: "h",
+              legacySlot: 7,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "king.roster-revision-selected-m-l5@1",
+              family: "king",
+              level: 5,
+              revision: 1,
+              movement: "KD",
+              legacyType: "m",
+              legacySlot: 10,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "king.roster-revision-selected-u-l7@1",
+              family: "king",
+              level: 7,
+              revision: 1,
+              movement: "KN",
+              legacyType: "u",
+              legacySlot: 14,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "king.roster-revision-selected-v-l8@1",
+              family: "king",
+              level: 8,
+              revision: 1,
+              movement: "BN",
+              legacyType: "v",
+              legacySlot: 15,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "king.roster-revision-selected-x-l9@1",
+              family: "king",
+              level: 9,
+              revision: 1,
+              movement: "Q",
+              legacyType: "x",
+              legacySlot: 17,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "knight.wazzap@1",
+              family: "knight",
+              level: 1,
+              revision: 1,
+              movement: "NW",
+              legacyType: "a",
+              legacySlot: 1,
+              placement: "replace",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "pawn.blue@5",
+              family: "pawn",
+              level: 1,
+              revision: 5,
+              movement: "fmW2fceF2",
+              legacyType: "e",
+              legacySlot: 4,
+              placement: "replace",
+              roles: {
+                pawn: true,
+                castlingRook: false,
+                enPassant: true
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "queen.level1-wide-forward-knight@1",
+              family: "queen",
+              level: 1,
+              revision: 1,
+              movement: "QfsN",
+              legacyType: "a",
+              legacySlot: 1,
+              placement: "replace",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "rook.blue@3",
+              family: "rook",
+              level: 1,
+              revision: 3,
+              movement: "RceF",
+              legacyType: "e",
+              legacySlot: 4,
+              placement: "replace",
+              roles: {
+                pawn: false,
+                castlingRook: true,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            }
+          ],
+          allocations: [
+            {
+              id: "bishop.blue@3",
+              letter: "e",
+              slot: 4
+            },
+            {
+              id: "king.grant-six-directional-slider@1",
+              letter: "o",
+              slot: 11
+            },
+            {
+              id: "king.roster-revision-selected-a-l1@1",
+              letter: "a",
+              slot: 1
+            },
+            {
+              id: "king.roster-revision-selected-e-l2@1",
+              letter: "c",
+              slot: 2
+            },
+            {
+              id: "king.roster-revision-selected-g-l3@1",
+              letter: "g",
+              slot: 6
+            },
+            {
+              id: "king.roster-revision-selected-h-l4@1",
+              letter: "h",
+              slot: 7
+            },
+            {
+              id: "king.roster-revision-selected-m-l5@1",
+              letter: "m",
+              slot: 10
+            },
+            {
+              id: "king.roster-revision-selected-u-l7@1",
+              letter: "u",
+              slot: 14
+            },
+            {
+              id: "king.roster-revision-selected-v-l8@1",
+              letter: "v",
+              slot: 15
+            },
+            {
+              id: "king.roster-revision-selected-x-l9@1",
+              letter: "x",
+              slot: 17
+            },
+            {
+              id: "knight.wazzap@1",
+              letter: "d",
+              slot: 3
+            },
+            {
+              id: "pawn.blue@5",
+              letter: "f",
+              slot: 5
+            },
+            {
+              id: "queen.level1-wide-forward-knight@1",
+              letter: "i",
+              slot: 8
+            },
+            {
+              id: "rook.blue@3",
+              letter: "j",
+              slot: 9
+            }
+          ],
+          hash: "178186b73e3bf646ebc9e183a7caba04b69c411c72ff06e0eba9253d91e9f2ee"
+        },
+        registryHash: "178186b73e3bf646ebc9e183a7caba04b69c411c72ff06e0eba9253d91e9f2ee",
+        hash: "7f157403d49dabcf2357dcd7066c7230a581b5d7e7273cc0f5cc404f88301bb9",
+        roles: {
+          pawnTypes: [
+            "p",
+            "f"
+          ],
+          enPassantTypes: [
+            "p",
+            "f"
+          ],
+          castlingRooks: [
+            "r",
+            "j"
+          ],
+          royalTypes: [
+            "k"
+          ],
+          initialPawnLeaps: {
+            p: 2
+          },
+          initialLandingLeaps: {},
+          reserveTypes: [
+            "a",
+            "c",
+            "g",
+            "h",
+            "m",
+            "o",
+            "u",
+            "v",
+            "x"
+          ],
+          seirawanGating: true,
+          gateHomeFamilies: {
+            p: "pawn",
+            n: "knight",
+            b: "bishop",
+            r: "rook",
+            q: "queen",
+            k: "king",
+            e: "bishop",
+            o: "king",
+            a: "king",
+            c: "king",
+            g: "king",
+            h: "king",
+            m: "king",
+            u: "king",
+            v: "king",
+            x: "king",
+            d: "knight",
+            f: "pawn",
+            i: "queen",
+            j: "rook"
+          }
+        },
+        definitionsByLetter: {
+          e: {
+            id: "bishop.blue@3",
+            family: "bishop",
+            level: 1,
+            revision: 3,
+            movement: "BsW",
+            legacyType: "e",
+            legacySlot: 4,
+            placement: "replace",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          o: {
+            id: "king.grant-six-directional-slider@1",
+            family: "king",
+            level: 6,
+            revision: 1,
+            movement: "KfBbR",
+            legacyType: "o",
+            legacySlot: 11,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          a: {
+            id: "king.roster-revision-selected-a-l1@1",
+            family: "king",
+            level: 1,
+            revision: 1,
+            movement: "FimfnD",
+            legacyType: "a",
+            legacySlot: 1,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          c: {
+            id: "king.roster-revision-selected-e-l2@1",
+            family: "king",
+            level: 2,
+            revision: 1,
+            movement: "fsNbNfD",
+            legacyType: "e",
+            legacySlot: 4,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          g: {
+            id: "king.roster-revision-selected-g-l3@1",
+            family: "king",
+            level: 3,
+            revision: 1,
+            movement: "WD",
+            legacyType: "g",
+            legacySlot: 6,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          h: {
+            id: "king.roster-revision-selected-h-l4@1",
+            family: "king",
+            level: 4,
+            revision: 1,
+            movement: "bhNfK2",
+            legacyType: "h",
+            legacySlot: 7,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          m: {
+            id: "king.roster-revision-selected-m-l5@1",
+            family: "king",
+            level: 5,
+            revision: 1,
+            movement: "KD",
+            legacyType: "m",
+            legacySlot: 10,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          u: {
+            id: "king.roster-revision-selected-u-l7@1",
+            family: "king",
+            level: 7,
+            revision: 1,
+            movement: "KN",
+            legacyType: "u",
+            legacySlot: 14,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          v: {
+            id: "king.roster-revision-selected-v-l8@1",
+            family: "king",
+            level: 8,
+            revision: 1,
+            movement: "BN",
+            legacyType: "v",
+            legacySlot: 15,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          x: {
+            id: "king.roster-revision-selected-x-l9@1",
+            family: "king",
+            level: 9,
+            revision: 1,
+            movement: "Q",
+            legacyType: "x",
+            legacySlot: 17,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          d: {
+            id: "knight.wazzap@1",
+            family: "knight",
+            level: 1,
+            revision: 1,
+            movement: "NW",
+            legacyType: "a",
+            legacySlot: 1,
+            placement: "replace",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          f: {
+            id: "pawn.blue@5",
+            family: "pawn",
+            level: 1,
+            revision: 5,
+            movement: "fmW2fceF2",
+            legacyType: "e",
+            legacySlot: 4,
+            placement: "replace",
+            roles: {
+              pawn: true,
+              castlingRook: false,
+              enPassant: true
+            },
+            inheritLegacyProbes: false
+          },
+          i: {
+            id: "queen.level1-wide-forward-knight@1",
+            family: "queen",
+            level: 1,
+            revision: 1,
+            movement: "QfsN",
+            legacyType: "a",
+            legacySlot: 1,
+            placement: "replace",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          j: {
+            id: "rook.blue@3",
+            family: "rook",
+            level: 1,
+            revision: 3,
+            movement: "RceF",
+            legacyType: "e",
+            legacySlot: 4,
+            placement: "replace",
+            roles: {
+              pawn: false,
+              castlingRook: true,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          }
+        },
+        capabilityProbes: [
+          {
+            name: "bishop.blue@3: White open movement and range",
+            fen: "8/7k/8/8/3E4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "bishop.blue@3: Black open movement and range",
+            fen: "k7/8/8/3e4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "bishop.blue@3: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPEPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "bishop.blue@3: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpepP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.grant-six-directional-slider@1: White open movement and range",
+            fen: "8/7k/8/8/3O4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.grant-six-directional-slider@1: Black open movement and range",
+            fen: "k7/8/8/3o4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.grant-six-directional-slider@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPOPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.grant-six-directional-slider@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpopP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: White open movement and range",
+            fen: "8/7k/8/8/3A4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: Black open movement and range",
+            fen: "k7/8/8/3a4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPAPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpapP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: White initial movement across home-rank blockers",
+            fen: "8/7k/8/8/8/4p3/3P4/2PAP2K w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: Black initial movement across home-rank blockers",
+            fen: "2pap2k/3p4/4P3/8/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-e-l2@1: White open movement and range",
+            fen: "8/7k/8/8/3C4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-e-l2@1: Black open movement and range",
+            fen: "k7/8/8/3c4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-e-l2@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPCPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-e-l2@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpcpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-g-l3@1: White open movement and range",
+            fen: "8/7k/8/8/3G4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-g-l3@1: Black open movement and range",
+            fen: "k7/8/8/3g4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-g-l3@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPGPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-g-l3@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpgpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-h-l4@1: White open movement and range",
+            fen: "8/7k/8/8/3H4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-h-l4@1: Black open movement and range",
+            fen: "k7/8/8/3h4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-h-l4@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPHPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-h-l4@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PphpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-m-l5@1: White open movement and range",
+            fen: "8/7k/8/8/3M4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-m-l5@1: Black open movement and range",
+            fen: "k7/8/8/3m4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-m-l5@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPMPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-m-l5@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpmpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-u-l7@1: White open movement and range",
+            fen: "8/7k/8/8/3U4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-u-l7@1: Black open movement and range",
+            fen: "k7/8/8/3u4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-u-l7@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPUPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-u-l7@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpupP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-v-l8@1: White open movement and range",
+            fen: "8/7k/8/8/3V4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-v-l8@1: Black open movement and range",
+            fen: "k7/8/8/3v4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-v-l8@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPVPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-v-l8@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpvpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-x-l9@1: White open movement and range",
+            fen: "8/7k/8/8/3X4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-x-l9@1: Black open movement and range",
+            fen: "k7/8/8/3x4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-x-l9@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPXPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-x-l9@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpxpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "knight.wazzap@1: White open movement and range",
+            fen: "8/7k/8/8/3D4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "knight.wazzap@1: Black open movement and range",
+            fen: "k7/8/8/3d4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "knight.wazzap@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPDPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "knight.wazzap@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpdpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "pawn.blue@5: White open movement and range",
+            fen: "8/7k/8/8/3F4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "pawn.blue@5: Black open movement and range",
+            fen: "k7/8/8/3f4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "pawn.blue@5: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPFPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "pawn.blue@5: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpfpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "pawn.blue@5: White mandatory standard promotion",
+            fen: "8/1F6/7k/8/8/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "pawn.blue@5: Black mandatory standard promotion",
+            fen: "k7/8/8/8/8/7K/1f6/8 b - - 0 1"
+          },
+          {
+            name: "pawn.blue@5: White standard forward en passant capture",
+            fen: "7k/8/8/2Fp4/8/8/8/7K w - d6 0 1"
+          },
+          {
+            name: "pawn.blue@5: Black standard forward en passant capture",
+            fen: "7k/8/8/8/2fP4/8/8/7K b - d3 0 1"
+          },
+          {
+            name: "pawn.blue@5: White repeatable clear double advance and two-square forward captures",
+            fen: "7k/6p1/1p3p2/8/3F4/8/1p3p2/7K w - - 0 1"
+          },
+          {
+            name: "pawn.blue@5: Black repeatable clear double advance and two-square forward captures",
+            fen: "7k/1P3P2/8/3f4/8/1P3P2/6P1/7K b - - 0 1"
+          },
+          {
+            name: "pawn.blue@5: White both two-square paths stop at intermediate blockers",
+            fen: "7k/8/1p3p2/2PPP3/3F4/8/8/7K w - - 0 1"
+          },
+          {
+            name: "pawn.blue@5: Black both two-square paths stop at intermediate blockers",
+            fen: "7k/8/8/3f4/2ppp3/1P3P2/8/7K b - - 0 1"
+          },
+          {
+            name: "queen.level1-wide-forward-knight@1: White open movement and range",
+            fen: "8/7k/8/8/3I4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "queen.level1-wide-forward-knight@1: Black open movement and range",
+            fen: "k7/8/8/3i4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "queen.level1-wide-forward-knight@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPIPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "queen.level1-wide-forward-knight@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpipP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "rook.blue@3: White open movement and range",
+            fen: "8/7k/8/8/3J4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "rook.blue@3: Black open movement and range",
+            fen: "k7/8/8/3j4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "rook.blue@3: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPJPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "rook.blue@3: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpjpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "rook.blue@3: White both castling sides",
+            fen: "4k3/8/8/8/8/8/8/J3K2J w KQ - 0 1"
+          },
+          {
+            name: "rook.blue@3: Black both castling sides",
+            fen: "j3k2j/8/8/8/8/8/8/4K3 b kq - 0 1"
+          },
+          {
+            name: "ordinary White king castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R w KQkq - 0 1"
+          },
+          {
+            name: "ordinary Black king castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R b KQkq - 0 1"
+          },
+          {
+            name: "king.grant-six-directional-slider@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[O] w B - 0 1"
+          },
+          {
+            name: "king.grant-six-directional-slider@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[o] b b - 0 1"
+          },
+          {
+            name: "king.grant-six-directional-slider@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Oo] w KQkq - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[A] w B - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[a] b b - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Aa] w KQkq - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-e-l2@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[C] w B - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-e-l2@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[c] b b - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-e-l2@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Cc] w KQkq - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-g-l3@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[G] w B - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-g-l3@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[g] b b - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-g-l3@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Gg] w KQkq - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-h-l4@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[H] w B - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-h-l4@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[h] b b - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-h-l4@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Hh] w KQkq - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-m-l5@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[M] w B - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-m-l5@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[m] b b - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-m-l5@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Mm] w KQkq - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-u-l7@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[U] w B - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-u-l7@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[u] b b - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-u-l7@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Uu] w KQkq - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-v-l8@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[V] w B - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-v-l8@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[v] b b - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-v-l8@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Vv] w KQkq - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-x-l9@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[X] w B - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-x-l9@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[x] b b - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-x-l9@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Xx] w KQkq - 0 1"
+          }
+        ],
+        evaluation: {
+          pieceValues: {
+            "bishop.blue@3": {
+              mg: 1277,
+              eg: 1252
+            },
+            "king.grant-six-directional-slider@1": {
+              mg: 1722,
+              eg: 1816
+            },
+            "king.roster-revision-selected-a-l1@1": {
+              mg: 373,
+              eg: 416
+            },
+            "king.roster-revision-selected-e-l2@1": {
+              mg: 470,
+              eg: 525
+            },
+            "king.roster-revision-selected-g-l3@1": {
+              mg: 773,
+              eg: 866
+            },
+            "king.roster-revision-selected-h-l4@1": {
+              mg: 717,
+              eg: 772
+            },
+            "king.roster-revision-selected-m-l5@1": {
+              mg: 1203,
+              eg: 1352
+            },
+            "king.roster-revision-selected-u-l7@1": {
+              mg: 1663,
+              eg: 1877
+            },
+            "king.roster-revision-selected-v-l8@1": {
+              mg: 1987,
+              eg: 2042
+            },
+            "king.roster-revision-selected-x-l9@1": {
+              mg: 2590,
+              eg: 2590
+            },
+            "knight.wazzap@1": {
+              mg: 984,
+              eg: 1105
+            },
+            "pawn.blue@5": {
+              mg: 189,
+              eg: 206
+            },
+            "queen.level1-wide-forward-knight@1": {
+              mg: 2771,
+              eg: 2833
+            },
+            "rook.blue@3": {
+              mg: 1584,
+              eg: 1636
+            }
+          }
+        },
+        deployment: {
+          id: "levelup-seirawan-grants-001",
+          originalBackRankOnly: true,
+          optionalOnDeparture: true,
+          standaloneDrops: false,
+          capturesToHand: false,
+          checkingGates: true,
+          oneGrantPerArmy: true,
+          ordinaryRoyalKing: true,
+          forcedOpeningMoves: 0
+        },
+        presentation: {
+          "pawn.blue@5": {
+            name: "Strider",
+            accent: "blue",
+            status: "accepted"
+          },
+          "knight.wazzap@1": {
+            name: "Cavalier",
+            accent: "blue",
+            status: "accepted"
+          },
+          "bishop.blue@3": {
+            name: "Acolyte",
+            accent: "blue",
+            status: "accepted"
+          },
+          "rook.blue@3": {
+            name: "Halberdier",
+            accent: "blue",
+            status: "accepted"
+          },
+          "queen.level1-wide-forward-knight@1": {
+            name: "Duchess",
+            accent: "blue",
+            status: "accepted"
+          },
+          "king.roster-revision-selected-a-l1@1": {
+            name: "Vizier",
+            accent: "blue",
+            status: "working"
+          },
+          "king.roster-revision-selected-e-l2@1": {
+            name: "Harrier",
+            accent: "green",
+            status: "working"
+          },
+          "king.roster-revision-selected-g-l3@1": {
+            name: "Warden",
+            accent: "yellow",
+            status: "working"
+          },
+          "king.roster-revision-selected-h-l4@1": {
+            name: "Manticore",
+            accent: "orange",
+            status: "working"
+          },
+          "king.roster-revision-selected-m-l5@1": {
+            name: "Bastion",
+            accent: "red",
+            status: "working"
+          },
+          "king.grant-six-directional-slider@1": {
+            name: "Chimera",
+            accent: "purple",
+            status: "working"
+          },
+          "king.roster-revision-selected-u-l7@1": {
+            name: "Centaur",
+            accent: "bronze",
+            status: "working"
+          },
+          "king.roster-revision-selected-v-l8@1": {
+            name: "Archbishop",
+            accent: "silver",
+            status: "working"
+          },
+          "king.roster-revision-selected-x-l9@1": {
+            name: "Queen",
+            accent: "gold",
+            status: "working"
+          }
+        },
+        libraryId: "v19-gated-level1"
+      };
+    }
+  });
+
+  // src/playable-v19-gated-level2-profile.json
+  var require_playable_v19_gated_level2_profile = __commonJS({
+    "src/playable-v19-gated-level2-profile.json"(exports, module) {
+      module.exports = {
+        schemaVersion: 1,
+        variant: "levelup-gated-699ca8262d79201cc6fa",
+        config: "# Dynamic experiment profile. Meanings belong to the archived registry.\n[levelup-gated-699ca8262d79201cc6fa:chess]\ncustomPiece1 = a:FimfnD\ncustomPiece2 = c:BvN\ncustomPiece3 = d:N0\ncustomPiece4 = e:fsNbNfD\ncustomPiece5 = f:ifmnDmfWfceFsR\ncustomPiece6 = g:WD\ncustomPiece7 = h:bhNfK2\ncustomPiece8 = i:QsDsNA\ncustomPiece9 = j:RmFmDmAmHmGmNmCmZ\ncustomPiece10 = m:KD\ncustomPiece11 = o:KfBbR\ncustomPiece14 = u:KN\ncustomPiece15 = v:BN\ncustomPiece17 = x:Q\npieceValueMg = c:1506 o:1722 a:373 e:470 g:773 h:717 m:1203 u:1663 v:1987 x:2590 d:1203 f:773 i:3738 j:1904\npieceValueEg = c:1506 o:1816 a:416 e:525 g:866 h:772 m:1352 u:1877 v:2042 x:2590 d:1352 f:808 i:4155 j:1959\npieceToCharTable = -\ncastlingRookPiece = rj\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\npawnTypes = pf\nenPassantTypes = pf\npromotionPieceTypes = nbrq\n# Finite nonroyal Seirawan grants: optional same-turn gates; captures disappear.\ntwoBoards = false\npieceDrops = false\ncapturesToHand = false\nmustDrop = false\ndropChecks = false\ndropRegionWhite = *1\ndropRegionBlack = *8\nstartFen = rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1\n\n# Checking gates are legal; dropChecks=false affects standalone drops only.\ngating = true\nseirawanGating = true\n",
+        registry: {
+          schemaVersion: 1,
+          definitions: [
+            {
+              id: "bishop.orange@2",
+              family: "bishop",
+              level: 2,
+              revision: 2,
+              movement: "BvN",
+              legacyType: "c",
+              legacySlot: 2,
+              placement: "replace",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "king.grant-six-directional-slider@1",
+              family: "king",
+              level: 6,
+              revision: 1,
+              movement: "KfBbR",
+              legacyType: "o",
+              legacySlot: 11,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "king.roster-revision-selected-a-l1@1",
+              family: "king",
+              level: 1,
+              revision: 1,
+              movement: "FimfnD",
+              legacyType: "a",
+              legacySlot: 1,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "king.roster-revision-selected-e-l2@1",
+              family: "king",
+              level: 2,
+              revision: 1,
+              movement: "fsNbNfD",
+              legacyType: "e",
+              legacySlot: 4,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "king.roster-revision-selected-g-l3@1",
+              family: "king",
+              level: 3,
+              revision: 1,
+              movement: "WD",
+              legacyType: "g",
+              legacySlot: 6,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "king.roster-revision-selected-h-l4@1",
+              family: "king",
+              level: 4,
+              revision: 1,
+              movement: "bhNfK2",
+              legacyType: "h",
+              legacySlot: 7,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "king.roster-revision-selected-m-l5@1",
+              family: "king",
+              level: 5,
+              revision: 1,
+              movement: "KD",
+              legacyType: "m",
+              legacySlot: 10,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "king.roster-revision-selected-u-l7@1",
+              family: "king",
+              level: 7,
+              revision: 1,
+              movement: "KN",
+              legacyType: "u",
+              legacySlot: 14,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "king.roster-revision-selected-v-l8@1",
+              family: "king",
+              level: 8,
+              revision: 1,
+              movement: "BN",
+              legacyType: "v",
+              legacySlot: 15,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "king.roster-revision-selected-x-l9@1",
+              family: "king",
+              level: 9,
+              revision: 1,
+              movement: "Q",
+              legacyType: "x",
+              legacySlot: 17,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "knight.nightrider-level2@1",
+              family: "knight",
+              level: 2,
+              revision: 1,
+              movement: "N0",
+              legacyType: "d",
+              legacySlot: 3,
+              placement: "replace",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "pawn.rank-current@1",
+              family: "pawn",
+              level: 2,
+              revision: 1,
+              movement: "ifmnDmfWfceFsR",
+              legacyType: "a",
+              legacySlot: 1,
+              placement: "replace",
+              roles: {
+                pawn: true,
+                castlingRook: false,
+                enPassant: true
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "queen.level2-side-knight-side-dabbaba-alfil@1",
+              family: "queen",
+              level: 2,
+              revision: 1,
+              movement: "QsDsNA",
+              legacyType: "c",
+              legacySlot: 2,
+              placement: "replace",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "rook.orange@2",
+              family: "rook",
+              level: 2,
+              revision: 2,
+              movement: "RmFmDmAmHmGmNmCmZ",
+              legacyType: "c",
+              legacySlot: 2,
+              placement: "replace",
+              roles: {
+                pawn: false,
+                castlingRook: true,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            }
+          ],
+          allocations: [
+            {
+              id: "bishop.orange@2",
+              letter: "c",
+              slot: 2
+            },
+            {
+              id: "king.grant-six-directional-slider@1",
+              letter: "o",
+              slot: 11
+            },
+            {
+              id: "king.roster-revision-selected-a-l1@1",
+              letter: "a",
+              slot: 1
+            },
+            {
+              id: "king.roster-revision-selected-e-l2@1",
+              letter: "e",
+              slot: 4
+            },
+            {
+              id: "king.roster-revision-selected-g-l3@1",
+              letter: "g",
+              slot: 6
+            },
+            {
+              id: "king.roster-revision-selected-h-l4@1",
+              letter: "h",
+              slot: 7
+            },
+            {
+              id: "king.roster-revision-selected-m-l5@1",
+              letter: "m",
+              slot: 10
+            },
+            {
+              id: "king.roster-revision-selected-u-l7@1",
+              letter: "u",
+              slot: 14
+            },
+            {
+              id: "king.roster-revision-selected-v-l8@1",
+              letter: "v",
+              slot: 15
+            },
+            {
+              id: "king.roster-revision-selected-x-l9@1",
+              letter: "x",
+              slot: 17
+            },
+            {
+              id: "knight.nightrider-level2@1",
+              letter: "d",
+              slot: 3
+            },
+            {
+              id: "pawn.rank-current@1",
+              letter: "f",
+              slot: 5
+            },
+            {
+              id: "queen.level2-side-knight-side-dabbaba-alfil@1",
+              letter: "i",
+              slot: 8
+            },
+            {
+              id: "rook.orange@2",
+              letter: "j",
+              slot: 9
+            }
+          ],
+          hash: "31bb04ff2409499da88718b32c4b72c01417baec5460e49da64a6b1499ca5d85"
+        },
+        registryHash: "31bb04ff2409499da88718b32c4b72c01417baec5460e49da64a6b1499ca5d85",
+        hash: "44724047ba9dd85a47d5e790c2f44b410ef4738d52926eb6a4e1265dce53fb1f",
+        roles: {
+          pawnTypes: [
+            "p",
+            "f"
+          ],
+          enPassantTypes: [
+            "p",
+            "f"
+          ],
+          castlingRooks: [
+            "r",
+            "j"
+          ],
+          royalTypes: [
+            "k"
+          ],
+          initialPawnLeaps: {
+            p: 2,
+            f: 2
+          },
+          initialLandingLeaps: {},
+          reserveTypes: [
+            "a",
+            "e",
+            "g",
+            "h",
+            "m",
+            "o",
+            "u",
+            "v",
+            "x"
+          ],
+          seirawanGating: true,
+          gateHomeFamilies: {
+            p: "pawn",
+            n: "knight",
+            b: "bishop",
+            r: "rook",
+            q: "queen",
+            k: "king",
+            c: "bishop",
+            o: "king",
+            a: "king",
+            e: "king",
+            g: "king",
+            h: "king",
+            m: "king",
+            u: "king",
+            v: "king",
+            x: "king",
+            d: "knight",
+            f: "pawn",
+            i: "queen",
+            j: "rook"
+          }
+        },
+        definitionsByLetter: {
+          c: {
+            id: "bishop.orange@2",
+            family: "bishop",
+            level: 2,
+            revision: 2,
+            movement: "BvN",
+            legacyType: "c",
+            legacySlot: 2,
+            placement: "replace",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          o: {
+            id: "king.grant-six-directional-slider@1",
+            family: "king",
+            level: 6,
+            revision: 1,
+            movement: "KfBbR",
+            legacyType: "o",
+            legacySlot: 11,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          a: {
+            id: "king.roster-revision-selected-a-l1@1",
+            family: "king",
+            level: 1,
+            revision: 1,
+            movement: "FimfnD",
+            legacyType: "a",
+            legacySlot: 1,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          e: {
+            id: "king.roster-revision-selected-e-l2@1",
+            family: "king",
+            level: 2,
+            revision: 1,
+            movement: "fsNbNfD",
+            legacyType: "e",
+            legacySlot: 4,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          g: {
+            id: "king.roster-revision-selected-g-l3@1",
+            family: "king",
+            level: 3,
+            revision: 1,
+            movement: "WD",
+            legacyType: "g",
+            legacySlot: 6,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          h: {
+            id: "king.roster-revision-selected-h-l4@1",
+            family: "king",
+            level: 4,
+            revision: 1,
+            movement: "bhNfK2",
+            legacyType: "h",
+            legacySlot: 7,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          m: {
+            id: "king.roster-revision-selected-m-l5@1",
+            family: "king",
+            level: 5,
+            revision: 1,
+            movement: "KD",
+            legacyType: "m",
+            legacySlot: 10,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          u: {
+            id: "king.roster-revision-selected-u-l7@1",
+            family: "king",
+            level: 7,
+            revision: 1,
+            movement: "KN",
+            legacyType: "u",
+            legacySlot: 14,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          v: {
+            id: "king.roster-revision-selected-v-l8@1",
+            family: "king",
+            level: 8,
+            revision: 1,
+            movement: "BN",
+            legacyType: "v",
+            legacySlot: 15,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          x: {
+            id: "king.roster-revision-selected-x-l9@1",
+            family: "king",
+            level: 9,
+            revision: 1,
+            movement: "Q",
+            legacyType: "x",
+            legacySlot: 17,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          d: {
+            id: "knight.nightrider-level2@1",
+            family: "knight",
+            level: 2,
+            revision: 1,
+            movement: "N0",
+            legacyType: "d",
+            legacySlot: 3,
+            placement: "replace",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          f: {
+            id: "pawn.rank-current@1",
+            family: "pawn",
+            level: 2,
+            revision: 1,
+            movement: "ifmnDmfWfceFsR",
+            legacyType: "a",
+            legacySlot: 1,
+            placement: "replace",
+            roles: {
+              pawn: true,
+              castlingRook: false,
+              enPassant: true
+            },
+            inheritLegacyProbes: false
+          },
+          i: {
+            id: "queen.level2-side-knight-side-dabbaba-alfil@1",
+            family: "queen",
+            level: 2,
+            revision: 1,
+            movement: "QsDsNA",
+            legacyType: "c",
+            legacySlot: 2,
+            placement: "replace",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          j: {
+            id: "rook.orange@2",
+            family: "rook",
+            level: 2,
+            revision: 2,
+            movement: "RmFmDmAmHmGmNmCmZ",
+            legacyType: "c",
+            legacySlot: 2,
+            placement: "replace",
+            roles: {
+              pawn: false,
+              castlingRook: true,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          }
+        },
+        capabilityProbes: [
+          {
+            name: "bishop.orange@2: White open movement and range",
+            fen: "8/7k/8/8/3C4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "bishop.orange@2: Black open movement and range",
+            fen: "k7/8/8/3c4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "bishop.orange@2: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPCPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "bishop.orange@2: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpcpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.grant-six-directional-slider@1: White open movement and range",
+            fen: "8/7k/8/8/3O4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.grant-six-directional-slider@1: Black open movement and range",
+            fen: "k7/8/8/3o4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.grant-six-directional-slider@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPOPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.grant-six-directional-slider@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpopP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: White open movement and range",
+            fen: "8/7k/8/8/3A4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: Black open movement and range",
+            fen: "k7/8/8/3a4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPAPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpapP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: White initial movement across home-rank blockers",
+            fen: "8/7k/8/8/8/4p3/3P4/2PAP2K w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: Black initial movement across home-rank blockers",
+            fen: "2pap2k/3p4/4P3/8/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-e-l2@1: White open movement and range",
+            fen: "8/7k/8/8/3E4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-e-l2@1: Black open movement and range",
+            fen: "k7/8/8/3e4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-e-l2@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPEPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-e-l2@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpepP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-g-l3@1: White open movement and range",
+            fen: "8/7k/8/8/3G4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-g-l3@1: Black open movement and range",
+            fen: "k7/8/8/3g4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-g-l3@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPGPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-g-l3@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpgpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-h-l4@1: White open movement and range",
+            fen: "8/7k/8/8/3H4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-h-l4@1: Black open movement and range",
+            fen: "k7/8/8/3h4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-h-l4@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPHPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-h-l4@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PphpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-m-l5@1: White open movement and range",
+            fen: "8/7k/8/8/3M4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-m-l5@1: Black open movement and range",
+            fen: "k7/8/8/3m4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-m-l5@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPMPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-m-l5@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpmpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-u-l7@1: White open movement and range",
+            fen: "8/7k/8/8/3U4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-u-l7@1: Black open movement and range",
+            fen: "k7/8/8/3u4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-u-l7@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPUPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-u-l7@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpupP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-v-l8@1: White open movement and range",
+            fen: "8/7k/8/8/3V4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-v-l8@1: Black open movement and range",
+            fen: "k7/8/8/3v4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-v-l8@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPVPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-v-l8@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpvpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-x-l9@1: White open movement and range",
+            fen: "8/7k/8/8/3X4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-x-l9@1: Black open movement and range",
+            fen: "k7/8/8/3x4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-x-l9@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPXPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-x-l9@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpxpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "knight.nightrider-level2@1: White open movement and range",
+            fen: "8/7k/8/8/3D4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "knight.nightrider-level2@1: Black open movement and range",
+            fen: "k7/8/8/3d4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "knight.nightrider-level2@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPDPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "knight.nightrider-level2@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpdpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: White open movement and range",
+            fen: "8/7k/8/8/3F4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: Black open movement and range",
+            fen: "k7/8/8/3f4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPFPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpfpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: White initial movement across home-rank blockers",
+            fen: "8/7k/8/8/8/2pPp3/3F4/7K w - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: Black initial movement across home-rank blockers",
+            fen: "7k/3f4/2PpP3/8/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: White mandatory standard promotion",
+            fen: "8/1F6/7k/8/8/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: Black mandatory standard promotion",
+            fen: "k7/8/8/8/8/7K/1f6/8 b - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: White bracket capture directions versus quiet movement",
+            fen: "8/7k/4p3/2pppp2/2pFp3/1pppp3/2p5/7K w - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: Black bracket capture directions versus quiet movement",
+            fen: "7k/2P5/1PPPP3/2PfP3/2PPPP2/4P3/7K/8 b - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: White bracket jumps and sliding paths around friendly blockers",
+            fen: "8/7k/5p2/2PPP1p1/2PFP3/p1PPP3/1p6/7K w - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: Black bracket jumps and sliding paths around friendly blockers",
+            fen: "7k/1P6/P1ppp3/2pfp3/2ppp1P1/5P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: White bracket clear home double and capture range",
+            fen: "8/7k/8/8/5p2/2p5/3F4/7K w - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: Black bracket clear home double and capture range",
+            fen: "7k/3f4/2P5/5P2/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: White bracket home double blocked on its intermediate square",
+            fen: "8/7k/8/8/8/3Pp3/3F4/7K w - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: Black bracket home double blocked on its intermediate square",
+            fen: "7k/3f4/3pP3/8/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: White bracket actual en passant removal or quiet overlapping visit",
+            fen: "7k/8/8/2Fp4/8/8/8/7K w - d6 0 1"
+          },
+          {
+            name: "pawn.rank-current@1: Black bracket actual en passant removal or quiet overlapping visit",
+            fen: "7k/8/8/8/2fP4/8/8/7K b - d3 0 1"
+          },
+          {
+            name: "queen.level2-side-knight-side-dabbaba-alfil@1: White open movement and range",
+            fen: "8/7k/8/8/3I4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "queen.level2-side-knight-side-dabbaba-alfil@1: Black open movement and range",
+            fen: "k7/8/8/3i4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "queen.level2-side-knight-side-dabbaba-alfil@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPIPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "queen.level2-side-knight-side-dabbaba-alfil@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpipP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "rook.orange@2: White open movement and range",
+            fen: "8/7k/8/8/3J4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "rook.orange@2: Black open movement and range",
+            fen: "k7/8/8/3j4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "rook.orange@2: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPJPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "rook.orange@2: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpjpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "rook.orange@2: White both castling sides",
+            fen: "4k3/8/8/8/8/8/8/J3K2J w KQ - 0 1"
+          },
+          {
+            name: "rook.orange@2: Black both castling sides",
+            fen: "j3k2j/8/8/8/8/8/8/4K3 b kq - 0 1"
+          },
+          {
+            name: "ordinary White king castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R w KQkq - 0 1"
+          },
+          {
+            name: "ordinary Black king castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R b KQkq - 0 1"
+          },
+          {
+            name: "king.grant-six-directional-slider@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[O] w B - 0 1"
+          },
+          {
+            name: "king.grant-six-directional-slider@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[o] b b - 0 1"
+          },
+          {
+            name: "king.grant-six-directional-slider@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Oo] w KQkq - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[A] w B - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[a] b b - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Aa] w KQkq - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-e-l2@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[E] w B - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-e-l2@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[e] b b - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-e-l2@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Ee] w KQkq - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-g-l3@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[G] w B - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-g-l3@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[g] b b - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-g-l3@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Gg] w KQkq - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-h-l4@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[H] w B - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-h-l4@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[h] b b - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-h-l4@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Hh] w KQkq - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-m-l5@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[M] w B - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-m-l5@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[m] b b - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-m-l5@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Mm] w KQkq - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-u-l7@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[U] w B - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-u-l7@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[u] b b - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-u-l7@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Uu] w KQkq - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-v-l8@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[V] w B - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-v-l8@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[v] b b - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-v-l8@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Vv] w KQkq - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-x-l9@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[X] w B - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-x-l9@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[x] b b - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-x-l9@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Xx] w KQkq - 0 1"
+          }
+        ],
+        evaluation: {
+          pieceValues: {
+            "bishop.orange@2": {
+              mg: 1506,
+              eg: 1506
+            },
+            "king.grant-six-directional-slider@1": {
+              mg: 1722,
+              eg: 1816
+            },
+            "king.roster-revision-selected-a-l1@1": {
+              mg: 373,
+              eg: 416
+            },
+            "king.roster-revision-selected-e-l2@1": {
+              mg: 470,
+              eg: 525
+            },
+            "king.roster-revision-selected-g-l3@1": {
+              mg: 773,
+              eg: 866
+            },
+            "king.roster-revision-selected-h-l4@1": {
+              mg: 717,
+              eg: 772
+            },
+            "king.roster-revision-selected-m-l5@1": {
+              mg: 1203,
+              eg: 1352
+            },
+            "king.roster-revision-selected-u-l7@1": {
+              mg: 1663,
+              eg: 1877
+            },
+            "king.roster-revision-selected-v-l8@1": {
+              mg: 1987,
+              eg: 2042
+            },
+            "king.roster-revision-selected-x-l9@1": {
+              mg: 2590,
+              eg: 2590
+            },
+            "knight.nightrider-level2@1": {
+              mg: 1203,
+              eg: 1352
+            },
+            "pawn.rank-current@1": {
+              mg: 773,
+              eg: 808
+            },
+            "queen.level2-side-knight-side-dabbaba-alfil@1": {
+              mg: 3738,
+              eg: 4155
+            },
+            "rook.orange@2": {
+              mg: 1904,
+              eg: 1959
+            }
+          }
+        },
+        deployment: {
+          id: "levelup-seirawan-grants-001",
+          originalBackRankOnly: true,
+          optionalOnDeparture: true,
+          standaloneDrops: false,
+          capturesToHand: false,
+          checkingGates: true,
+          oneGrantPerArmy: true,
+          ordinaryRoyalKing: true,
+          forcedOpeningMoves: 0
+        },
+        presentation: {
+          "pawn.rank-current@1": {
+            name: "Flanker",
+            accent: "orange",
+            status: "accepted"
+          },
+          "knight.nightrider-level2@1": {
+            name: "Nightrider",
+            accent: "orange",
+            status: "accepted"
+          },
+          "bishop.orange@2": {
+            name: "Prelate",
+            accent: "orange",
+            status: "accepted"
+          },
+          "rook.orange@2": {
+            name: "Wayfarer",
+            accent: "orange",
+            status: "accepted"
+          },
+          "queen.level2-side-knight-side-dabbaba-alfil@1": {
+            name: "Matriarch",
+            accent: "orange",
+            status: "accepted"
+          },
+          "king.roster-revision-selected-a-l1@1": {
+            name: "Vizier",
+            accent: "blue",
+            status: "working"
+          },
+          "king.roster-revision-selected-e-l2@1": {
+            name: "Harrier",
+            accent: "green",
+            status: "working"
+          },
+          "king.roster-revision-selected-g-l3@1": {
+            name: "Warden",
+            accent: "yellow",
+            status: "working"
+          },
+          "king.roster-revision-selected-h-l4@1": {
+            name: "Manticore",
+            accent: "orange",
+            status: "working"
+          },
+          "king.roster-revision-selected-m-l5@1": {
+            name: "Bastion",
+            accent: "red",
+            status: "working"
+          },
+          "king.grant-six-directional-slider@1": {
+            name: "Chimera",
+            accent: "purple",
+            status: "working"
+          },
+          "king.roster-revision-selected-u-l7@1": {
+            name: "Centaur",
+            accent: "bronze",
+            status: "working"
+          },
+          "king.roster-revision-selected-v-l8@1": {
+            name: "Archbishop",
+            accent: "silver",
+            status: "working"
+          },
+          "king.roster-revision-selected-x-l9@1": {
+            name: "Queen",
+            accent: "gold",
+            status: "working"
+          }
+        },
+        libraryId: "v19-gated-level2"
+      };
+    }
+  });
+
+  // src/playable-v19-gated-level3-profile.json
+  var require_playable_v19_gated_level3_profile = __commonJS({
+    "src/playable-v19-gated-level3-profile.json"(exports, module) {
+      module.exports = {
+        schemaVersion: 1,
+        variant: "levelup-gated-04606efa187a859997b3",
+        config: "# Dynamic experiment profile. Meanings belong to the archived registry.\n[levelup-gated-04606efa187a859997b3:chess]\ncustomPiece1 = a:FimfnD\ncustomPiece3 = d:mRcfB\ncustomPiece4 = e:fsNbNfD\ncustomPiece5 = f:NAD\ncustomPiece6 = g:WD\ncustomPiece7 = h:bhNfK2\ncustomPiece8 = i:QN\ncustomPiece10 = c:KD\ncustomPiece11 = o:KfBbR\ncustomPiece14 = u:KN\ncustomPiece15 = v:BN\ncustomPiece17 = x:Q\ncustomPiece18 = j:RfB\ncustomPiece22 = m:BsR2nsN\npieceValueMg = m:1858 o:1722 a:373 e:470 g:773 h:717 c:1203 u:1663 v:1987 x:2590 f:1663 d:762 i:3738 j:1904\npieceValueEg = m:1903 o:1816 a:416 e:525 g:866 h:772 c:1352 u:1877 v:2042 x:2590 f:1877 d:808 i:3875 j:1932\npieceToCharTable = -\ncastlingRookPiece = rj\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\npawnTypes = pd\nenPassantTypes = pd\npromotionPieceTypes = nbrq\n# Finite nonroyal Seirawan grants: optional same-turn gates; captures disappear.\ntwoBoards = false\npieceDrops = false\ncapturesToHand = false\nmustDrop = false\ndropChecks = false\ndropRegionWhite = *1\ndropRegionBlack = *8\nstartFen = rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1\n\n# Checking gates are legal; dropChecks=false affects standalone drops only.\ngating = true\nseirawanGating = true\n",
+        registry: {
+          schemaVersion: 1,
+          definitions: [
+            {
+              id: "bishop.purple@13",
+              family: "bishop",
+              level: 3,
+              revision: 13,
+              movement: "BsR2nsN",
+              legacyType: "m",
+              legacySlot: 22,
+              placement: "replace",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              }
+            },
+            {
+              id: "king.grant-six-directional-slider@1",
+              family: "king",
+              level: 6,
+              revision: 1,
+              movement: "KfBbR",
+              legacyType: "o",
+              legacySlot: 11,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "king.roster-revision-selected-a-l1@1",
+              family: "king",
+              level: 1,
+              revision: 1,
+              movement: "FimfnD",
+              legacyType: "a",
+              legacySlot: 1,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "king.roster-revision-selected-e-l2@1",
+              family: "king",
+              level: 2,
+              revision: 1,
+              movement: "fsNbNfD",
+              legacyType: "e",
+              legacySlot: 4,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "king.roster-revision-selected-g-l3@1",
+              family: "king",
+              level: 3,
+              revision: 1,
+              movement: "WD",
+              legacyType: "g",
+              legacySlot: 6,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "king.roster-revision-selected-h-l4@1",
+              family: "king",
+              level: 4,
+              revision: 1,
+              movement: "bhNfK2",
+              legacyType: "h",
+              legacySlot: 7,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "king.roster-revision-selected-m-l5@1",
+              family: "king",
+              level: 5,
+              revision: 1,
+              movement: "KD",
+              legacyType: "m",
+              legacySlot: 10,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "king.roster-revision-selected-u-l7@1",
+              family: "king",
+              level: 7,
+              revision: 1,
+              movement: "KN",
+              legacyType: "u",
+              legacySlot: 14,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "king.roster-revision-selected-v-l8@1",
+              family: "king",
+              level: 8,
+              revision: 1,
+              movement: "BN",
+              legacyType: "v",
+              legacySlot: 15,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "king.roster-revision-selected-x-l9@1",
+              family: "king",
+              level: 9,
+              revision: 1,
+              movement: "Q",
+              legacyType: "x",
+              legacySlot: 17,
+              placement: "reserve",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "knight.level3-nad@1",
+              family: "knight",
+              level: 3,
+              revision: 1,
+              movement: "NAD",
+              legacyType: "f",
+              legacySlot: 5,
+              placement: "replace",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "pawn.purple@13",
+              family: "pawn",
+              level: 3,
+              revision: 13,
+              movement: "mRcfB",
+              legacyType: "d",
+              legacySlot: 3,
+              placement: "replace",
+              roles: {
+                pawn: true,
+                castlingRook: false,
+                enPassant: true
+              },
+              inheritLegacyProbes: false
+            },
+            {
+              id: "queen.purple@1",
+              family: "queen",
+              level: 3,
+              revision: 1,
+              movement: "QN",
+              legacyType: "u",
+              legacySlot: 8,
+              placement: "replace",
+              roles: {
+                pawn: false,
+                castlingRook: false,
+                enPassant: false
+              }
+            },
+            {
+              id: "rook.purple@10",
+              family: "rook",
+              level: 3,
+              revision: 10,
+              movement: "RfB",
+              legacyType: "x",
+              legacySlot: 18,
+              placement: "replace",
+              roles: {
+                pawn: false,
+                castlingRook: true,
+                enPassant: false
+              }
+            }
+          ],
+          allocations: [
+            {
+              id: "bishop.purple@13",
+              letter: "m",
+              slot: 22
+            },
+            {
+              id: "king.grant-six-directional-slider@1",
+              letter: "o",
+              slot: 11
+            },
+            {
+              id: "king.roster-revision-selected-a-l1@1",
+              letter: "a",
+              slot: 1
+            },
+            {
+              id: "king.roster-revision-selected-e-l2@1",
+              letter: "e",
+              slot: 4
+            },
+            {
+              id: "king.roster-revision-selected-g-l3@1",
+              letter: "g",
+              slot: 6
+            },
+            {
+              id: "king.roster-revision-selected-h-l4@1",
+              letter: "h",
+              slot: 7
+            },
+            {
+              id: "king.roster-revision-selected-m-l5@1",
+              letter: "c",
+              slot: 10
+            },
+            {
+              id: "king.roster-revision-selected-u-l7@1",
+              letter: "u",
+              slot: 14
+            },
+            {
+              id: "king.roster-revision-selected-v-l8@1",
+              letter: "v",
+              slot: 15
+            },
+            {
+              id: "king.roster-revision-selected-x-l9@1",
+              letter: "x",
+              slot: 17
+            },
+            {
+              id: "knight.level3-nad@1",
+              letter: "f",
+              slot: 5
+            },
+            {
+              id: "pawn.purple@13",
+              letter: "d",
+              slot: 3
+            },
+            {
+              id: "queen.purple@1",
+              letter: "i",
+              slot: 8
+            },
+            {
+              id: "rook.purple@10",
+              letter: "j",
+              slot: 18
+            }
+          ],
+          hash: "fbbdfcd7505d6ebf8a7d0719496220333368515962bc64384d83c07ec41932d8"
+        },
+        registryHash: "fbbdfcd7505d6ebf8a7d0719496220333368515962bc64384d83c07ec41932d8",
+        hash: "3e620cc31606603896eecb543dfc46144a6ff7f733695fd169886cc7ad65f832",
+        roles: {
+          pawnTypes: [
+            "p",
+            "d"
+          ],
+          enPassantTypes: [
+            "p",
+            "d"
+          ],
+          castlingRooks: [
+            "r",
+            "j"
+          ],
+          royalTypes: [
+            "k"
+          ],
+          initialPawnLeaps: {
+            p: 2
+          },
+          initialLandingLeaps: {},
+          reserveTypes: [
+            "a",
+            "c",
+            "e",
+            "g",
+            "h",
+            "o",
+            "u",
+            "v",
+            "x"
+          ],
+          seirawanGating: true,
+          gateHomeFamilies: {
+            p: "pawn",
+            n: "knight",
+            b: "bishop",
+            r: "rook",
+            q: "queen",
+            k: "king",
+            m: "bishop",
+            o: "king",
+            a: "king",
+            e: "king",
+            g: "king",
+            h: "king",
+            c: "king",
+            u: "king",
+            v: "king",
+            x: "king",
+            f: "knight",
+            d: "pawn",
+            i: "queen",
+            j: "rook"
+          }
+        },
+        definitionsByLetter: {
+          m: {
+            id: "bishop.purple@13",
+            family: "bishop",
+            level: 3,
+            revision: 13,
+            movement: "BsR2nsN",
+            legacyType: "m",
+            legacySlot: 22,
+            placement: "replace",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            }
+          },
+          o: {
+            id: "king.grant-six-directional-slider@1",
+            family: "king",
+            level: 6,
+            revision: 1,
+            movement: "KfBbR",
+            legacyType: "o",
+            legacySlot: 11,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          a: {
+            id: "king.roster-revision-selected-a-l1@1",
+            family: "king",
+            level: 1,
+            revision: 1,
+            movement: "FimfnD",
+            legacyType: "a",
+            legacySlot: 1,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          e: {
+            id: "king.roster-revision-selected-e-l2@1",
+            family: "king",
+            level: 2,
+            revision: 1,
+            movement: "fsNbNfD",
+            legacyType: "e",
+            legacySlot: 4,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          g: {
+            id: "king.roster-revision-selected-g-l3@1",
+            family: "king",
+            level: 3,
+            revision: 1,
+            movement: "WD",
+            legacyType: "g",
+            legacySlot: 6,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          h: {
+            id: "king.roster-revision-selected-h-l4@1",
+            family: "king",
+            level: 4,
+            revision: 1,
+            movement: "bhNfK2",
+            legacyType: "h",
+            legacySlot: 7,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          c: {
+            id: "king.roster-revision-selected-m-l5@1",
+            family: "king",
+            level: 5,
+            revision: 1,
+            movement: "KD",
+            legacyType: "m",
+            legacySlot: 10,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          u: {
+            id: "king.roster-revision-selected-u-l7@1",
+            family: "king",
+            level: 7,
+            revision: 1,
+            movement: "KN",
+            legacyType: "u",
+            legacySlot: 14,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          v: {
+            id: "king.roster-revision-selected-v-l8@1",
+            family: "king",
+            level: 8,
+            revision: 1,
+            movement: "BN",
+            legacyType: "v",
+            legacySlot: 15,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          x: {
+            id: "king.roster-revision-selected-x-l9@1",
+            family: "king",
+            level: 9,
+            revision: 1,
+            movement: "Q",
+            legacyType: "x",
+            legacySlot: 17,
+            placement: "reserve",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          f: {
+            id: "knight.level3-nad@1",
+            family: "knight",
+            level: 3,
+            revision: 1,
+            movement: "NAD",
+            legacyType: "f",
+            legacySlot: 5,
+            placement: "replace",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            },
+            inheritLegacyProbes: false
+          },
+          d: {
+            id: "pawn.purple@13",
+            family: "pawn",
+            level: 3,
+            revision: 13,
+            movement: "mRcfB",
+            legacyType: "d",
+            legacySlot: 3,
+            placement: "replace",
+            roles: {
+              pawn: true,
+              castlingRook: false,
+              enPassant: true
+            },
+            inheritLegacyProbes: false
+          },
+          i: {
+            id: "queen.purple@1",
+            family: "queen",
+            level: 3,
+            revision: 1,
+            movement: "QN",
+            legacyType: "u",
+            legacySlot: 8,
+            placement: "replace",
+            roles: {
+              pawn: false,
+              castlingRook: false,
+              enPassant: false
+            }
+          },
+          j: {
+            id: "rook.purple@10",
+            family: "rook",
+            level: 3,
+            revision: 10,
+            movement: "RfB",
+            legacyType: "x",
+            legacySlot: 18,
+            placement: "replace",
+            roles: {
+              pawn: false,
+              castlingRook: true,
+              enPassant: false
+            }
+          }
+        },
+        capabilityProbes: [
+          {
+            name: "bishop.purple@13: White open movement and range",
+            fen: "8/7k/8/8/3M4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "bishop.purple@13: Black open movement and range",
+            fen: "k7/8/8/3m4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "bishop.purple@13: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPMPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "bishop.purple@13: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpmpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "bishop.purple@13: White first sideways leg blocks both wide knight directions",
+            fen: "8/7k/8/5p2/2PMP3/1p6/8/K7 w - - 0 1"
+          },
+          {
+            name: "bishop.purple@13: Black first sideways leg blocks both wide knight directions",
+            fen: "k7/8/1P6/2pmp3/5P2/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "bishop.purple@13: White second sideways square is not the lame knight leg",
+            fen: "8/7k/8/5p2/1P1M1P2/1p6/8/K7 w - - 0 1"
+          },
+          {
+            name: "bishop.purple@13: Black second sideways square is not the lame knight leg",
+            fen: "k7/8/1P6/1p1m1p2/5P2/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "bishop.purple@13: White enemy first leg can be captured sideways but blocks knight continuation",
+            fen: "8/7k/8/5p2/3Mp3/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "bishop.purple@13: Black enemy first leg can be captured sideways but blocks knight continuation",
+            fen: "k7/8/8/3mP3/5P2/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "bishop.purple@13: White horizontal slides retain a two-square clear limit",
+            fen: "8/7k/8/8/p2M1p2/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "bishop.purple@13: Black horizontal slides retain a two-square clear limit",
+            fen: "k7/8/8/P2m1P2/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.grant-six-directional-slider@1: White open movement and range",
+            fen: "8/7k/8/8/3O4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.grant-six-directional-slider@1: Black open movement and range",
+            fen: "k7/8/8/3o4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.grant-six-directional-slider@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPOPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.grant-six-directional-slider@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpopP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: White open movement and range",
+            fen: "8/7k/8/8/3A4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: Black open movement and range",
+            fen: "k7/8/8/3a4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPAPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpapP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: White initial movement across home-rank blockers",
+            fen: "8/7k/8/8/8/4p3/3P4/2PAP2K w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: Black initial movement across home-rank blockers",
+            fen: "2pap2k/3p4/4P3/8/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-e-l2@1: White open movement and range",
+            fen: "8/7k/8/8/3E4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-e-l2@1: Black open movement and range",
+            fen: "k7/8/8/3e4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-e-l2@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPEPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-e-l2@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpepP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-g-l3@1: White open movement and range",
+            fen: "8/7k/8/8/3G4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-g-l3@1: Black open movement and range",
+            fen: "k7/8/8/3g4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-g-l3@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPGPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-g-l3@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpgpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-h-l4@1: White open movement and range",
+            fen: "8/7k/8/8/3H4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-h-l4@1: Black open movement and range",
+            fen: "k7/8/8/3h4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-h-l4@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPHPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-h-l4@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PphpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-m-l5@1: White open movement and range",
+            fen: "8/7k/8/8/3C4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-m-l5@1: Black open movement and range",
+            fen: "k7/8/8/3c4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-m-l5@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPCPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-m-l5@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpcpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-u-l7@1: White open movement and range",
+            fen: "8/7k/8/8/3U4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-u-l7@1: Black open movement and range",
+            fen: "k7/8/8/3u4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-u-l7@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPUPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-u-l7@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpupP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-v-l8@1: White open movement and range",
+            fen: "8/7k/8/8/3V4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-v-l8@1: Black open movement and range",
+            fen: "k7/8/8/3v4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-v-l8@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPVPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-v-l8@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpvpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-x-l9@1: White open movement and range",
+            fen: "8/7k/8/8/3X4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-x-l9@1: Black open movement and range",
+            fen: "k7/8/8/3x4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-x-l9@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPXPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-x-l9@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpxpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "knight.level3-nad@1: White open movement and range",
+            fen: "8/7k/8/8/3F4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "knight.level3-nad@1: Black open movement and range",
+            fen: "k7/8/8/3f4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "knight.level3-nad@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPFPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "knight.level3-nad@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpfpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "pawn.purple@13: White open movement and range",
+            fen: "8/7k/8/8/3D4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "pawn.purple@13: Black open movement and range",
+            fen: "k7/8/8/3d4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "pawn.purple@13: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPDPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "pawn.purple@13: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpdpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "pawn.purple@13: White mandatory standard promotion",
+            fen: "8/1D6/7k/8/8/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "pawn.purple@13: Black mandatory standard promotion",
+            fen: "k7/8/8/8/8/7K/1d6/8 b - - 0 1"
+          },
+          {
+            name: "pawn.purple@13: White standard forward en passant capture",
+            fen: "7k/8/8/2Dp4/8/8/8/7K w - d6 0 1"
+          },
+          {
+            name: "pawn.purple@13: Black standard forward en passant capture",
+            fen: "7k/8/8/8/2dP4/8/8/7K b - d3 0 1"
+          },
+          {
+            name: "pawn.purple@13: White unlimited forward captures but quiet-only backward movement",
+            fen: "7k/p5p1/8/8/3D4/8/1p3p2/7K w - - 0 1"
+          },
+          {
+            name: "pawn.purple@13: Black unlimited forward captures but quiet-only backward movement",
+            fen: "7k/1P3P2/8/3d4/8/8/P5P1/7K b - - 0 1"
+          },
+          {
+            name: "pawn.purple@13: White forward diagonal captures require a clear path",
+            fen: "7k/8/1p3p2/2P1P3/3D4/8/8/7K w - - 0 1"
+          },
+          {
+            name: "pawn.purple@13: Black forward diagonal captures require a clear path",
+            fen: "7k/8/8/3d4/2p1p3/1P3P2/8/7K b - - 0 1"
+          },
+          {
+            name: "queen.purple@1: White open movement and range",
+            fen: "8/7k/8/8/3I4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "queen.purple@1: Black open movement and range",
+            fen: "k7/8/8/3i4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "queen.purple@1: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPIPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "queen.purple@1: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpipP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "rook.purple@10: White open movement and range",
+            fen: "8/7k/8/8/3J4/8/8/K7 w - - 0 1"
+          },
+          {
+            name: "rook.purple@10: Black open movement and range",
+            fen: "k7/8/8/3j4/8/8/7K/8 b - - 0 1"
+          },
+          {
+            name: "rook.purple@10: White blocked movement and capture jumps",
+            fen: "8/7k/1p1p1p2/3P4/1pPJPp2/3P4/3p4/K7 w - - 0 1"
+          },
+          {
+            name: "rook.purple@10: Black blocked movement and capture jumps",
+            fen: "k7/3P4/3p4/1PpjpP2/3p4/1P1P1P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "rook.purple@10: White forward and backward diagonal ranges",
+            fen: "8/p5pk/8/8/3J4/8/1p3p2/K7 w - - 0 1"
+          },
+          {
+            name: "rook.purple@10: Black forward and backward diagonal ranges",
+            fen: "k7/1P3P2/8/3j4/8/8/P5PK/8 b - - 0 1"
+          },
+          {
+            name: "rook.purple@10: White diagonal slides cannot cross blockers",
+            fen: "8/7k/5p2/4P3/3J4/2p5/1p6/K7 w - - 0 1"
+          },
+          {
+            name: "rook.purple@10: Black diagonal slides cannot cross blockers",
+            fen: "k7/1P6/2P5/3j4/4p3/5P2/7K/8 b - - 0 1"
+          },
+          {
+            name: "rook.purple@10: White both castling sides",
+            fen: "4k3/8/8/8/8/8/8/J3K2J w KQ - 0 1"
+          },
+          {
+            name: "rook.purple@10: Black both castling sides",
+            fen: "j3k2j/8/8/8/8/8/8/4K3 b kq - 0 1"
+          },
+          {
+            name: "ordinary White king castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R w KQkq - 0 1"
+          },
+          {
+            name: "ordinary Black king castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R b KQkq - 0 1"
+          },
+          {
+            name: "king.grant-six-directional-slider@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[O] w B - 0 1"
+          },
+          {
+            name: "king.grant-six-directional-slider@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[o] b b - 0 1"
+          },
+          {
+            name: "king.grant-six-directional-slider@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Oo] w KQkq - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[A] w B - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[a] b b - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-a-l1@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Aa] w KQkq - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-e-l2@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[E] w B - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-e-l2@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[e] b b - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-e-l2@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Ee] w KQkq - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-g-l3@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[G] w B - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-g-l3@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[g] b b - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-g-l3@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Gg] w KQkq - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-h-l4@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[H] w B - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-h-l4@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[h] b b - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-h-l4@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Hh] w KQkq - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-m-l5@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[C] w B - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-m-l5@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[c] b b - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-m-l5@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Cc] w KQkq - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-u-l7@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[U] w B - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-u-l7@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[u] b b - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-u-l7@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Uu] w KQkq - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-v-l8@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[V] w B - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-v-l8@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[v] b b - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-v-l8@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Vv] w KQkq - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-x-l9@1: White development gate",
+            fen: "4k3/8/8/8/8/8/8/1N2K3[X] w B - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-x-l9@1: Black development gate",
+            fen: "1n2k3/8/8/8/8/8/8/4K3[x] b b - 0 1"
+          },
+          {
+            name: "king.roster-revision-selected-x-l9@1: ordinary and gated castling",
+            fen: "r3k2r/8/8/8/8/8/8/R3K2R[Xx] w KQkq - 0 1"
+          }
+        ],
+        evaluation: {
+          pieceValues: {
+            "bishop.purple@13": {
+              mg: 1858,
+              eg: 1903
+            },
+            "king.grant-six-directional-slider@1": {
+              mg: 1722,
+              eg: 1816
+            },
+            "king.roster-revision-selected-a-l1@1": {
+              mg: 373,
+              eg: 416
+            },
+            "king.roster-revision-selected-e-l2@1": {
+              mg: 470,
+              eg: 525
+            },
+            "king.roster-revision-selected-g-l3@1": {
+              mg: 773,
+              eg: 866
+            },
+            "king.roster-revision-selected-h-l4@1": {
+              mg: 717,
+              eg: 772
+            },
+            "king.roster-revision-selected-m-l5@1": {
+              mg: 1203,
+              eg: 1352
+            },
+            "king.roster-revision-selected-u-l7@1": {
+              mg: 1663,
+              eg: 1877
+            },
+            "king.roster-revision-selected-v-l8@1": {
+              mg: 1987,
+              eg: 2042
+            },
+            "king.roster-revision-selected-x-l9@1": {
+              mg: 2590,
+              eg: 2590
+            },
+            "knight.level3-nad@1": {
+              mg: 1663,
+              eg: 1877
+            },
+            "pawn.purple@13": {
+              mg: 762,
+              eg: 808
+            },
+            "queen.purple@1": {
+              mg: 3738,
+              eg: 3875
+            },
+            "rook.purple@10": {
+              mg: 1904,
+              eg: 1932
+            }
+          }
+        },
+        deployment: {
+          id: "levelup-seirawan-grants-001",
+          originalBackRankOnly: true,
+          optionalOnDeparture: true,
+          standaloneDrops: false,
+          capturesToHand: false,
+          checkingGates: true,
+          oneGrantPerArmy: true,
+          ordinaryRoyalKing: true,
+          forcedOpeningMoves: 0
+        },
+        presentation: {
+          "pawn.purple@13": {
+            name: "Ranger",
+            accent: "purple",
+            status: "accepted"
+          },
+          "knight.level3-nad@1": {
+            name: "Pegasus",
+            accent: "purple",
+            status: "accepted"
+          },
+          "bishop.purple@13": {
+            name: "Crusader",
+            accent: "purple",
+            status: "accepted"
+          },
+          "rook.purple@10": {
+            name: "Vanguard",
+            accent: "purple",
+            status: "accepted"
+          },
+          "queen.purple@1": {
+            name: "Amazon",
+            accent: "purple",
+            status: "accepted"
+          },
+          "king.roster-revision-selected-a-l1@1": {
+            name: "Vizier",
+            accent: "blue",
+            status: "working"
+          },
+          "king.roster-revision-selected-e-l2@1": {
+            name: "Harrier",
+            accent: "green",
+            status: "working"
+          },
+          "king.roster-revision-selected-g-l3@1": {
+            name: "Warden",
+            accent: "yellow",
+            status: "working"
+          },
+          "king.roster-revision-selected-h-l4@1": {
+            name: "Manticore",
+            accent: "orange",
+            status: "working"
+          },
+          "king.roster-revision-selected-m-l5@1": {
+            name: "Bastion",
+            accent: "red",
+            status: "working"
+          },
+          "king.grant-six-directional-slider@1": {
+            name: "Chimera",
+            accent: "purple",
+            status: "working"
+          },
+          "king.roster-revision-selected-u-l7@1": {
+            name: "Centaur",
+            accent: "bronze",
+            status: "working"
+          },
+          "king.roster-revision-selected-v-l8@1": {
+            name: "Archbishop",
+            accent: "silver",
+            status: "working"
+          },
+          "king.roster-revision-selected-x-l9@1": {
+            name: "Queen",
+            accent: "gold",
+            status: "working"
+          }
+        },
+        libraryId: "v19-gated-level3"
+      };
+    }
+  });
+
+  // experiments/designs/grant-names-001.json
+  var require_grant_names_001 = __commonJS({
+    "experiments/designs/grant-names-001.json"(exports, module) {
+      module.exports = {
+        schemaVersion: 1,
+        id: "gated-grant-names-001",
+        namedOn: "2026-12-03",
+        scope: "Presentation names for the current working Seirawan grant roster, keyed by immutable design ID. Costs and movement rules are retained. Historical research grants, source labels and archived reports keep their own identities.",
+        sources: [
+          {
+            file: "experiments/designs/roster-revision-001.json",
+            sha256: "c549998e689011b42a58878bf714a0f47b43a187b70aefb6c659d9d39fbdc483"
+          },
+          {
+            file: "experiments/designs/grant-six-selection-001.json",
+            sha256: "96c301fc961378db61496e5bb4331cc1b8d542ee547910c98b1936c9e74e9030"
+          }
+        ],
+        grants: [
+          {
+            cost: 1,
+            name: "Vizier",
+            designId: "king.roster-revision-selected-a-l1@1",
+            family: "king",
+            movement: "FimfnD",
+            sandboxLetter: "a"
+          },
+          {
+            cost: 2,
+            name: "Harrier",
+            designId: "king.roster-revision-selected-e-l2@1",
+            family: "king",
+            movement: "fsNbNfD",
+            sandboxLetter: "e"
+          },
+          {
+            cost: 3,
+            name: "Warden",
+            designId: "king.roster-revision-selected-g-l3@1",
+            family: "king",
+            movement: "WD",
+            sandboxLetter: "g"
+          },
+          {
+            cost: 4,
+            name: "Manticore",
+            designId: "king.roster-revision-selected-h-l4@1",
+            family: "king",
+            movement: "bhNfK2",
+            sandboxLetter: "h"
+          },
+          {
+            cost: 5,
+            name: "Bastion",
+            designId: "king.roster-revision-selected-m-l5@1",
+            family: "king",
+            movement: "KD",
+            sandboxLetter: "m"
+          },
+          {
+            cost: 6,
+            name: "Chimera",
+            designId: "king.grant-six-directional-slider@1",
+            family: "king",
+            movement: "KfBbR",
+            sandboxLetter: "c"
+          },
+          {
+            cost: 7,
+            name: "Centaur",
+            designId: "king.roster-revision-selected-u-l7@1",
+            family: "king",
+            movement: "KN",
+            sandboxLetter: "u"
+          },
+          {
+            cost: 8,
+            name: "Archbishop",
+            designId: "king.roster-revision-selected-v-l8@1",
+            family: "king",
+            movement: "BN",
+            sandboxLetter: "v"
+          },
+          {
+            cost: 9,
+            name: "Queen",
+            designId: "king.roster-revision-selected-x-l9@1",
+            family: "king",
+            movement: "Q",
+            sandboxLetter: "x"
+          }
+        ]
+      };
+    }
+  });
+
+  // experiments/designs/roster-revision-001.json
+  var require_roster_revision_001 = __commonJS({
+    "experiments/designs/roster-revision-001.json"(exports, module) {
+      module.exports = {
+        schemaVersion: 1,
+        id: "roster-revision-001",
+        reviewedOn: "2026-12-02",
+        ini: {
+          file: "prototypes/roster-sandbox/variants.ini",
+          sha256: "527a04b0186d1e0f35e88a8451849b8f2cad0d63c2fc687cade25b64483a96b5",
+          text: "# Personal design sandbox. These four libraries are separate variants.\n# Colors, names and levels below are labels; the engine does not enforce costs.\n# New designs and levels 6-9 grants are hypotheses, not approved balance.\n# Edit a starting FEN to use an upgrade; letters are case-sensitive by side.\n\n[LevelupChess:chess]\n# Pawn - L1 * Strider * blue\ncustomPiece1 = a:fmW2fceF2\n# Pawn - L2 * Flanker * orange\ncustomPiece2 = c:ifmnDmfWfceFsR\n# Pawn - L3 * Ranger * purple\ncustomPiece3 = d:mRfceB\n\n# Knight - L1 * Cavalier * blue\ncustomPiece4 = e:NW\n# Knight - L2 * Nightrider * orange\ncustomPiece5 = f:N0\n# Knight - L3 * Pegasus * purple\ncustomPiece6 = g:NAD\n\n# Bishop - L1 * Acolyte * blue\ncustomPiece7 = h:BsW\n# Bishop - L2 * Prelate * orange\ncustomPiece8 = i:BvN\n# Bishop - L3 * Crusader * purple: the wide knight move has a blocked leg.\ncustomPiece9 = j:BsR2nsN\n\n# Rook - L1 * Halberdier * blue\ncustomPiece10 = l:RceF\n# Rook - L2 * Wayfarer * orange: includes adjacent quiet diagonals (mF).\ncustomPiece11 = m:RmFmDmHmAmGmNmCmZ\n# Rook - L3 * Vanguard * purple\ncustomPiece12 = o:RfB\n\n# Queen - L1 * Duchess * blue\ncustomPiece13 = s:QfsN\n# Queen - L2 * Matriarch * orange\ncustomPiece14 = t:QsDsNA\n# Queen - L3 * Amazon * purple\ncustomPiece15 = u:QN\n\npieceToCharTable = -\npawnTypes = pacd\nenPassantTypes = pacd\npromotionPieceTypes = nbrq\ncastlingRookPiece = rlmo\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\n\n# Frozen roster-005 engine search priors, not measured material or prices.\n# Keep these in mind when editing a movement. Value 0 requests the engine's\n# automatic estimate. Quiet-heavy rook estimates otherwise distort exchanges.\npieceValueMg = a:189 c:773 d:762 e:984 f:1203 g:1663 h:1277 i:1506 j:1858 l:1584 m:1904 o:1904 s:2771 t:3738 u:3738\npieceValueEg = a:206 c:808 d:808 e:1105 f:1352 g:1877 h:1252 i:1506 j:1903 l:1636 m:1959 o:1932 s:2833 t:4155 u:3875\n\ntwoBoards = false\ngating = true\nseirawanGating = true\npieceDrops = false\ncapturesToHand = false\ndropRegionWhite = *1\ndropRegionBlack = *8\n# No reserve by default, so only ordinary castling rights are needed.\nstartFen = rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1\n\n\n[Expanded:LevelupChess]\n# Pawn - L1 * Squire * green. A quiet diagonal EP-target visit stays quiet.\ncustomPiece1 = a:imfnDmKceF\n# Pawn - L2 * Orthogonal pawn (new test) * yellow\ncustomPiece2 = c:mW2ceF2\n# Pawn - L3 * Horseman * red\ncustomPiece3 = d:imfnDmfWfceFsNfN\n\n# Knight - L1 * Scout * green\ncustomPiece4 = e:NmQ\n# Knight - L2 * Jouster (new vertical-zebra test) * yellow\n# NvZ is intentional here; the previously tested forward-half form is NfhZ.\ncustomPiece5 = f:NvZ\n# Knight - L3 * Unicorn * red\ncustomPiece6 = g:NC\n\n# Bishop - L1 * Abbot * green\ncustomPiece7 = h:BD\n# Bishop - L2 * Templar * yellow\ncustomPiece8 = i:BsR\n# Bishop - L3 * Inquisitor * red\ncustomPiece9 = j:BvW2vnN\n\n# Rook - L1 * Phantom * green: quiet bishop slides and quiet queen hops.\ncustomPiece10 = l:RmBgmQ0\n# Rook - L2 * Arbalest * yellow: knight captures except tall backward ones.\ncustomPiece11 = m:RcsNcfN\n# Rook - L3 * Cataphract * red\ncustomPiece12 = o:RsCfC\n\n# Queen - L1 * Huntress * green\ncustomPiece13 = s:QfN\n# Queen - L2 * Enchantress * yellow\ncustomPiece14 = t:QcC\n# Queen - L3 * Nemesis * red\ncustomPiece15 = u:QsHsCsZG\n\n# Same letters/roles as the parent; repeat them so edits remain easy to audit.\npawnTypes = pacd\nenPassantTypes = pacd\npromotionPieceTypes = nbrq\ncastlingRookPiece = rlmo\n# c/f are new experiments: clear their inherited priors to automatic estimates.\npieceValueMg = a:503 c:0 d:762 e:972 f:0 g:1663 h:1480 i:1782 j:1742 l:1716 m:1904 o:2240 s:2771 t:3738 u:3772\npieceValueEg = a:592 c:0 d:808 e:1093 f:0 g:1877 h:1302 i:1756 j:1769 l:1636 m:1959 o:2413 s:2833 t:4155 u:3470\n\n\n# Independent parent avoids duplicate inherited letters and orphaned pieces.\n[Experimental:chess]\n# Pawn - L3 test * Returning Herald * silver (not the current L2 Herald)\ncustomPiece1 = a:fQ2bmQ2\n# Knight - L3 test * Hippogriff * silver\ncustomPiece2 = c:NZ\n# Bishop - L3 test * Archbishop * silver\ncustomPiece3 = d:BN\n# Rook - L3 test * Chancellor * silver\ncustomPiece4 = e:RN\n# Queen companion test * nonroyal king steps * silver\ncustomPiece5 = f:K\n\n# Pawn - L9 test * God pawn * gold\ncustomPiece6 = g:mWmHmNceFceAceDceCifmnD\n# Knight - L9 test * gold\ncustomPiece7 = h:NCZA\n# Bishop - L9 test * Blasphemy * gold\ncustomPiece8 = i:BWAGNZ\n# Rook - L9 test * gold\ncustomPiece9 = j:RNAZ\n# Queen - L9 test * The Sun * gold\ncustomPiece10 = l:QNCZ\n\npieceToCharTable = -\npawnTypes = pag\nenPassantTypes = pag\npromotionPieceTypes = nbrq\ncastlingRookPiece = rej\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\ntwoBoards = false\ngating = true\nseirawanGating = true\npieceDrops = false\ncapturesToHand = false\ndropRegionWhite = *1\ndropRegionBlack = *8\n# New experimental bodies use automatic engine values, not the parent priors.\nstartFen = rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1\n# To gate the nonroyal companion, add [Ff] after the board and use\n# KQBCDFGkqbcdfg rights. It never replaces the ordinary royal king.\n\n\n# Independent parent prevents board pawn/rook roles from attaching to grants.\n[Grants:chess]\n# King - L1 test * Ferz grant * blue\ncustomPiece1 = a:FimfnD\n# King - L2 test * Starfish grant * green\ncustomPiece4 = e:fsNbNfD\n# King - L3 test * Warden grant * yellow\ncustomPiece6 = g:WD\n# King - L4 test * Manticore grant * orange\ncustomPiece7 = h:bhNfK2\n# King - L5 test * King/Dabbaba grant * red\ncustomPiece10 = m:KD\n# King - L6 test * Rank 0 (unlimited vertical range) * purple\ncustomPiece13 = w:FvW0sNsC\n# King - L6 test * Rank 1 (one vertical step) * purple\ncustomPiece11 = o:FvW1sNsC\n# King - L6 test * Rank 2 (one/two clear vertical squares) * purple\ncustomPiece12 = t:FvW2sNsC\n# King - L7 test * Princess grant * bronze\ncustomPiece14 = u:KN\n# King - L8 test * Archbishop grant * silver\ncustomPiece15 = v:BN\n# King - L9 test * Queen grant * gold\ncustomPiece17 = x:Q\n\npieceToCharTable = -\npawnTypes = p\nenPassantTypes = p\npromotionPieceTypes = nbrq\ncastlingRookPiece = r\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\ntwoBoards = false\ngating = true\nseirawanGating = true\npieceDrops = false\ncapturesToHand = false\ndropRegionWhite = *1\ndropRegionBlack = *8\n# One grant per side, Ferz by default. Change A/a to another defined letter.\n# [Ww], [Oo] or [Tt] selects one Rank alternative; these are mutually exclusive\n# choices in the balance studies. Checking gates remain legal.\nstartFen = rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR[Aa] w KQBCDFGkqbcdfg - 0 1\n"
+        },
+        settings: {
+          nodes: 4e4,
+          skill: 20,
+          threads: 1,
+          hashMb: 32,
+          maxPlies: 400
+        },
+        selectedGrants: [
+          {
+            id: "king.roster-revision-selected-a-l1@1",
+            key: "selected-a",
+            letter: "a",
+            legacyType: "a",
+            legacySlot: 1,
+            family: "king",
+            level: 1,
+            label: "Ferz",
+            movement: "FimfnD",
+            baselineId: "king.roster-study-a-l1@1"
+          },
+          {
+            id: "king.roster-revision-selected-e-l2@1",
+            key: "selected-e",
+            letter: "e",
+            legacyType: "e",
+            legacySlot: 4,
+            family: "king",
+            level: 2,
+            label: "Starfish",
+            movement: "fsNbNfD",
+            baselineId: "king.roster-study-e-l2@1"
+          },
+          {
+            id: "king.roster-revision-selected-g-l3@1",
+            key: "selected-g",
+            letter: "g",
+            legacyType: "g",
+            legacySlot: 6,
+            family: "king",
+            level: 3,
+            label: "Warden",
+            movement: "WD",
+            baselineId: "king.roster-study-g-l3@1"
+          },
+          {
+            id: "king.roster-revision-selected-h-l4@1",
+            key: "selected-h",
+            letter: "h",
+            legacyType: "h",
+            legacySlot: 7,
+            family: "king",
+            level: 4,
+            label: "Manticore",
+            movement: "bhNfK2",
+            baselineId: "king.roster-study-h-l4@1"
+          },
+          {
+            id: "king.roster-revision-selected-m-l5@1",
+            key: "selected-m",
+            letter: "m",
+            legacyType: "m",
+            legacySlot: 10,
+            family: "king",
+            level: 5,
+            label: "King/Dabbaba",
+            movement: "KD",
+            baselineId: "king.roster-study-m-l5@1"
+          },
+          {
+            id: "king.roster-revision-selected-u-l7@1",
+            key: "selected-u",
+            letter: "u",
+            legacyType: "u",
+            legacySlot: 14,
+            family: "king",
+            level: 7,
+            label: "Princess",
+            movement: "KN",
+            baselineId: "king.roster-study-t-l7@1"
+          },
+          {
+            id: "king.roster-revision-selected-v-l8@1",
+            key: "selected-v",
+            letter: "v",
+            legacyType: "v",
+            legacySlot: 15,
+            family: "king",
+            level: 8,
+            label: "Archbishop",
+            movement: "BN",
+            baselineId: "king.roster-study-v-l8@1"
+          },
+          {
+            id: "king.roster-revision-selected-x-l9@1",
+            key: "selected-x",
+            letter: "x",
+            legacyType: "x",
+            legacySlot: 17,
+            family: "king",
+            level: 9,
+            label: "Queen",
+            movement: "Q",
+            baselineId: "king.roster-study-x-l9@1"
+          }
+        ],
+        rankTrials: [
+          {
+            id: "king.roster-revision-rank0@1",
+            key: "rank-0",
+            letter: "w",
+            legacyType: "w",
+            legacySlot: 13,
+            family: "king",
+            level: 6,
+            label: "Rank 0 (unlimited)",
+            rankRange: 0,
+            movement: "FvW0sNsC"
+          },
+          {
+            id: "king.roster-revision-rank1@1",
+            key: "rank-1",
+            letter: "o",
+            legacyType: "o",
+            legacySlot: 11,
+            family: "king",
+            level: 6,
+            label: "Rank 1",
+            rankRange: 1,
+            movement: "FvW1sNsC"
+          },
+          {
+            id: "king.roster-revision-rank2@1",
+            key: "rank-2",
+            letter: "t",
+            legacyType: "t",
+            legacySlot: 12,
+            family: "king",
+            level: 6,
+            label: "Rank 2",
+            rankRange: 2,
+            movement: "FvW2sNsC"
+          }
+        ],
+        goldTrials: [
+          {
+            id: "pawn.roster-revision-gold-g@1",
+            key: "gold-pawn",
+            letter: "g",
+            legacyType: "g",
+            legacySlot: 6,
+            family: "pawn",
+            level: 9,
+            label: "God pawn revised",
+            movement: "mWmHmNceFceAceDceCifmnD"
+          },
+          {
+            id: "knight.roster-revision-gold-h@1",
+            key: "gold-knight",
+            letter: "h",
+            legacyType: "h",
+            legacySlot: 7,
+            family: "knight",
+            level: 9,
+            label: "Gold knight revised",
+            movement: "NCZA"
+          },
+          {
+            id: "bishop.roster-revision-gold-i@1",
+            key: "gold-bishop",
+            letter: "i",
+            legacyType: "i",
+            legacySlot: 8,
+            family: "bishop",
+            level: 9,
+            label: "Blasphemy revised",
+            movement: "BWAGNZ"
+          },
+          {
+            id: "rook.roster-revision-gold-j@1",
+            key: "gold-rook",
+            letter: "j",
+            legacyType: "j",
+            legacySlot: 9,
+            family: "rook",
+            level: 9,
+            label: "Gold rook revised",
+            movement: "RNAZ"
+          },
+          {
+            id: "queen.roster-revision-gold-l@1",
+            key: "gold-queen",
+            letter: "l",
+            legacyType: "l",
+            legacySlot: 10,
+            family: "queen",
+            level: 9,
+            label: "The Sun revised",
+            movement: "QNCZ"
+          }
+        ],
+        priors: {
+          "king.roster-revision-selected-a-l1@1": {
+            mg: 373,
+            eg: 416
+          },
+          "king.roster-revision-selected-e-l2@1": {
+            mg: 470,
+            eg: 525
+          },
+          "king.roster-revision-selected-g-l3@1": {
+            mg: 773,
+            eg: 866
+          },
+          "king.roster-revision-selected-h-l4@1": {
+            mg: 717,
+            eg: 772
+          },
+          "king.roster-revision-selected-m-l5@1": {
+            mg: 1203,
+            eg: 1352
+          },
+          "king.roster-revision-selected-u-l7@1": {
+            mg: 1663,
+            eg: 1877
+          },
+          "king.roster-revision-selected-v-l8@1": {
+            mg: 1987,
+            eg: 2042
+          },
+          "king.roster-revision-selected-x-l9@1": {
+            mg: 2590,
+            eg: 2590
+          },
+          "king.roster-revision-rank0@1": {
+            mg: 1945,
+            eg: 2140
+          },
+          "king.roster-revision-rank1@1": {
+            mg: 1466,
+            eg: 1668
+          },
+          "king.roster-revision-rank2@1": {
+            mg: 1539,
+            eg: 1741
+          },
+          "pawn.roster-revision-gold-g@1": {
+            mg: 1987,
+            eg: 2211
+          },
+          "knight.roster-revision-gold-h@1": {
+            mg: 3242,
+            eg: 3704
+          },
+          "bishop.roster-revision-gold-i@1": {
+            mg: 4928,
+            eg: 5396
+          },
+          "rook.roster-revision-gold-j@1": {
+            mg: 3944,
+            eg: 4370
+          },
+          "queen.roster-revision-gold-l@1": {
+            mg: 6522,
+            eg: 7057
+          }
+        },
+        focusOpenings: [
+          {
+            id: "roster-case-01",
+            moves: [
+              "e2e3",
+              "e7e6"
+            ]
+          },
+          {
+            id: "roster-case-02",
+            moves: [
+              "d2d3",
+              "d7d6"
+            ]
+          },
+          {
+            id: "roster-case-03",
+            moves: [
+              "b2b3",
+              "b7b6"
+            ]
+          },
+          {
+            id: "roster-case-04",
+            moves: [
+              "a2a3",
+              "a7a6"
+            ]
+          },
+          {
+            id: "roster-case-05",
+            moves: [
+              "h2h3",
+              "h7h6"
+            ]
+          },
+          {
+            id: "roster-case-06",
+            moves: [
+              "b2b4",
+              "b7b5"
+            ]
+          },
+          {
+            id: "roster-case-07",
+            moves: [
+              "e2e4",
+              "e7e5",
+              "d2d3",
+              "d7d6"
+            ]
+          },
+          {
+            id: "roster-case-08",
+            moves: [
+              "e2e4",
+              "e7e5",
+              "g2g3",
+              "g7g6"
+            ]
+          },
+          {
+            id: "roster-case-09",
+            moves: [
+              "d2d4",
+              "d7d5",
+              "e2e3",
+              "e7e6"
+            ]
+          },
+          {
+            id: "roster-case-10",
+            moves: [
+              "d2d4",
+              "d7d5",
+              "g2g3",
+              "g7g6"
+            ]
+          },
+          {
+            id: "roster-case-11",
+            moves: [
+              "g2g3",
+              "g7g6",
+              "e2e3",
+              "e7e6"
+            ]
+          },
+          {
+            id: "roster-case-12",
+            moves: [
+              "g2g3",
+              "g7g6",
+              "d2d3",
+              "d7d6"
+            ]
+          },
+          {
+            id: "roster-case-13",
+            moves: [
+              "b2b3",
+              "b7b6",
+              "e2e3",
+              "e7e6"
+            ]
+          },
+          {
+            id: "roster-case-14",
+            moves: [
+              "a2a3",
+              "a7a6",
+              "d2d3",
+              "d7d6"
+            ]
+          },
+          {
+            id: "roster-case-15",
+            moves: [
+              "h2h3",
+              "h7h6",
+              "e2e3",
+              "e7e6"
+            ]
+          },
+          {
+            id: "roster-case-16",
+            moves: [
+              "e2e3",
+              "e7e6",
+              "d2d3",
+              "d7d6"
+            ]
+          }
+        ],
+        confirmationOpenings: [
+          {
+            id: "confirmation-case-01",
+            moves: [
+              "e2e4",
+              "e7e5",
+              "d2d3",
+              "d7d6",
+              "g2g3",
+              "g7g6"
+            ]
+          },
+          {
+            id: "confirmation-case-02",
+            moves: [
+              "e2e4",
+              "e7e5",
+              "d2d3",
+              "d7d6",
+              "b2b3",
+              "b7b6"
+            ]
+          },
+          {
+            id: "confirmation-case-03",
+            moves: [
+              "d2d4",
+              "d7d5",
+              "e2e3",
+              "e7e6",
+              "g2g3",
+              "g7g6"
+            ]
+          },
+          {
+            id: "confirmation-case-04",
+            moves: [
+              "d2d4",
+              "d7d5",
+              "e2e3",
+              "e7e6",
+              "b2b3",
+              "b7b6"
+            ]
+          },
+          {
+            id: "confirmation-case-05",
+            moves: [
+              "g2g3",
+              "g7g6",
+              "e2e3",
+              "e7e6",
+              "b2b3",
+              "b7b6"
+            ]
+          },
+          {
+            id: "confirmation-case-06",
+            moves: [
+              "g2g3",
+              "g7g6",
+              "d2d3",
+              "d7d6",
+              "b2b3",
+              "b7b6"
+            ]
+          },
+          {
+            id: "confirmation-case-07",
+            moves: [
+              "a2a3",
+              "a7a6",
+              "e2e3",
+              "e7e6",
+              "g2g3",
+              "g7g6"
+            ]
+          },
+          {
+            id: "confirmation-case-08",
+            moves: [
+              "h2h3",
+              "h7h6",
+              "d2d3",
+              "d7d6",
+              "g2g3",
+              "g7g6"
+            ]
+          },
+          {
+            id: "confirmation-case-09",
+            moves: [
+              "a2a4",
+              "a7a5",
+              "e2e3",
+              "e7e6"
+            ]
+          },
+          {
+            id: "confirmation-case-10",
+            moves: [
+              "h2h4",
+              "h7h5",
+              "d2d3",
+              "d7d6"
+            ]
+          },
+          {
+            id: "confirmation-case-11",
+            moves: [
+              "b2b4",
+              "b7b5",
+              "e2e3",
+              "e7e6"
+            ]
+          },
+          {
+            id: "confirmation-case-12",
+            moves: [
+              "b2b4",
+              "b7b5",
+              "d2d3",
+              "d7d6"
+            ]
+          },
+          {
+            id: "confirmation-case-13",
+            moves: [
+              "e2e4",
+              "e7e5",
+              "h2h3",
+              "h7h6"
+            ]
+          },
+          {
+            id: "confirmation-case-14",
+            moves: [
+              "d2d4",
+              "d7d5",
+              "a2a3",
+              "a7a6"
+            ]
+          },
+          {
+            id: "confirmation-case-15",
+            moves: [
+              "e2e3",
+              "e7e6",
+              "h2h4",
+              "h7h5"
+            ]
+          },
+          {
+            id: "confirmation-case-16",
+            moves: [
+              "d2d3",
+              "d7d6",
+              "a2a4",
+              "a7a5"
+            ]
+          }
+        ],
+        query: {
+          schemaVersion: 1,
+          format: "levelup-static-revision-values-query",
+          reviewedOn: "2026-12-02",
+          enginePath: "/workspace/LevelUpChess/node_modules/.cache/levelup-native-values/stockfish",
+          engineSha256: "8ccde8596fb88aa7fbbf1020cc5afa52ef9d1887764275ea8e627ba0227e4f1e",
+          config: "[revision-value-0:chess]\ncustomPiece1 = a:FvW0sNsC\npieceToCharTable = -\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\n\n[revision-value-1:chess]\ncustomPiece1 = a:FvW1sNsC\npieceToCharTable = -\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\n\n[revision-value-2:chess]\ncustomPiece1 = a:FvW2sNsC\npieceToCharTable = -\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\n\n[revision-value-3:chess]\ncustomPiece1 = a:mWmHmNceFceAceDceCifmnD\npieceToCharTable = -\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\npawnTypes = pa\nenPassantTypes = pa\npromotionPieceTypes = nbrq\n\n[revision-value-4:chess]\ncustomPiece1 = a:NCZA\npieceToCharTable = -\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\n\n[revision-value-5:chess]\ncustomPiece1 = a:BWAGNZ\npieceToCharTable = -\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\n\n[revision-value-6:chess]\ncustomPiece1 = a:RNAZ\npieceToCharTable = -\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\n\n[revision-value-7:chess]\ncustomPiece1 = a:QNCZ\npieceToCharTable = -\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\n",
+          configSha256: "e7c1f1004feb186e45fdd67bb0be74b788dca8dae013a0b19d204054517146e4",
+          method: "Native levelupvalues only, no manual overrides or strength searches; God pawn uses canonical ifmnD with pawn/en-passant roles and ordinary promotions. All movement positions checked with native and private browser WASM.",
+          rows: [
+            {
+              movement: "FvW0sNsC",
+              variant: "revision-value-0",
+              diagnosticVersion: 1,
+              white: {
+                rawMg: 1945,
+                rawEg: 2140,
+                captureMg: 1945,
+                captureEg: 2140,
+                evalMg: 1945,
+                evalEg: 2140
+              },
+              black: {
+                rawMg: 1945,
+                rawEg: 2140,
+                captureMg: 1945,
+                captureEg: 2140,
+                evalMg: 1945,
+                evalEg: 2140
+              }
+            },
+            {
+              movement: "FvW1sNsC",
+              variant: "revision-value-1",
+              diagnosticVersion: 1,
+              white: {
+                rawMg: 1466,
+                rawEg: 1668,
+                captureMg: 1466,
+                captureEg: 1668,
+                evalMg: 1466,
+                evalEg: 1668
+              },
+              black: {
+                rawMg: 1466,
+                rawEg: 1668,
+                captureMg: 1466,
+                captureEg: 1668,
+                evalMg: 1466,
+                evalEg: 1668
+              }
+            },
+            {
+              movement: "FvW2sNsC",
+              variant: "revision-value-2",
+              diagnosticVersion: 1,
+              white: {
+                rawMg: 1539,
+                rawEg: 1741,
+                captureMg: 1539,
+                captureEg: 1741,
+                evalMg: 1539,
+                evalEg: 1741
+              },
+              black: {
+                rawMg: 1539,
+                rawEg: 1741,
+                captureMg: 1539,
+                captureEg: 1741,
+                evalMg: 1539,
+                evalEg: 1741
+              }
+            },
+            {
+              movement: "mWmHmNceFceAceDceCifmnD",
+              variant: "revision-value-3",
+              diagnosticVersion: 1,
+              white: {
+                rawMg: 1987,
+                rawEg: 2211,
+                captureMg: 1987,
+                captureEg: 2211,
+                evalMg: 1987,
+                evalEg: 2211
+              },
+              black: {
+                rawMg: 1987,
+                rawEg: 2211,
+                captureMg: 1987,
+                captureEg: 2211,
+                evalMg: 1987,
+                evalEg: 2211
+              }
+            },
+            {
+              movement: "NCZA",
+              variant: "revision-value-4",
+              diagnosticVersion: 1,
+              white: {
+                rawMg: 3242,
+                rawEg: 3704,
+                captureMg: 3242,
+                captureEg: 3704,
+                evalMg: 3242,
+                evalEg: 3704
+              },
+              black: {
+                rawMg: 3242,
+                rawEg: 3704,
+                captureMg: 3242,
+                captureEg: 3704,
+                evalMg: 3242,
+                evalEg: 3704
+              }
+            },
+            {
+              movement: "BWAGNZ",
+              variant: "revision-value-5",
+              diagnosticVersion: 1,
+              white: {
+                rawMg: 4928,
+                rawEg: 5396,
+                captureMg: 4928,
+                captureEg: 5396,
+                evalMg: 4928,
+                evalEg: 5396
+              },
+              black: {
+                rawMg: 4928,
+                rawEg: 5396,
+                captureMg: 4928,
+                captureEg: 5396,
+                evalMg: 4928,
+                evalEg: 5396
+              }
+            },
+            {
+              movement: "RNAZ",
+              variant: "revision-value-6",
+              diagnosticVersion: 1,
+              white: {
+                rawMg: 3944,
+                rawEg: 4370,
+                captureMg: 3944,
+                captureEg: 4370,
+                evalMg: 3944,
+                evalEg: 4370
+              },
+              black: {
+                rawMg: 3944,
+                rawEg: 4370,
+                captureMg: 3944,
+                captureEg: 4370,
+                evalMg: 3944,
+                evalEg: 4370
+              }
+            },
+            {
+              movement: "QNCZ",
+              variant: "revision-value-7",
+              diagnosticVersion: 1,
+              white: {
+                rawMg: 6522,
+                rawEg: 7057,
+                captureMg: 6522,
+                captureEg: 7057,
+                evalMg: 6522,
+                evalEg: 7057
+              },
+              black: {
+                rawMg: 6522,
+                rawEg: 7057,
+                captureMg: 6522,
+                captureEg: 7057,
+                evalMg: 6522,
+                evalEg: 7057
+              }
+            }
+          ]
+        },
+        retainedPriorSource: {
+          file: "experiments/designs/roster-study-001.json",
+          sha256: "1ae0955c7b16d2263682f5452f22c6461d78c801ad64b16ebd40409f170e42a3"
+        },
+        policy: "Stage 1 screens three new rank shapes at L6 on the earlier sixteen cases; stage 2 requires an explicit rank choice and confirms nine selected grants on sixteen fresh cases. Five revised gold movements reuse earlier cases for comparison. No old design or outcome is relabeled. All priors are fixed search inputs, not material estimates. W0 means unlimited vertical range."
+      };
+    }
+  });
+
+  // experiments/designs/grant-six-followup-001.json
+  var require_grant_six_followup_001 = __commonJS({
+    "experiments/designs/grant-six-followup-001.json"(exports, module) {
+      module.exports = {
+        schemaVersion: 1,
+        id: "grant-six-followup-source-001",
+        reviewedOn: "2026-12-03",
+        settings: {
+          nodes: 4e4,
+          skill: 20,
+          threads: 1,
+          hashMb: 32,
+          maxPlies: 400
+        },
+        trials: [
+          {
+            id: "king.grant-six-nhw@1",
+            key: "nhw",
+            letter: "o",
+            legacyType: "o",
+            legacySlot: 11,
+            family: "king",
+            level: 6,
+            label: "Knight / three-step",
+            movement: "NHW"
+          },
+          {
+            id: "king.grant-six-directional-slider@1",
+            key: "directional-slider",
+            letter: "o",
+            legacyType: "o",
+            legacySlot: 11,
+            family: "king",
+            level: 6,
+            label: "Directional slider",
+            movement: "KfBbR"
+          },
+          {
+            id: "king.grant-six-rotated-rank@1",
+            key: "rotated-rank",
+            letter: "o",
+            legacyType: "o",
+            legacySlot: 11,
+            family: "king",
+            level: 6,
+            label: "Rotated Rank",
+            movement: "FsWvNvC"
+          },
+          {
+            id: "king.grant-six-rank-side-hop@1",
+            key: "rank-side-hop",
+            letter: "o",
+            legacyType: "o",
+            legacySlot: 11,
+            family: "king",
+            level: 6,
+            label: "Rank / side hop",
+            movement: "FvWsNsCsH"
+          },
+          {
+            id: "king.roster-revision-rank2@1",
+            key: "rank-2",
+            letter: "t",
+            legacyType: "t",
+            legacySlot: 12,
+            family: "king",
+            level: 6,
+            label: "Rank 2",
+            rankRange: 2,
+            movement: "FvW2sNsC"
+          }
+        ],
+        priors: {
+          "king.grant-six-nhw@1": {
+            mg: 1663,
+            eg: 1877
+          },
+          "king.grant-six-directional-slider@1": {
+            mg: 1722,
+            eg: 1816
+          },
+          "king.grant-six-rotated-rank@1": {
+            mg: 1429,
+            eg: 1610
+          },
+          "king.grant-six-rank-side-hop@1": {
+            mg: 1663,
+            eg: 1877
+          },
+          "king.roster-revision-rank2@1": {
+            mg: 1539,
+            eg: 1741
+          }
+        },
+        retainedSource: {
+          file: "experiments/designs/roster-revision-001.json",
+          sha256: "c549998e689011b42a58878bf714a0f47b43a187b70aefb6c659d9d39fbdc483"
+        },
+        baselineSource: {
+          file: "experiments/designs/grant-six-baseline-001.json",
+          sha256: "ca1858251d711cdb61e03dbe374653fcbfdd54428cf79d9622bdad860f0b1d4d"
+        },
+        query: {
+          schemaVersion: 1,
+          format: "levelup-static-grant-six-values-query",
+          reviewedOn: "2026-12-03",
+          engineSha256: "8ccde8596fb88aa7fbbf1020cc5afa52ef9d1887764275ea8e627ba0227e4f1e",
+          sourceProbeSha256: "2daef5ce64f8ef5fc4b91863328da1772d91eea1a0ed6c0de66345f4f3bdb137",
+          config: "[grant-six-0:chess]\ncustomPiece1 = a:NHW\npieceToCharTable = -\n\n[grant-six-1:chess]\ncustomPiece1 = a:KfBbR\npieceToCharTable = -\n\n[grant-six-2:chess]\ncustomPiece1 = a:FsWvNvC\npieceToCharTable = -\n\n[grant-six-3:chess]\ncustomPiece1 = a:FvWsNsCsH\npieceToCharTable = -\n\n[grant-six-4:chess]\ncustomPiece1 = a:FvW2sNsC\npieceToCharTable = -\n",
+          configSha256: "bd8c5e43714835ab8e9abc72654284292ce8d04840e4e079d049cc184e487022",
+          geometryCases: 234,
+          rows: [
+            {
+              movement: "NHW",
+              rawMg: 1663,
+              rawEg: 1877,
+              clear: [
+                "a4",
+                "b3",
+                "b5",
+                "c2",
+                "c4",
+                "c6",
+                "d1",
+                "d3",
+                "d5",
+                "d7",
+                "e2",
+                "e4",
+                "e6",
+                "f3",
+                "f5",
+                "g4"
+              ],
+              clearCount: 16,
+              blocked: [
+                "a4",
+                "b3",
+                "b5",
+                "c2",
+                "c6",
+                "d1",
+                "d7",
+                "e2",
+                "e6",
+                "f3",
+                "f5",
+                "g4"
+              ],
+              blockedCount: 12
+            },
+            {
+              movement: "KfBbR",
+              rawMg: 1722,
+              rawEg: 1816,
+              clear: [
+                "a7",
+                "b6",
+                "c3",
+                "c4",
+                "c5",
+                "d1",
+                "d2",
+                "d3",
+                "d5",
+                "e3",
+                "e4",
+                "e5",
+                "f6",
+                "g7",
+                "h8"
+              ],
+              clearCount: 15,
+              blocked: [],
+              blockedCount: 0
+            },
+            {
+              movement: "FsWvNvC",
+              rawMg: 1429,
+              rawEg: 1610,
+              clear: [
+                "c1",
+                "c2",
+                "c3",
+                "c4",
+                "c5",
+                "c6",
+                "c7",
+                "e1",
+                "e2",
+                "e3",
+                "e4",
+                "e5",
+                "e6",
+                "e7"
+              ],
+              clearCount: 14,
+              blocked: [
+                "c1",
+                "c2",
+                "c6",
+                "c7",
+                "e1",
+                "e2",
+                "e6",
+                "e7"
+              ],
+              blockedCount: 8
+            },
+            {
+              movement: "FvWsNsCsH",
+              rawMg: 1663,
+              rawEg: 1877,
+              clear: [
+                "a3",
+                "a4",
+                "a5",
+                "b3",
+                "b5",
+                "c3",
+                "c5",
+                "d3",
+                "d5",
+                "e3",
+                "e5",
+                "f3",
+                "f5",
+                "g3",
+                "g4",
+                "g5"
+              ],
+              clearCount: 16,
+              blocked: [
+                "a3",
+                "a4",
+                "a5",
+                "b3",
+                "b5",
+                "f3",
+                "f5",
+                "g3",
+                "g4",
+                "g5"
+              ],
+              blockedCount: 10
+            },
+            {
+              movement: "FvW2sNsC",
+              rawMg: 1539,
+              rawEg: 1741,
+              clear: [
+                "a3",
+                "a5",
+                "b3",
+                "b5",
+                "c3",
+                "c5",
+                "d2",
+                "d3",
+                "d5",
+                "d6",
+                "e3",
+                "e5",
+                "f3",
+                "f5",
+                "g3",
+                "g5"
+              ],
+              clearCount: 16,
+              blocked: [
+                "a3",
+                "a5",
+                "b3",
+                "b5",
+                "f3",
+                "f5",
+                "g3",
+                "g5"
+              ],
+              blockedCount: 8
+            }
+          ],
+          method: "Native static levelupvalues diagnostics with no overrides or strength searches; independent clear, blocked, capture and both-color native/private-browser movement checks. Values are search priors, not fitted material estimates."
+        },
+        policy: "Five L6 movement hypotheses use the sixteen already-declared confirmation cases and unchanged five two-L3 opponent packages. Rank 2 keeps its existing immutable definition and prior; the four other movements get new research identities. Archived Rank 1 results are comparison context only and are never replayed as new games or pooled under a changed design."
+      };
+    }
+  });
+
+  // src/release-roster-v19.js
+  var require_release_roster_v19 = __commonJS({
+    "src/release-roster-v19.js"(exports, module) {
+      "use strict";
+      var TIERS = [
+        { level: 1, bodies: [
+          ["Strider", "pawn.blue@5", "pawn"],
+          ["Cavalier", "knight.wazzap@1", "knight"],
+          ["Acolyte", "bishop.blue@3", "bishop"],
+          ["Halberdier", "rook.blue@3", "rook"],
+          ["Duchess", "queen.level1-wide-forward-knight@1", "queen"]
+        ] },
+        { level: 2, bodies: [
+          ["Flanker", "pawn.rank-current@1", "pawn"],
+          ["Nightrider", "knight.nightrider-level2@1", "knight"],
+          ["Prelate", "bishop.orange@2", "bishop"],
+          ["Wayfarer", "rook.orange@2", "rook"],
+          ["Matriarch", "queen.level2-side-knight-side-dabbaba-alfil@1", "queen"]
+        ] },
+        { level: 3, bodies: [
+          ["Ranger", "pawn.purple@13", "pawn"],
+          ["Pegasus", "knight.level3-nad@1", "knight"],
+          ["Crusader", "bishop.purple@13", "bishop"],
+          ["Vanguard", "rook.purple@10", "rook"],
+          ["Amazon", "queen.purple@1", "queen"]
+        ] }
+      ].map((tier2) => Object.freeze({ level: tier2.level, bodies: Object.freeze(tier2.bodies.map(([label, id, family]) => Object.freeze({ label, id, family, level: tier2.level }))) }));
+      Object.freeze(TIERS);
+      var BODIES = Object.freeze(TIERS.flatMap((tier2) => tier2.bodies));
+      var ID = "proposed-release-board-v19-001";
+      var includes = (id, level) => BODIES.some((body) => body.id === id && (level === void 0 || body.level === level));
+      var tier = (level) => TIERS.find((row) => row.level === Number(level))?.bodies;
+      var selected2 = (row) => includes(row.designL1 || row.level1_id, 1) && includes(row.designL2 || row.level2_id, 2) && includes(row.designL3 || row.level3_id, 3);
+      module.exports = { ID, TIERS, BODIES, includes, tier, selected: selected2 };
+    }
+  });
+
+  // src/profile-fen.js
+  var require_profile_fen = __commonJS({
+    "src/profile-fen.js"(exports, module) {
+      "use strict";
+      var ROYALS = ["v", "w", "x", "y"];
+      function pocketLetters2(fen) {
+        const placement = typeof fen === "string" ? fen.trim().split(/\s+/)[0] : "";
+        const match = placement.match(/\[([A-Za-z]*)\]$/);
+        if (placement.includes("[") || placement.includes("]")) {
+          if (!match || placement.slice(0, match.index).includes("[") || placement.slice(0, match.index).includes("]")) throw new Error("Invalid reserve pocket.");
+        }
+        return match?.[1] || "";
+      }
+      function pieceMap2(fen) {
+        if (typeof fen !== "string") throw new Error("Invalid balance starting FEN.");
+        const pocket = pocketLetters2(fen);
+        const placement = fen.split(" ")[0].replace(/\[[A-Za-z]*\]$/, "").split("/");
+        if (placement.length !== 8) throw new Error("Invalid balance starting FEN.");
+        const pieces = /* @__PURE__ */ new Map();
+        placement.forEach((row, index) => {
+          let file2 = 0;
+          for (const character of row) {
+            if (/^[1-8]$/.test(character)) file2 += Number(character);
+            else if (/^[a-z]$/i.test(character)) {
+              if (file2 >= 8) throw new Error("Invalid balance starting FEN.");
+              pieces.set("abcdefgh"[file2++] + (8 - index), character);
+            } else throw new Error("Invalid balance starting FEN.");
+          }
+          if (file2 !== 8) throw new Error("Invalid balance starting FEN.");
+        });
+        if (fen.split(" ")[0].includes("[")) pieces.pocket = pocket;
+        return pieces;
+      }
+      function placementFromMap2(pieces) {
+        return Array.from({ length: 8 }, (_, row) => {
+          let result = "", empty = 0;
+          for (const file2 of "abcdefgh") {
+            const piece = pieces.get(file2 + (8 - row));
+            if (!piece) {
+              empty++;
+              continue;
+            }
+            if (empty) result += empty;
+            empty = 0;
+            result += piece;
+          }
+          return result + (empty || "");
+        }).join("/") + (Object.hasOwn(pieces, "pocket") ? `[${pieces.pocket}]` : "");
+      }
+      function validEp(fen, pieces, roles) {
+        const fields = fen.split(" ");
+        const ep = fields[3];
+        if (ep === "-") return true;
+        const targets = ep.match(/[a-h][1-8]/g);
+        if (!targets || targets.join("") !== ep || targets.length > 3) return false;
+        const file2 = ep[0];
+        const movedWhite = fields[1] === "b";
+        const step = movedWhite ? 1 : -1;
+        const colored = (type) => movedWhite ? type.toUpperCase() : type;
+        const validSource = (rank2) => movedWhite ? rank2 === 1 || rank2 === 2 : rank2 === 7 || rank2 === 8;
+        const at = (rank2) => pieces.get(file2 + rank2);
+        const initialLeap = (type) => roles ? roles.initialPawnLeaps[type] || 0 : type === "a" ? 3 : ["p", "c"].includes(type) ? 2 : 0;
+        if (targets.length === 1) {
+          const rank2 = Number(ep[1]);
+          if (at(rank2)) {
+            const marker2 = at(rank2);
+            const leaps = roles ? roles.initialLandingLeaps[marker2.toLowerCase()] || [] : marker2 === colored("s") ? [12, 13, 23] : [];
+            if (!leaps.length || marker2 === marker2.toUpperCase() !== movedWhite) return false;
+            return (movedWhite ? [1, 2] : [7, 8]).some((sourceRank) => [..."abcdefgh"].some((sourceFile) => {
+              const files = Math.abs(file2.charCodeAt(0) - sourceFile.charCodeAt(0));
+              const ranks2 = Math.abs(rank2 - sourceRank);
+              const leap = Math.min(files, ranks2) * 10 + Math.max(files, ranks2);
+              return !pieces.has(sourceFile + sourceRank) && leaps.includes(leap);
+            }));
+          }
+          for (let landing2 = rank2 + step; landing2 >= 1 && landing2 <= 8; landing2 += step) {
+            const victim = at(landing2);
+            if (!victim || victim === victim.toUpperCase() !== movedWhite) continue;
+            const distance2 = initialLeap(victim.toLowerCase());
+            const source2 = landing2 - step * distance2;
+            return distance2 > 0 && validSource(source2) && !at(source2) && (rank2 - source2) * step > 0 && (landing2 - rank2) * step > 0;
+          }
+          return false;
+        }
+        const ranks = targets.map((target) => Number(target[1]));
+        if (targets.some((target) => target[0] !== file2) || ranks.some((rank2, i) => i && rank2 !== ranks[i - 1] + 1)) return false;
+        const distance = targets.length;
+        const landing = movedWhite ? ranks.at(-1) : ranks[0];
+        const source = landing - step * distance;
+        const marker = at(landing);
+        const correctPawn = roles ? marker && marker === colored(marker.toLowerCase()) && marker.toLowerCase() !== "p" && initialLeap(marker.toLowerCase()) === distance : marker === colored(distance === 3 ? "a" : "c");
+        return validSource(source) && !at(source) && correctPawn && (distance === 3 || !at(source + step));
+      }
+      function checkedBoard2(module2, variant, input, whiteKing, blackKing, roles) {
+        if (roles?.seirawanGating) return checkedGatedBoard(module2, variant, input, whiteKing, blackKing, roles);
+        if (typeof input !== "string") throw new Error("Invalid balance starting FEN.");
+        const fen = input.trim().split(/\s+/).join(" ");
+        const fields = fen.split(" ");
+        if (fields.length !== 6 || !["w", "b"].includes(fields[1]) || !/^\d+$/.test(fields[4]) || !/^[1-9]\d*$/.test(fields[5])) throw new Error("Invalid balance starting FEN.");
+        const pieces = pieceMap2(fen);
+        const pocket = pocketLetters2(fen);
+        if (fields[0].includes("[") && !roles?.reserveTypes) throw new Error("This profile does not support reserve pockets.");
+        if ([...pocket].some((type) => !roles?.reserveTypes?.includes(type.toLowerCase()))) throw new Error("The pocket contains an unsupported reserve piece.");
+        const royals = [...pieces.values()].filter((piece) => roles ? roles.royalTypes.includes(piece.toLowerCase()) : /[kvwxy]/i.test(piece));
+        const symmetric = whiteKing === blackKing;
+        if (royals.length !== 2 || !royals.includes(symmetric ? "K" : ROYALS[whiteKing].toUpperCase()) || !royals.includes(symmetric ? "k" : ROYALS[blackKing])) throw new Error("A balance position must contain exactly one selected royal king per side.");
+        const noEp = [...fields];
+        noEp[3] = "-";
+        if (module2.validateFen(noEp.join(" "), variant) !== 1 || !validEp(fen, pieces, roles)) throw new Error("Invalid balance starting FEN.");
+        const inactiveFields = [...noEp];
+        inactiveFields[1] = fields[1] === "w" ? "b" : "w";
+        const inactive = new module2.Board(variant, inactiveFields.join(" "));
+        try {
+          if (inactive.isCheck()) throw new Error("The balance starting position already checks the inactive king.");
+        } finally {
+          inactive.delete();
+        }
+        return new module2.Board(variant, fen);
+      }
+      function checkedGatedBoard(module2, variant, input, whiteKing, blackKing, roles) {
+        if (typeof input !== "string") throw new Error("Invalid gated starting FEN.");
+        const fields = input.trim().split(/\s+/), rights = fields[2];
+        if (fields.length !== 6 || !/^(?:-|[KQABCDEFGHkqabcdefgh]+)$/.test(rights || "") || rights !== "-" && new Set(rights).size !== rights.length) throw new Error("Invalid gated starting rights.");
+        const pieces = pieceMap2(fields.join(" ")), pocket = pocketLetters2(fields.join(" "));
+        const families = { a: "rook", b: "knight", c: "bishop", d: "queen", e: "king", f: "bishop", g: "knight", h: "rook" };
+        for (const right of rights.replace(/[KQkq-]/g, "")) {
+          const file2 = right.toLowerCase(), white = right === right.toUpperCase(), piece = pieces.get(file2 + (white ? "1" : "8"));
+          if (!piece || piece === piece.toUpperCase() !== white || file2 === "e" && piece !== (white ? "K" : "k") || roles.gateHomeFamilies?.[piece.toLowerCase()] !== families[file2]) throw new Error("A gate right must identify an original home-family piece.");
+        }
+        for (const white of [true, false]) {
+          const grants = [...pieces.values(), ...pocket].filter((piece) => piece === piece.toUpperCase() === white && roles.reserveTypes?.includes(piece.toLowerCase()));
+          if (grants.length > 1) throw new Error("A gated army can contain only one finite grant.");
+        }
+        const staticFields = [...fields];
+        staticFields[2] = rights.replace(/[A-Ha-h]/g, "") || "-";
+        const checked = checkedBoard2(module2, variant, staticFields.join(" "), whiteKing, blackKing, { ...roles, seirawanGating: false });
+        checked.delete();
+        return new module2.Board(variant, fields.join(" "));
+      }
+      module.exports = { ROYALS, pieceMap: pieceMap2, placementFromMap: placementFromMap2, pocketLetters: pocketLetters2, checkedBoard: checkedBoard2 };
+    }
+  });
+
+  // src/balance-designs-v19-minor-followup.js
+  var require_balance_designs_v19_minor_followup = __commonJS({
+    "src/balance-designs-v19-minor-followup.js"(exports, module) {
+      "use strict";
+      var TRIALS = [
+        {
+          key: "knight-zebra",
+          id: "knight.level2-zebra@1",
+          label: "Knight: full zebra",
+          family: "knight",
+          level: 2,
+          movement: "NZ",
+          anchorId: "knight.nightrider-level2@1"
+        },
+        {
+          key: "knight-zebra-alfil",
+          id: "knight.level2-zebra-alfil@1",
+          label: "Knight: zebra and diagonal two-jumps",
+          family: "knight",
+          level: 2,
+          movement: "NZA",
+          anchorId: "knight.nightrider-level2@1"
+        },
+        {
+          key: "knight-forward-zebra-alfil",
+          id: "knight.level2-forward-zebra-forward-alfil@1",
+          label: "Knight: forward zebra and diagonal two-jumps",
+          family: "knight",
+          level: 2,
+          movement: "NfhZfA",
+          anchorId: "knight.nightrider-level2@1"
+        },
+        {
+          key: "knight-forward-zebra-diagonals",
+          id: "knight.level2-forward-zebra-forward-diagonal-jumps@1",
+          label: "Knight: forward zebra and diagonal two/three-jumps",
+          family: "knight",
+          level: 2,
+          movement: "NfhZfAfG",
+          anchorId: "knight.nightrider-level2@1"
+        },
+        {
+          key: "knight-no-tall-back-zebra-alfil",
+          id: "knight.level2-no-tall-back-zebra-forward-alfil@1",
+          label: "Knight: no tall-back zebra and forward diagonal two-jumps",
+          family: "knight",
+          level: 2,
+          movement: "NfZsZfA",
+          anchorId: "knight.nightrider-level2@1"
+        },
+        {
+          key: "knight-forward-zebra",
+          id: "knight.level2-forward-zebra@1",
+          label: "Knight: forward zebra",
+          family: "knight",
+          level: 2,
+          movement: "NfhZ",
+          anchorId: "knight.nightrider-level2@1"
+        },
+        {
+          key: "knight-no-tall-back-zebra",
+          id: "knight.level2-no-tall-back-zebra@1",
+          label: "Knight: no tall-back zebra",
+          family: "knight",
+          level: 2,
+          movement: "NsZfZ",
+          anchorId: "knight.nightrider-level2@1"
+        },
+        {
+          key: "bishop-dabbaba",
+          id: "bishop.level1-dabbaba@1",
+          label: "Bishop: full orthogonal two-jumps",
+          family: "bishop",
+          level: 1,
+          movement: "BD",
+          anchorId: "bishop.hopper-full-range@1"
+        },
+        {
+          key: "bishop-side-dabbaba",
+          id: "bishop.level1-side-dabbaba@1",
+          label: "Bishop: sideways two-jumps",
+          family: "bishop",
+          level: 1,
+          movement: "BsD",
+          anchorId: "bishop.hopper-full-range@1"
+        },
+        {
+          key: "bishop-quiet-dabbaba",
+          id: "bishop.level1-quiet-dabbaba@1",
+          label: "Bishop: quiet orthogonal two-jumps",
+          family: "bishop",
+          level: 1,
+          movement: "BmD",
+          anchorId: "bishop.hopper-full-range@1"
+        },
+        {
+          key: "bishop-quiet-side-vertical-dabbaba",
+          id: "bishop.level1-quiet-side-full-vertical-dabbaba@1",
+          label: "Bishop: quiet sideways and full vertical two-jumps",
+          family: "bishop",
+          level: 1,
+          movement: "BsmDvD",
+          anchorId: "bishop.hopper-full-range@1"
+        },
+        {
+          key: "bishop-quiet-side-capture-vertical-dabbaba",
+          id: "bishop.level1-quiet-side-capture-vertical-dabbaba@1",
+          label: "Bishop: quiet sideways and capture-only vertical two-jumps",
+          family: "bishop",
+          level: 1,
+          movement: "BsmDvcD",
+          anchorId: "bishop.hopper-full-range@1"
+        },
+        {
+          key: "bishop-full-side-quiet-vertical-dabbaba",
+          id: "bishop.level1-full-side-quiet-vertical-dabbaba@1",
+          label: "Bishop: full sideways and quiet vertical two-jumps",
+          family: "bishop",
+          level: 1,
+          movement: "BsDvmD",
+          anchorId: "bishop.hopper-full-range@1"
+        }
+      ];
+      var NEW_DEFINITIONS = TRIALS.map((trial, index) => ({
+        id: trial.id,
+        family: trial.family,
+        level: trial.level,
+        revision: 1,
+        movement: trial.movement,
+        legacyType: "acdefghijlmos"[index],
+        legacySlot: index + 1,
+        placement: "replace",
+        roles: { pawn: false, castlingRook: false, enPassant: false },
+        inheritLegacyProbes: false
+      }));
+      function revisionProbes(profile) {
+        const { placementFromMap: placementFromMap2 } = require_profile_fen();
+        const ids = new Set(NEW_DEFINITIONS.map((row) => row.id)), probes = [];
+        const reflect = (square) => square[0] + (9 - Number(square[1]));
+        const swap = (piece) => piece === piece.toUpperCase() ? piece.toLowerCase() : piece.toUpperCase();
+        for (const [letter, definition] of Object.entries(profile.definitionsByLetter || {})) {
+          if (!ids.has(definition.id)) continue;
+          const type = letter.toUpperCase();
+          const frames = [
+            ["quiet movement and directional reach", { a8: "K", h1: "k", d4: type }],
+            ["jumps cross friendly adjacent blockers", {
+              a8: "K",
+              h1: "k",
+              d4: type,
+              c3: "P",
+              c4: "P",
+              c5: "P",
+              d3: "P",
+              d5: "P",
+              e3: "P",
+              e4: "P",
+              e5: "P"
+            }],
+            ["captures and omitted backward or quiet-only components", {
+              a8: "K",
+              h1: "k",
+              d4: type,
+              a1: "p",
+              a2: "p",
+              a4: "p",
+              a6: "p",
+              a7: "p",
+              b1: "p",
+              b2: "p",
+              b3: "p",
+              b4: "p",
+              b5: "p",
+              b6: "p",
+              b7: "p",
+              c2: "p",
+              c6: "p",
+              d1: "p",
+              d2: "p",
+              d6: "p",
+              d7: "p",
+              e2: "p",
+              e6: "p",
+              f1: "p",
+              f2: "p",
+              f3: "p",
+              f4: "p",
+              f5: "p",
+              f6: "p",
+              f7: "p",
+              g1: "p",
+              g2: "p",
+              g4: "p",
+              g6: "p",
+              g7: "p"
+            }],
+            ["jumps ignore intermediate enemy pieces", {
+              a8: "K",
+              h1: "k",
+              d4: type,
+              c3: "p",
+              c4: "p",
+              c5: "p",
+              d3: "p",
+              d5: "p",
+              e3: "p",
+              e4: "p",
+              e5: "p"
+            }],
+            ["royal safety still constrains escape jumps", { d1: "K", h7: "k", d8: "r", d4: type }]
+          ];
+          for (const [name, pieces] of frames) for (const black of [false, true]) {
+            const map = new Map(Object.entries(pieces).map(([square, piece]) => black ? [reflect(square), swap(piece)] : [square, piece]));
+            probes.push({
+              name: `${definition.id}: ${black ? "Black" : "White"} ${name}`,
+              fen: `${placementFromMap2(map)} ${black ? "b" : "w"} - - 0 1`
+            });
+          }
+        }
+        return probes;
+      }
+      for (const row of TRIALS) Object.freeze(row);
+      for (const definition of NEW_DEFINITIONS) {
+        Object.freeze(definition.roles);
+        Object.freeze(definition);
+      }
+      Object.freeze(TRIALS);
+      Object.freeze(NEW_DEFINITIONS);
+      module.exports = { TRIALS, NEW_DEFINITIONS, revisionProbes };
+    }
+  });
+
+  // src/balance-designs-v19-queen-rook-followup.js
+  var require_balance_designs_v19_queen_rook_followup = __commonJS({
+    "src/balance-designs-v19-queen-rook-followup.js"(exports, module) {
+      "use strict";
+      var TRIALS = [
+        {
+          key: "queen-forward-two-jump",
+          id: "queen.level2-side-knight-forward-dabbaba@1",
+          label: "Queen: side knight and forward two-jump",
+          family: "queen",
+          level: 2,
+          movement: "QsNfD",
+          anchorId: "queen.level2-side-knight@1"
+        },
+        {
+          key: "queen-forward-two-three-jumps",
+          id: "queen.level2-side-knight-forward-dabbaba-threeleap@1",
+          label: "Queen: side knight and forward two/three-jumps",
+          family: "queen",
+          level: 2,
+          movement: "QsNfDfH",
+          anchorId: "queen.level2-side-knight@1"
+        },
+        {
+          key: "rook-no-tall-back-captures",
+          id: "rook.level2-no-tall-back-capture-knight@1",
+          label: "Rook: no tall-back knight captures",
+          family: "rook",
+          level: 2,
+          movement: "RcsNcfN",
+          anchorId: "rook.orange@3"
+        },
+        {
+          key: "queen-no-tall-back-camel",
+          id: "queen.level3-no-tall-back-camel@1",
+          label: "Queen: no tall-back camel jumps",
+          family: "queen",
+          level: 3,
+          movement: "QsCfC",
+          anchorId: "queen.wraith-side-through@1"
+        },
+        {
+          key: "queen-no-tall-back-zebra",
+          id: "queen.level3-no-tall-back-zebra@1",
+          label: "Queen: no tall-back zebra jumps",
+          family: "queen",
+          level: 3,
+          movement: "QsZfZ",
+          anchorId: "queen.wraith-side-through@1"
+        },
+        {
+          key: "zebra-diagonal-queen",
+          id: "queen.level3-zebra-diagonal-jumps@1",
+          label: "Queen: zebra and diagonal jumps",
+          family: "queen",
+          level: 3,
+          movement: "QZAG",
+          anchorId: "queen.wraith-side-through@1"
+        },
+        {
+          key: "queen-zebra-threeleap",
+          id: "queen.level3-zebra-threeleap@1",
+          label: "Queen: zebra and three-square orthogonal jumps",
+          family: "queen",
+          level: 3,
+          movement: "QZH",
+          anchorId: "queen.wraith-side-through@1"
+        },
+        {
+          key: "queen-full-camel",
+          id: "queen.level3-full-camel@1",
+          label: "Queen: full camel jumps",
+          family: "queen",
+          level: 3,
+          movement: "QC",
+          anchorId: "queen.wraith-side-through@1"
+        },
+        {
+          key: "queen-full-zebra",
+          id: "queen.level3-zebra-retest@1",
+          label: "Queen: full zebra jumps (retest)",
+          family: "queen",
+          level: 3,
+          movement: "QZ",
+          anchorId: "queen.wraith-side-through@1"
+        }
+      ];
+      var NEW_DEFINITIONS = TRIALS.map((trial, index) => ({
+        id: trial.id,
+        family: trial.family,
+        level: trial.level,
+        revision: 1,
+        movement: trial.movement,
+        legacyType: "acdefghij"[index],
+        legacySlot: index + 1,
+        placement: "replace",
+        roles: { pawn: false, castlingRook: trial.family === "rook", enPassant: false },
+        inheritLegacyProbes: false
+      }));
+      function revisionProbes(profile) {
+        const { placementFromMap: placementFromMap2 } = require_profile_fen();
+        const ids = new Set(NEW_DEFINITIONS.map((row) => row.id)), probes = [];
+        const reflect = (square) => square[0] + (9 - Number(square[1]));
+        const swap = (piece) => piece === piece.toUpperCase() ? piece.toLowerCase() : piece.toUpperCase();
+        for (const [letter, definition] of Object.entries(profile.definitionsByLetter || {})) {
+          if (!ids.has(definition.id)) continue;
+          const type = letter.toUpperCase();
+          const frames = [
+            ["quiet movement and directional reach", { a8: "K", h1: "k", d4: type }],
+            ["jumps cross adjacent friendly blockers", {
+              a8: "K",
+              h1: "k",
+              d4: type,
+              c3: "P",
+              c4: "P",
+              c5: "P",
+              d3: "P",
+              d5: "P",
+              e3: "P",
+              e4: "P",
+              e5: "P"
+            }],
+            ["captures and excluded backward components", {
+              a8: "K",
+              h1: "k",
+              d4: type,
+              a2: "p",
+              a3: "p",
+              a6: "p",
+              b1: "p",
+              b3: "p",
+              b5: "p",
+              b7: "p",
+              c1: "p",
+              c2: "p",
+              c6: "p",
+              c7: "p",
+              e1: "p",
+              e2: "p",
+              e6: "p",
+              e7: "p",
+              f1: "p",
+              f3: "p",
+              f5: "p",
+              f7: "p",
+              g2: "p",
+              g3: "p",
+              g6: "p"
+            }],
+            ["forward jumps cross two blockers and can capture", {
+              a8: "K",
+              h1: "k",
+              d4: type,
+              d5: "P",
+              d6: "p",
+              d7: "p",
+              b2: "p",
+              b6: "p",
+              f2: "p",
+              f6: "p"
+            }],
+            ["diagonal two/three jumps cross two blockers", {
+              a8: "K",
+              h1: "k",
+              d4: type,
+              c3: "P",
+              b2: "p",
+              a1: "p",
+              e5: "P",
+              f6: "p",
+              g7: "p"
+            }],
+            ["royal safety constrains otherwise available jumps", { d1: "K", h7: "k", d8: "r", d4: type }]
+          ];
+          if (definition.roles.castlingRook) frames.push(
+            ["ordinary royal castling with upgraded rooks", { a1: type, e1: "K", h1: type, e8: "k" }, "KQ"],
+            ["knight captures attack a king transit square", { e1: "K", h1: "R", e2: "P", e8: "k", e3: letter }, "K"]
+          );
+          for (const [name, pieces, castling = "-"] of frames) for (const black of [false, true]) {
+            const map = new Map(Object.entries(pieces).map(([square, piece]) => black ? [reflect(square), swap(piece)] : [square, piece]));
+            probes.push({
+              name: `${definition.id}: ${black ? "Black" : "White"} ${name}`,
+              fen: `${placementFromMap2(map)} ${black ? "b" : "w"} ${black ? castling.toLowerCase() : castling} - 0 1`
+            });
+          }
+        }
+        return probes;
+      }
+      for (const row of TRIALS) Object.freeze(row);
+      for (const definition of NEW_DEFINITIONS) {
+        Object.freeze(definition.roles);
+        Object.freeze(definition);
+      }
+      Object.freeze(TRIALS);
+      Object.freeze(NEW_DEFINITIONS);
+      module.exports = { TRIALS, NEW_DEFINITIONS, revisionProbes };
+    }
+  });
+
+  // src/balance-designs-v19-sideways-followup.js
+  var require_balance_designs_v19_sideways_followup = __commonJS({
+    "src/balance-designs-v19-sideways-followup.js"(exports, module) {
+      "use strict";
+      var TRIALS = [
+        {
+          key: "queen-side-two-knight",
+          id: "queen.level2-side-knight-side-dabbaba@1",
+          label: "Queen: sideways two-jump and knight",
+          family: "queen",
+          level: 2,
+          movement: "QsDsN",
+          anchorId: "queen.level2-side-knight@1"
+        },
+        {
+          key: "queen-side-two-knight-diagonal",
+          id: "queen.level2-side-knight-side-dabbaba-alfil@1",
+          label: "Queen: sideways two-jump, knight and diagonal two-jump",
+          family: "queen",
+          level: 2,
+          movement: "QsDsNA",
+          anchorId: "queen.level2-side-knight@1"
+        },
+        {
+          key: "queen-side-two-three-knight",
+          id: "queen.level2-side-knight-side-dabbaba-threeleap@1",
+          label: "Queen: sideways knight and two/three-jumps",
+          family: "queen",
+          level: 2,
+          movement: "QsNsDsH",
+          anchorId: "queen.level2-side-knight@1"
+        },
+        {
+          key: "rook-forward-half-knight",
+          id: "rook.level2-forward-half-knight-captures@1",
+          label: "Rook: forward-half knight captures",
+          family: "rook",
+          level: 2,
+          movement: "RcfhN",
+          anchorId: "rook.orange@3"
+        },
+        {
+          key: "rook-wide-knight",
+          id: "rook.level2-wide-knight-captures@1",
+          label: "Rook: wide knight captures",
+          family: "rook",
+          level: 2,
+          movement: "RcsN",
+          anchorId: "rook.orange@3"
+        },
+        {
+          key: "queen-side-camel-zebra",
+          id: "queen.level3-side-camel-zebra@1",
+          label: "Queen: sideways camel and zebra",
+          family: "queen",
+          level: 3,
+          movement: "QsCsZ",
+          anchorId: "queen.wraith-side-through@1"
+        },
+        {
+          key: "queen-side-three-camel-zebra",
+          id: "queen.level3-side-threeleap-camel-zebra@1",
+          label: "Queen: sideways three-jump, camel and zebra",
+          family: "queen",
+          level: 3,
+          movement: "QsHsCsZ",
+          anchorId: "queen.wraith-side-through@1"
+        },
+        {
+          key: "queen-side-three-camel-zebra-diagonal",
+          id: "queen.level3-side-threeleap-camel-zebra-tripper@1",
+          label: "Queen: sideways three-jump, camel, zebra and diagonal three-jump",
+          family: "queen",
+          level: 3,
+          movement: "QsHsCsZG",
+          anchorId: "queen.wraith-side-through@1"
+        }
+      ];
+      var NEW_DEFINITIONS = TRIALS.map((trial, index) => ({
+        id: trial.id,
+        family: trial.family,
+        level: trial.level,
+        revision: 1,
+        movement: trial.movement,
+        legacyType: "acdefghi"[index],
+        legacySlot: index + 1,
+        placement: "replace",
+        roles: { pawn: false, castlingRook: trial.family === "rook", enPassant: false },
+        inheritLegacyProbes: false
+      }));
+      function revisionProbes(profile) {
+        const { placementFromMap: placementFromMap2 } = require_profile_fen();
+        const ids = new Set(NEW_DEFINITIONS.map((row) => row.id)), probes = [];
+        const reflect = (square) => square[0] + (9 - Number(square[1]));
+        const swap = (piece) => piece === piece.toUpperCase() ? piece.toLowerCase() : piece.toUpperCase();
+        for (const [letter, definition] of Object.entries(profile.definitionsByLetter || {})) {
+          if (!ids.has(definition.id)) continue;
+          const type = letter.toUpperCase();
+          const frames = [
+            ["quiet movement and directional reach", { a8: "K", h1: "k", d4: type }],
+            ["jump through adjacent friendly blockers", {
+              a8: "K",
+              h1: "k",
+              d4: type,
+              c3: "P",
+              c4: "P",
+              c5: "P",
+              d3: "P",
+              d5: "P",
+              e3: "P",
+              e4: "P",
+              e5: "P"
+            }],
+            ["captures and omitted directions", {
+              a8: "K",
+              h1: "k",
+              d4: type,
+              a1: "p",
+              a2: "p",
+              a3: "p",
+              a4: "p",
+              a5: "p",
+              a6: "p",
+              a7: "p",
+              b2: "p",
+              b3: "p",
+              b4: "p",
+              b5: "p",
+              b6: "p",
+              c2: "p",
+              c6: "p",
+              e2: "p",
+              e6: "p",
+              f2: "p",
+              f3: "p",
+              f4: "p",
+              f5: "p",
+              f6: "p",
+              g1: "p",
+              g2: "p",
+              g3: "p",
+              g4: "p",
+              g5: "p",
+              g6: "p",
+              g7: "p"
+            }],
+            ["orthogonal and diagonal jumps cross two blockers", {
+              a8: "K",
+              h1: "k",
+              d4: type,
+              c4: "P",
+              b4: "p",
+              a4: "p",
+              e4: "P",
+              f4: "p",
+              g4: "p",
+              c3: "P",
+              b2: "p",
+              a1: "p",
+              e5: "P",
+              f6: "p",
+              g7: "p"
+            }],
+            ["royal safety constrains off-file jumps", { d1: "K", h7: "k", d8: "r", d4: type }]
+          ];
+          if (definition.roles.castlingRook) {
+            const attacker = definition.movement === "RcfhN" ? "e3" : "d2";
+            frames.push(
+              ["ordinary royal castling with upgraded rooks", { a1: type, e1: "K", h1: type, e8: "k" }, "KQ"],
+              ["knight capture attacks the king transit square", { e1: "K", h1: "R", e2: "P", e8: "k", [attacker]: letter }, "K"]
+            );
+          }
+          for (const [name, pieces, castling = "-"] of frames) for (const black of [false, true]) {
+            const map = new Map(Object.entries(pieces).map(([square, piece]) => black ? [reflect(square), swap(piece)] : [square, piece]));
+            probes.push({
+              name: `${definition.id}: ${black ? "Black" : "White"} ${name}`,
+              fen: `${placementFromMap2(map)} ${black ? "b" : "w"} ${black ? castling.toLowerCase() : castling} - 0 1`
+            });
+          }
+        }
+        return probes;
+      }
+      for (const row of TRIALS) Object.freeze(row);
+      for (const definition of NEW_DEFINITIONS) {
+        Object.freeze(definition.roles);
+        Object.freeze(definition);
+      }
+      Object.freeze(TRIALS);
+      Object.freeze(NEW_DEFINITIONS);
+      module.exports = { TRIALS, NEW_DEFINITIONS, revisionProbes };
+    }
+  });
+
+  // experiments/designs/v19-roster-005.json
+  var require_v19_roster_005 = __commonJS({
+    "experiments/designs/v19-roster-005.json"(exports, module) {
+      module.exports = {
+        schemaVersion: 1,
+        format: "levelup-v19-roster",
+        id: "expanded-roster-v19-005",
+        status: "expanded-panel-playtest-selection",
+        selectedDate: "2026-11-24",
+        policy: {
+          selection: "Retain every revision004 body and add five tested alternatives: BD beside BgB0, NfhZ beside NDmW, RcsNcfN beside RcN, QsDsNA beside QsN, and QsHsCsZG beside the current Wraith. These are additional playable and panel choices, not replacements for archived identities or frozen references.",
+          identities: "Reuse tested immutable semantic IDs and exact movement strings. Historical profiles and their purchase, movement and value meanings remain unchanged.",
+          references: "Retain the three L1 and three L2 purchase references, and original Vanguard, Unicorn, Crusader and Amazon L3 references.",
+          evaluation: "Search priors are preserved from each body's declared confirmation or matched family anchor. They are not purchase costs or estimated material values.",
+          pawns: "Retain the two fixed L2 pawn references. Add fQ2: up to two clear squares straight or diagonally forward, including captures, with mandatory standard Q/R/B/N promotion. Its overlapping diagonal movement visits an empty en-passant target quietly and leaves the bypassed pawn; the initial/home-rank restriction does not apply to this range-two slider. The L3 Six-jump pawn keeps ordinary pawn movement and captures, adds four wide knight jumps forward/backward and two tall forward knight jumps, and retains mandatory Q/R/B/N promotion and adjacent diagonal en passant.",
+          grants: "One finite nonroyal grant design per tier. Purchases leave an ordinary royal king on the board; deployment spends a turn within the owner's home half, cannot give check, and captures never refill the pocket.",
+          wraith: "Retain the current long-sideways Wraith QgmQ0gcBgcsR0 and its 3772/3470 prior. Add QsHsCsZG as a separate level-three queen alternative with the exact same tested prior; older QgB0 and Wraith profiles retain their meanings.",
+          panels: "Revision005 is a separate expanded declaration. Existing panels, saved games and owned runtimes retain their original roster, mappings and values. Reusing earlier games requires explicit compatibility and provenance checks; adding alternatives does not rewrite their opponents or results.",
+          queens: "L1 keeps Forward-tall queen QfN first and selects Wide-forward queen QfsN second. QfsN adds full two-files-sideways/one-rank-forward knight jumps in the supported modifier order. Historical QvN remains available in its original libraries.",
+          presentation: "Each new alternative identifies the existing choice whose presentation color it should share through alternativeTo. Presentation does not change the movement definition, purchase tier or applied engine prior."
+        },
+        tiers: [
+          {
+            level: 1,
+            name: "Level 1",
+            referenceIds: [
+              "pawn.blue@5",
+              "pawn.blue@7",
+              "king.reserve-pawn@6"
+            ],
+            bodies: [
+              {
+                key: "two-step-pawn",
+                id: "pawn.blue@5",
+                label: "Two-step pawn",
+                family: "pawn",
+                level: 1,
+                movement: "fmW2fceF2",
+                placement: "replace",
+                roles: {
+                  pawn: true,
+                  castlingRook: false,
+                  enPassant: true
+                },
+                reference: true,
+                prior: {
+                  mg: 189,
+                  eg: 206
+                },
+                priorSource: "experiments/designs/v17-bracket-values.json",
+                anchorId: "pawn.blue@5",
+                definitionSource: "src/design-catalog.js"
+              },
+              {
+                key: "king-step-pawn",
+                id: "pawn.blue@7",
+                label: "King-step pawn",
+                family: "pawn",
+                level: 1,
+                movement: "mWFifmnD",
+                placement: "replace",
+                roles: {
+                  pawn: true,
+                  castlingRook: false,
+                  enPassant: true
+                },
+                reference: true,
+                prior: {
+                  mg: 503,
+                  eg: 592
+                },
+                priorSource: "experiments/designs/v17-bracket-values.json",
+                anchorId: "pawn.blue@7",
+                definitionSource: "src/design-catalog.js"
+              },
+              {
+                key: "positional-knight",
+                id: "knight.positional-quiet-queen@1",
+                label: "Positional knight",
+                family: "knight",
+                level: 1,
+                movement: "NmQ",
+                placement: "replace",
+                roles: {
+                  pawn: false,
+                  castlingRook: false,
+                  enPassant: false
+                },
+                reference: false,
+                prior: {
+                  mg: 972,
+                  eg: 1093
+                },
+                priorSource: "experiments/designs/v17-bracket-values.json",
+                anchorId: "knight.blue@2",
+                definitionSource: "src/balance-designs-v18-l1-followup.js"
+              },
+              {
+                key: "wazzap-knight",
+                id: "knight.wazzap@1",
+                label: "Wazzap knight",
+                family: "knight",
+                level: 1,
+                movement: "NW",
+                placement: "replace",
+                roles: {
+                  pawn: false,
+                  castlingRook: false,
+                  enPassant: false
+                },
+                reference: false,
+                prior: {
+                  mg: 984,
+                  eg: 1105
+                },
+                priorSource: "experiments/designs/v17-bracket-values.json",
+                anchorId: "knight.blue@3",
+                definitionSource: "src/balance-designs-v18-level1.js"
+              },
+              {
+                key: "hopping-bishop",
+                id: "bishop.hopper-full-range@1",
+                label: "Hopping bishop",
+                family: "bishop",
+                level: 1,
+                movement: "BgB0",
+                placement: "replace",
+                roles: {
+                  pawn: false,
+                  castlingRook: false,
+                  enPassant: false
+                },
+                reference: false,
+                prior: {
+                  mg: 1480,
+                  eg: 1302
+                },
+                priorSource: "experiments/designs/v17-bracket-values.json",
+                anchorId: "bishop.blue@2",
+                definitionSource: "src/balance-designs-v18-l1-followup.js"
+              },
+              {
+                key: "dabbaba-bishop",
+                id: "bishop.level1-dabbaba@1",
+                label: "Dabbaba bishop",
+                family: "bishop",
+                level: 1,
+                movement: "BD",
+                placement: "replace",
+                roles: {
+                  pawn: false,
+                  castlingRook: false,
+                  enPassant: false
+                },
+                reference: false,
+                prior: {
+                  mg: 1480,
+                  eg: 1302
+                },
+                priorSource: "experiments/designs/v17-bracket-values.json",
+                anchorId: "bishop.hopper-full-range@1",
+                definitionSource: "src/balance-designs-v19-minor-followup.js",
+                alternativeTo: "bishop.hopper-full-range@1"
+              },
+              {
+                key: "wazzap-bishop",
+                id: "bishop.blue@3",
+                label: "Wazzap bishop",
+                family: "bishop",
+                level: 1,
+                movement: "BsW",
+                placement: "replace",
+                roles: {
+                  pawn: false,
+                  castlingRook: false,
+                  enPassant: false
+                },
+                reference: false,
+                prior: {
+                  mg: 1277,
+                  eg: 1252
+                },
+                priorSource: "experiments/designs/v17-bracket-values.json",
+                anchorId: "bishop.blue@3",
+                definitionSource: "src/design-catalog.js"
+              },
+              {
+                key: "ghost-rook",
+                id: "rook.ghost-diagonal-omni@1",
+                label: "Ghost rook",
+                family: "rook",
+                level: 1,
+                movement: "RmBgmQ0",
+                placement: "replace",
+                roles: {
+                  pawn: false,
+                  castlingRook: true,
+                  enPassant: false
+                },
+                reference: false,
+                prior: {
+                  mg: 1716,
+                  eg: 1636
+                },
+                priorSource: "experiments/designs/v17-bracket-values.json",
+                anchorId: "rook.blue@2",
+                definitionSource: "src/balance-designs-v18-level1.js"
+              },
+              {
+                key: "pawn-rook",
+                id: "rook.blue@3",
+                label: "Pawn rook",
+                family: "rook",
+                level: 1,
+                movement: "RceF",
+                placement: "replace",
+                roles: {
+                  pawn: false,
+                  castlingRook: true,
+                  enPassant: false
+                },
+                reference: false,
+                prior: {
+                  mg: 1584,
+                  eg: 1636
+                },
+                priorSource: "experiments/designs/v17-bracket-values.json",
+                anchorId: "rook.blue@3",
+                definitionSource: "src/design-catalog.js"
+              },
+              {
+                key: "forward-queen",
+                id: "queen.level1-forward-knight@1",
+                label: "Forward-tall queen",
+                family: "queen",
+                level: 1,
+                movement: "QfN",
+                placement: "replace",
+                roles: {
+                  pawn: false,
+                  castlingRook: false,
+                  enPassant: false
+                },
+                reference: false,
+                prior: {
+                  mg: 2771,
+                  eg: 2833
+                },
+                priorSource: "experiments/designs/v17-bracket-values.json",
+                anchorId: "queen.blue@2",
+                definitionSource: "src/balance-designs-v18-queen-screen.js"
+              },
+              {
+                key: "wide-forward-queen",
+                id: "queen.level1-wide-forward-knight@1",
+                label: "Wide-forward queen",
+                family: "queen",
+                level: 1,
+                movement: "QfsN",
+                placement: "replace",
+                roles: {
+                  pawn: false,
+                  castlingRook: false,
+                  enPassant: false
+                },
+                reference: false,
+                prior: {
+                  mg: 2771,
+                  eg: 2833
+                },
+                priorSource: "experiments/designs/v17-bracket-values.json",
+                anchorId: "queen.blue@2",
+                definitionSource: "src/balance-designs-v19-trials.js"
+              },
+              {
+                key: "pawn-grant",
+                id: "king.reserve-pawn@6",
+                label: "Pawn grant",
+                family: "king",
+                level: 1,
+                movement: "fWmfF",
+                placement: "reserve",
+                roles: {
+                  pawn: false,
+                  castlingRook: false,
+                  enPassant: false
+                },
+                reference: true,
+                prior: {
+                  mg: 152,
+                  eg: 183
+                },
+                priorSource: "experiments/designs/v17-bracket-values.json",
+                anchorId: "king.reserve-pawn@6",
+                definitionSource: "src/design-catalog.js"
+              }
+            ]
+          },
+          {
+            level: 2,
+            name: "Level 2",
+            referenceIds: [
+              "pawn.knight-tall-quiet@1",
+              "pawn.rank-current@1",
+              "king.reserve-bishop@1"
+            ],
+            bodies: [
+              {
+                key: "knight-pawn",
+                id: "pawn.knight-tall-quiet@1",
+                label: "Quiet-tall Knight pawn",
+                family: "pawn",
+                level: 2,
+                movement: "ifmnDfmWfceFfsNfmN",
+                placement: "replace",
+                roles: {
+                  pawn: true,
+                  castlingRook: false,
+                  enPassant: true
+                },
+                reference: true,
+                prior: {
+                  mg: 536,
+                  eg: 592
+                },
+                priorSource: "experiments/designs/level2-references-v17-002.json",
+                anchorId: "pawn.knight-tall-quiet@1",
+                definitionSource: "src/balance-designs-knight-pawn-followup.js"
+              },
+              {
+                key: "rank-pawn",
+                id: "pawn.rank-current@1",
+                label: "Rank pawn",
+                family: "pawn",
+                level: 2,
+                movement: "ifmnDmfWfceFsR",
+                placement: "replace",
+                roles: {
+                  pawn: true,
+                  castlingRook: false,
+                  enPassant: true
+                },
+                reference: true,
+                prior: {
+                  mg: 773,
+                  eg: 808
+                },
+                priorSource: "experiments/designs/level2-references-v17-002.json",
+                anchorId: "pawn.rank-current@1",
+                definitionSource: "src/design-catalog.js"
+              },
+              {
+                key: "forward-range-pawn",
+                id: "pawn.level2-forward-queen-only@1",
+                label: "Forward-range pawn",
+                family: "pawn",
+                level: 2,
+                movement: "fQ2",
+                placement: "replace",
+                roles: {
+                  pawn: true,
+                  castlingRook: false,
+                  enPassant: true
+                },
+                reference: false,
+                prior: {
+                  mg: 536,
+                  eg: 592
+                },
+                priorSource: "experiments/designs/level2-references-v17-002.json",
+                anchorId: "pawn.knight-tall-quiet@1",
+                definitionSource: "src/balance-designs-v19-pawn-followup.js"
+              },
+              {
+                key: "nightrider",
+                id: "knight.nightrider-level2@1",
+                label: "Nightrider",
+                family: "knight",
+                level: 2,
+                movement: "N0",
+                placement: "replace",
+                roles: {
+                  pawn: false,
+                  castlingRook: false,
+                  enPassant: false
+                },
+                reference: false,
+                prior: {
+                  mg: 1203,
+                  eg: 1352
+                },
+                priorSource: "experiments/designs/v18-screen-values.json",
+                anchorId: "knight.orange@3",
+                definitionSource: "src/balance-designs-v18-knight-screen.js"
+              },
+              {
+                key: "dabbaba-knight",
+                id: "knight.level2-nd-quiet-orthogonal@1",
+                label: "Dabbaba knight",
+                family: "knight",
+                level: 2,
+                movement: "NDmW",
+                placement: "replace",
+                roles: {
+                  pawn: false,
+                  castlingRook: false,
+                  enPassant: false
+                },
+                reference: false,
+                prior: {
+                  mg: 1203,
+                  eg: 1352
+                },
+                priorSource: "experiments/designs/v18-screen-values.json",
+                anchorId: "knight.orange@3",
+                definitionSource: "src/balance-designs-v18-prepanel-level2.js"
+              },
+              {
+                key: "forward-zebra-knight",
+                id: "knight.level2-forward-zebra@1",
+                label: "Forward-zebra knight",
+                family: "knight",
+                level: 2,
+                movement: "NfhZ",
+                placement: "replace",
+                roles: {
+                  pawn: false,
+                  castlingRook: false,
+                  enPassant: false
+                },
+                reference: false,
+                prior: {
+                  mg: 1203,
+                  eg: 1352
+                },
+                priorSource: "experiments/designs/v18-screen-values.json",
+                anchorId: "knight.nightrider-level2@1",
+                definitionSource: "src/balance-designs-v19-minor-followup.js",
+                alternativeTo: "knight.level2-nd-quiet-orthogonal@1"
+              },
+              {
+                key: "tall-knight-bishop",
+                id: "bishop.orange@2",
+                label: "Tall-knight bishop",
+                family: "bishop",
+                level: 2,
+                movement: "BvN",
+                placement: "replace",
+                roles: {
+                  pawn: false,
+                  castlingRook: false,
+                  enPassant: false
+                },
+                reference: false,
+                prior: {
+                  mg: 1506,
+                  eg: 1506
+                },
+                priorSource: "experiments/designs/v18-screen-values.json",
+                anchorId: "bishop.orange@2",
+                definitionSource: "src/design-catalog.js"
+              },
+              {
+                key: "free-boar",
+                id: "bishop.orange@3",
+                label: "Free Boar",
+                family: "bishop",
+                level: 2,
+                movement: "BsR",
+                placement: "replace",
+                roles: {
+                  pawn: false,
+                  castlingRook: false,
+                  enPassant: false
+                },
+                reference: false,
+                prior: {
+                  mg: 1782,
+                  eg: 1756
+                },
+                priorSource: "experiments/designs/v18-screen-values.json",
+                anchorId: "bishop.orange@3",
+                definitionSource: "src/design-catalog.js"
+              },
+              {
+                key: "blink-rook",
+                id: "rook.orange@2",
+                label: "Blink rook",
+                family: "rook",
+                level: 2,
+                movement: "RmFmDmAmHmGmNmCmZ",
+                placement: "replace",
+                roles: {
+                  pawn: false,
+                  castlingRook: true,
+                  enPassant: false
+                },
+                reference: false,
+                prior: {
+                  mg: 1904,
+                  eg: 1959
+                },
+                priorSource: "experiments/designs/v18-screen-values.json",
+                anchorId: "rook.orange@3",
+                definitionSource: "src/design-catalog.js"
+              },
+              {
+                key: "knight-capture-rook",
+                id: "rook.orange@3",
+                label: "Knight-capture rook",
+                family: "rook",
+                level: 2,
+                movement: "RcN",
+                placement: "replace",
+                roles: {
+                  pawn: false,
+                  castlingRook: true,
+                  enPassant: false
+                },
+                reference: false,
+                prior: {
+                  mg: 1904,
+                  eg: 1959
+                },
+                priorSource: "experiments/designs/v18-screen-values.json",
+                anchorId: "rook.orange@3",
+                definitionSource: "src/design-catalog.js"
+              },
+              {
+                key: "restricted-knight-capture-rook",
+                id: "rook.level2-no-tall-back-capture-knight@1",
+                label: "Restricted Knight-capture rook",
+                family: "rook",
+                level: 2,
+                movement: "RcsNcfN",
+                placement: "replace",
+                roles: {
+                  pawn: false,
+                  castlingRook: true,
+                  enPassant: false
+                },
+                reference: false,
+                prior: {
+                  mg: 1904,
+                  eg: 1959
+                },
+                priorSource: "experiments/designs/v18-screen-values.json",
+                anchorId: "rook.orange@3",
+                definitionSource: "src/balance-designs-v19-queen-rook-followup.js",
+                alternativeTo: "rook.orange@3"
+              },
+              {
+                key: "wide-knight-queen",
+                id: "queen.level2-side-knight@1",
+                label: "Wide-knight queen",
+                family: "queen",
+                level: 2,
+                movement: "QsN",
+                placement: "replace",
+                roles: {
+                  pawn: false,
+                  castlingRook: false,
+                  enPassant: false
+                },
+                reference: false,
+                prior: {
+                  mg: 3738,
+                  eg: 4155
+                },
+                priorSource: "experiments/designs/v18-screen-values.json",
+                anchorId: "queen.orange@2",
+                definitionSource: "src/balance-designs-v18-queen-screen.js"
+              },
+              {
+                key: "sideways-diagonal-queen",
+                id: "queen.level2-side-knight-side-dabbaba-alfil@1",
+                label: "Sideways-diagonal queen",
+                family: "queen",
+                level: 2,
+                movement: "QsDsNA",
+                placement: "replace",
+                roles: {
+                  pawn: false,
+                  castlingRook: false,
+                  enPassant: false
+                },
+                reference: false,
+                prior: {
+                  mg: 3738,
+                  eg: 4155
+                },
+                priorSource: "experiments/designs/v18-screen-values.json",
+                anchorId: "queen.level2-side-knight@1",
+                definitionSource: "src/balance-designs-v19-sideways-followup.js",
+                alternativeTo: "queen.level2-side-knight@1"
+              },
+              {
+                key: "camel-capture-queen",
+                id: "queen.level2-camel-capture@1",
+                label: "Camel-capture queen",
+                family: "queen",
+                level: 2,
+                movement: "QcC",
+                placement: "replace",
+                roles: {
+                  pawn: false,
+                  castlingRook: false,
+                  enPassant: false
+                },
+                reference: false,
+                prior: {
+                  mg: 3738,
+                  eg: 4155
+                },
+                priorSource: "experiments/designs/v18-screen-values.json",
+                anchorId: "queen.orange@2",
+                definitionSource: "src/balance-designs-v18-prepanel-queens.js"
+              },
+              {
+                key: "bishop-grant",
+                id: "king.reserve-bishop@1",
+                label: "Bishop grant",
+                family: "king",
+                level: 2,
+                movement: "F",
+                placement: "reserve",
+                roles: {
+                  pawn: false,
+                  castlingRook: false,
+                  enPassant: false
+                },
+                reference: true,
+                prior: {
+                  mg: 373,
+                  eg: 416
+                },
+                priorSource: "experiments/designs/level2-references-v17-002.json",
+                anchorId: "king.reserve-bishop@1",
+                definitionSource: "src/design-catalog.js"
+              }
+            ]
+          },
+          {
+            level: 3,
+            name: "Level 3",
+            referenceIds: [
+              "knight.purple@3",
+              "bishop.purple@13",
+              "rook.purple@10",
+              "queen.purple@1"
+            ],
+            bodies: [
+              {
+                key: "herald",
+                id: "pawn.queen-sideways@1",
+                label: "Herald",
+                family: "pawn",
+                level: 3,
+                movement: "mQ2cfQ2",
+                placement: "replace",
+                roles: {
+                  pawn: true,
+                  castlingRook: false,
+                  enPassant: true
+                },
+                reference: false,
+                prior: {
+                  mg: 418,
+                  eg: 436
+                },
+                priorSource: "experiments/designs/v17-level3-revision-values.json",
+                anchorId: "pawn.queen-sideways@1",
+                definitionSource: "src/balance-designs-v17-revisions.js"
+              },
+              {
+                key: "ranger",
+                id: "pawn.purple@13",
+                label: "Ranger",
+                family: "pawn",
+                level: 3,
+                movement: "mRcfB",
+                placement: "replace",
+                roles: {
+                  pawn: true,
+                  castlingRook: false,
+                  enPassant: true
+                },
+                reference: false,
+                prior: {
+                  mg: 762,
+                  eg: 808
+                },
+                priorSource: "experiments/designs/v17-bracket-values.json",
+                anchorId: "pawn.purple@13",
+                definitionSource: "src/design-catalog.js"
+              },
+              {
+                key: "six-jump-pawn",
+                id: "pawn.level3-six-knight@1",
+                label: "Six-jump pawn",
+                family: "pawn",
+                level: 3,
+                movement: "ifmnDfmWfceFsNfN",
+                placement: "replace",
+                roles: {
+                  pawn: true,
+                  castlingRook: false,
+                  enPassant: true
+                },
+                reference: false,
+                prior: {
+                  mg: 762,
+                  eg: 808
+                },
+                priorSource: "experiments/designs/v17-bracket-values.json",
+                anchorId: "pawn.purple@13",
+                definitionSource: "src/balance-designs-v19-trials.js"
+              },
+              {
+                key: "unicorn",
+                id: "knight.purple@3",
+                label: "Unicorn",
+                family: "knight",
+                level: 3,
+                movement: "NC",
+                placement: "replace",
+                roles: {
+                  pawn: false,
+                  castlingRook: false,
+                  enPassant: false
+                },
+                reference: true,
+                prior: {
+                  mg: 1663,
+                  eg: 1877
+                },
+                priorSource: "experiments/designs/official-references-v16.json",
+                anchorId: "knight.purple@3",
+                definitionSource: "src/design-catalog.js"
+              },
+              {
+                key: "nad-knight",
+                id: "knight.level3-nad@1",
+                label: "NAD knight",
+                family: "knight",
+                level: 3,
+                movement: "NAD",
+                placement: "replace",
+                roles: {
+                  pawn: false,
+                  castlingRook: false,
+                  enPassant: false
+                },
+                reference: false,
+                prior: {
+                  mg: 1663,
+                  eg: 1877
+                },
+                priorSource: "experiments/designs/official-references-v16.json",
+                anchorId: "knight.purple@3",
+                definitionSource: "src/balance-designs-v18-prepanel-level3.js"
+              },
+              {
+                key: "inquisitor",
+                id: "bishop.vertical-blocked@1",
+                label: "Inquisitor",
+                family: "bishop",
+                level: 3,
+                movement: "BvW2vnN",
+                placement: "replace",
+                roles: {
+                  pawn: false,
+                  castlingRook: false,
+                  enPassant: false
+                },
+                reference: false,
+                prior: {
+                  mg: 1742,
+                  eg: 1769
+                },
+                priorSource: "experiments/designs/v17-level3-revision-values.json",
+                anchorId: "bishop.vertical-blocked@1",
+                definitionSource: "src/balance-designs-v17-revisions.js"
+              },
+              {
+                key: "crusader",
+                id: "bishop.purple@13",
+                label: "Crusader",
+                family: "bishop",
+                level: 3,
+                movement: "BsR2nsN",
+                placement: "replace",
+                roles: {
+                  pawn: false,
+                  castlingRook: false,
+                  enPassant: false
+                },
+                reference: true,
+                prior: {
+                  mg: 1858,
+                  eg: 1903
+                },
+                priorSource: "experiments/designs/official-references-v16.json",
+                anchorId: "bishop.purple@13",
+                definitionSource: "src/design-catalog.js"
+              },
+              {
+                key: "vanguard",
+                id: "rook.purple@10",
+                label: "Vanguard",
+                family: "rook",
+                level: 3,
+                movement: "RfB",
+                placement: "replace",
+                roles: {
+                  pawn: false,
+                  castlingRook: true,
+                  enPassant: false
+                },
+                reference: true,
+                prior: {
+                  mg: 1904,
+                  eg: 1932
+                },
+                priorSource: "experiments/designs/official-references-v16.json",
+                anchorId: "rook.purple@10",
+                definitionSource: "src/design-catalog.js"
+              },
+              {
+                key: "cataphract",
+                id: "rook.cataphract-no-tall-back@1",
+                label: "Cataphract",
+                family: "rook",
+                level: 3,
+                movement: "RsCfC",
+                placement: "replace",
+                roles: {
+                  pawn: false,
+                  castlingRook: true,
+                  enPassant: false
+                },
+                reference: false,
+                prior: {
+                  mg: 2240,
+                  eg: 2413
+                },
+                priorSource: "experiments/designs/v17-bracket-values.json",
+                anchorId: "rook.purple@12",
+                definitionSource: "src/balance-designs-cataphract-followup.js"
+              },
+              {
+                key: "amazon",
+                id: "queen.purple@1",
+                label: "Amazon",
+                family: "queen",
+                level: 3,
+                movement: "QN",
+                placement: "replace",
+                roles: {
+                  pawn: false,
+                  castlingRook: false,
+                  enPassant: false
+                },
+                reference: true,
+                prior: {
+                  mg: 3738,
+                  eg: 3875
+                },
+                priorSource: "experiments/designs/official-references-v16.json",
+                anchorId: "queen.purple@1",
+                definitionSource: "src/design-catalog.js"
+              },
+              {
+                key: "wraith",
+                id: "queen.wraith-side-through@1",
+                label: "Wraith",
+                family: "queen",
+                level: 3,
+                movement: "QgmQ0gcBgcsR0",
+                placement: "replace",
+                roles: {
+                  pawn: false,
+                  castlingRook: false,
+                  enPassant: false
+                },
+                reference: false,
+                prior: {
+                  mg: 3772,
+                  eg: 3470
+                },
+                priorSource: "experiments/designs/v17-bracket-values.json",
+                anchorId: "queen.purple@7",
+                definitionSource: "src/balance-designs-v18-wraith.js"
+              },
+              {
+                key: "long-sideways-diagonal-queen",
+                id: "queen.level3-side-threeleap-camel-zebra-tripper@1",
+                label: "Long sideways-diagonal queen",
+                family: "queen",
+                level: 3,
+                movement: "QsHsCsZG",
+                placement: "replace",
+                roles: {
+                  pawn: false,
+                  castlingRook: false,
+                  enPassant: false
+                },
+                reference: false,
+                prior: {
+                  mg: 3772,
+                  eg: 3470
+                },
+                priorSource: "experiments/designs/v17-bracket-values.json",
+                anchorId: "queen.wraith-side-through@1",
+                definitionSource: "src/balance-designs-v19-sideways-followup.js",
+                alternativeTo: "queen.wraith-side-through@1"
+              },
+              {
+                key: "warden",
+                id: "king.grant-wd-level3@1",
+                label: "Warden",
+                family: "king",
+                level: 3,
+                movement: "WD",
+                placement: "reserve",
+                roles: {
+                  pawn: false,
+                  castlingRook: false,
+                  enPassant: false
+                },
+                reference: false,
+                prior: {
+                  mg: 563,
+                  eg: 635
+                },
+                priorSource: "experiments/designs/v17-mixed-values.json",
+                anchorId: "king.grant-wd-level3@1",
+                definitionSource: "src/balance-designs-v17-mixed.js"
+              }
+            ]
+          }
+        ],
+        supersedes: "panel-ready-roster-v19-004"
+      };
+    }
+  });
+
+  // experiments/designs/v19-panel-values-005.json
+  var require_v19_panel_values_005 = __commonJS({
+    "experiments/designs/v19-panel-values-005.json"(exports, module) {
+      module.exports = {
+        schemaVersion: 1,
+        format: "levelup-v19-panel-values",
+        id: "expanded-search-priors-v19-005",
+        declaredDate: "2026-11-24",
+        policy: "Preserve each accepted body's tested applied MG/EG prior or exact matched family anchor, applying it to all six engine tables for both colors. These are engine search settings, not material estimates or upgrade purchase points.",
+        sources: [
+          {
+            key: "bracket",
+            file: "experiments/designs/v17-bracket-values.json",
+            sha256: "205709189dcec631970253dbdf826669262e412c325764f47880acbfbd96d2f9"
+          },
+          {
+            key: "v18",
+            file: "experiments/designs/v18-screen-values.json",
+            sha256: "1b243939936ea57d74f4f026ef055502fd2430faea284879e8fa3ca08762cbe0"
+          },
+          {
+            key: "l2",
+            file: "experiments/designs/level2-references-v17-002.json",
+            sha256: "db42d4362f9d4ae1357636aaf49bc001ec7f3043f7d6291194a332a478ee61f2"
+          },
+          {
+            key: "official",
+            file: "experiments/designs/official-references-v16.json",
+            sha256: "0448230163f090c49c7bfbd0bc96685affc3ba8c85018ddd139b42f0756de5ef"
+          },
+          {
+            key: "revision",
+            file: "experiments/designs/v17-level3-revision-values.json",
+            sha256: "9507dbc13aec08c22562433852ffdb3bc5dea572835dab2ee342cf5729f0358f"
+          },
+          {
+            key: "mixed",
+            file: "experiments/designs/v17-mixed-values.json",
+            sha256: "495f4e8796b8ea4181aee3d959432a4820e87ac7641eb339e4fb25908222048e"
+          },
+          {
+            key: "previous-roster",
+            file: "experiments/designs/v19-roster.json",
+            sha256: "935292aa17ee8c83be98e47b9c2ffb4765f5623f217ed2b797db1155dd37eef8"
+          },
+          {
+            key: "previous-values",
+            file: "experiments/designs/v19-panel-values.json",
+            sha256: "2cf2661f504c410dc28d5bfdb03517581706666d2a8d3e8a380eef46d32bdd11"
+          },
+          {
+            key: "previous-playable-roster",
+            file: "experiments/designs/v19-roster-002.json",
+            sha256: "080ac76fdaff15c32ef425bff375d8bf8bf7adf47f16553de49f024d2522e612"
+          },
+          {
+            key: "previous-playable-values",
+            file: "experiments/designs/v19-panel-values-002.json",
+            sha256: "0daafa2b00b5afa8f72091daaca8789aab3585f2da9a96262744602a9d59fbc7"
+          },
+          {
+            key: "playable-roster-003",
+            file: "experiments/designs/v19-roster-003.json",
+            sha256: "dcee066cd342a9d902750fa1620e21f2b702142f624b8dff1d6197b2717c9df5"
+          },
+          {
+            key: "playable-values-003",
+            file: "experiments/designs/v19-panel-values-003.json",
+            sha256: "8e7ea7dd5d664c938f9276591b431f850edd1d30972d781b7fbb2782a699c7d6"
+          },
+          {
+            key: "panel-ready-roster-004",
+            file: "experiments/designs/v19-roster-004.json",
+            sha256: "7102046d54114d80417e6b757fbc06b5b0f116d61bfa247d5d3ed8a7cc57fc0b"
+          },
+          {
+            key: "panel-ready-values-004",
+            file: "experiments/designs/v19-panel-values-004.json",
+            sha256: "0850507b28f7d21e93d623a17d27f86375358789f26805c98814d14f509010cb"
+          }
+        ],
+        values: [
+          {
+            id: "pawn.blue@5",
+            movement: "fmW2fceF2",
+            level: 1,
+            applied: {
+              mg: 189,
+              eg: 206
+            },
+            anchorId: "pawn.blue@5",
+            source: "experiments/designs/v17-bracket-values.json"
+          },
+          {
+            id: "pawn.blue@7",
+            movement: "mWFifmnD",
+            level: 1,
+            applied: {
+              mg: 503,
+              eg: 592
+            },
+            anchorId: "pawn.blue@7",
+            source: "experiments/designs/v17-bracket-values.json"
+          },
+          {
+            id: "knight.positional-quiet-queen@1",
+            movement: "NmQ",
+            level: 1,
+            applied: {
+              mg: 972,
+              eg: 1093
+            },
+            anchorId: "knight.blue@2",
+            source: "experiments/designs/v17-bracket-values.json"
+          },
+          {
+            id: "knight.wazzap@1",
+            movement: "NW",
+            level: 1,
+            applied: {
+              mg: 984,
+              eg: 1105
+            },
+            anchorId: "knight.blue@3",
+            source: "experiments/designs/v17-bracket-values.json"
+          },
+          {
+            id: "bishop.hopper-full-range@1",
+            movement: "BgB0",
+            level: 1,
+            applied: {
+              mg: 1480,
+              eg: 1302
+            },
+            anchorId: "bishop.blue@2",
+            source: "experiments/designs/v17-bracket-values.json"
+          },
+          {
+            id: "bishop.level1-dabbaba@1",
+            movement: "BD",
+            level: 1,
+            applied: {
+              mg: 1480,
+              eg: 1302
+            },
+            anchorId: "bishop.hopper-full-range@1",
+            source: "experiments/designs/v17-bracket-values.json",
+            trialSource: "scripts/balance/v19-minor-followup-plan.js"
+          },
+          {
+            id: "bishop.blue@3",
+            movement: "BsW",
+            level: 1,
+            applied: {
+              mg: 1277,
+              eg: 1252
+            },
+            anchorId: "bishop.blue@3",
+            source: "experiments/designs/v17-bracket-values.json"
+          },
+          {
+            id: "rook.ghost-diagonal-omni@1",
+            movement: "RmBgmQ0",
+            level: 1,
+            applied: {
+              mg: 1716,
+              eg: 1636
+            },
+            anchorId: "rook.blue@2",
+            source: "experiments/designs/v17-bracket-values.json"
+          },
+          {
+            id: "rook.blue@3",
+            movement: "RceF",
+            level: 1,
+            applied: {
+              mg: 1584,
+              eg: 1636
+            },
+            anchorId: "rook.blue@3",
+            source: "experiments/designs/v17-bracket-values.json"
+          },
+          {
+            id: "queen.level1-forward-knight@1",
+            movement: "QfN",
+            level: 1,
+            applied: {
+              mg: 2771,
+              eg: 2833
+            },
+            anchorId: "queen.blue@2",
+            source: "experiments/designs/v17-bracket-values.json"
+          },
+          {
+            id: "queen.level1-wide-forward-knight@1",
+            movement: "QfsN",
+            level: 1,
+            applied: {
+              mg: 2771,
+              eg: 2833
+            },
+            anchorId: "queen.blue@2",
+            source: "experiments/designs/v17-bracket-values.json"
+          },
+          {
+            id: "king.reserve-pawn@6",
+            movement: "fWmfF",
+            level: 1,
+            applied: {
+              mg: 152,
+              eg: 183
+            },
+            anchorId: "king.reserve-pawn@6",
+            source: "experiments/designs/v17-bracket-values.json"
+          },
+          {
+            id: "pawn.knight-tall-quiet@1",
+            movement: "ifmnDfmWfceFfsNfmN",
+            level: 2,
+            applied: {
+              mg: 536,
+              eg: 592
+            },
+            anchorId: "pawn.knight-tall-quiet@1",
+            source: "experiments/designs/level2-references-v17-002.json"
+          },
+          {
+            id: "pawn.rank-current@1",
+            movement: "ifmnDmfWfceFsR",
+            level: 2,
+            applied: {
+              mg: 773,
+              eg: 808
+            },
+            anchorId: "pawn.rank-current@1",
+            source: "experiments/designs/level2-references-v17-002.json"
+          },
+          {
+            id: "pawn.level2-forward-queen-only@1",
+            movement: "fQ2",
+            level: 2,
+            applied: {
+              mg: 536,
+              eg: 592
+            },
+            anchorId: "pawn.knight-tall-quiet@1",
+            source: "experiments/designs/level2-references-v17-002.json"
+          },
+          {
+            id: "knight.nightrider-level2@1",
+            movement: "N0",
+            level: 2,
+            applied: {
+              mg: 1203,
+              eg: 1352
+            },
+            anchorId: "knight.orange@3",
+            source: "experiments/designs/v18-screen-values.json"
+          },
+          {
+            id: "knight.level2-nd-quiet-orthogonal@1",
+            movement: "NDmW",
+            level: 2,
+            applied: {
+              mg: 1203,
+              eg: 1352
+            },
+            anchorId: "knight.orange@3",
+            source: "experiments/designs/v18-screen-values.json"
+          },
+          {
+            id: "knight.level2-forward-zebra@1",
+            movement: "NfhZ",
+            level: 2,
+            applied: {
+              mg: 1203,
+              eg: 1352
+            },
+            anchorId: "knight.nightrider-level2@1",
+            source: "experiments/designs/v18-screen-values.json",
+            trialSource: "scripts/balance/v19-minor-followup-plan.js"
+          },
+          {
+            id: "bishop.orange@2",
+            movement: "BvN",
+            level: 2,
+            applied: {
+              mg: 1506,
+              eg: 1506
+            },
+            anchorId: "bishop.orange@2",
+            source: "experiments/designs/v18-screen-values.json"
+          },
+          {
+            id: "bishop.orange@3",
+            movement: "BsR",
+            level: 2,
+            applied: {
+              mg: 1782,
+              eg: 1756
+            },
+            anchorId: "bishop.orange@3",
+            source: "experiments/designs/v18-screen-values.json"
+          },
+          {
+            id: "rook.orange@2",
+            movement: "RmFmDmAmHmGmNmCmZ",
+            level: 2,
+            applied: {
+              mg: 1904,
+              eg: 1959
+            },
+            anchorId: "rook.orange@3",
+            source: "experiments/designs/v18-screen-values.json"
+          },
+          {
+            id: "rook.orange@3",
+            movement: "RcN",
+            level: 2,
+            applied: {
+              mg: 1904,
+              eg: 1959
+            },
+            anchorId: "rook.orange@3",
+            source: "experiments/designs/v18-screen-values.json"
+          },
+          {
+            id: "rook.level2-no-tall-back-capture-knight@1",
+            movement: "RcsNcfN",
+            level: 2,
+            applied: {
+              mg: 1904,
+              eg: 1959
+            },
+            anchorId: "rook.orange@3",
+            source: "experiments/designs/v18-screen-values.json",
+            trialSource: "scripts/balance/v19-queen-rook-followup-plan.js"
+          },
+          {
+            id: "queen.level2-side-knight@1",
+            movement: "QsN",
+            level: 2,
+            applied: {
+              mg: 3738,
+              eg: 4155
+            },
+            anchorId: "queen.orange@2",
+            source: "experiments/designs/v18-screen-values.json"
+          },
+          {
+            id: "queen.level2-side-knight-side-dabbaba-alfil@1",
+            movement: "QsDsNA",
+            level: 2,
+            applied: {
+              mg: 3738,
+              eg: 4155
+            },
+            anchorId: "queen.level2-side-knight@1",
+            source: "experiments/designs/v18-screen-values.json",
+            trialSource: "scripts/balance/v19-sideways-followup-plan.js"
+          },
+          {
+            id: "queen.level2-camel-capture@1",
+            movement: "QcC",
+            level: 2,
+            applied: {
+              mg: 3738,
+              eg: 4155
+            },
+            anchorId: "queen.orange@2",
+            source: "experiments/designs/v18-screen-values.json"
+          },
+          {
+            id: "king.reserve-bishop@1",
+            movement: "F",
+            level: 2,
+            applied: {
+              mg: 373,
+              eg: 416
+            },
+            anchorId: "king.reserve-bishop@1",
+            source: "experiments/designs/level2-references-v17-002.json"
+          },
+          {
+            id: "pawn.queen-sideways@1",
+            movement: "mQ2cfQ2",
+            level: 3,
+            applied: {
+              mg: 418,
+              eg: 436
+            },
+            anchorId: "pawn.queen-sideways@1",
+            source: "experiments/designs/v17-level3-revision-values.json"
+          },
+          {
+            id: "pawn.purple@13",
+            movement: "mRcfB",
+            level: 3,
+            applied: {
+              mg: 762,
+              eg: 808
+            },
+            anchorId: "pawn.purple@13",
+            source: "experiments/designs/v17-bracket-values.json"
+          },
+          {
+            id: "pawn.level3-six-knight@1",
+            movement: "ifmnDfmWfceFsNfN",
+            level: 3,
+            applied: {
+              mg: 762,
+              eg: 808
+            },
+            anchorId: "pawn.purple@13",
+            source: "experiments/designs/v17-bracket-values.json"
+          },
+          {
+            id: "knight.purple@3",
+            movement: "NC",
+            level: 3,
+            applied: {
+              mg: 1663,
+              eg: 1877
+            },
+            anchorId: "knight.purple@3",
+            source: "experiments/designs/official-references-v16.json"
+          },
+          {
+            id: "knight.level3-nad@1",
+            movement: "NAD",
+            level: 3,
+            applied: {
+              mg: 1663,
+              eg: 1877
+            },
+            anchorId: "knight.purple@3",
+            source: "experiments/designs/official-references-v16.json"
+          },
+          {
+            id: "bishop.vertical-blocked@1",
+            movement: "BvW2vnN",
+            level: 3,
+            applied: {
+              mg: 1742,
+              eg: 1769
+            },
+            anchorId: "bishop.vertical-blocked@1",
+            source: "experiments/designs/v17-level3-revision-values.json"
+          },
+          {
+            id: "bishop.purple@13",
+            movement: "BsR2nsN",
+            level: 3,
+            applied: {
+              mg: 1858,
+              eg: 1903
+            },
+            anchorId: "bishop.purple@13",
+            source: "experiments/designs/official-references-v16.json"
+          },
+          {
+            id: "rook.purple@10",
+            movement: "RfB",
+            level: 3,
+            applied: {
+              mg: 1904,
+              eg: 1932
+            },
+            anchorId: "rook.purple@10",
+            source: "experiments/designs/official-references-v16.json"
+          },
+          {
+            id: "rook.cataphract-no-tall-back@1",
+            movement: "RsCfC",
+            level: 3,
+            applied: {
+              mg: 2240,
+              eg: 2413
+            },
+            anchorId: "rook.purple@12",
+            source: "experiments/designs/v17-bracket-values.json"
+          },
+          {
+            id: "queen.purple@1",
+            movement: "QN",
+            level: 3,
+            applied: {
+              mg: 3738,
+              eg: 3875
+            },
+            anchorId: "queen.purple@1",
+            source: "experiments/designs/official-references-v16.json"
+          },
+          {
+            id: "queen.wraith-side-through@1",
+            movement: "QgmQ0gcBgcsR0",
+            level: 3,
+            applied: {
+              mg: 3772,
+              eg: 3470
+            },
+            anchorId: "queen.purple@7",
+            source: "experiments/designs/v17-bracket-values.json"
+          },
+          {
+            id: "queen.level3-side-threeleap-camel-zebra-tripper@1",
+            movement: "QsHsCsZG",
+            level: 3,
+            applied: {
+              mg: 3772,
+              eg: 3470
+            },
+            anchorId: "queen.wraith-side-through@1",
+            source: "experiments/designs/v17-bracket-values.json",
+            trialSource: "scripts/balance/v19-sideways-followup-plan.js"
+          },
+          {
+            id: "king.grant-wd-level3@1",
+            movement: "WD",
+            level: 3,
+            applied: {
+              mg: 563,
+              eg: 635
+            },
+            anchorId: "king.grant-wd-level3@1",
+            source: "experiments/designs/v17-mixed-values.json"
+          }
+        ],
+        notes: [
+          "The new L3 NAD body retains Unicorn's 1663/1877 matched prior; its older L2 treatment is a different immutable ID and context.",
+          "Both selected L2 knights retain 1203/1352. L1 queens retain 2771/2833 and selected L2 queens 3738/4155.",
+          "Blink rook retains the Knight-capture rook 1904/1959 prior from v18-screen-values rather than its inflated automatic quiet-mobility value.",
+          "Revised Cataphract retains its original RC family 2240/2413 confirmation prior. WD Warden retains the shared W2 563/635 prior, not its automatic 773/866.",
+          "Herald and Inquisitor retain their version-17 applied revision priors. No outcome-fitted or universal point-to-centipawn conversion is introduced.",
+          "The revised Wraith keeps the tested original-Wraith 3772/3470 manual prior. Its richer quiet and capture geometry does not trigger a new automatic mobility estimate. The removed L2 Bishop pawn remains preserved in the original roster and research files.",
+          "The selected QfsN queen retains the 2771/2833 matched L1 queen prior used in its trial. The added fQ2 pawn retains the 536/592 matched Knight-pawn prior used in its follow-up. Purchase costs remain one and two points respectively. No existing panel or historical profile changes.",
+          "The Six-jump pawn retains the exact 762/808 matched Ranger-family prior used for its 51.37% reference trial. Its purchase costs three points; no outcome-derived estimate or new automatic mobility value is substituted. Earlier panel and playable contexts remain intact.",
+          "Revision005 adds five already tested alternative bodies without changing any revision004 prior or purchase tier. BD retains 1480/1302; NfhZ retains 1203/1352; RcsNcfN retains 1904/1959; QsDsNA retains 3738/4155; QsHsCsZG retains 3772/3470. These are the exact controlled family priors from the corresponding focused studies, not refitted material prices."
+        ],
+        supersedes: "panel-ready-search-priors-v19-004"
+      };
+    }
+  });
+
+  // src/designs-v19-expanded.js
+  var require_designs_v19_expanded = __commonJS({
+    "src/designs-v19-expanded.js"(exports, module) {
+      "use strict";
+      var ROSTER_FILE = "experiments/designs/v19-roster-005.json";
+      var VALUES_FILE = "experiments/designs/v19-panel-values-005.json";
+      var ROSTER_SHA256 = "d783c56718408dfe874f0ed2d57f4f73bcfe3323386d18dd6cf924a0abd1282a";
+      var VALUES_SHA256 = "4bef262c4a6c4e9308c55056e47e759d23c82fb07e37347b0a54629174a57974";
+      function freeze(value) {
+        if (value && typeof value === "object" && !Object.isFrozen(value)) {
+          Object.values(value).forEach(freeze);
+          Object.freeze(value);
+        }
+        return value;
+      }
+      var promotions = [
+        [
+          require_balance_designs_v19_minor_followup().NEW_DEFINITIONS,
+          ["bishop.level1-dabbaba@1", "knight.level2-forward-zebra@1"]
+        ],
+        [
+          require_balance_designs_v19_queen_rook_followup().NEW_DEFINITIONS,
+          ["rook.level2-no-tall-back-capture-knight@1"]
+        ],
+        [
+          require_balance_designs_v19_sideways_followup().NEW_DEFINITIONS,
+          ["queen.level2-side-knight-side-dabbaba-alfil@1", "queen.level3-side-threeleap-camel-zebra-tripper@1"]
+        ]
+      ];
+      var NEW_DEFINITIONS = freeze(promotions.flatMap(([definitions, ids]) => ids.map((id) => {
+        const definition = definitions.find((row) => row.id === id);
+        if (!definition) throw new Error(`Missing tested expanded-roster definition: ${id}.`);
+        return definition;
+      })));
+      var ROSTER = freeze(require_v19_roster_005());
+      var VALUE_POLICY = freeze(require_v19_panel_values_005());
+      var TIERS = ROSTER.tiers;
+      var ALL_BODIES = freeze(TIERS.flatMap((tier) => tier.bodies));
+      var ALTERNATIVE_TO = freeze(Object.fromEntries(ALL_BODIES.filter((row) => row.alternativeTo).map((row) => [row.id, row.alternativeTo])));
+      function getTier(level) {
+        const tier = TIERS.find((row) => row.level === Number(level));
+        if (!tier) throw new Error("Select version-19 tier 1, 2 or 3.");
+        return tier;
+      }
+      function getTierRoster(level) {
+        return getTier(level).bodies;
+      }
+      function getRosterReceipt() {
+        return { file: ROSTER_FILE, sha256: ROSTER_SHA256, id: ROSTER.id };
+      }
+      function getValueReceipt() {
+        return { file: VALUES_FILE, sha256: VALUES_SHA256, id: VALUE_POLICY.id, policy: VALUE_POLICY.policy };
+      }
+      module.exports = {
+        NEW_DEFINITIONS,
+        ROSTER,
+        VALUE_POLICY,
+        TIERS,
+        ALL_BODIES,
+        ALTERNATIVE_TO,
+        ROSTER_FILE,
+        VALUES_FILE,
+        ROSTER_SHA256,
+        VALUES_SHA256,
+        getTier,
+        getTierRoster,
+        getRosterReceipt,
+        getValueReceipt
+      };
+    }
+  });
+
+  // src/gated-roster-v19.js
+  var require_gated_roster_v19 = __commonJS({
+    "src/gated-roster-v19.js"(exports, module) {
+      "use strict";
+      var names = require_grant_names_001().grants;
+      var revision = require_roster_revision_001();
+      var six = require_grant_six_followup_001();
+      var release = require_release_roster_v19();
+      var expanded = require_designs_v19_expanded();
+      var freeze = (value) => {
+        if (value && typeof value === "object" && !Object.isFrozen(value)) {
+          Object.values(value).forEach(freeze);
+          Object.freeze(value);
+        }
+        return value;
+      };
+      var trials = [...revision.selectedGrants, ...six.trials];
+      var GRANTS = freeze(names.map((name) => {
+        const body = trials.find((row) => row.id === name.designId);
+        const prior = revision.priors[body?.id] || six.priors[body?.id];
+        if (!body || body.movement !== name.movement || body.level !== name.cost || !prior) throw new Error("The named gated grant declaration changed.");
+        return {
+          ...name,
+          id: body.id,
+          family: "king",
+          level: body.level,
+          prior,
+          definition: {
+            id: body.id,
+            family: "king",
+            level: body.level,
+            revision: 1,
+            movement: body.movement,
+            legacyType: body.legacyType,
+            legacySlot: body.legacySlot,
+            placement: "reserve",
+            roles: { pawn: false, castlingRook: false, enPassant: false },
+            inheritLegacyProbes: false
+          }
+        };
+      }));
+      var NEW_DEFINITIONS = freeze(GRANTS.map((row) => row.definition));
+      var BOARD = freeze(release.BODIES.map((body) => {
+        const recorded = expanded.ALL_BODIES.find((row) => row.id === body.id);
+        if (!recorded) throw new Error("A selected gated board design is missing.");
+        return { ...body, prior: recorded.prior };
+      }));
+      var grantColors = ["blue", "green", "yellow", "orange", "red", "purple", "bronze", "silver", "gold"];
+      var library = (id, name, boards, grants, edition) => freeze({
+        id,
+        name,
+        generation: 19,
+        edition,
+        gated: true,
+        rosterRevision: "v19-gated-001",
+        designIds: [...boards.map((row) => row.id), ...grants.map((row) => row.id)],
+        evaluation: { pieceValues: Object.fromEntries([...boards, ...grants].map((row) => [row.id, row.prior])) },
+        presentation: Object.fromEntries([
+          ...boards.map((row) => [row.id, { name: row.label, accent: ["", "blue", "orange", "purple"][row.level], status: "accepted" }]),
+          ...grants.map((row) => [row.id, { name: row.name, accent: grantColors[row.cost - 1], status: "working" }])
+        ]),
+        json: `src/playable-${id}-profile.json`,
+        ini: `variants/levelup-playable-${id}.ini`
+      });
+      var LIBRARIES = freeze([
+        library("v19-gated-launch", "Seirawan launch roster", BOARD, GRANTS.filter((row) => [1, 4, 6].includes(row.cost)), 30),
+        ...[1, 2, 3].map((level) => library(
+          `v19-gated-level${level}`,
+          `Seirawan grants \xB7 level ${level} board roster`,
+          BOARD.filter((row) => row.level === level),
+          GRANTS,
+          26 - level
+        ))
+      ]);
+      var DESCRIPTIONS = freeze({
+        1: "Move or capture one square diagonally. From either home rank, also move two clear squares forward without capturing.",
+        2: "Jump two files sideways and one rank forward, or make any backward knight jump. Also jump exactly two squares straight forward. All jumps can capture.",
+        3: "Move or capture one square orthogonally, or jump exactly two squares orthogonally.",
+        4: "Move or capture up to two clear squares straight or diagonally forward. Also make tall backward knight jumps.",
+        5: "Move or capture one square in any direction, or jump exactly two squares orthogonally.",
+        6: "Move or capture one square in any direction. Also slide any clear distance diagonally forward or straight backward.",
+        7: "Move or capture one square in any direction, or make any knight jump.",
+        8: "Move or capture along clear bishop diagonals, or make any knight jump.",
+        9: "Move or capture any clear distance along a rank, file or diagonal."
+      });
+      module.exports = { GRANTS, BOARD, NEW_DEFINITIONS, LIBRARIES, DESCRIPTIONS };
+    }
+  });
+
   // experiments/designs/v19-roster.json
   var require_v19_roster = __commonJS({
     "experiments/designs/v19-roster.json"(exports, module) {
@@ -41088,128 +49605,6 @@
           "Herald and Inquisitor retain their version-17 applied revision priors. No outcome-fitted or universal point-to-centipawn conversion is introduced."
         ]
       };
-    }
-  });
-
-  // src/profile-fen.js
-  var require_profile_fen = __commonJS({
-    "src/profile-fen.js"(exports, module) {
-      "use strict";
-      var ROYALS = ["v", "w", "x", "y"];
-      function pocketLetters2(fen) {
-        const placement = typeof fen === "string" ? fen.trim().split(/\s+/)[0] : "";
-        const match = placement.match(/\[([A-Za-z]*)\]$/);
-        if (placement.includes("[") || placement.includes("]")) {
-          if (!match || placement.slice(0, match.index).includes("[") || placement.slice(0, match.index).includes("]")) throw new Error("Invalid reserve pocket.");
-        }
-        return match?.[1] || "";
-      }
-      function pieceMap2(fen) {
-        if (typeof fen !== "string") throw new Error("Invalid balance starting FEN.");
-        const pocket = pocketLetters2(fen);
-        const placement = fen.split(" ")[0].replace(/\[[A-Za-z]*\]$/, "").split("/");
-        if (placement.length !== 8) throw new Error("Invalid balance starting FEN.");
-        const pieces = /* @__PURE__ */ new Map();
-        placement.forEach((row, index) => {
-          let file2 = 0;
-          for (const character of row) {
-            if (/^[1-8]$/.test(character)) file2 += Number(character);
-            else if (/^[a-z]$/i.test(character)) {
-              if (file2 >= 8) throw new Error("Invalid balance starting FEN.");
-              pieces.set("abcdefgh"[file2++] + (8 - index), character);
-            } else throw new Error("Invalid balance starting FEN.");
-          }
-          if (file2 !== 8) throw new Error("Invalid balance starting FEN.");
-        });
-        if (fen.split(" ")[0].includes("[")) pieces.pocket = pocket;
-        return pieces;
-      }
-      function placementFromMap2(pieces) {
-        return Array.from({ length: 8 }, (_, row) => {
-          let result = "", empty = 0;
-          for (const file2 of "abcdefgh") {
-            const piece = pieces.get(file2 + (8 - row));
-            if (!piece) {
-              empty++;
-              continue;
-            }
-            if (empty) result += empty;
-            empty = 0;
-            result += piece;
-          }
-          return result + (empty || "");
-        }).join("/") + (Object.hasOwn(pieces, "pocket") ? `[${pieces.pocket}]` : "");
-      }
-      function validEp(fen, pieces, roles) {
-        const fields = fen.split(" ");
-        const ep = fields[3];
-        if (ep === "-") return true;
-        const targets = ep.match(/[a-h][1-8]/g);
-        if (!targets || targets.join("") !== ep || targets.length > 3) return false;
-        const file2 = ep[0];
-        const movedWhite = fields[1] === "b";
-        const step = movedWhite ? 1 : -1;
-        const colored = (type) => movedWhite ? type.toUpperCase() : type;
-        const validSource = (rank2) => movedWhite ? rank2 === 1 || rank2 === 2 : rank2 === 7 || rank2 === 8;
-        const at = (rank2) => pieces.get(file2 + rank2);
-        const initialLeap = (type) => roles ? roles.initialPawnLeaps[type] || 0 : type === "a" ? 3 : ["p", "c"].includes(type) ? 2 : 0;
-        if (targets.length === 1) {
-          const rank2 = Number(ep[1]);
-          if (at(rank2)) {
-            const marker2 = at(rank2);
-            const leaps = roles ? roles.initialLandingLeaps[marker2.toLowerCase()] || [] : marker2 === colored("s") ? [12, 13, 23] : [];
-            if (!leaps.length || marker2 === marker2.toUpperCase() !== movedWhite) return false;
-            return (movedWhite ? [1, 2] : [7, 8]).some((sourceRank) => [..."abcdefgh"].some((sourceFile) => {
-              const files = Math.abs(file2.charCodeAt(0) - sourceFile.charCodeAt(0));
-              const ranks2 = Math.abs(rank2 - sourceRank);
-              const leap = Math.min(files, ranks2) * 10 + Math.max(files, ranks2);
-              return !pieces.has(sourceFile + sourceRank) && leaps.includes(leap);
-            }));
-          }
-          for (let landing2 = rank2 + step; landing2 >= 1 && landing2 <= 8; landing2 += step) {
-            const victim = at(landing2);
-            if (!victim || victim === victim.toUpperCase() !== movedWhite) continue;
-            const distance2 = initialLeap(victim.toLowerCase());
-            const source2 = landing2 - step * distance2;
-            return distance2 > 0 && validSource(source2) && !at(source2) && (rank2 - source2) * step > 0 && (landing2 - rank2) * step > 0;
-          }
-          return false;
-        }
-        const ranks = targets.map((target) => Number(target[1]));
-        if (targets.some((target) => target[0] !== file2) || ranks.some((rank2, i) => i && rank2 !== ranks[i - 1] + 1)) return false;
-        const distance = targets.length;
-        const landing = movedWhite ? ranks.at(-1) : ranks[0];
-        const source = landing - step * distance;
-        const marker = at(landing);
-        const correctPawn = roles ? marker && marker === colored(marker.toLowerCase()) && marker.toLowerCase() !== "p" && initialLeap(marker.toLowerCase()) === distance : marker === colored(distance === 3 ? "a" : "c");
-        return validSource(source) && !at(source) && correctPawn && (distance === 3 || !at(source + step));
-      }
-      function checkedBoard2(module2, variant, input, whiteKing, blackKing, roles) {
-        if (typeof input !== "string") throw new Error("Invalid balance starting FEN.");
-        const fen = input.trim().split(/\s+/).join(" ");
-        const fields = fen.split(" ");
-        if (fields.length !== 6 || !["w", "b"].includes(fields[1]) || !/^\d+$/.test(fields[4]) || !/^[1-9]\d*$/.test(fields[5])) throw new Error("Invalid balance starting FEN.");
-        const pieces = pieceMap2(fen);
-        const pocket = pocketLetters2(fen);
-        if (fields[0].includes("[") && !roles?.reserveTypes) throw new Error("This profile does not support reserve pockets.");
-        if ([...pocket].some((type) => !roles?.reserveTypes?.includes(type.toLowerCase()))) throw new Error("The pocket contains an unsupported reserve piece.");
-        const royals = [...pieces.values()].filter((piece) => roles ? roles.royalTypes.includes(piece.toLowerCase()) : /[kvwxy]/i.test(piece));
-        const symmetric = whiteKing === blackKing;
-        if (royals.length !== 2 || !royals.includes(symmetric ? "K" : ROYALS[whiteKing].toUpperCase()) || !royals.includes(symmetric ? "k" : ROYALS[blackKing])) throw new Error("A balance position must contain exactly one selected royal king per side.");
-        const noEp = [...fields];
-        noEp[3] = "-";
-        if (module2.validateFen(noEp.join(" "), variant) !== 1 || !validEp(fen, pieces, roles)) throw new Error("Invalid balance starting FEN.");
-        const inactiveFields = [...noEp];
-        inactiveFields[1] = fields[1] === "w" ? "b" : "w";
-        const inactive = new module2.Board(variant, inactiveFields.join(" "));
-        try {
-          if (inactive.isCheck()) throw new Error("The balance starting position already checks the inactive king.");
-        } finally {
-          inactive.delete();
-        }
-        return new module2.Board(variant, fen);
-      }
-      module.exports = { ROYALS, pieceMap: pieceMap2, placementFromMap: placementFromMap2, pocketLetters: pocketLetters2, checkedBoard: checkedBoard2 };
     }
   });
 
@@ -46770,2192 +55165,6 @@
     }
   });
 
-  // src/balance-designs-v19-minor-followup.js
-  var require_balance_designs_v19_minor_followup = __commonJS({
-    "src/balance-designs-v19-minor-followup.js"(exports, module) {
-      "use strict";
-      var TRIALS = [
-        {
-          key: "knight-zebra",
-          id: "knight.level2-zebra@1",
-          label: "Knight: full zebra",
-          family: "knight",
-          level: 2,
-          movement: "NZ",
-          anchorId: "knight.nightrider-level2@1"
-        },
-        {
-          key: "knight-zebra-alfil",
-          id: "knight.level2-zebra-alfil@1",
-          label: "Knight: zebra and diagonal two-jumps",
-          family: "knight",
-          level: 2,
-          movement: "NZA",
-          anchorId: "knight.nightrider-level2@1"
-        },
-        {
-          key: "knight-forward-zebra-alfil",
-          id: "knight.level2-forward-zebra-forward-alfil@1",
-          label: "Knight: forward zebra and diagonal two-jumps",
-          family: "knight",
-          level: 2,
-          movement: "NfhZfA",
-          anchorId: "knight.nightrider-level2@1"
-        },
-        {
-          key: "knight-forward-zebra-diagonals",
-          id: "knight.level2-forward-zebra-forward-diagonal-jumps@1",
-          label: "Knight: forward zebra and diagonal two/three-jumps",
-          family: "knight",
-          level: 2,
-          movement: "NfhZfAfG",
-          anchorId: "knight.nightrider-level2@1"
-        },
-        {
-          key: "knight-no-tall-back-zebra-alfil",
-          id: "knight.level2-no-tall-back-zebra-forward-alfil@1",
-          label: "Knight: no tall-back zebra and forward diagonal two-jumps",
-          family: "knight",
-          level: 2,
-          movement: "NfZsZfA",
-          anchorId: "knight.nightrider-level2@1"
-        },
-        {
-          key: "knight-forward-zebra",
-          id: "knight.level2-forward-zebra@1",
-          label: "Knight: forward zebra",
-          family: "knight",
-          level: 2,
-          movement: "NfhZ",
-          anchorId: "knight.nightrider-level2@1"
-        },
-        {
-          key: "knight-no-tall-back-zebra",
-          id: "knight.level2-no-tall-back-zebra@1",
-          label: "Knight: no tall-back zebra",
-          family: "knight",
-          level: 2,
-          movement: "NsZfZ",
-          anchorId: "knight.nightrider-level2@1"
-        },
-        {
-          key: "bishop-dabbaba",
-          id: "bishop.level1-dabbaba@1",
-          label: "Bishop: full orthogonal two-jumps",
-          family: "bishop",
-          level: 1,
-          movement: "BD",
-          anchorId: "bishop.hopper-full-range@1"
-        },
-        {
-          key: "bishop-side-dabbaba",
-          id: "bishop.level1-side-dabbaba@1",
-          label: "Bishop: sideways two-jumps",
-          family: "bishop",
-          level: 1,
-          movement: "BsD",
-          anchorId: "bishop.hopper-full-range@1"
-        },
-        {
-          key: "bishop-quiet-dabbaba",
-          id: "bishop.level1-quiet-dabbaba@1",
-          label: "Bishop: quiet orthogonal two-jumps",
-          family: "bishop",
-          level: 1,
-          movement: "BmD",
-          anchorId: "bishop.hopper-full-range@1"
-        },
-        {
-          key: "bishop-quiet-side-vertical-dabbaba",
-          id: "bishop.level1-quiet-side-full-vertical-dabbaba@1",
-          label: "Bishop: quiet sideways and full vertical two-jumps",
-          family: "bishop",
-          level: 1,
-          movement: "BsmDvD",
-          anchorId: "bishop.hopper-full-range@1"
-        },
-        {
-          key: "bishop-quiet-side-capture-vertical-dabbaba",
-          id: "bishop.level1-quiet-side-capture-vertical-dabbaba@1",
-          label: "Bishop: quiet sideways and capture-only vertical two-jumps",
-          family: "bishop",
-          level: 1,
-          movement: "BsmDvcD",
-          anchorId: "bishop.hopper-full-range@1"
-        },
-        {
-          key: "bishop-full-side-quiet-vertical-dabbaba",
-          id: "bishop.level1-full-side-quiet-vertical-dabbaba@1",
-          label: "Bishop: full sideways and quiet vertical two-jumps",
-          family: "bishop",
-          level: 1,
-          movement: "BsDvmD",
-          anchorId: "bishop.hopper-full-range@1"
-        }
-      ];
-      var NEW_DEFINITIONS = TRIALS.map((trial, index) => ({
-        id: trial.id,
-        family: trial.family,
-        level: trial.level,
-        revision: 1,
-        movement: trial.movement,
-        legacyType: "acdefghijlmos"[index],
-        legacySlot: index + 1,
-        placement: "replace",
-        roles: { pawn: false, castlingRook: false, enPassant: false },
-        inheritLegacyProbes: false
-      }));
-      function revisionProbes(profile) {
-        const { placementFromMap: placementFromMap2 } = require_profile_fen();
-        const ids = new Set(NEW_DEFINITIONS.map((row) => row.id)), probes = [];
-        const reflect = (square) => square[0] + (9 - Number(square[1]));
-        const swap = (piece) => piece === piece.toUpperCase() ? piece.toLowerCase() : piece.toUpperCase();
-        for (const [letter, definition] of Object.entries(profile.definitionsByLetter || {})) {
-          if (!ids.has(definition.id)) continue;
-          const type = letter.toUpperCase();
-          const frames = [
-            ["quiet movement and directional reach", { a8: "K", h1: "k", d4: type }],
-            ["jumps cross friendly adjacent blockers", {
-              a8: "K",
-              h1: "k",
-              d4: type,
-              c3: "P",
-              c4: "P",
-              c5: "P",
-              d3: "P",
-              d5: "P",
-              e3: "P",
-              e4: "P",
-              e5: "P"
-            }],
-            ["captures and omitted backward or quiet-only components", {
-              a8: "K",
-              h1: "k",
-              d4: type,
-              a1: "p",
-              a2: "p",
-              a4: "p",
-              a6: "p",
-              a7: "p",
-              b1: "p",
-              b2: "p",
-              b3: "p",
-              b4: "p",
-              b5: "p",
-              b6: "p",
-              b7: "p",
-              c2: "p",
-              c6: "p",
-              d1: "p",
-              d2: "p",
-              d6: "p",
-              d7: "p",
-              e2: "p",
-              e6: "p",
-              f1: "p",
-              f2: "p",
-              f3: "p",
-              f4: "p",
-              f5: "p",
-              f6: "p",
-              f7: "p",
-              g1: "p",
-              g2: "p",
-              g4: "p",
-              g6: "p",
-              g7: "p"
-            }],
-            ["jumps ignore intermediate enemy pieces", {
-              a8: "K",
-              h1: "k",
-              d4: type,
-              c3: "p",
-              c4: "p",
-              c5: "p",
-              d3: "p",
-              d5: "p",
-              e3: "p",
-              e4: "p",
-              e5: "p"
-            }],
-            ["royal safety still constrains escape jumps", { d1: "K", h7: "k", d8: "r", d4: type }]
-          ];
-          for (const [name, pieces] of frames) for (const black of [false, true]) {
-            const map = new Map(Object.entries(pieces).map(([square, piece]) => black ? [reflect(square), swap(piece)] : [square, piece]));
-            probes.push({
-              name: `${definition.id}: ${black ? "Black" : "White"} ${name}`,
-              fen: `${placementFromMap2(map)} ${black ? "b" : "w"} - - 0 1`
-            });
-          }
-        }
-        return probes;
-      }
-      for (const row of TRIALS) Object.freeze(row);
-      for (const definition of NEW_DEFINITIONS) {
-        Object.freeze(definition.roles);
-        Object.freeze(definition);
-      }
-      Object.freeze(TRIALS);
-      Object.freeze(NEW_DEFINITIONS);
-      module.exports = { TRIALS, NEW_DEFINITIONS, revisionProbes };
-    }
-  });
-
-  // src/balance-designs-v19-queen-rook-followup.js
-  var require_balance_designs_v19_queen_rook_followup = __commonJS({
-    "src/balance-designs-v19-queen-rook-followup.js"(exports, module) {
-      "use strict";
-      var TRIALS = [
-        {
-          key: "queen-forward-two-jump",
-          id: "queen.level2-side-knight-forward-dabbaba@1",
-          label: "Queen: side knight and forward two-jump",
-          family: "queen",
-          level: 2,
-          movement: "QsNfD",
-          anchorId: "queen.level2-side-knight@1"
-        },
-        {
-          key: "queen-forward-two-three-jumps",
-          id: "queen.level2-side-knight-forward-dabbaba-threeleap@1",
-          label: "Queen: side knight and forward two/three-jumps",
-          family: "queen",
-          level: 2,
-          movement: "QsNfDfH",
-          anchorId: "queen.level2-side-knight@1"
-        },
-        {
-          key: "rook-no-tall-back-captures",
-          id: "rook.level2-no-tall-back-capture-knight@1",
-          label: "Rook: no tall-back knight captures",
-          family: "rook",
-          level: 2,
-          movement: "RcsNcfN",
-          anchorId: "rook.orange@3"
-        },
-        {
-          key: "queen-no-tall-back-camel",
-          id: "queen.level3-no-tall-back-camel@1",
-          label: "Queen: no tall-back camel jumps",
-          family: "queen",
-          level: 3,
-          movement: "QsCfC",
-          anchorId: "queen.wraith-side-through@1"
-        },
-        {
-          key: "queen-no-tall-back-zebra",
-          id: "queen.level3-no-tall-back-zebra@1",
-          label: "Queen: no tall-back zebra jumps",
-          family: "queen",
-          level: 3,
-          movement: "QsZfZ",
-          anchorId: "queen.wraith-side-through@1"
-        },
-        {
-          key: "zebra-diagonal-queen",
-          id: "queen.level3-zebra-diagonal-jumps@1",
-          label: "Queen: zebra and diagonal jumps",
-          family: "queen",
-          level: 3,
-          movement: "QZAG",
-          anchorId: "queen.wraith-side-through@1"
-        },
-        {
-          key: "queen-zebra-threeleap",
-          id: "queen.level3-zebra-threeleap@1",
-          label: "Queen: zebra and three-square orthogonal jumps",
-          family: "queen",
-          level: 3,
-          movement: "QZH",
-          anchorId: "queen.wraith-side-through@1"
-        },
-        {
-          key: "queen-full-camel",
-          id: "queen.level3-full-camel@1",
-          label: "Queen: full camel jumps",
-          family: "queen",
-          level: 3,
-          movement: "QC",
-          anchorId: "queen.wraith-side-through@1"
-        },
-        {
-          key: "queen-full-zebra",
-          id: "queen.level3-zebra-retest@1",
-          label: "Queen: full zebra jumps (retest)",
-          family: "queen",
-          level: 3,
-          movement: "QZ",
-          anchorId: "queen.wraith-side-through@1"
-        }
-      ];
-      var NEW_DEFINITIONS = TRIALS.map((trial, index) => ({
-        id: trial.id,
-        family: trial.family,
-        level: trial.level,
-        revision: 1,
-        movement: trial.movement,
-        legacyType: "acdefghij"[index],
-        legacySlot: index + 1,
-        placement: "replace",
-        roles: { pawn: false, castlingRook: trial.family === "rook", enPassant: false },
-        inheritLegacyProbes: false
-      }));
-      function revisionProbes(profile) {
-        const { placementFromMap: placementFromMap2 } = require_profile_fen();
-        const ids = new Set(NEW_DEFINITIONS.map((row) => row.id)), probes = [];
-        const reflect = (square) => square[0] + (9 - Number(square[1]));
-        const swap = (piece) => piece === piece.toUpperCase() ? piece.toLowerCase() : piece.toUpperCase();
-        for (const [letter, definition] of Object.entries(profile.definitionsByLetter || {})) {
-          if (!ids.has(definition.id)) continue;
-          const type = letter.toUpperCase();
-          const frames = [
-            ["quiet movement and directional reach", { a8: "K", h1: "k", d4: type }],
-            ["jumps cross adjacent friendly blockers", {
-              a8: "K",
-              h1: "k",
-              d4: type,
-              c3: "P",
-              c4: "P",
-              c5: "P",
-              d3: "P",
-              d5: "P",
-              e3: "P",
-              e4: "P",
-              e5: "P"
-            }],
-            ["captures and excluded backward components", {
-              a8: "K",
-              h1: "k",
-              d4: type,
-              a2: "p",
-              a3: "p",
-              a6: "p",
-              b1: "p",
-              b3: "p",
-              b5: "p",
-              b7: "p",
-              c1: "p",
-              c2: "p",
-              c6: "p",
-              c7: "p",
-              e1: "p",
-              e2: "p",
-              e6: "p",
-              e7: "p",
-              f1: "p",
-              f3: "p",
-              f5: "p",
-              f7: "p",
-              g2: "p",
-              g3: "p",
-              g6: "p"
-            }],
-            ["forward jumps cross two blockers and can capture", {
-              a8: "K",
-              h1: "k",
-              d4: type,
-              d5: "P",
-              d6: "p",
-              d7: "p",
-              b2: "p",
-              b6: "p",
-              f2: "p",
-              f6: "p"
-            }],
-            ["diagonal two/three jumps cross two blockers", {
-              a8: "K",
-              h1: "k",
-              d4: type,
-              c3: "P",
-              b2: "p",
-              a1: "p",
-              e5: "P",
-              f6: "p",
-              g7: "p"
-            }],
-            ["royal safety constrains otherwise available jumps", { d1: "K", h7: "k", d8: "r", d4: type }]
-          ];
-          if (definition.roles.castlingRook) frames.push(
-            ["ordinary royal castling with upgraded rooks", { a1: type, e1: "K", h1: type, e8: "k" }, "KQ"],
-            ["knight captures attack a king transit square", { e1: "K", h1: "R", e2: "P", e8: "k", e3: letter }, "K"]
-          );
-          for (const [name, pieces, castling = "-"] of frames) for (const black of [false, true]) {
-            const map = new Map(Object.entries(pieces).map(([square, piece]) => black ? [reflect(square), swap(piece)] : [square, piece]));
-            probes.push({
-              name: `${definition.id}: ${black ? "Black" : "White"} ${name}`,
-              fen: `${placementFromMap2(map)} ${black ? "b" : "w"} ${black ? castling.toLowerCase() : castling} - 0 1`
-            });
-          }
-        }
-        return probes;
-      }
-      for (const row of TRIALS) Object.freeze(row);
-      for (const definition of NEW_DEFINITIONS) {
-        Object.freeze(definition.roles);
-        Object.freeze(definition);
-      }
-      Object.freeze(TRIALS);
-      Object.freeze(NEW_DEFINITIONS);
-      module.exports = { TRIALS, NEW_DEFINITIONS, revisionProbes };
-    }
-  });
-
-  // src/balance-designs-v19-sideways-followup.js
-  var require_balance_designs_v19_sideways_followup = __commonJS({
-    "src/balance-designs-v19-sideways-followup.js"(exports, module) {
-      "use strict";
-      var TRIALS = [
-        {
-          key: "queen-side-two-knight",
-          id: "queen.level2-side-knight-side-dabbaba@1",
-          label: "Queen: sideways two-jump and knight",
-          family: "queen",
-          level: 2,
-          movement: "QsDsN",
-          anchorId: "queen.level2-side-knight@1"
-        },
-        {
-          key: "queen-side-two-knight-diagonal",
-          id: "queen.level2-side-knight-side-dabbaba-alfil@1",
-          label: "Queen: sideways two-jump, knight and diagonal two-jump",
-          family: "queen",
-          level: 2,
-          movement: "QsDsNA",
-          anchorId: "queen.level2-side-knight@1"
-        },
-        {
-          key: "queen-side-two-three-knight",
-          id: "queen.level2-side-knight-side-dabbaba-threeleap@1",
-          label: "Queen: sideways knight and two/three-jumps",
-          family: "queen",
-          level: 2,
-          movement: "QsNsDsH",
-          anchorId: "queen.level2-side-knight@1"
-        },
-        {
-          key: "rook-forward-half-knight",
-          id: "rook.level2-forward-half-knight-captures@1",
-          label: "Rook: forward-half knight captures",
-          family: "rook",
-          level: 2,
-          movement: "RcfhN",
-          anchorId: "rook.orange@3"
-        },
-        {
-          key: "rook-wide-knight",
-          id: "rook.level2-wide-knight-captures@1",
-          label: "Rook: wide knight captures",
-          family: "rook",
-          level: 2,
-          movement: "RcsN",
-          anchorId: "rook.orange@3"
-        },
-        {
-          key: "queen-side-camel-zebra",
-          id: "queen.level3-side-camel-zebra@1",
-          label: "Queen: sideways camel and zebra",
-          family: "queen",
-          level: 3,
-          movement: "QsCsZ",
-          anchorId: "queen.wraith-side-through@1"
-        },
-        {
-          key: "queen-side-three-camel-zebra",
-          id: "queen.level3-side-threeleap-camel-zebra@1",
-          label: "Queen: sideways three-jump, camel and zebra",
-          family: "queen",
-          level: 3,
-          movement: "QsHsCsZ",
-          anchorId: "queen.wraith-side-through@1"
-        },
-        {
-          key: "queen-side-three-camel-zebra-diagonal",
-          id: "queen.level3-side-threeleap-camel-zebra-tripper@1",
-          label: "Queen: sideways three-jump, camel, zebra and diagonal three-jump",
-          family: "queen",
-          level: 3,
-          movement: "QsHsCsZG",
-          anchorId: "queen.wraith-side-through@1"
-        }
-      ];
-      var NEW_DEFINITIONS = TRIALS.map((trial, index) => ({
-        id: trial.id,
-        family: trial.family,
-        level: trial.level,
-        revision: 1,
-        movement: trial.movement,
-        legacyType: "acdefghi"[index],
-        legacySlot: index + 1,
-        placement: "replace",
-        roles: { pawn: false, castlingRook: trial.family === "rook", enPassant: false },
-        inheritLegacyProbes: false
-      }));
-      function revisionProbes(profile) {
-        const { placementFromMap: placementFromMap2 } = require_profile_fen();
-        const ids = new Set(NEW_DEFINITIONS.map((row) => row.id)), probes = [];
-        const reflect = (square) => square[0] + (9 - Number(square[1]));
-        const swap = (piece) => piece === piece.toUpperCase() ? piece.toLowerCase() : piece.toUpperCase();
-        for (const [letter, definition] of Object.entries(profile.definitionsByLetter || {})) {
-          if (!ids.has(definition.id)) continue;
-          const type = letter.toUpperCase();
-          const frames = [
-            ["quiet movement and directional reach", { a8: "K", h1: "k", d4: type }],
-            ["jump through adjacent friendly blockers", {
-              a8: "K",
-              h1: "k",
-              d4: type,
-              c3: "P",
-              c4: "P",
-              c5: "P",
-              d3: "P",
-              d5: "P",
-              e3: "P",
-              e4: "P",
-              e5: "P"
-            }],
-            ["captures and omitted directions", {
-              a8: "K",
-              h1: "k",
-              d4: type,
-              a1: "p",
-              a2: "p",
-              a3: "p",
-              a4: "p",
-              a5: "p",
-              a6: "p",
-              a7: "p",
-              b2: "p",
-              b3: "p",
-              b4: "p",
-              b5: "p",
-              b6: "p",
-              c2: "p",
-              c6: "p",
-              e2: "p",
-              e6: "p",
-              f2: "p",
-              f3: "p",
-              f4: "p",
-              f5: "p",
-              f6: "p",
-              g1: "p",
-              g2: "p",
-              g3: "p",
-              g4: "p",
-              g5: "p",
-              g6: "p",
-              g7: "p"
-            }],
-            ["orthogonal and diagonal jumps cross two blockers", {
-              a8: "K",
-              h1: "k",
-              d4: type,
-              c4: "P",
-              b4: "p",
-              a4: "p",
-              e4: "P",
-              f4: "p",
-              g4: "p",
-              c3: "P",
-              b2: "p",
-              a1: "p",
-              e5: "P",
-              f6: "p",
-              g7: "p"
-            }],
-            ["royal safety constrains off-file jumps", { d1: "K", h7: "k", d8: "r", d4: type }]
-          ];
-          if (definition.roles.castlingRook) {
-            const attacker = definition.movement === "RcfhN" ? "e3" : "d2";
-            frames.push(
-              ["ordinary royal castling with upgraded rooks", { a1: type, e1: "K", h1: type, e8: "k" }, "KQ"],
-              ["knight capture attacks the king transit square", { e1: "K", h1: "R", e2: "P", e8: "k", [attacker]: letter }, "K"]
-            );
-          }
-          for (const [name, pieces, castling = "-"] of frames) for (const black of [false, true]) {
-            const map = new Map(Object.entries(pieces).map(([square, piece]) => black ? [reflect(square), swap(piece)] : [square, piece]));
-            probes.push({
-              name: `${definition.id}: ${black ? "Black" : "White"} ${name}`,
-              fen: `${placementFromMap2(map)} ${black ? "b" : "w"} ${black ? castling.toLowerCase() : castling} - 0 1`
-            });
-          }
-        }
-        return probes;
-      }
-      for (const row of TRIALS) Object.freeze(row);
-      for (const definition of NEW_DEFINITIONS) {
-        Object.freeze(definition.roles);
-        Object.freeze(definition);
-      }
-      Object.freeze(TRIALS);
-      Object.freeze(NEW_DEFINITIONS);
-      module.exports = { TRIALS, NEW_DEFINITIONS, revisionProbes };
-    }
-  });
-
-  // experiments/designs/v19-roster-005.json
-  var require_v19_roster_005 = __commonJS({
-    "experiments/designs/v19-roster-005.json"(exports, module) {
-      module.exports = {
-        schemaVersion: 1,
-        format: "levelup-v19-roster",
-        id: "expanded-roster-v19-005",
-        status: "expanded-panel-playtest-selection",
-        selectedDate: "2026-11-24",
-        policy: {
-          selection: "Retain every revision004 body and add five tested alternatives: BD beside BgB0, NfhZ beside NDmW, RcsNcfN beside RcN, QsDsNA beside QsN, and QsHsCsZG beside the current Wraith. These are additional playable and panel choices, not replacements for archived identities or frozen references.",
-          identities: "Reuse tested immutable semantic IDs and exact movement strings. Historical profiles and their purchase, movement and value meanings remain unchanged.",
-          references: "Retain the three L1 and three L2 purchase references, and original Vanguard, Unicorn, Crusader and Amazon L3 references.",
-          evaluation: "Search priors are preserved from each body's declared confirmation or matched family anchor. They are not purchase costs or estimated material values.",
-          pawns: "Retain the two fixed L2 pawn references. Add fQ2: up to two clear squares straight or diagonally forward, including captures, with mandatory standard Q/R/B/N promotion. Its overlapping diagonal movement visits an empty en-passant target quietly and leaves the bypassed pawn; the initial/home-rank restriction does not apply to this range-two slider. The L3 Six-jump pawn keeps ordinary pawn movement and captures, adds four wide knight jumps forward/backward and two tall forward knight jumps, and retains mandatory Q/R/B/N promotion and adjacent diagonal en passant.",
-          grants: "One finite nonroyal grant design per tier. Purchases leave an ordinary royal king on the board; deployment spends a turn within the owner's home half, cannot give check, and captures never refill the pocket.",
-          wraith: "Retain the current long-sideways Wraith QgmQ0gcBgcsR0 and its 3772/3470 prior. Add QsHsCsZG as a separate level-three queen alternative with the exact same tested prior; older QgB0 and Wraith profiles retain their meanings.",
-          panels: "Revision005 is a separate expanded declaration. Existing panels, saved games and owned runtimes retain their original roster, mappings and values. Reusing earlier games requires explicit compatibility and provenance checks; adding alternatives does not rewrite their opponents or results.",
-          queens: "L1 keeps Forward-tall queen QfN first and selects Wide-forward queen QfsN second. QfsN adds full two-files-sideways/one-rank-forward knight jumps in the supported modifier order. Historical QvN remains available in its original libraries.",
-          presentation: "Each new alternative identifies the existing choice whose presentation color it should share through alternativeTo. Presentation does not change the movement definition, purchase tier or applied engine prior."
-        },
-        tiers: [
-          {
-            level: 1,
-            name: "Level 1",
-            referenceIds: [
-              "pawn.blue@5",
-              "pawn.blue@7",
-              "king.reserve-pawn@6"
-            ],
-            bodies: [
-              {
-                key: "two-step-pawn",
-                id: "pawn.blue@5",
-                label: "Two-step pawn",
-                family: "pawn",
-                level: 1,
-                movement: "fmW2fceF2",
-                placement: "replace",
-                roles: {
-                  pawn: true,
-                  castlingRook: false,
-                  enPassant: true
-                },
-                reference: true,
-                prior: {
-                  mg: 189,
-                  eg: 206
-                },
-                priorSource: "experiments/designs/v17-bracket-values.json",
-                anchorId: "pawn.blue@5",
-                definitionSource: "src/design-catalog.js"
-              },
-              {
-                key: "king-step-pawn",
-                id: "pawn.blue@7",
-                label: "King-step pawn",
-                family: "pawn",
-                level: 1,
-                movement: "mWFifmnD",
-                placement: "replace",
-                roles: {
-                  pawn: true,
-                  castlingRook: false,
-                  enPassant: true
-                },
-                reference: true,
-                prior: {
-                  mg: 503,
-                  eg: 592
-                },
-                priorSource: "experiments/designs/v17-bracket-values.json",
-                anchorId: "pawn.blue@7",
-                definitionSource: "src/design-catalog.js"
-              },
-              {
-                key: "positional-knight",
-                id: "knight.positional-quiet-queen@1",
-                label: "Positional knight",
-                family: "knight",
-                level: 1,
-                movement: "NmQ",
-                placement: "replace",
-                roles: {
-                  pawn: false,
-                  castlingRook: false,
-                  enPassant: false
-                },
-                reference: false,
-                prior: {
-                  mg: 972,
-                  eg: 1093
-                },
-                priorSource: "experiments/designs/v17-bracket-values.json",
-                anchorId: "knight.blue@2",
-                definitionSource: "src/balance-designs-v18-l1-followup.js"
-              },
-              {
-                key: "wazzap-knight",
-                id: "knight.wazzap@1",
-                label: "Wazzap knight",
-                family: "knight",
-                level: 1,
-                movement: "NW",
-                placement: "replace",
-                roles: {
-                  pawn: false,
-                  castlingRook: false,
-                  enPassant: false
-                },
-                reference: false,
-                prior: {
-                  mg: 984,
-                  eg: 1105
-                },
-                priorSource: "experiments/designs/v17-bracket-values.json",
-                anchorId: "knight.blue@3",
-                definitionSource: "src/balance-designs-v18-level1.js"
-              },
-              {
-                key: "hopping-bishop",
-                id: "bishop.hopper-full-range@1",
-                label: "Hopping bishop",
-                family: "bishop",
-                level: 1,
-                movement: "BgB0",
-                placement: "replace",
-                roles: {
-                  pawn: false,
-                  castlingRook: false,
-                  enPassant: false
-                },
-                reference: false,
-                prior: {
-                  mg: 1480,
-                  eg: 1302
-                },
-                priorSource: "experiments/designs/v17-bracket-values.json",
-                anchorId: "bishop.blue@2",
-                definitionSource: "src/balance-designs-v18-l1-followup.js"
-              },
-              {
-                key: "dabbaba-bishop",
-                id: "bishop.level1-dabbaba@1",
-                label: "Dabbaba bishop",
-                family: "bishop",
-                level: 1,
-                movement: "BD",
-                placement: "replace",
-                roles: {
-                  pawn: false,
-                  castlingRook: false,
-                  enPassant: false
-                },
-                reference: false,
-                prior: {
-                  mg: 1480,
-                  eg: 1302
-                },
-                priorSource: "experiments/designs/v17-bracket-values.json",
-                anchorId: "bishop.hopper-full-range@1",
-                definitionSource: "src/balance-designs-v19-minor-followup.js",
-                alternativeTo: "bishop.hopper-full-range@1"
-              },
-              {
-                key: "wazzap-bishop",
-                id: "bishop.blue@3",
-                label: "Wazzap bishop",
-                family: "bishop",
-                level: 1,
-                movement: "BsW",
-                placement: "replace",
-                roles: {
-                  pawn: false,
-                  castlingRook: false,
-                  enPassant: false
-                },
-                reference: false,
-                prior: {
-                  mg: 1277,
-                  eg: 1252
-                },
-                priorSource: "experiments/designs/v17-bracket-values.json",
-                anchorId: "bishop.blue@3",
-                definitionSource: "src/design-catalog.js"
-              },
-              {
-                key: "ghost-rook",
-                id: "rook.ghost-diagonal-omni@1",
-                label: "Ghost rook",
-                family: "rook",
-                level: 1,
-                movement: "RmBgmQ0",
-                placement: "replace",
-                roles: {
-                  pawn: false,
-                  castlingRook: true,
-                  enPassant: false
-                },
-                reference: false,
-                prior: {
-                  mg: 1716,
-                  eg: 1636
-                },
-                priorSource: "experiments/designs/v17-bracket-values.json",
-                anchorId: "rook.blue@2",
-                definitionSource: "src/balance-designs-v18-level1.js"
-              },
-              {
-                key: "pawn-rook",
-                id: "rook.blue@3",
-                label: "Pawn rook",
-                family: "rook",
-                level: 1,
-                movement: "RceF",
-                placement: "replace",
-                roles: {
-                  pawn: false,
-                  castlingRook: true,
-                  enPassant: false
-                },
-                reference: false,
-                prior: {
-                  mg: 1584,
-                  eg: 1636
-                },
-                priorSource: "experiments/designs/v17-bracket-values.json",
-                anchorId: "rook.blue@3",
-                definitionSource: "src/design-catalog.js"
-              },
-              {
-                key: "forward-queen",
-                id: "queen.level1-forward-knight@1",
-                label: "Forward-tall queen",
-                family: "queen",
-                level: 1,
-                movement: "QfN",
-                placement: "replace",
-                roles: {
-                  pawn: false,
-                  castlingRook: false,
-                  enPassant: false
-                },
-                reference: false,
-                prior: {
-                  mg: 2771,
-                  eg: 2833
-                },
-                priorSource: "experiments/designs/v17-bracket-values.json",
-                anchorId: "queen.blue@2",
-                definitionSource: "src/balance-designs-v18-queen-screen.js"
-              },
-              {
-                key: "wide-forward-queen",
-                id: "queen.level1-wide-forward-knight@1",
-                label: "Wide-forward queen",
-                family: "queen",
-                level: 1,
-                movement: "QfsN",
-                placement: "replace",
-                roles: {
-                  pawn: false,
-                  castlingRook: false,
-                  enPassant: false
-                },
-                reference: false,
-                prior: {
-                  mg: 2771,
-                  eg: 2833
-                },
-                priorSource: "experiments/designs/v17-bracket-values.json",
-                anchorId: "queen.blue@2",
-                definitionSource: "src/balance-designs-v19-trials.js"
-              },
-              {
-                key: "pawn-grant",
-                id: "king.reserve-pawn@6",
-                label: "Pawn grant",
-                family: "king",
-                level: 1,
-                movement: "fWmfF",
-                placement: "reserve",
-                roles: {
-                  pawn: false,
-                  castlingRook: false,
-                  enPassant: false
-                },
-                reference: true,
-                prior: {
-                  mg: 152,
-                  eg: 183
-                },
-                priorSource: "experiments/designs/v17-bracket-values.json",
-                anchorId: "king.reserve-pawn@6",
-                definitionSource: "src/design-catalog.js"
-              }
-            ]
-          },
-          {
-            level: 2,
-            name: "Level 2",
-            referenceIds: [
-              "pawn.knight-tall-quiet@1",
-              "pawn.rank-current@1",
-              "king.reserve-bishop@1"
-            ],
-            bodies: [
-              {
-                key: "knight-pawn",
-                id: "pawn.knight-tall-quiet@1",
-                label: "Quiet-tall Knight pawn",
-                family: "pawn",
-                level: 2,
-                movement: "ifmnDfmWfceFfsNfmN",
-                placement: "replace",
-                roles: {
-                  pawn: true,
-                  castlingRook: false,
-                  enPassant: true
-                },
-                reference: true,
-                prior: {
-                  mg: 536,
-                  eg: 592
-                },
-                priorSource: "experiments/designs/level2-references-v17-002.json",
-                anchorId: "pawn.knight-tall-quiet@1",
-                definitionSource: "src/balance-designs-knight-pawn-followup.js"
-              },
-              {
-                key: "rank-pawn",
-                id: "pawn.rank-current@1",
-                label: "Rank pawn",
-                family: "pawn",
-                level: 2,
-                movement: "ifmnDmfWfceFsR",
-                placement: "replace",
-                roles: {
-                  pawn: true,
-                  castlingRook: false,
-                  enPassant: true
-                },
-                reference: true,
-                prior: {
-                  mg: 773,
-                  eg: 808
-                },
-                priorSource: "experiments/designs/level2-references-v17-002.json",
-                anchorId: "pawn.rank-current@1",
-                definitionSource: "src/design-catalog.js"
-              },
-              {
-                key: "forward-range-pawn",
-                id: "pawn.level2-forward-queen-only@1",
-                label: "Forward-range pawn",
-                family: "pawn",
-                level: 2,
-                movement: "fQ2",
-                placement: "replace",
-                roles: {
-                  pawn: true,
-                  castlingRook: false,
-                  enPassant: true
-                },
-                reference: false,
-                prior: {
-                  mg: 536,
-                  eg: 592
-                },
-                priorSource: "experiments/designs/level2-references-v17-002.json",
-                anchorId: "pawn.knight-tall-quiet@1",
-                definitionSource: "src/balance-designs-v19-pawn-followup.js"
-              },
-              {
-                key: "nightrider",
-                id: "knight.nightrider-level2@1",
-                label: "Nightrider",
-                family: "knight",
-                level: 2,
-                movement: "N0",
-                placement: "replace",
-                roles: {
-                  pawn: false,
-                  castlingRook: false,
-                  enPassant: false
-                },
-                reference: false,
-                prior: {
-                  mg: 1203,
-                  eg: 1352
-                },
-                priorSource: "experiments/designs/v18-screen-values.json",
-                anchorId: "knight.orange@3",
-                definitionSource: "src/balance-designs-v18-knight-screen.js"
-              },
-              {
-                key: "dabbaba-knight",
-                id: "knight.level2-nd-quiet-orthogonal@1",
-                label: "Dabbaba knight",
-                family: "knight",
-                level: 2,
-                movement: "NDmW",
-                placement: "replace",
-                roles: {
-                  pawn: false,
-                  castlingRook: false,
-                  enPassant: false
-                },
-                reference: false,
-                prior: {
-                  mg: 1203,
-                  eg: 1352
-                },
-                priorSource: "experiments/designs/v18-screen-values.json",
-                anchorId: "knight.orange@3",
-                definitionSource: "src/balance-designs-v18-prepanel-level2.js"
-              },
-              {
-                key: "forward-zebra-knight",
-                id: "knight.level2-forward-zebra@1",
-                label: "Forward-zebra knight",
-                family: "knight",
-                level: 2,
-                movement: "NfhZ",
-                placement: "replace",
-                roles: {
-                  pawn: false,
-                  castlingRook: false,
-                  enPassant: false
-                },
-                reference: false,
-                prior: {
-                  mg: 1203,
-                  eg: 1352
-                },
-                priorSource: "experiments/designs/v18-screen-values.json",
-                anchorId: "knight.nightrider-level2@1",
-                definitionSource: "src/balance-designs-v19-minor-followup.js",
-                alternativeTo: "knight.level2-nd-quiet-orthogonal@1"
-              },
-              {
-                key: "tall-knight-bishop",
-                id: "bishop.orange@2",
-                label: "Tall-knight bishop",
-                family: "bishop",
-                level: 2,
-                movement: "BvN",
-                placement: "replace",
-                roles: {
-                  pawn: false,
-                  castlingRook: false,
-                  enPassant: false
-                },
-                reference: false,
-                prior: {
-                  mg: 1506,
-                  eg: 1506
-                },
-                priorSource: "experiments/designs/v18-screen-values.json",
-                anchorId: "bishop.orange@2",
-                definitionSource: "src/design-catalog.js"
-              },
-              {
-                key: "free-boar",
-                id: "bishop.orange@3",
-                label: "Free Boar",
-                family: "bishop",
-                level: 2,
-                movement: "BsR",
-                placement: "replace",
-                roles: {
-                  pawn: false,
-                  castlingRook: false,
-                  enPassant: false
-                },
-                reference: false,
-                prior: {
-                  mg: 1782,
-                  eg: 1756
-                },
-                priorSource: "experiments/designs/v18-screen-values.json",
-                anchorId: "bishop.orange@3",
-                definitionSource: "src/design-catalog.js"
-              },
-              {
-                key: "blink-rook",
-                id: "rook.orange@2",
-                label: "Blink rook",
-                family: "rook",
-                level: 2,
-                movement: "RmFmDmAmHmGmNmCmZ",
-                placement: "replace",
-                roles: {
-                  pawn: false,
-                  castlingRook: true,
-                  enPassant: false
-                },
-                reference: false,
-                prior: {
-                  mg: 1904,
-                  eg: 1959
-                },
-                priorSource: "experiments/designs/v18-screen-values.json",
-                anchorId: "rook.orange@3",
-                definitionSource: "src/design-catalog.js"
-              },
-              {
-                key: "knight-capture-rook",
-                id: "rook.orange@3",
-                label: "Knight-capture rook",
-                family: "rook",
-                level: 2,
-                movement: "RcN",
-                placement: "replace",
-                roles: {
-                  pawn: false,
-                  castlingRook: true,
-                  enPassant: false
-                },
-                reference: false,
-                prior: {
-                  mg: 1904,
-                  eg: 1959
-                },
-                priorSource: "experiments/designs/v18-screen-values.json",
-                anchorId: "rook.orange@3",
-                definitionSource: "src/design-catalog.js"
-              },
-              {
-                key: "restricted-knight-capture-rook",
-                id: "rook.level2-no-tall-back-capture-knight@1",
-                label: "Restricted Knight-capture rook",
-                family: "rook",
-                level: 2,
-                movement: "RcsNcfN",
-                placement: "replace",
-                roles: {
-                  pawn: false,
-                  castlingRook: true,
-                  enPassant: false
-                },
-                reference: false,
-                prior: {
-                  mg: 1904,
-                  eg: 1959
-                },
-                priorSource: "experiments/designs/v18-screen-values.json",
-                anchorId: "rook.orange@3",
-                definitionSource: "src/balance-designs-v19-queen-rook-followup.js",
-                alternativeTo: "rook.orange@3"
-              },
-              {
-                key: "wide-knight-queen",
-                id: "queen.level2-side-knight@1",
-                label: "Wide-knight queen",
-                family: "queen",
-                level: 2,
-                movement: "QsN",
-                placement: "replace",
-                roles: {
-                  pawn: false,
-                  castlingRook: false,
-                  enPassant: false
-                },
-                reference: false,
-                prior: {
-                  mg: 3738,
-                  eg: 4155
-                },
-                priorSource: "experiments/designs/v18-screen-values.json",
-                anchorId: "queen.orange@2",
-                definitionSource: "src/balance-designs-v18-queen-screen.js"
-              },
-              {
-                key: "sideways-diagonal-queen",
-                id: "queen.level2-side-knight-side-dabbaba-alfil@1",
-                label: "Sideways-diagonal queen",
-                family: "queen",
-                level: 2,
-                movement: "QsDsNA",
-                placement: "replace",
-                roles: {
-                  pawn: false,
-                  castlingRook: false,
-                  enPassant: false
-                },
-                reference: false,
-                prior: {
-                  mg: 3738,
-                  eg: 4155
-                },
-                priorSource: "experiments/designs/v18-screen-values.json",
-                anchorId: "queen.level2-side-knight@1",
-                definitionSource: "src/balance-designs-v19-sideways-followup.js",
-                alternativeTo: "queen.level2-side-knight@1"
-              },
-              {
-                key: "camel-capture-queen",
-                id: "queen.level2-camel-capture@1",
-                label: "Camel-capture queen",
-                family: "queen",
-                level: 2,
-                movement: "QcC",
-                placement: "replace",
-                roles: {
-                  pawn: false,
-                  castlingRook: false,
-                  enPassant: false
-                },
-                reference: false,
-                prior: {
-                  mg: 3738,
-                  eg: 4155
-                },
-                priorSource: "experiments/designs/v18-screen-values.json",
-                anchorId: "queen.orange@2",
-                definitionSource: "src/balance-designs-v18-prepanel-queens.js"
-              },
-              {
-                key: "bishop-grant",
-                id: "king.reserve-bishop@1",
-                label: "Bishop grant",
-                family: "king",
-                level: 2,
-                movement: "F",
-                placement: "reserve",
-                roles: {
-                  pawn: false,
-                  castlingRook: false,
-                  enPassant: false
-                },
-                reference: true,
-                prior: {
-                  mg: 373,
-                  eg: 416
-                },
-                priorSource: "experiments/designs/level2-references-v17-002.json",
-                anchorId: "king.reserve-bishop@1",
-                definitionSource: "src/design-catalog.js"
-              }
-            ]
-          },
-          {
-            level: 3,
-            name: "Level 3",
-            referenceIds: [
-              "knight.purple@3",
-              "bishop.purple@13",
-              "rook.purple@10",
-              "queen.purple@1"
-            ],
-            bodies: [
-              {
-                key: "herald",
-                id: "pawn.queen-sideways@1",
-                label: "Herald",
-                family: "pawn",
-                level: 3,
-                movement: "mQ2cfQ2",
-                placement: "replace",
-                roles: {
-                  pawn: true,
-                  castlingRook: false,
-                  enPassant: true
-                },
-                reference: false,
-                prior: {
-                  mg: 418,
-                  eg: 436
-                },
-                priorSource: "experiments/designs/v17-level3-revision-values.json",
-                anchorId: "pawn.queen-sideways@1",
-                definitionSource: "src/balance-designs-v17-revisions.js"
-              },
-              {
-                key: "ranger",
-                id: "pawn.purple@13",
-                label: "Ranger",
-                family: "pawn",
-                level: 3,
-                movement: "mRcfB",
-                placement: "replace",
-                roles: {
-                  pawn: true,
-                  castlingRook: false,
-                  enPassant: true
-                },
-                reference: false,
-                prior: {
-                  mg: 762,
-                  eg: 808
-                },
-                priorSource: "experiments/designs/v17-bracket-values.json",
-                anchorId: "pawn.purple@13",
-                definitionSource: "src/design-catalog.js"
-              },
-              {
-                key: "six-jump-pawn",
-                id: "pawn.level3-six-knight@1",
-                label: "Six-jump pawn",
-                family: "pawn",
-                level: 3,
-                movement: "ifmnDfmWfceFsNfN",
-                placement: "replace",
-                roles: {
-                  pawn: true,
-                  castlingRook: false,
-                  enPassant: true
-                },
-                reference: false,
-                prior: {
-                  mg: 762,
-                  eg: 808
-                },
-                priorSource: "experiments/designs/v17-bracket-values.json",
-                anchorId: "pawn.purple@13",
-                definitionSource: "src/balance-designs-v19-trials.js"
-              },
-              {
-                key: "unicorn",
-                id: "knight.purple@3",
-                label: "Unicorn",
-                family: "knight",
-                level: 3,
-                movement: "NC",
-                placement: "replace",
-                roles: {
-                  pawn: false,
-                  castlingRook: false,
-                  enPassant: false
-                },
-                reference: true,
-                prior: {
-                  mg: 1663,
-                  eg: 1877
-                },
-                priorSource: "experiments/designs/official-references-v16.json",
-                anchorId: "knight.purple@3",
-                definitionSource: "src/design-catalog.js"
-              },
-              {
-                key: "nad-knight",
-                id: "knight.level3-nad@1",
-                label: "NAD knight",
-                family: "knight",
-                level: 3,
-                movement: "NAD",
-                placement: "replace",
-                roles: {
-                  pawn: false,
-                  castlingRook: false,
-                  enPassant: false
-                },
-                reference: false,
-                prior: {
-                  mg: 1663,
-                  eg: 1877
-                },
-                priorSource: "experiments/designs/official-references-v16.json",
-                anchorId: "knight.purple@3",
-                definitionSource: "src/balance-designs-v18-prepanel-level3.js"
-              },
-              {
-                key: "inquisitor",
-                id: "bishop.vertical-blocked@1",
-                label: "Inquisitor",
-                family: "bishop",
-                level: 3,
-                movement: "BvW2vnN",
-                placement: "replace",
-                roles: {
-                  pawn: false,
-                  castlingRook: false,
-                  enPassant: false
-                },
-                reference: false,
-                prior: {
-                  mg: 1742,
-                  eg: 1769
-                },
-                priorSource: "experiments/designs/v17-level3-revision-values.json",
-                anchorId: "bishop.vertical-blocked@1",
-                definitionSource: "src/balance-designs-v17-revisions.js"
-              },
-              {
-                key: "crusader",
-                id: "bishop.purple@13",
-                label: "Crusader",
-                family: "bishop",
-                level: 3,
-                movement: "BsR2nsN",
-                placement: "replace",
-                roles: {
-                  pawn: false,
-                  castlingRook: false,
-                  enPassant: false
-                },
-                reference: true,
-                prior: {
-                  mg: 1858,
-                  eg: 1903
-                },
-                priorSource: "experiments/designs/official-references-v16.json",
-                anchorId: "bishop.purple@13",
-                definitionSource: "src/design-catalog.js"
-              },
-              {
-                key: "vanguard",
-                id: "rook.purple@10",
-                label: "Vanguard",
-                family: "rook",
-                level: 3,
-                movement: "RfB",
-                placement: "replace",
-                roles: {
-                  pawn: false,
-                  castlingRook: true,
-                  enPassant: false
-                },
-                reference: true,
-                prior: {
-                  mg: 1904,
-                  eg: 1932
-                },
-                priorSource: "experiments/designs/official-references-v16.json",
-                anchorId: "rook.purple@10",
-                definitionSource: "src/design-catalog.js"
-              },
-              {
-                key: "cataphract",
-                id: "rook.cataphract-no-tall-back@1",
-                label: "Cataphract",
-                family: "rook",
-                level: 3,
-                movement: "RsCfC",
-                placement: "replace",
-                roles: {
-                  pawn: false,
-                  castlingRook: true,
-                  enPassant: false
-                },
-                reference: false,
-                prior: {
-                  mg: 2240,
-                  eg: 2413
-                },
-                priorSource: "experiments/designs/v17-bracket-values.json",
-                anchorId: "rook.purple@12",
-                definitionSource: "src/balance-designs-cataphract-followup.js"
-              },
-              {
-                key: "amazon",
-                id: "queen.purple@1",
-                label: "Amazon",
-                family: "queen",
-                level: 3,
-                movement: "QN",
-                placement: "replace",
-                roles: {
-                  pawn: false,
-                  castlingRook: false,
-                  enPassant: false
-                },
-                reference: true,
-                prior: {
-                  mg: 3738,
-                  eg: 3875
-                },
-                priorSource: "experiments/designs/official-references-v16.json",
-                anchorId: "queen.purple@1",
-                definitionSource: "src/design-catalog.js"
-              },
-              {
-                key: "wraith",
-                id: "queen.wraith-side-through@1",
-                label: "Wraith",
-                family: "queen",
-                level: 3,
-                movement: "QgmQ0gcBgcsR0",
-                placement: "replace",
-                roles: {
-                  pawn: false,
-                  castlingRook: false,
-                  enPassant: false
-                },
-                reference: false,
-                prior: {
-                  mg: 3772,
-                  eg: 3470
-                },
-                priorSource: "experiments/designs/v17-bracket-values.json",
-                anchorId: "queen.purple@7",
-                definitionSource: "src/balance-designs-v18-wraith.js"
-              },
-              {
-                key: "long-sideways-diagonal-queen",
-                id: "queen.level3-side-threeleap-camel-zebra-tripper@1",
-                label: "Long sideways-diagonal queen",
-                family: "queen",
-                level: 3,
-                movement: "QsHsCsZG",
-                placement: "replace",
-                roles: {
-                  pawn: false,
-                  castlingRook: false,
-                  enPassant: false
-                },
-                reference: false,
-                prior: {
-                  mg: 3772,
-                  eg: 3470
-                },
-                priorSource: "experiments/designs/v17-bracket-values.json",
-                anchorId: "queen.wraith-side-through@1",
-                definitionSource: "src/balance-designs-v19-sideways-followup.js",
-                alternativeTo: "queen.wraith-side-through@1"
-              },
-              {
-                key: "warden",
-                id: "king.grant-wd-level3@1",
-                label: "Warden",
-                family: "king",
-                level: 3,
-                movement: "WD",
-                placement: "reserve",
-                roles: {
-                  pawn: false,
-                  castlingRook: false,
-                  enPassant: false
-                },
-                reference: false,
-                prior: {
-                  mg: 563,
-                  eg: 635
-                },
-                priorSource: "experiments/designs/v17-mixed-values.json",
-                anchorId: "king.grant-wd-level3@1",
-                definitionSource: "src/balance-designs-v17-mixed.js"
-              }
-            ]
-          }
-        ],
-        supersedes: "panel-ready-roster-v19-004"
-      };
-    }
-  });
-
-  // experiments/designs/v19-panel-values-005.json
-  var require_v19_panel_values_005 = __commonJS({
-    "experiments/designs/v19-panel-values-005.json"(exports, module) {
-      module.exports = {
-        schemaVersion: 1,
-        format: "levelup-v19-panel-values",
-        id: "expanded-search-priors-v19-005",
-        declaredDate: "2026-11-24",
-        policy: "Preserve each accepted body's tested applied MG/EG prior or exact matched family anchor, applying it to all six engine tables for both colors. These are engine search settings, not material estimates or upgrade purchase points.",
-        sources: [
-          {
-            key: "bracket",
-            file: "experiments/designs/v17-bracket-values.json",
-            sha256: "205709189dcec631970253dbdf826669262e412c325764f47880acbfbd96d2f9"
-          },
-          {
-            key: "v18",
-            file: "experiments/designs/v18-screen-values.json",
-            sha256: "1b243939936ea57d74f4f026ef055502fd2430faea284879e8fa3ca08762cbe0"
-          },
-          {
-            key: "l2",
-            file: "experiments/designs/level2-references-v17-002.json",
-            sha256: "db42d4362f9d4ae1357636aaf49bc001ec7f3043f7d6291194a332a478ee61f2"
-          },
-          {
-            key: "official",
-            file: "experiments/designs/official-references-v16.json",
-            sha256: "0448230163f090c49c7bfbd0bc96685affc3ba8c85018ddd139b42f0756de5ef"
-          },
-          {
-            key: "revision",
-            file: "experiments/designs/v17-level3-revision-values.json",
-            sha256: "9507dbc13aec08c22562433852ffdb3bc5dea572835dab2ee342cf5729f0358f"
-          },
-          {
-            key: "mixed",
-            file: "experiments/designs/v17-mixed-values.json",
-            sha256: "495f4e8796b8ea4181aee3d959432a4820e87ac7641eb339e4fb25908222048e"
-          },
-          {
-            key: "previous-roster",
-            file: "experiments/designs/v19-roster.json",
-            sha256: "935292aa17ee8c83be98e47b9c2ffb4765f5623f217ed2b797db1155dd37eef8"
-          },
-          {
-            key: "previous-values",
-            file: "experiments/designs/v19-panel-values.json",
-            sha256: "2cf2661f504c410dc28d5bfdb03517581706666d2a8d3e8a380eef46d32bdd11"
-          },
-          {
-            key: "previous-playable-roster",
-            file: "experiments/designs/v19-roster-002.json",
-            sha256: "080ac76fdaff15c32ef425bff375d8bf8bf7adf47f16553de49f024d2522e612"
-          },
-          {
-            key: "previous-playable-values",
-            file: "experiments/designs/v19-panel-values-002.json",
-            sha256: "0daafa2b00b5afa8f72091daaca8789aab3585f2da9a96262744602a9d59fbc7"
-          },
-          {
-            key: "playable-roster-003",
-            file: "experiments/designs/v19-roster-003.json",
-            sha256: "dcee066cd342a9d902750fa1620e21f2b702142f624b8dff1d6197b2717c9df5"
-          },
-          {
-            key: "playable-values-003",
-            file: "experiments/designs/v19-panel-values-003.json",
-            sha256: "8e7ea7dd5d664c938f9276591b431f850edd1d30972d781b7fbb2782a699c7d6"
-          },
-          {
-            key: "panel-ready-roster-004",
-            file: "experiments/designs/v19-roster-004.json",
-            sha256: "7102046d54114d80417e6b757fbc06b5b0f116d61bfa247d5d3ed8a7cc57fc0b"
-          },
-          {
-            key: "panel-ready-values-004",
-            file: "experiments/designs/v19-panel-values-004.json",
-            sha256: "0850507b28f7d21e93d623a17d27f86375358789f26805c98814d14f509010cb"
-          }
-        ],
-        values: [
-          {
-            id: "pawn.blue@5",
-            movement: "fmW2fceF2",
-            level: 1,
-            applied: {
-              mg: 189,
-              eg: 206
-            },
-            anchorId: "pawn.blue@5",
-            source: "experiments/designs/v17-bracket-values.json"
-          },
-          {
-            id: "pawn.blue@7",
-            movement: "mWFifmnD",
-            level: 1,
-            applied: {
-              mg: 503,
-              eg: 592
-            },
-            anchorId: "pawn.blue@7",
-            source: "experiments/designs/v17-bracket-values.json"
-          },
-          {
-            id: "knight.positional-quiet-queen@1",
-            movement: "NmQ",
-            level: 1,
-            applied: {
-              mg: 972,
-              eg: 1093
-            },
-            anchorId: "knight.blue@2",
-            source: "experiments/designs/v17-bracket-values.json"
-          },
-          {
-            id: "knight.wazzap@1",
-            movement: "NW",
-            level: 1,
-            applied: {
-              mg: 984,
-              eg: 1105
-            },
-            anchorId: "knight.blue@3",
-            source: "experiments/designs/v17-bracket-values.json"
-          },
-          {
-            id: "bishop.hopper-full-range@1",
-            movement: "BgB0",
-            level: 1,
-            applied: {
-              mg: 1480,
-              eg: 1302
-            },
-            anchorId: "bishop.blue@2",
-            source: "experiments/designs/v17-bracket-values.json"
-          },
-          {
-            id: "bishop.level1-dabbaba@1",
-            movement: "BD",
-            level: 1,
-            applied: {
-              mg: 1480,
-              eg: 1302
-            },
-            anchorId: "bishop.hopper-full-range@1",
-            source: "experiments/designs/v17-bracket-values.json",
-            trialSource: "scripts/balance/v19-minor-followup-plan.js"
-          },
-          {
-            id: "bishop.blue@3",
-            movement: "BsW",
-            level: 1,
-            applied: {
-              mg: 1277,
-              eg: 1252
-            },
-            anchorId: "bishop.blue@3",
-            source: "experiments/designs/v17-bracket-values.json"
-          },
-          {
-            id: "rook.ghost-diagonal-omni@1",
-            movement: "RmBgmQ0",
-            level: 1,
-            applied: {
-              mg: 1716,
-              eg: 1636
-            },
-            anchorId: "rook.blue@2",
-            source: "experiments/designs/v17-bracket-values.json"
-          },
-          {
-            id: "rook.blue@3",
-            movement: "RceF",
-            level: 1,
-            applied: {
-              mg: 1584,
-              eg: 1636
-            },
-            anchorId: "rook.blue@3",
-            source: "experiments/designs/v17-bracket-values.json"
-          },
-          {
-            id: "queen.level1-forward-knight@1",
-            movement: "QfN",
-            level: 1,
-            applied: {
-              mg: 2771,
-              eg: 2833
-            },
-            anchorId: "queen.blue@2",
-            source: "experiments/designs/v17-bracket-values.json"
-          },
-          {
-            id: "queen.level1-wide-forward-knight@1",
-            movement: "QfsN",
-            level: 1,
-            applied: {
-              mg: 2771,
-              eg: 2833
-            },
-            anchorId: "queen.blue@2",
-            source: "experiments/designs/v17-bracket-values.json"
-          },
-          {
-            id: "king.reserve-pawn@6",
-            movement: "fWmfF",
-            level: 1,
-            applied: {
-              mg: 152,
-              eg: 183
-            },
-            anchorId: "king.reserve-pawn@6",
-            source: "experiments/designs/v17-bracket-values.json"
-          },
-          {
-            id: "pawn.knight-tall-quiet@1",
-            movement: "ifmnDfmWfceFfsNfmN",
-            level: 2,
-            applied: {
-              mg: 536,
-              eg: 592
-            },
-            anchorId: "pawn.knight-tall-quiet@1",
-            source: "experiments/designs/level2-references-v17-002.json"
-          },
-          {
-            id: "pawn.rank-current@1",
-            movement: "ifmnDmfWfceFsR",
-            level: 2,
-            applied: {
-              mg: 773,
-              eg: 808
-            },
-            anchorId: "pawn.rank-current@1",
-            source: "experiments/designs/level2-references-v17-002.json"
-          },
-          {
-            id: "pawn.level2-forward-queen-only@1",
-            movement: "fQ2",
-            level: 2,
-            applied: {
-              mg: 536,
-              eg: 592
-            },
-            anchorId: "pawn.knight-tall-quiet@1",
-            source: "experiments/designs/level2-references-v17-002.json"
-          },
-          {
-            id: "knight.nightrider-level2@1",
-            movement: "N0",
-            level: 2,
-            applied: {
-              mg: 1203,
-              eg: 1352
-            },
-            anchorId: "knight.orange@3",
-            source: "experiments/designs/v18-screen-values.json"
-          },
-          {
-            id: "knight.level2-nd-quiet-orthogonal@1",
-            movement: "NDmW",
-            level: 2,
-            applied: {
-              mg: 1203,
-              eg: 1352
-            },
-            anchorId: "knight.orange@3",
-            source: "experiments/designs/v18-screen-values.json"
-          },
-          {
-            id: "knight.level2-forward-zebra@1",
-            movement: "NfhZ",
-            level: 2,
-            applied: {
-              mg: 1203,
-              eg: 1352
-            },
-            anchorId: "knight.nightrider-level2@1",
-            source: "experiments/designs/v18-screen-values.json",
-            trialSource: "scripts/balance/v19-minor-followup-plan.js"
-          },
-          {
-            id: "bishop.orange@2",
-            movement: "BvN",
-            level: 2,
-            applied: {
-              mg: 1506,
-              eg: 1506
-            },
-            anchorId: "bishop.orange@2",
-            source: "experiments/designs/v18-screen-values.json"
-          },
-          {
-            id: "bishop.orange@3",
-            movement: "BsR",
-            level: 2,
-            applied: {
-              mg: 1782,
-              eg: 1756
-            },
-            anchorId: "bishop.orange@3",
-            source: "experiments/designs/v18-screen-values.json"
-          },
-          {
-            id: "rook.orange@2",
-            movement: "RmFmDmAmHmGmNmCmZ",
-            level: 2,
-            applied: {
-              mg: 1904,
-              eg: 1959
-            },
-            anchorId: "rook.orange@3",
-            source: "experiments/designs/v18-screen-values.json"
-          },
-          {
-            id: "rook.orange@3",
-            movement: "RcN",
-            level: 2,
-            applied: {
-              mg: 1904,
-              eg: 1959
-            },
-            anchorId: "rook.orange@3",
-            source: "experiments/designs/v18-screen-values.json"
-          },
-          {
-            id: "rook.level2-no-tall-back-capture-knight@1",
-            movement: "RcsNcfN",
-            level: 2,
-            applied: {
-              mg: 1904,
-              eg: 1959
-            },
-            anchorId: "rook.orange@3",
-            source: "experiments/designs/v18-screen-values.json",
-            trialSource: "scripts/balance/v19-queen-rook-followup-plan.js"
-          },
-          {
-            id: "queen.level2-side-knight@1",
-            movement: "QsN",
-            level: 2,
-            applied: {
-              mg: 3738,
-              eg: 4155
-            },
-            anchorId: "queen.orange@2",
-            source: "experiments/designs/v18-screen-values.json"
-          },
-          {
-            id: "queen.level2-side-knight-side-dabbaba-alfil@1",
-            movement: "QsDsNA",
-            level: 2,
-            applied: {
-              mg: 3738,
-              eg: 4155
-            },
-            anchorId: "queen.level2-side-knight@1",
-            source: "experiments/designs/v18-screen-values.json",
-            trialSource: "scripts/balance/v19-sideways-followup-plan.js"
-          },
-          {
-            id: "queen.level2-camel-capture@1",
-            movement: "QcC",
-            level: 2,
-            applied: {
-              mg: 3738,
-              eg: 4155
-            },
-            anchorId: "queen.orange@2",
-            source: "experiments/designs/v18-screen-values.json"
-          },
-          {
-            id: "king.reserve-bishop@1",
-            movement: "F",
-            level: 2,
-            applied: {
-              mg: 373,
-              eg: 416
-            },
-            anchorId: "king.reserve-bishop@1",
-            source: "experiments/designs/level2-references-v17-002.json"
-          },
-          {
-            id: "pawn.queen-sideways@1",
-            movement: "mQ2cfQ2",
-            level: 3,
-            applied: {
-              mg: 418,
-              eg: 436
-            },
-            anchorId: "pawn.queen-sideways@1",
-            source: "experiments/designs/v17-level3-revision-values.json"
-          },
-          {
-            id: "pawn.purple@13",
-            movement: "mRcfB",
-            level: 3,
-            applied: {
-              mg: 762,
-              eg: 808
-            },
-            anchorId: "pawn.purple@13",
-            source: "experiments/designs/v17-bracket-values.json"
-          },
-          {
-            id: "pawn.level3-six-knight@1",
-            movement: "ifmnDfmWfceFsNfN",
-            level: 3,
-            applied: {
-              mg: 762,
-              eg: 808
-            },
-            anchorId: "pawn.purple@13",
-            source: "experiments/designs/v17-bracket-values.json"
-          },
-          {
-            id: "knight.purple@3",
-            movement: "NC",
-            level: 3,
-            applied: {
-              mg: 1663,
-              eg: 1877
-            },
-            anchorId: "knight.purple@3",
-            source: "experiments/designs/official-references-v16.json"
-          },
-          {
-            id: "knight.level3-nad@1",
-            movement: "NAD",
-            level: 3,
-            applied: {
-              mg: 1663,
-              eg: 1877
-            },
-            anchorId: "knight.purple@3",
-            source: "experiments/designs/official-references-v16.json"
-          },
-          {
-            id: "bishop.vertical-blocked@1",
-            movement: "BvW2vnN",
-            level: 3,
-            applied: {
-              mg: 1742,
-              eg: 1769
-            },
-            anchorId: "bishop.vertical-blocked@1",
-            source: "experiments/designs/v17-level3-revision-values.json"
-          },
-          {
-            id: "bishop.purple@13",
-            movement: "BsR2nsN",
-            level: 3,
-            applied: {
-              mg: 1858,
-              eg: 1903
-            },
-            anchorId: "bishop.purple@13",
-            source: "experiments/designs/official-references-v16.json"
-          },
-          {
-            id: "rook.purple@10",
-            movement: "RfB",
-            level: 3,
-            applied: {
-              mg: 1904,
-              eg: 1932
-            },
-            anchorId: "rook.purple@10",
-            source: "experiments/designs/official-references-v16.json"
-          },
-          {
-            id: "rook.cataphract-no-tall-back@1",
-            movement: "RsCfC",
-            level: 3,
-            applied: {
-              mg: 2240,
-              eg: 2413
-            },
-            anchorId: "rook.purple@12",
-            source: "experiments/designs/v17-bracket-values.json"
-          },
-          {
-            id: "queen.purple@1",
-            movement: "QN",
-            level: 3,
-            applied: {
-              mg: 3738,
-              eg: 3875
-            },
-            anchorId: "queen.purple@1",
-            source: "experiments/designs/official-references-v16.json"
-          },
-          {
-            id: "queen.wraith-side-through@1",
-            movement: "QgmQ0gcBgcsR0",
-            level: 3,
-            applied: {
-              mg: 3772,
-              eg: 3470
-            },
-            anchorId: "queen.purple@7",
-            source: "experiments/designs/v17-bracket-values.json"
-          },
-          {
-            id: "queen.level3-side-threeleap-camel-zebra-tripper@1",
-            movement: "QsHsCsZG",
-            level: 3,
-            applied: {
-              mg: 3772,
-              eg: 3470
-            },
-            anchorId: "queen.wraith-side-through@1",
-            source: "experiments/designs/v17-bracket-values.json",
-            trialSource: "scripts/balance/v19-sideways-followup-plan.js"
-          },
-          {
-            id: "king.grant-wd-level3@1",
-            movement: "WD",
-            level: 3,
-            applied: {
-              mg: 563,
-              eg: 635
-            },
-            anchorId: "king.grant-wd-level3@1",
-            source: "experiments/designs/v17-mixed-values.json"
-          }
-        ],
-        notes: [
-          "The new L3 NAD body retains Unicorn's 1663/1877 matched prior; its older L2 treatment is a different immutable ID and context.",
-          "Both selected L2 knights retain 1203/1352. L1 queens retain 2771/2833 and selected L2 queens 3738/4155.",
-          "Blink rook retains the Knight-capture rook 1904/1959 prior from v18-screen-values rather than its inflated automatic quiet-mobility value.",
-          "Revised Cataphract retains its original RC family 2240/2413 confirmation prior. WD Warden retains the shared W2 563/635 prior, not its automatic 773/866.",
-          "Herald and Inquisitor retain their version-17 applied revision priors. No outcome-fitted or universal point-to-centipawn conversion is introduced.",
-          "The revised Wraith keeps the tested original-Wraith 3772/3470 manual prior. Its richer quiet and capture geometry does not trigger a new automatic mobility estimate. The removed L2 Bishop pawn remains preserved in the original roster and research files.",
-          "The selected QfsN queen retains the 2771/2833 matched L1 queen prior used in its trial. The added fQ2 pawn retains the 536/592 matched Knight-pawn prior used in its follow-up. Purchase costs remain one and two points respectively. No existing panel or historical profile changes.",
-          "The Six-jump pawn retains the exact 762/808 matched Ranger-family prior used for its 51.37% reference trial. Its purchase costs three points; no outcome-derived estimate or new automatic mobility value is substituted. Earlier panel and playable contexts remain intact.",
-          "Revision005 adds five already tested alternative bodies without changing any revision004 prior or purchase tier. BD retains 1480/1302; NfhZ retains 1203/1352; RcsNcfN retains 1904/1959; QsDsNA retains 3738/4155; QsHsCsZG retains 3772/3470. These are the exact controlled family priors from the corresponding focused studies, not refitted material prices."
-        ],
-        supersedes: "panel-ready-search-priors-v19-004"
-      };
-    }
-  });
-
-  // src/designs-v19-expanded.js
-  var require_designs_v19_expanded = __commonJS({
-    "src/designs-v19-expanded.js"(exports, module) {
-      "use strict";
-      var ROSTER_FILE = "experiments/designs/v19-roster-005.json";
-      var VALUES_FILE = "experiments/designs/v19-panel-values-005.json";
-      var ROSTER_SHA256 = "d783c56718408dfe874f0ed2d57f4f73bcfe3323386d18dd6cf924a0abd1282a";
-      var VALUES_SHA256 = "4bef262c4a6c4e9308c55056e47e759d23c82fb07e37347b0a54629174a57974";
-      function freeze(value) {
-        if (value && typeof value === "object" && !Object.isFrozen(value)) {
-          Object.values(value).forEach(freeze);
-          Object.freeze(value);
-        }
-        return value;
-      }
-      var promotions = [
-        [
-          require_balance_designs_v19_minor_followup().NEW_DEFINITIONS,
-          ["bishop.level1-dabbaba@1", "knight.level2-forward-zebra@1"]
-        ],
-        [
-          require_balance_designs_v19_queen_rook_followup().NEW_DEFINITIONS,
-          ["rook.level2-no-tall-back-capture-knight@1"]
-        ],
-        [
-          require_balance_designs_v19_sideways_followup().NEW_DEFINITIONS,
-          ["queen.level2-side-knight-side-dabbaba-alfil@1", "queen.level3-side-threeleap-camel-zebra-tripper@1"]
-        ]
-      ];
-      var NEW_DEFINITIONS = freeze(promotions.flatMap(([definitions, ids]) => ids.map((id) => {
-        const definition = definitions.find((row) => row.id === id);
-        if (!definition) throw new Error(`Missing tested expanded-roster definition: ${id}.`);
-        return definition;
-      })));
-      var ROSTER = freeze(require_v19_roster_005());
-      var VALUE_POLICY = freeze(require_v19_panel_values_005());
-      var TIERS = ROSTER.tiers;
-      var ALL_BODIES = freeze(TIERS.flatMap((tier) => tier.bodies));
-      var ALTERNATIVE_TO = freeze(Object.fromEntries(ALL_BODIES.filter((row) => row.alternativeTo).map((row) => [row.id, row.alternativeTo])));
-      function getTier(level) {
-        const tier = TIERS.find((row) => row.level === Number(level));
-        if (!tier) throw new Error("Select version-19 tier 1, 2 or 3.");
-        return tier;
-      }
-      function getTierRoster(level) {
-        return getTier(level).bodies;
-      }
-      function getRosterReceipt() {
-        return { file: ROSTER_FILE, sha256: ROSTER_SHA256, id: ROSTER.id };
-      }
-      function getValueReceipt() {
-        return { file: VALUES_FILE, sha256: VALUES_SHA256, id: VALUE_POLICY.id, policy: VALUE_POLICY.policy };
-      }
-      module.exports = {
-        NEW_DEFINITIONS,
-        ROSTER,
-        VALUE_POLICY,
-        TIERS,
-        ALL_BODIES,
-        ALTERNATIVE_TO,
-        ROSTER_FILE,
-        VALUES_FILE,
-        ROSTER_SHA256,
-        VALUES_SHA256,
-        getTier,
-        getTierRoster,
-        getRosterReceipt,
-        getValueReceipt
-      };
-    }
-  });
-
   // src/playable-library.js
   var require_playable_library = __commonJS({
     "src/playable-library.js"(exports, module) {
@@ -49279,7 +55488,8 @@
         ...V19_REVISED_LIBRARIES,
         ...V19_CURRENT_LIBRARIES,
         ...V19_PANEL_READY_LIBRARIES,
-        ...V19_EXPANDED_LIBRARIES
+        ...V19_EXPANDED_LIBRARIES,
+        ...require_gated_roster_v19().LIBRARIES
       ]);
       module.exports = { PLAYABLE_DESIGN_IDS, REFERENCE_DESIGN_IDS, ALTERNATIVE_DESIGN_IDS, OFFICIAL_REFERENCE_DESIGN_IDS, RESERVE_DESIGN_IDS, V16_CANDIDATES, V17_CANDIDATES, V17_REVISED_PAWN_CANDIDATES, V17_SELECTED_PAWN_CANDIDATES, V17_ROSTER_CANDIDATES, V17_ROSTER_RESERVE_DESIGN_IDS, V17_CONFIRMED_CANDIDATES, V17_CONFIRMED_RESERVE_DESIGN_IDS, V17_RESERVE_DESIGN_IDS, V18_CANDIDATES, V18_RESERVE_DESIGN_IDS, V19_LIBRARIES, V19_REVISED_LIBRARIES, V19_CURRENT_LIBRARIES, V19_PANEL_READY_LIBRARIES, V19_EXPANDED_LIBRARIES, CURRENT_PLAYABLE_GENERATION, PLAYABLE_LIBRARIES: PLAYABLE_LIBRARIES2 };
     }
@@ -49965,6 +56175,14 @@
         require_playable_v19_level2_expanded_profile(),
         require_playable_v19_level3_expanded_profile()
       ];
+      var gatedV19Profiles = [
+        require_playable_v19_gated_launch_profile(),
+        require_playable_v19_gated_level1_profile(),
+        require_playable_v19_gated_level2_profile(),
+        require_playable_v19_gated_level3_profile()
+      ];
+      var gatedRoster = require_gated_roster_v19();
+      var isGatedProfile3 = (profile) => Boolean(profile?.roles?.seirawanGating);
       var { TIERS: V19_TIERS } = require_designs_v19_selected();
       var { TIERS: V19_REVISED_TIERS } = require_designs_v19_revised();
       var { TIERS: V19_CURRENT_TIERS } = require_designs_v19_current();
@@ -49981,7 +56199,7 @@
         return value;
       }
       var PLAYABLE_PROFILE2 = freeze(compiled);
-      var PLAYABLE_PROFILES2 = freeze([PLAYABLE_PROFILE2, reference, alternatives, ...closeoutProfiles, ...currentProfiles, revisedPawnProfile, selectedPawnProfile, rosterProfile, confirmedProfile, selectedV18Profile, ...selectedV19Profiles, ...revisedV19Profiles, ...currentV19Profiles, panelReadyV19Profile, ...expandedV19Profiles]);
+      var PLAYABLE_PROFILES2 = freeze([PLAYABLE_PROFILE2, reference, alternatives, ...closeoutProfiles, ...currentProfiles, revisedPawnProfile, selectedPawnProfile, rosterProfile, confirmedProfile, selectedV18Profile, ...selectedV19Profiles, ...revisedV19Profiles, ...currentV19Profiles, panelReadyV19Profile, ...expandedV19Profiles, ...gatedV19Profiles]);
       var EXPERIMENTAL_VARIANT2 = PLAYABLE_PROFILE2.variant;
       var EXPERIMENTAL_VARIANTS2 = freeze(PLAYABLE_PROFILES2.map((profile) => profile.variant));
       var PLAYABLE_LIBRARIES2 = freeze(libraries.map((library, index) => ({ id: library.id, name: library.name, variant: PLAYABLE_PROFILES2[index].variant, ...library.generation ? { generation: library.generation } : {}, ...library.focusFamily ? { focusFamily: library.focusFamily } : {}, ...library.edition ? { edition: library.edition } : {}, ...library.superseded ? { superseded: true } : {} })));
@@ -50113,6 +56331,8 @@
         "queen.level2-side-knight-side-dabbaba-alfil@1": ["Sideways-diagonal queen", "Normal queen moves. Also jump exactly two files sideways and zero, one or two ranks forward or backward, including captures and crossing intervening pieces."],
         "queen.level3-side-threeleap-camel-zebra-tripper@1": ["Long sideways-diagonal queen", "Normal queen moves. Also jump exactly three files sideways and zero, one, two or three ranks forward or backward, including captures and crossing intervening pieces."]
       };
+      var gatedGrantIds = new Set(gatedRoster.GRANTS.map((row) => row.id));
+      for (const grant of gatedRoster.GRANTS) metadata[grant.id] = [grant.name, gatedRoster.DESCRIPTIONS[grant.cost]];
       var additionalExperimentalIds = /* @__PURE__ */ new Set([
         "pawn.bishop-step-current@1",
         "pawn.rank-current@1",
@@ -50125,7 +56345,7 @@
       var definitions = [...new Map(PLAYABLE_PROFILES2.flatMap((profile) => profile.registry.definitions).map((definition) => [definition.id, definition])).values()];
       var DESIGN_OPTIONS2 = freeze(definitions.map((definition) => {
         const [name, movement] = metadata[definition.id];
-        const suffix = definition.placement === "reserve" ? " It starts in reserve; drop it on an empty square in your own four ranks as a turn. Checking drops are forbidden. Your ordinary royal king keeps its normal moves and castling." : definition.family === "pawn" ? " Promotes to a standard queen, rook, bishop, or knight." : definition.family === "rook" ? " Can castle under the usual rules." : "";
+        const suffix = definition.placement === "reserve" ? gatedGrantIds.has(definition.id) ? " It starts in reserve; optionally place it on an original back-rank square as that piece develops, in the same turn. Declining a gate spends that opportunity. Checking gates are allowed. Your ordinary royal king remains royal and keeps normal castling." : " It starts in reserve; drop it on an empty square in your own four ranks as a turn. Checking drops are forbidden. Your ordinary royal king keeps its normal moves and castling." : definition.family === "pawn" ? " Promotes to a standard queen, rook, bishop, or knight." : definition.family === "rook" ? " Can castle under the usual rules." : "";
         return {
           id: definition.id,
           family: definition.family,
@@ -50229,6 +56449,7 @@
       }));
       function optionInProfile(option, profile) {
         if (!option) return option;
+        if (isGatedProfile3(profile)) return { ...option, ...profile.presentation?.[option.id] };
         const currentName = namedCurrentVariants.has(profile.variant) ? currentNames[option.id] : void 0;
         const currentV19 = v19Presentation.get(profile.variant)?.[option.id];
         if (currentV19) return {
@@ -50322,7 +56543,7 @@
           throw new Error("The experimental game profile is damaged or does not match this build.");
         }
       }
-      module.exports = { PLAYABLE_PROFILE: PLAYABLE_PROFILE2, PLAYABLE_PROFILES: PLAYABLE_PROFILES2, PLAYABLE_LIBRARIES: PLAYABLE_LIBRARIES2, EXPERIMENTAL_VARIANT: EXPERIMENTAL_VARIANT2, EXPERIMENTAL_VARIANTS: EXPERIMENTAL_VARIANTS2, DESIGN_OPTIONS: DESIGN_OPTIONS2, getPlayableProfile: getPlayableProfile4, getDesignOptions: getDesignOptions2, isExperimentalVariant: isExperimentalVariant4, pieceInfoForProfile: pieceInfoForProfile3, getProfileSnapshot: getProfileSnapshot3, validateProfileSnapshot: validateProfileSnapshot2, encodeProfileSnapshot: encodeProfileSnapshot2, decodeProfileSnapshot: decodeProfileSnapshot2 };
+      module.exports = { PLAYABLE_PROFILE: PLAYABLE_PROFILE2, PLAYABLE_PROFILES: PLAYABLE_PROFILES2, PLAYABLE_LIBRARIES: PLAYABLE_LIBRARIES2, EXPERIMENTAL_VARIANT: EXPERIMENTAL_VARIANT2, EXPERIMENTAL_VARIANTS: EXPERIMENTAL_VARIANTS2, DESIGN_OPTIONS: DESIGN_OPTIONS2, getPlayableProfile: getPlayableProfile4, getDesignOptions: getDesignOptions2, isExperimentalVariant: isExperimentalVariant4, isGatedProfile: isGatedProfile3, pieceInfoForProfile: pieceInfoForProfile3, getProfileSnapshot: getProfileSnapshot3, validateProfileSnapshot: validateProfileSnapshot2, encodeProfileSnapshot: encodeProfileSnapshot2, decodeProfileSnapshot: decodeProfileSnapshot2 };
     }
   });
 
@@ -50673,7 +56894,13 @@
         }
         if (costs.w > budget || costs.b > budget) throw new Error(`Budget exceeded: White ${costs.w}/${budget} \xB7 Black ${costs.b}/${budget}.`);
         const pieces = deployDesignArmies(profile, armies.w, armies.b);
-        const rights = [["K", "h1"], ["Q", "a1"], ["k", "h8"], ["q", "a8"]].filter(([, square]) => profile.roles.castlingRooks.includes(pieces.get(square)?.toLowerCase())).map(([right]) => right).join("") || "-";
+        let rights = [["K", "h1"], ["Q", "a1"], ["k", "h8"], ["q", "a8"]].filter(([, square]) => profile.roles.castlingRooks.includes(pieces.get(square)?.toLowerCase())).map(([right]) => right).join("");
+        if (profile.roles.seirawanGating) {
+          const white = [...pieces.pocket || ""].some((piece) => piece === piece.toUpperCase());
+          const black = [...pieces.pocket || ""].some((piece) => piece === piece.toLowerCase());
+          rights = (rights.includes("K") ? "K" : "") + (rights.includes("Q") ? "Q" : "") + (white ? "BCDFG" : "") + (rights.includes("k") ? "k" : "") + (rights.includes("q") ? "q" : "") + (black ? "bcdfg" : "");
+        }
+        rights ||= "-";
         return { fen: placementFromMap2(pieces) + ` w ${rights} - 0 1`, choices, budget, costs, white: costs.w, black: costs.b };
       }
       function loadDesignSetup3(fen, profile = PLAYABLE_PROFILE2) {
@@ -59858,7 +66085,7 @@
   // src/variant-game.js
   var import_design_options = __toESM(require_design_options());
   var import_profile_fen = __toESM(require_profile_fen());
-  var { PLAYABLE_PROFILE, PLAYABLE_PROFILES, EXPERIMENTAL_VARIANTS, getPlayableProfile, isExperimentalVariant, getProfileSnapshot, pieceInfoForProfile, encodeProfileSnapshot, decodeProfileSnapshot } = import_design_options.default;
+  var { PLAYABLE_PROFILE, PLAYABLE_PROFILES, EXPERIMENTAL_VARIANTS, getPlayableProfile, isExperimentalVariant, isGatedProfile, getProfileSnapshot, pieceInfoForProfile, encodeProfileSnapshot, decodeProfileSnapshot } = import_design_options.default;
   var { checkedBoard, pocketLetters } = import_profile_fen.default;
   var VARIANT = "levelup-knight";
   var PIECE_VARIANT = "levelup";
@@ -60092,25 +66319,29 @@
       const before = this.fen();
       const pieces = boardPieces(before);
       const at = (location2) => pieces[8 - Number(location2[1])][location2.charCodeAt(0) - 97];
-      return this._board.legalMoves().split(" ").filter(Boolean).filter((uci) => square === void 0 || uci.slice(0, 2) === square).filter((uci) => drop === void 0 || uci[1] === "@" && uci[0].toLowerCase() === drop.toLowerCase()).map((uci) => {
+      return this._board.legalMoves().split(" ").filter(Boolean).filter((uci) => square === void 0 || (isGatedProfile(this.profile) && /^O-O/.test(this._board.sanMove(uci)) ? square === (this.turn() === "w" ? "e1" : "e8") : uci.slice(0, 2) === square)).filter((uci) => drop === void 0 || uci[1] === "@" && uci[0].toLowerCase() === drop.toLowerCase()).map((uci) => {
         const san = this._board.sanMove(uci);
         if (!verbose) return san;
         if (uci[1] === "@") {
           const type = uci[0].toLowerCase();
           return { color: this.turn(), piece: type, from: type + "@", to: uci.slice(2, 4), drop: type, uci, san, before, flags: "d" };
         }
-        const from = uci.slice(0, 2);
-        const to = uci.slice(2, 4);
+        const rawFrom = uci.slice(0, 2), rawTo = uci.slice(2, 4);
+        const castling = /^O-O/.test(san);
+        const gated = isGatedProfile(this.profile) && uci.length === 5 && this.profile.roles.reserveTypes.includes(uci[4]);
+        const from = castling ? "e" + (this.turn() === "w" ? "1" : "8") : rawFrom;
+        const to = castling ? (/^O-O-O/.test(san) ? "c" : "g") + from[1] : rawTo;
         const piece = at(from);
-        let captured = at(to);
-        const promotion2 = uci[4];
-        const enPassant = !captured && this._board.isCapture(uci);
+        let captured = castling ? void 0 : at(to);
+        const promotion2 = gated ? void 0 : uci[4];
+        const enPassant = !castling && !captured && this._board.isCapture(uci);
         if (enPassant) captured = enPassantVictim(this._board, uci, pieces, piece.color);
         let flags = captured ? "c" : "n";
         if (enPassant) flags = "e";
         else if (/^O-O/.test(san)) flags = /^O-O-O/.test(san) ? "q" : "k";
         else if (piece.type === "p" && Math.abs(Number(from[1]) - Number(to[1])) === 2) flags = "b";
         if (promotion2) flags = flags.replace("n", "") + "p";
+        if (gated) flags += "g";
         return {
           color: piece.color,
           piece: piece.type,
@@ -60120,6 +66351,7 @@
           san,
           before,
           flags,
+          ...gated ? { gate: uci[4], gateSquare: rawFrom } : {},
           ...promotion2 ? { promotion: promotion2 } : {},
           ...captured ? { captured: captured.type } : {}
         };
@@ -60127,7 +66359,7 @@
     }
     move(request) {
       const legal = this.moves({ verbose: true });
-      const move = typeof request === "string" ? legal.find((candidate) => candidate.san === canonicalSan(request) || candidate.uci === request) : legal.find((candidate) => (request?.drop ? candidate.drop === request.drop.toLowerCase() : candidate.from === request?.from) && candidate.to === request?.to && candidate.promotion === request?.promotion);
+      const move = typeof request === "string" ? legal.find((candidate) => candidate.san === canonicalSan(request) || candidate.uci === request) : typeof request?.uci === "string" ? legal.find((candidate) => candidate.uci === request.uci) : legal.find((candidate) => (request?.drop ? candidate.drop === request.drop.toLowerCase() : candidate.from === request?.from) && candidate.to === request?.to && candidate.promotion === request?.promotion && candidate.gate === request?.gate && (request?.gateSquare === void 0 || candidate.gateSquare === request.gateSquare));
       if (!move) throw new Error("That move is not legal in this position.");
       const uci = move.uci;
       if (!this._board.push(uci)) throw new Error("The upgrade rules rejected that move.");
@@ -61422,6 +67654,7 @@ pieceDrops = false
   var game = new Chess();
   var board = document.querySelector("#board");
   var promotion = document.querySelector("#promotion");
+  var gateChoice = document.querySelector("#gate-choice");
   var restart = document.querySelector("#restart");
   var selected = null;
   var flipped = false;
@@ -61467,6 +67700,7 @@ pieceDrops = false
   var currentDesignOption = (id) => (0, import_design_options4.getDesignOptions)(game.variant).find((option) => option.id === id) || designOptions3.get(id);
   var isExperimental = import_design_options4.isExperimentalVariant;
   var infoFor = (type) => game.profile ? (0, import_design_options4.pieceInfoForProfile)(game.profile, type) : (0, import_piece_catalog2.pieceInfo)(type);
+  var shortPieceName = (type) => infoFor(type).name.replace(/, level \d+$/, "");
   var designFor = (type) => game.profile?.definitionsByLetter[type];
   var setupProfile = () => (0, import_design_options4.getPlayableProfile)(gameMode.value);
   var usesBoardSetup = () => Boolean(setupProfile()?.roles.reserveTypes?.length);
@@ -61475,10 +67709,15 @@ pieceDrops = false
     return { white: spent("w"), black: spent("b") };
   }
   function displaySan(san) {
-    if (!game.profile || !/^[A-Z]/.test(san) || /^O-O/.test(san)) return san;
-    const definition = designFor(san[0]?.toLowerCase());
-    if (!definition) return san;
-    return `${{ pawn: "P", knight: "N", bishop: "B", rook: "R", queen: "Q", king: "G" }[definition.family]}${definition.level}${san.slice(1)}`;
+    if (!game.profile) return san;
+    let display = san;
+    const definition = /^[A-Z]/.test(san) && !/^O-O/.test(san) && designFor(san[0]?.toLowerCase());
+    if (definition) display = `${{ pawn: "P", knight: "N", bishop: "B", rook: "R", queen: "Q", king: "G" }[definition.family]}${definition.level}${san.slice(1)}`;
+    if ((0, import_design_options4.isGatedProfile)(game.profile)) display = display.replace(/\/([A-Z])([a-h][18])?([+#]?)$/, (match, type, square, check) => {
+      const grant = designFor(type.toLowerCase());
+      return grant ? `/G${grant.level}${square || ""}${check}` : match;
+    });
+    return display;
   }
   for (const family of [...Object.keys(import_piece_catalog2.PIECE_LEVELS), "king"]) {
     const group = document.createElement("div");
@@ -61606,6 +67845,7 @@ pieceDrops = false
     document.querySelector("#piece-upgrade-settings").hidden = !isPieceVariant(gameMode.value);
     document.querySelector("#experimental-settings").hidden = !isExperimental(gameMode.value);
     const boardSetup = usesBoardSetup();
+    const gated = (0, import_design_options4.isGatedProfile)(setupProfile());
     if (!boardSetup) {
       editingSetup = false;
       setupSquare = null;
@@ -61616,11 +67856,12 @@ pieceDrops = false
     document.querySelector("#workshop-palette").hidden = !boardSetup;
     document.querySelector("#workshop-palette-help").hidden = !boardSetup;
     document.querySelector("#archive-palette").hidden = boardSetup;
-    document.querySelector("#experimental-library-help").textContent = boardSetup ? "Each workshop shares Vanguard, Unicorn, Cruisader and Amazon, plus king grants. Other designs and prices are provisional." : "Choose named alternatives for the next game. Shared selections carry between libraries; unavailable choices reset.";
+    document.querySelector("#experimental-library-help").textContent = gated ? "The launch roster combines all three board tiers with Vizier, Manticore and Chimera. Each Seirawan tier workshop offers all nine grants." : boardSetup ? "Each workshop shares Vanguard, Unicorn, Cruisader and Amazon, plus king grants. Other designs and prices are provisional." : "Choose named alternatives for the next game. Shared selections carry between libraries; unavailable choices reset.";
+    document.querySelector("#king-grant-costs").textContent = gated ? "King grants cost 1\u20139 points. Their colors are blue, green, yellow, orange, red, purple, bronze, silver and gold. Choose a Seirawan tier workshop to try all nine." : "King grants cost 1\u20139 points. Their colors run blue/green, yellow/orange, red/purple, then teal, gold and silver.";
     const experimentalLimit = (0, import_design_setup2.designBudgetLimit)(setupProfile());
     experimentalBudget.max = String(experimentalLimit);
     document.querySelector("label[for=experimental-budget]").textContent = `Budget per side (1\u2013${experimentalLimit})`;
-    document.querySelector("#experimental-help").textContent = boardSetup ? "Click a piece, choose an upgrade, then Start game. King purchases grant a nonroyal reserve piece; the royal king stays. Drop on an empty square in your own half, without giving check. Captures do not refill reserves." : "Choices across all families apply to your next new game. Pair purchases cost their level once. Added pieces push your pawns forward within your half. Kings remain ordinary and royal.";
+    document.querySelector("#experimental-help").textContent = gated ? "Click a piece, choose an upgrade, then Start game. The royal king stays. A king purchase adds a guard to reserve. Develop an original back-rank piece, then choose whether to deploy the guard on its vacated square. Declining loses that square\u2019s gate." : boardSetup ? "Click a piece, choose an upgrade, then Start game. King purchases grant a nonroyal reserve piece; the royal king stays. Drop on an empty square in your own half, without giving check. Captures do not refill reserves." : "Choices across all families apply to your next new game. Pair purchases cost their level once. Added pieces push your pawns forward within your half. Kings remain ordinary and royal.";
     armyResetSettings.hidden = !SUPPORTED_VARIANTS.includes(gameMode.value);
     armyResetStatus.textContent = "";
     const oldRules = gameMode.value === PIECE_VARIANT;
@@ -61701,11 +67942,11 @@ pieceDrops = false
     document.querySelector("#setup-instructions").textContent = editingSetup ? "Click a starting piece. Changes apply when you start a game." : "Edit your selections for the next game.";
     document.querySelector("#new-game").textContent = editingSetup ? "Start game" : "New game";
     document.querySelector("#board").classList.toggle("setup-board", editingSetup);
-    document.querySelector("#save-game").disabled = editingSetup;
+    document.querySelector("#save-game").disabled = editingSetup || Boolean(pending);
     if (!editingSetup) return;
     const slot = (0, import_design_setup2.designSlots)(setupProfile()).find((slot2) => slot2.square === setupSquare);
     document.querySelector("#setup-piece-title").textContent = slot ? `${side2(slot.color)} ${slot.family} \xB7 ${slot.square}` : "Choose a piece";
-    document.querySelector("#setup-picker-hint").textContent = slot?.family === "king" ? "Your royal king stays and keeps castling. The guard starts in reserve: drop on an empty square in your half, without giving check." : slot ? "Choose an upgrade or return this piece to standard." : "Click a starting piece on the board to see its upgrades.";
+    document.querySelector("#setup-picker-hint").textContent = slot?.family === "king" ? (0, import_design_options4.isGatedProfile)(setupProfile()) ? "Your royal king stays and keeps castling. Deploy the reserve guard as an original back-rank piece moves, or keep it for another gate. Castling can gate on the king\u2019s or rook\u2019s original square." : "Your royal king stays and keeps castling. The guard starts in reserve: drop on an empty square in your half, without giving check." : slot ? "Choose an upgrade or return this piece to standard." : "Click a starting piece on the board to see its upgrades.";
     const list = document.querySelector("#setup-upgrades");
     list.replaceChildren();
     if (!slot) return;
@@ -61747,6 +67988,7 @@ pieceDrops = false
   }
   function renderPockets() {
     const pockets = game.pockets?.();
+    const gated = (0, import_design_options4.isGatedProfile)(game.profile);
     for (const [id, color] of [["pocket-top", flipped ? "w" : "b"], ["pocket-bottom", flipped ? "b" : "w"]]) {
       const container = document.querySelector(`#${id}`);
       container.replaceChildren();
@@ -61754,7 +67996,7 @@ pieceDrops = false
       container.setAttribute("aria-label", `${side2(color)} reserves`);
       if (container.hidden) continue;
       const label = document.createElement("span");
-      label.textContent = `${side2(color)} reserve`;
+      label.textContent = `${side2(color)} ${gated ? "gate reserve" : "reserve"}`;
       label.className = "pocket-label";
       container.append(label);
       const entries = pockets?.[color] || [];
@@ -61774,7 +68016,7 @@ pieceDrops = false
         button.dataset.accent = info.accent;
         button.setAttribute("aria-label", `${side2(color)} ${info.name}, ${entry.count} in reserve`);
         button.setAttribute("aria-pressed", String(selectedDrop === entry.type && color === game.turn()));
-        button.title = info.description;
+        button.title = gated ? `${info.description} Select this grant to highlight pieces that can deploy it while developing.` : info.description;
         const icon = document.createElement("span");
         icon.className = `piece pocket-icon ${color === "w" ? "white-piece" : "black-piece"} upgraded ${info.accent}`;
         (0, import_board_appearance.renderPieceIcon)(icon, { ...info, color, symbol: info.symbols[color] });
@@ -61844,6 +68086,7 @@ pieceDrops = false
       selected = null;
       pending = null;
       promotion.close();
+      gateChoice.close();
       const outcome = timeoutResult();
       game.setHeader("Result", outcome.result);
       game.setHeader("Termination", "time forfeit");
@@ -61878,6 +68121,7 @@ pieceDrops = false
       selected = null;
       pending = null;
       promotion.close();
+      gateChoice.close();
       const outcome = timeoutResult();
       handledFlag = clock.expired;
       if (outcome) {
@@ -61892,6 +68136,40 @@ pieceDrops = false
     boardAnnotations?.clear();
     clearInspection();
     return result;
+  }
+  function chooseGate(moves, square) {
+    pending = { kind: "gate", square };
+    const options = document.querySelector("#gate-options");
+    options.replaceChildren();
+    for (const move of moves) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.dataset.gateUci = move.uci;
+      const title = document.createElement("strong");
+      const description = document.createElement("span");
+      if (move.gate) {
+        const info = infoFor(move.gate);
+        title.textContent = `Deploy ${shortPieceName(move.gate)} on ${move.gateSquare}`;
+        description.textContent = `${/^O-O/.test(move.san) ? "Castle" : "Develop"} and place your guard on ${move.gateSquare} in the same turn.`;
+        button.dataset.accent = info.accent;
+      } else {
+        title.textContent = "Move without deploying";
+        description.textContent = "Keep the guard in reserve. Gates spent by this move are lost.";
+      }
+      button.append(title, description);
+      button.onclick = () => {
+        if (!pending || pending.kind !== "gate") return;
+        pending = null;
+        gateChoice.close();
+        playMove({ uci: move.uci });
+        selected = null;
+        selectedDrop = null;
+        render(square);
+      };
+      options.append(button);
+    }
+    render(square);
+    if (pending?.kind === "gate" && !isFinished()) gateChoice.showModal();
   }
   function clearInspection() {
     inspectedSquare = null;
@@ -62139,8 +68417,9 @@ pieceDrops = false
         body: JSON.stringify({ fen, difficulty: difficulty.value, variant: game.variant || "chess", ...game.profile ? { profileHash: game.profile.hash, registryHash: game.profile.registryHash } : {} })
       });
       if (request !== generation || game.fen() !== fen) return;
-      if (typeof data.move !== "string" || !/^(?:[a-h][1-8][a-h][1-8][qrbn]?|[A-Za-z]@[a-h][1-8])$/.test(data.move)) throw new Error("Engine returned an invalid move.");
-      const move = data.move[1] === "@" ? { drop: data.move[0].toLowerCase(), to: data.move.slice(2) } : { from: data.move.slice(0, 2), to: data.move.slice(2, 4), promotion: data.move[4] };
+      const validMove = (0, import_design_options4.isGatedProfile)(game.profile) ? typeof data.move === "string" && /^[a-h][1-8][a-h][1-8][a-z]?$/.test(data.move) && game.moves({ verbose: true }).some((move2) => move2.uci === data.move) : typeof data.move === "string" && /^(?:[a-h][1-8][a-h][1-8][qrbn]?|[A-Za-z]@[a-h][1-8])$/.test(data.move);
+      if (!validMove) throw new Error("Engine returned an invalid move.");
+      const move = (0, import_design_options4.isGatedProfile)(game.profile) ? { uci: data.move } : data.move[1] === "@" ? { drop: data.move[0].toLowerCase(), to: data.move.slice(2) } : { from: data.move.slice(0, 2), to: data.move.slice(2, 4), promotion: data.move[4] };
       if (!playMove(move)) return;
       engineBusy = false;
       if (stepping) {
@@ -62189,8 +68468,10 @@ pieceDrops = false
       files.reverse();
       ranks.reverse();
     }
-    const mayMove = !editingSetup && !inspectMode && !engineBusy && mayHumanPlay() && !isFinished() && canPlay();
-    const legal = !mayMove ? [] : selectedDrop ? game.moves({ drop: selectedDrop, verbose: true }) : selected ? game.moves({ square: selected, verbose: true }) : [];
+    const mayMove = !editingSetup && !inspectMode && !engineBusy && !pending && mayHumanPlay() && !isFinished() && canPlay();
+    const choosingGateSource = Boolean(selectedDrop && (0, import_design_options4.isGatedProfile)(game.profile));
+    const eligibleGateSources = new Set(mayMove && choosingGateSource ? game.moves({ verbose: true }).filter((move) => move.gate === selectedDrop).map((move) => move.from) : []);
+    const legal = !mayMove || choosingGateSource ? [] : selectedDrop ? game.moves({ drop: selectedDrop, verbose: true }) : selected ? game.moves({ square: selected, verbose: true }) : [];
     const guideSquare = editingSetup ? null : inspectedSquare || selected;
     if (guideSquare) requestPieceGuide(guideSquare);
     const quietGuide = new Set(inspectMode ? pieceGuide?.quiet || [] : legal.filter((move) => !move.captured).map((move) => move.to));
@@ -62216,6 +68497,7 @@ pieceDrops = false
       button.dataset.legal = String(legal.some((move) => move.to === square));
       button.dataset.quiet = String(quietGuide.has(square));
       button.dataset.capture = String(captureGuide.has(square));
+      button.dataset.gateEligible = String(eligibleGateSources.has(square));
       const jumps = quietGuide.has(square) && jumpQuiet.has(square) || captureGuide.has(square) && jumpCapture.has(square);
       button.dataset.jump = String(jumps);
       button.setAttribute("aria-label", `${square}${piece ? ` ${side2(piece.color)} ${displayInfo(piece.type).name}` : " empty"}`);
@@ -62296,7 +68578,7 @@ pieceDrops = false
     const selectedPiece = guideSquare ? game.get(guideSquare) : null;
     const selectedDesign = selectedPiece ? designFor(selectedPiece.type) : null;
     const description = selectedDesign ? ` ${currentDesignOption(selectedDesign.id)?.description || ""}` : "";
-    document.querySelector("#hint").textContent = editingSetup ? "Click a starting piece to choose an upgrade. Start game when both armies are ready." : selectedPiece ? `${side2(selectedPiece.color)} ${infoFor(selectedPiece.type).name} on ${guideSquare}.${description}` : puzzleSession && puzzleSession.state().status !== "playing" ? "Retry this puzzle or return to the puzzle library." : isFinished() ? "Start a new game or undo a move to keep playing." : !canPlay() ? "Start or resume the clock to continue playing." : selectedDrop ? `Drop your ${infoFor(selectedDrop).name} on a highlighted empty square in your half. The drop cannot give check.` : "Select a piece for legal moves. Use Inspect pieces to explore either army\u2019s movement patterns.";
+    document.querySelector("#hint").textContent = editingSetup ? "Click a starting piece to choose an upgrade. Start game when both armies are ready." : selectedPiece ? `${side2(selectedPiece.color)} ${infoFor(selectedPiece.type).name} on ${guideSquare}.${description}` : puzzleSession && puzzleSession.state().status !== "playing" ? "Retry this puzzle or return to the puzzle library." : isFinished() ? "Start a new game or undo a move to keep playing." : !canPlay() ? "Start or resume the clock to continue playing." : choosingGateSource ? eligibleGateSources.size ? `Select a highlighted original piece, then choose a destination and whether to deploy ${infoFor(selectedDrop).name}.` : `No legal development gate is available for ${infoFor(selectedDrop).name} right now. Your guard remains in reserve.` : selectedDrop ? `Drop your ${infoFor(selectedDrop).name} on a highlighted empty square in your half. The drop cannot give check.` : "Select a piece for legal moves. Use Inspect pieces to explore either army\u2019s movement patterns.";
     document.querySelector("#piece-guide-status").textContent = inspectMode ? guideError || (guideSquare && !pieceGuide ? "Loading movement pattern\u2026" : guideSquare ? "Movement pattern: dots are moves; red rings are captures. Other pieces, check and pins are ignored. Hops still need a hurdle. No moves are played in Inspect." : "Inspect mode: select any piece to see its movement pattern without blockers.") : guideSquare && inspectedSquare ? "Select a piece belonging to the side to move, or turn on Inspect pieces to explore this piece." : "Only legal moves are shown: gray dots for moves and gray rings for captures.";
     document.querySelector("#inspect-mode").setAttribute("aria-pressed", String(inspectMode));
     document.querySelector("#drawing-mode").disabled = editingSetup;
@@ -62326,7 +68608,7 @@ pieceDrops = false
       text.textContent = displaySan(move.san);
       if (game.profile) {
         const info = infoFor(move.piece);
-        const description2 = move.drop ? `${side2(move.color)} drops ${info.name} on ${move.to}` : `${side2(move.color)} ${info.name} from ${move.from} ${move.captured ? "captures on" : "to"} ${move.to}`;
+        const description2 = move.drop ? `${side2(move.color)} drops ${info.name} on ${move.to}` : `${side2(move.color)} ${info.name} from ${move.from} ${move.captured ? "captures on" : "to"} ${move.to}${move.gate ? ` and deploys ${shortPieceName(move.gate)} on ${move.gateSquare}` : ""}`;
         text.title = description2;
         text.setAttribute("aria-label", description2);
       }
@@ -62383,8 +68665,12 @@ pieceDrops = false
     settleClock();
     if (buildingGame || pending) return;
     const movable = !inspectMode && !engineBusy && !isFinished() && canPlay() && mayHumanPlay();
-    const moves = movable ? (selectedDrop ? game.moves({ drop: selectedDrop, verbose: true }) : selected ? game.moves({ square: selected, verbose: true }) : []).filter((move) => move.to === square) : [];
+    const moves = movable ? (selectedDrop ? (0, import_design_options4.isGatedProfile)(game.profile) ? [] : game.moves({ drop: selectedDrop, verbose: true }) : selected ? game.moves({ square: selected, verbose: true }) : []).filter((move) => move.to === square) : [];
     if (moves.length) {
+      if (moves.some((move) => move.gate)) {
+        chooseGate(moves, square);
+        return;
+      }
       if (moves.some((move) => move.promotion)) {
         pending = { from: selected, to: square };
         const options = document.querySelector("#promotion-options");
@@ -62426,7 +68712,18 @@ pieceDrops = false
   }
   promotion.addEventListener("cancel", () => {
     pending = null;
+    render();
   });
+  gateChoice.addEventListener("cancel", () => {
+    pending = null;
+    render();
+  });
+  document.querySelector("#gate-cancel").onclick = () => {
+    const square = pending?.square;
+    pending = null;
+    gateChoice.close();
+    render(square);
+  };
   document.querySelector("#undo").onclick = () => {
     if (puzzleSession) return;
     cancelEngine();
@@ -62488,6 +68785,7 @@ pieceDrops = false
       boardAnnotations?.clear();
       pending = null;
       promotion.close();
+      gateChoice.close();
       restart.close();
       updateSetup();
       if ((0, import_engine_play2.isEngineMode)(opponent.value)) engineMessage(opponent.value === "selfplay" ? "Self-play paused. Press Start or One move." : connected ? `${engineName} connected.` : "Connect the engine to begin.");
@@ -62624,6 +68922,7 @@ pieceDrops = false
     selected = null;
     pending = null;
     promotion.close();
+    gateChoice.close();
     restart.close();
     if (candidate.settings) {
       opponent.value = candidate.settings.opponent;

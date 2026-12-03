@@ -97,6 +97,7 @@ function validEp(fen, pieces, roles) {
 }
 
 function checkedBoard(module, variant, input, whiteKing, blackKing, roles) {
+  if (roles?.seirawanGating) return checkedGatedBoard(module, variant, input, whiteKing, blackKing, roles);
   if (typeof input !== 'string') throw new Error('Invalid balance starting FEN.');
   const fen = input.trim().split(/\s+/).join(' ');
   const fields = fen.split(' ');
@@ -120,6 +121,33 @@ function checkedBoard(module, variant, input, whiteKing, blackKing, roles) {
     if (inactive.isCheck()) throw new Error('The balance starting position already checks the inactive king.');
   } finally { inactive.delete(); }
   return new module.Board(variant, fen);
+}
+
+function checkedGatedBoard(module, variant, input, whiteKing, blackKing, roles) {
+  if (typeof input !== 'string') throw new Error('Invalid gated starting FEN.');
+  const fields = input.trim().split(/\s+/), rights = fields[2];
+  if (fields.length !== 6 || !/^(?:-|[KQABCDEFGHkqabcdefgh]+)$/.test(rights || '')
+    || rights !== '-' && new Set(rights).size !== rights.length) throw new Error('Invalid gated starting rights.');
+  const pieces = pieceMap(fields.join(' ')), pocket = pocketLetters(fields.join(' '));
+  const families = { a: 'rook', b: 'knight', c: 'bishop', d: 'queen', e: 'king', f: 'bishop', g: 'knight', h: 'rook' };
+  for (const right of rights.replace(/[KQkq-]/g, '')) {
+    const file = right.toLowerCase(), white = right === right.toUpperCase(), piece = pieces.get(file + (white ? '1' : '8'));
+    if (!piece || (piece === piece.toUpperCase()) !== white
+      || file === 'e' && piece !== (white ? 'K' : 'k')
+      || roles.gateHomeFamilies?.[piece.toLowerCase()] !== families[file]) throw new Error('A gate right must identify an original home-family piece.');
+  }
+  for (const white of [true, false]) {
+    const grants = [...pieces.values(), ...pocket].filter(piece => (piece === piece.toUpperCase()) === white
+      && roles.reserveTypes?.includes(piece.toLowerCase()));
+    if (grants.length > 1) throw new Error('A gated army can contain only one finite grant.');
+  }
+  // Native validateFen interprets file gates as castling rights. Validate the
+  // ordinary board/castles/EP independently, then retain the separately checked
+  // original gate letters in the actual board and every serialized position.
+  const staticFields = [...fields]; staticFields[2] = rights.replace(/[A-Ha-h]/g, '') || '-';
+  const checked = checkedBoard(module, variant, staticFields.join(' '), whiteKing, blackKing, { ...roles, seirawanGating: false });
+  checked.delete();
+  return new module.Board(variant, fields.join(' '));
 }
 
 module.exports = { ROYALS, pieceMap, placementFromMap, pocketLetters, checkedBoard };

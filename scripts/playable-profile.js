@@ -14,6 +14,7 @@ function getPlayableProfiles() {
   if (!compiled) {
     const squareFor = { pawn: 'd2', knight: 'b1', bishop: 'c1', rook: 'a1', queen: 'd1', king: 'e1' };
     compiled = Object.freeze(PLAYABLE_LIBRARIES.map(library => {
+      if (library.gated) return Object.freeze(JSON.parse(fs.readFileSync(path.join(__dirname, '..', library.json), 'utf8')));
       const comparisons = library.designIds.map(id => {
         const design = getDesign(id);
         if (!design) throw new Error(`The playable library contains an unknown design: ${id}.`);
