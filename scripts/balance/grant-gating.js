@@ -8,6 +8,7 @@ const path = require('node:path');
 const { compileDesignProfile } = require('./design-profile');
 const { getDesign } = require('../../src/design-catalog');
 const { pieceMap, pocketLetters, checkedBoard } = require('../../src/profile-fen');
+const { canonicalGatedFen } = require('../../src/gated-fen');
 
 const POLICY = Object.freeze({
   id: 'levelup-seirawan-grants-001',
@@ -130,7 +131,7 @@ function checkedGatedBoard(module, profile, input) {
 }
 
 function positionKey(board) {
-  const fields = board.fen().split(' ').slice(0, 4);
+  const fields = canonicalGatedFen(board.fen()).split(' ').slice(0, 4);
   if (fields[3] !== '-') {
     const pieces = pieceMap(board.fen()), targets = new Set(fields[3].match(/[a-h][1-8]/g));
     fields[3] = [...new Set(board.legalMoves().split(' ').filter(Boolean)
@@ -146,7 +147,7 @@ function wrapBoard(raw) {
   const alive = () => { if (!raw) throw new Error('This gated board has been disposed.'); return raw; };
   remember();
   return {
-    fen() { return alive().fen(); },
+    fen() { return canonicalGatedFen(alive().fen()); },
     turn() { return alive().turn() ? 'w' : 'b'; },
     moves() { return alive().legalMoves().split(' ').filter(Boolean); },
     isCheck() { return alive().isCheck(); },
@@ -199,7 +200,7 @@ async function createGatedRules({ profile } = {}) {
         }
       }
       const board = checkedGatedBoard(module, profile, fields.join(' '));
-      try { return board.fen(); } finally { board.delete(); }
+      try { return canonicalGatedFen(board.fen()); } finally { board.delete(); }
     },
   };
 }

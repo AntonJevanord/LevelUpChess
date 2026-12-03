@@ -56547,6 +56547,30 @@
     }
   });
 
+  // src/gated-fen.js
+  var require_gated_fen = __commonJS({
+    "src/gated-fen.js"(exports, module) {
+      "use strict";
+      function canonicalGatedFen(serialized) {
+        if (typeof serialized !== "string") return serialized;
+        return serialized.replace(/^(\S+ [wb])  (-|(?:[a-h][1-8])+)( \d+ [1-9]\d*)$/, "$1 - $2$3");
+      }
+      function canonicalGatedRules(rules) {
+        return {
+          ...rules,
+          createBoard(fen) {
+            const board2 = rules.createBoard(fen);
+            return { ...board2, fen: () => canonicalGatedFen(board2.fen()) };
+          },
+          startingFen(...args) {
+            return canonicalGatedFen(rules.startingFen(...args));
+          }
+        };
+      }
+      module.exports = { canonicalGatedFen, canonicalGatedRules };
+    }
+  });
+
   // src/knight-setup.js
   var require_knight_setup = __commonJS({
     "src/knight-setup.js"(exports, module) {
@@ -66085,6 +66109,7 @@
   // src/variant-game.js
   var import_design_options = __toESM(require_design_options());
   var import_profile_fen = __toESM(require_profile_fen());
+  var import_gated_fen = __toESM(require_gated_fen());
   var { PLAYABLE_PROFILE, PLAYABLE_PROFILES, EXPERIMENTAL_VARIANTS, getPlayableProfile, isExperimentalVariant, isGatedProfile, getProfileSnapshot, pieceInfoForProfile, encodeProfileSnapshot, decodeProfileSnapshot } = import_design_options.default;
   var { checkedBoard, pocketLetters } = import_profile_fen.default;
   var VARIANT = "levelup-knight";
@@ -66274,7 +66299,7 @@
       if (!experimental && opponentInCheck(start, variant, rules)) throw new Error("The upgrade starting position already checks the inactive king.");
       this._variant = variant;
       this._board = experimental ? checkedBoard(rules, variant, start, 0, 0, getPlayableProfile(variant).roles) : new rules.Board(variant, start);
-      this._startFen = this._board.fen();
+      this._startFen = this.fen();
       this._records = [];
       this._positions = [positionKey(this._startFen, this._board)];
       this._headers = { Variant: this.variant, SetUp: "1", FEN: this._startFen, Result: "*" };
@@ -66290,7 +66315,7 @@
       return pieceInfoForProfile(this.profile, type);
     }
     fen() {
-      return this._board.fen();
+      return isGatedProfile(this.profile) ? import_gated_fen.default.canonicalGatedFen(this._board.fen()) : this._board.fen();
     }
     turn() {
       return this._board.turn() ? "w" : "b";

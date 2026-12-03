@@ -5,6 +5,8 @@ Chess with upgradeable pieces. Build an army within a shared budget, then play l
 Version **20** begins from the [version-19 closeout](docs/version19-closeout.md).
 The [version-20 guide](docs/version20.md) covers the six-point army panel and
 separate full-family puzzle collection. Playable Seirawan grants are included.
+`balance:v20:report` shows every army, piece-in-team scores and partner
+leaderboards from a saved report while workers continue running.
 
 ## Play locally
 

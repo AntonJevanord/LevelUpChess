@@ -79,6 +79,35 @@ reliably. Equal-budget outcomes describe armies in this protocol, not material
 values or individual piece Elo. Material fitting needs a separate adapter and
 unequal-budget/ordinary-army anchors.
 
+## Piece scores and partner leaderboards
+
+Version **0.20.1** adds a read-only overview for existing or active runs:
+
+```powershell
+npm.cmd run balance:v20:report -- --run balance-results/v20-six-point --out balance-results/v20-overview.md
+```
+
+Use your actual run directory. This command reads the latest saved full
+`report.json` snapshot and its frozen army declaration. It starts no engines,
+replays no journals and changes no source files or locks. Repeat it to refresh
+the overview; workers may have newer games until their next full-report write.
+It works with the original version-20 runtime without stopping the experiment.
+
+The overview includes **all 192 armies**, piece-presence scores and up to three
+partners per piece. The earlier Markdown selection showed the top twenty plus
+twenty unplayed armies, hiding losing teams in the middle. The underlying
+JSON and scores retained those teams. A weighted all-army accounting check
+is always 50% for complete color pairs.
+
+Piece scores summarize teams containing each purchase; a separate contrast
+excludes opponents containing the same purchase. Partner ranks exclude games
+where both armies contain the same pair and require eight complete color
+pairs by default. Use `--min-partner-pairs N` to change the coverage threshold.
+W/D/L, color splits, army recipes and opponent coverage remain visible.
+These are associations within tested armies, not isolated piece values or
+proof of synergy: third purchases, placement and opponent mixtures differ.
+Piece rows overlap, so their average need not be 50%.
+
 ## Full-family puzzle pilot
 
 The default collector upgrades **all four starting knights to Pegasus**.
@@ -132,3 +161,24 @@ Version-19 gameplay passed all 275 browser tests and the final six gated UI
 checks. The broad 2,367-test unit run found five older fixture failures; the
 corrected affected files then passed all 46 rechecks. The frozen scientific
 balance bundle remains unchanged.
+
+## Recover the original Pegasus mining failure
+
+The uploaded Pegasus collection completed all **104 games** with **11,579
+legal plies** and no errors. Candidate 24, `mixed-4-20_d-e_b` at ply 58,
+exposed an upstream Seirawan serialization bug: capturing the last castling
+rook can emit a blank rights field instead of `-`. Version 0.20.1 canonicalizes
+that specific native output, retains strict input validation, and adapts old
+owned collector rules without editing their captured files.
+
+The stopped mining run has 23 analyzed candidates and no verified puzzles.
+After pulling the fix, keep both old folders and use a fresh mining output:
+
+```powershell
+npm.cmd run puzzles:mine -- --run puzzle-results/pegasus-source --out puzzle-results/pegasus-puzzles-fixed --min-moves 2 --max-moves 3 --variant-share 90 --max-games 104
+```
+
+All source games are reused; only those 23 analyses repeat. Code and adapter
+fingerprints changed, so the old mining identity deliberately cannot resume
+under the new implementation. New mining outputs support normal `--resume`.
+The ongoing army panel keeps using its original owned runtime.

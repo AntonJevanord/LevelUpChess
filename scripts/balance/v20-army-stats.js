@@ -85,11 +85,19 @@ function createStatistics(plan, initialTarget = 1) {
   };
 }
 function renderMarkdown(report) {
-  const rows = [...report.armies].sort((a, b) => (b.availableScore ?? -1) - (a.availableScore ?? -1));
+  const rows = [...report.armies].sort((a, b) => Number(b.games > 0) - Number(a.games > 0)
+    || (b.availableScore ?? -1) - (a.availableScore ?? -1)
+    || b.completePairs - a.completePairs || a.label.localeCompare(b.label));
+  const played = rows.filter(row => row.games > 0).length;
+  const appearances = rows.reduce((sum, row) => sum + row.games, 0);
+  const points = rows.reduce((sum, row) => sum + row.points, 0);
+  const overall = appearances ? points / appearances : null;
   const lines = ['# Six-point army panel', '', `${report.finalizedGames}/${report.scheduledGames} finalized; ${report.scoredGames} scored games; ${report.targetOpenings} shared cases.`, '', report.interpretation, '',
-    'Provisional leading and trailing armies are shown for inspection, with coverage. The CSV matrix contains every reciprocal matchup.', '',
+    `All ${rows.length} armies are listed: ${played} with scored color pairs; ${rows.length - played} without a scored pair.`, '',
+    `Weighted overall army score: **${pct(overall)}**${overall === null ? ' (no scored pairs yet).' : '. This is 50% by construction: every scored game contributes one point across its two armies; it is an accounting check, not evidence of balance.'}`, '',
+    'Armies with scored pairs appear first. Their available scores use the opponents played so far; differing coverage prevents a reliable strength ranking. No middle or losing armies are hidden. The CSV matrix contains every reciprocal matchup.', '',
     '| Army | W / D / L | Available score | Complete pairs | White | Black |', '| --- | --- | ---: | ---: | ---: | ---: |'];
-  for (const row of rows.length > 40 ? [...rows.slice(0, 20), ...rows.slice(-20)] : rows) lines.push(`| ${md(row.label)} | ${row.wins} / ${row.draws} / ${row.losses} | ${pct(row.availableScore)} | ${row.completePairs}/${row.scheduledPairs} | ${pct(row.whiteScore)} | ${pct(row.blackScore)} |`);
+  for (const row of rows) lines.push(`| ${md(row.label)} | ${row.wins} / ${row.draws} / ${row.losses} | ${pct(row.availableScore)} | ${row.completePairs}/${row.scheduledPairs} | ${pct(row.whiteScore)} | ${pct(row.blackScore)} |`);
   return lines.join('\n') + '\n';
 }
 function renderCSV(report) {

@@ -9,6 +9,7 @@ import pieceVariantConfig from '../variants/levelup.ini';
 import currentVariantConfig from '../variants/levelup-v5.ini';
 import designOptions from './design-options.js';
 import profileFen from './profile-fen.js';
+import gatedFen from './gated-fen.js';
 
 const { PLAYABLE_PROFILE, PLAYABLE_PROFILES, EXPERIMENTAL_VARIANTS, getPlayableProfile, isExperimentalVariant, isGatedProfile, getProfileSnapshot, pieceInfoForProfile, encodeProfileSnapshot, decodeProfileSnapshot } = designOptions;
 const { checkedBoard, pocketLetters } = profileFen;
@@ -232,7 +233,7 @@ export class VariantGame {
     if (!experimental && opponentInCheck(start, variant, rules)) throw new Error('The upgrade starting position already checks the inactive king.');
     this._variant = variant;
     this._board = experimental ? checkedBoard(rules, variant, start, 0, 0, getPlayableProfile(variant).roles) : new rules.Board(variant, start);
-    this._startFen = this._board.fen();
+    this._startFen = this.fen();
     this._records = [];
     this._positions = [positionKey(this._startFen, this._board)];
     this._headers = { Variant: this.variant, SetUp: '1', FEN: this._startFen, Result: '*' };
@@ -242,7 +243,7 @@ export class VariantGame {
   get variant() { return this._variant; }
   get profile() { return isExperimentalVariant(this.variant) ? getPlayableProfile(this.variant) : undefined; }
   pieceInfo(type) { return pieceInfoForProfile(this.profile, type); }
-  fen() { return this._board.fen(); }
+  fen() { return isGatedProfile(this.profile) ? gatedFen.canonicalGatedFen(this._board.fen()) : this._board.fen(); }
   turn() { return this._board.turn() ? 'w' : 'b'; }
   board() { return boardPieces(this.fen()); }
   pockets() {

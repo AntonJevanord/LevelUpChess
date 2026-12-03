@@ -15,7 +15,9 @@ const STANDARD = new Set(['pawn', 'knight', 'bishop', 'rook', 'queen', 'king']);
 const FORMAT = 'levelup-panel-puzzle-generation-v1';
 const FILES = new Set(['generation.json', 'attempts.jsonl', 'puzzles.json', 'generation-report.md', 'native-rules-mismatch.json', '.puzzle-generation.lock']);
 const ANALYSIS_FILES = ['scripts/generate-puzzles.js', 'scripts/puzzles/generate.js', 'scripts/puzzles/mate-proof.js',
-  'scripts/puzzles/sources.js', 'scripts/puzzles/native-parity.js', 'src/puzzle-data.js', 'dist/rules-node.cjs'];
+  'scripts/puzzles/sources.js', 'scripts/puzzles/native-parity.js',
+  'scripts/puzzles/collection-sources.js', 'scripts/puzzles/collection-run.js', 'src/gated-fen.js',
+  'src/puzzle-data.js', 'dist/rules-node.cjs'];
 const ROOT = path.resolve(__dirname, '../..');
 function latestCompleted(records) {
   const latest = new Map();

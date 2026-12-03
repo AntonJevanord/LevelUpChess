@@ -51,3 +51,32 @@ test('cumulative targets preserve earlier results and distinguish missing cells 
   assert.throws(() => state.setTarget(1)); assert.throws(() => state.setTarget(9));
   assert.throws(() => state.apply(row('w', '1-0', { caseIndex: 8 })));
 });
+
+test('Markdown displays all 192 armies, including every losing army before unplayed rows', () => {
+  const large = { armies: Array.from({ length: 192 }, (_, index) => ({ index,
+    key: 'army-' + index, label: 'Army' + String(index).padStart(3, '0') })), pairs: [],
+    openings: Array.from({ length: 64 }, () => ({})), settings: { nodes: 40000 } };
+  for (let a = 0; a < large.armies.length; a++) for (let b = a + 1; b < large.armies.length; b++) {
+    large.pairs.push({ index: large.pairs.length, a, b });
+  }
+  const state = api.createStatistics(large);
+  for (let a = 0; a < 48; a += 2) {
+    const pair = large.pairs.find(pair => pair.a === a && pair.b === a + 1);
+    state.apply(row('w', '1-0', { pairIndex: pair.index }));
+    state.apply(row('b', '0-1', { pairIndex: pair.index }));
+  }
+  const text = api.renderMarkdown(state.report());
+  assert.equal(text.split('\n').filter(line => /^\| Army\d{3} \|/.test(line)).length, 192);
+  assert.match(text, /48 with scored color pairs; 144 without a scored pair/);
+  assert.match(text, /Weighted overall army score: \*\*50\.00%\*\*/);
+  assert.match(text, /\| Army001 \| 0 \/ 0 \/ 2 \| 0\.00% \| 1\/191/);
+  assert.ok(text.indexOf('| Army047 |') < text.indexOf('| Army048 |'));
+  assert.match(text, /differing coverage prevents a reliable strength ranking/);
+  for (const army of large.armies) assert.ok(text.includes(`| ${army.label} |`));
+});
+
+test('an empty report distinguishes no scored pairs from a 50-percent score', () => {
+  const text = api.renderMarkdown(api.createStatistics(plan).report());
+  assert.match(text, /0 with scored color pairs; 3 without a scored pair/);
+  assert.match(text, /Weighted overall army score: \*\*—\*\* \(no scored pairs yet\)/);
+});

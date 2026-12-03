@@ -21,6 +21,7 @@ const ANALYSIS_FILES = ['scripts/mine-puzzles.js', 'scripts/puzzles/mining.js', 
   'scripts/puzzles/mate-proof.js', 'scripts/puzzles/material-proof.js', 'scripts/puzzles/variant-relevance.js',
   'scripts/puzzles/sources.js', 'scripts/puzzles/generate.js', 'scripts/balance/storage.js', 'scripts/balance/files.js', 'scripts/balance/uci.js',
   'scripts/generate-puzzles.js', 'scripts/puzzles/native-parity.js',
+  'scripts/puzzles/collection-sources.js', 'scripts/puzzles/collection-run.js', 'src/gated-fen.js',
   'src/puzzle-data.js', 'dist/rules-node.cjs'];
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
 const json = file => JSON.parse(fs.readFileSync(file, 'utf8'));

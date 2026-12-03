@@ -8,6 +8,7 @@ const { createHash } = require('node:crypto');
 const { isDeepStrictEqual } = require('node:util');
 const { openResearchOverlay } = require('../balance/research-overlay');
 const collection = require('./collection-run');
+const { canonicalGatedRules } = require('../../src/gated-fen');
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
 
 function loadCollectionSources(directory) {
@@ -36,11 +37,12 @@ function loadCollectionSources(directory) {
     if (!isDeepStrictEqual(profile, manifest.plan.profile)) throw new Error('Puzzle collector source profile changed.');
     const rules = await owned.createRules(profile);
     if (!validated) validated = owned.replayRecords(manifest, records, rules).catch(error => { validated = undefined; throw error; });
-    await validated; return rules;
+    await validated; return canonicalGatedRules(rules);
   };
   const context = { key: `${manifest.runId}:full-family`, profile: manifest.plan.profile, records, rulesFactory,
     identity: { runId: manifest.runId, sourceRunId: manifest.runId, stageKey: 'full-family',
       study: manifest.plan.target.id, cohort: 'puzzle-only-full-family', purpose: 'puzzle-only',
+      serializationAdapter: 'canonical-empty-gated-rights-v1',
       engineSha256: manifest.engineSha256, rulesBundleSha256: overlay.manifest.files.find(row => row.file === 'dist/balance-rules.cjs')?.sha256,
       profileHash: manifest.plan.profile.hash, registryHash: manifest.plan.profile.registryHash },
     journal: path.join(root, 'games.jsonl') };

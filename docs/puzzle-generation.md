@@ -183,6 +183,15 @@ tactics rather than deeper puzzles.
 Analysis and verification should remain at Skill 20. Record both playing
 skills, search budgets, engine identity, exact profiles and full histories;
 keep these games separate from balance evidence. Compare accepted interesting
-puzzles per engine-minute before scaling. This collector is a planned next
-step, not part of `puzzles:mine` yet. The pinned
+puzzles per engine-minute before scaling. The version-20 `puzzles:collect` pilot implements this collection step;
+`puzzles:mine` analyzes its completed histories separately. The pinned
 [upstream research](variant-puzzle-plan.md) remains useful for comparison.
+
+## Pegasus collector serialization fix
+
+Version 0.20.1 repairs native Seirawan output when the last castling rook is
+captured and the engine emits a blank rights field. It also adapts existing
+owned collector sources while preserving their bytes. See the
+[recovery command](version20.md#recover-the-original-pegasus-mining-failure).
+The original 104 games need no recollection; use a fresh mining output because
+analysis fingerprints changed. Strict malformed-input checks remain enabled.

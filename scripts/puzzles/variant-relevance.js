@@ -13,6 +13,7 @@ const { proveMate, positionKey, replayPosition, cancelled } = require('./mate-pr
 const METHOD = 'ordinary-movement-counterfactual-v1';
 const ORDINARY = Object.freeze({ pawn: 'fmWfceFifmnD', knight: 'N', bishop: 'B', rook: 'R', queen: 'Q', king: 'K' });
 const HISTORY_POLICY = 'Compare movement at the puzzle root with unchanged pieces, colors, pockets, castling/en-passant rights and halfmove clock. The upgraded-only pre-root move sequence is not replayed under ordinary movement; any repeated pre-root position makes the comparison inconclusive.';
+const { canonicalGatedFen } = require('../../src/gated-fen');
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
 const cache = new Map();
 let factoryPromise;
@@ -64,7 +65,7 @@ async function moduleFactory() {
 function wrap(raw) {
   const alive = () => { if (!raw) throw new Error('Counterfactual board is disposed.'); return raw; };
   return {
-    fen: () => alive().fen(), turn: () => alive().turn() ? 'w' : 'b',
+    fen: () => canonicalGatedFen(alive().fen()), turn: () => alive().turn() ? 'w' : 'b',
     isCheck: () => alive().isCheck(),
     moves: () => alive().legalMoves().split(' ').filter(Boolean),
     push(move) { return this.moves().includes(move) && alive().push(move); },
