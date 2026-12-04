@@ -99,6 +99,17 @@ conclusive answer on two cases: an ambiguity rejection took 7.14 versus
 verifiers reached the time cap on the other three cases. This is promising
 for one kind of rejection, not evidence of a general speedup.
 
+The user's [four follow-up reports](../experiments/puzzles/results/pegasus-proof-comparison-002.review.md)
+include a node-only run with a five-million ceiling in which both verifiers
+completed all five cases and agreed. Their total wall time was 22m 35s versus
+7m 00s, with the largest ambiguity rejection improving from 16m 33s to
+3m 17s. The proved mate stayed essentially tied. Board creation fell about
+67.5%, with only nine cache hits; avoiding unnecessary proof work appears
+to drive most savings. These are five deliberately selected cases, and the
+uploaded Markdown summaries omit the detailed JSON fingerprints and
+witnesses. The evidence supports a broader opt-in trial, while preserving
+the current miners and testing ordinary-movement relevance proofs too.
+
 The new ambiguity witness in that first case occurs four plies after the
 root: the final solver turn offers two different mating moves. The opening
 move passed the unique-move audit. Such a puzzle might still be useful under

@@ -1,0 +1,698 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-proof-benchmark-report-review-002",
+  "reviewedOn": "2026-12-04",
+  "sourceManifestSha256": "e48ba24dc219902d8735b9fee2b1b060beec8a9091b148915cd3913399df68cc",
+  "runs": [
+    {
+      "label": "nodes-100k",
+      "limits": {
+        "workVisits": 100000,
+        "proofMs": 0
+      },
+      "cases": [
+        {
+          "id": "251b84461527",
+          "original": {
+            "id": "251b84461527",
+            "verifier": "original",
+            "status": "ambiguous",
+            "reason": null,
+            "wallSeconds": 8.798,
+            "proofSeconds": 8.749,
+            "workVisits": 8697,
+            "boards": 615,
+            "legalMoveCalls": 410,
+            "cacheHits": 0
+          },
+          "optimized": {
+            "id": "251b84461527",
+            "verifier": "optimized",
+            "status": "ambiguous",
+            "reason": null,
+            "wallSeconds": 4.8,
+            "proofSeconds": 4.753,
+            "workVisits": 1660,
+            "boards": 241,
+            "legalMoveCalls": 171,
+            "cacheHits": 2
+          },
+          "bothConclusive": true
+        },
+        {
+          "id": "c43bb095bf0b",
+          "original": {
+            "id": "c43bb095bf0b",
+            "verifier": "original",
+            "status": "ambiguous",
+            "reason": null,
+            "wallSeconds": 44.021,
+            "proofSeconds": 43.998,
+            "workVisits": 59065,
+            "boards": 3490,
+            "legalMoveCalls": 3386,
+            "cacheHits": 0
+          },
+          "optimized": {
+            "id": "c43bb095bf0b",
+            "verifier": "optimized",
+            "status": "ambiguous",
+            "reason": null,
+            "wallSeconds": 50.963,
+            "proofSeconds": 50.921,
+            "workVisits": 53499,
+            "boards": 3216,
+            "legalMoveCalls": 3182,
+            "cacheHits": 2
+          },
+          "bothConclusive": true
+        },
+        {
+          "id": "9f45b3385b33",
+          "original": {
+            "id": "9f45b3385b33",
+            "verifier": "original",
+            "status": "unproven",
+            "reason": "proof-node-limit",
+            "wallSeconds": 87.683,
+            "proofSeconds": 87.664,
+            "workVisits": 100001,
+            "boards": 6021,
+            "legalMoveCalls": 4113,
+            "cacheHits": 0
+          },
+          "optimized": {
+            "id": "9f45b3385b33",
+            "verifier": "optimized",
+            "status": "ambiguous",
+            "reason": null,
+            "wallSeconds": 109.335,
+            "proofSeconds": 109.297,
+            "workVisits": 92921,
+            "boards": 5827,
+            "legalMoveCalls": 4590,
+            "cacheHits": 1
+          },
+          "bothConclusive": false
+        },
+        {
+          "id": "2ff0b975f87a",
+          "original": {
+            "id": "2ff0b975f87a",
+            "verifier": "original",
+            "status": "proved",
+            "reason": null,
+            "wallSeconds": 9.854,
+            "proofSeconds": 9.812,
+            "workVisits": 5839,
+            "boards": 639,
+            "legalMoveCalls": 659,
+            "cacheHits": 0
+          },
+          "optimized": {
+            "id": "2ff0b975f87a",
+            "verifier": "optimized",
+            "status": "proved",
+            "reason": null,
+            "wallSeconds": 11.433,
+            "proofSeconds": 11.408,
+            "workVisits": 5831,
+            "boards": 646,
+            "legalMoveCalls": 664,
+            "cacheHits": 2
+          },
+          "bothConclusive": true
+        },
+        {
+          "id": "654aa505765b",
+          "original": {
+            "id": "654aa505765b",
+            "verifier": "original",
+            "status": "unproven",
+            "reason": "proof-node-limit",
+            "wallSeconds": 125.657,
+            "proofSeconds": 125.645,
+            "workVisits": 100001,
+            "boards": 7891,
+            "legalMoveCalls": 3573,
+            "cacheHits": 0
+          },
+          "optimized": {
+            "id": "654aa505765b",
+            "verifier": "optimized",
+            "status": "unproven",
+            "reason": "proof-node-limit",
+            "wallSeconds": 150.683,
+            "proofSeconds": 150.652,
+            "workVisits": 100001,
+            "boards": 9178,
+            "legalMoveCalls": 6865,
+            "cacheHits": 1
+          },
+          "bothConclusive": false
+        }
+      ],
+      "totals": {
+        "original": {
+          "completed": 3,
+          "wallSeconds": 276.013,
+          "workVisits": 273603,
+          "boards": 18656,
+          "legalMoveCalls": 12141,
+          "cacheHits": 0
+        },
+        "optimized": {
+          "completed": 4,
+          "wallSeconds": 327.21399999999994,
+          "workVisits": 253912,
+          "boards": 19108,
+          "legalMoveCalls": 15472,
+          "cacheHits": 8
+        }
+      }
+    },
+    {
+      "label": "time-15s",
+      "limits": {
+        "workVisits": 50000,
+        "proofMs": 15000
+      },
+      "cases": [
+        {
+          "id": "251b84461527",
+          "original": {
+            "id": "251b84461527",
+            "verifier": "original",
+            "status": "ambiguous",
+            "reason": null,
+            "wallSeconds": 7.455,
+            "proofSeconds": 7.404,
+            "workVisits": 8697,
+            "boards": 615,
+            "legalMoveCalls": 410,
+            "cacheHits": 0
+          },
+          "optimized": {
+            "id": "251b84461527",
+            "verifier": "optimized",
+            "status": "ambiguous",
+            "reason": null,
+            "wallSeconds": 2.828,
+            "proofSeconds": 2.804,
+            "workVisits": 1660,
+            "boards": 241,
+            "legalMoveCalls": 171,
+            "cacheHits": 2
+          },
+          "bothConclusive": true
+        },
+        {
+          "id": "c43bb095bf0b",
+          "original": {
+            "id": "c43bb095bf0b",
+            "verifier": "original",
+            "status": "unproven",
+            "reason": "proof-time-limit",
+            "wallSeconds": 15.028,
+            "proofSeconds": 15.002,
+            "workVisits": 18185,
+            "boards": 1072,
+            "legalMoveCalls": 1020,
+            "cacheHits": 0
+          },
+          "optimized": {
+            "id": "c43bb095bf0b",
+            "verifier": "optimized",
+            "status": "unproven",
+            "reason": "proof-time-limit",
+            "wallSeconds": 15.024,
+            "proofSeconds": 15.001,
+            "workVisits": 18177,
+            "boards": 1089,
+            "legalMoveCalls": 1082,
+            "cacheHits": 1
+          },
+          "bothConclusive": false
+        },
+        {
+          "id": "9f45b3385b33",
+          "original": {
+            "id": "9f45b3385b33",
+            "verifier": "original",
+            "status": "unproven",
+            "reason": "proof-time-limit",
+            "wallSeconds": 15.019,
+            "proofSeconds": 15,
+            "workVisits": 18367,
+            "boards": 1226,
+            "legalMoveCalls": 721,
+            "cacheHits": 0
+          },
+          "optimized": {
+            "id": "9f45b3385b33",
+            "verifier": "optimized",
+            "status": "unproven",
+            "reason": "proof-time-limit",
+            "wallSeconds": 15.018,
+            "proofSeconds": 15.003,
+            "workVisits": 14775,
+            "boards": 1126,
+            "legalMoveCalls": 816,
+            "cacheHits": 0
+          },
+          "bothConclusive": false
+        },
+        {
+          "id": "2ff0b975f87a",
+          "original": {
+            "id": "2ff0b975f87a",
+            "verifier": "original",
+            "status": "proved",
+            "reason": null,
+            "wallSeconds": 7.517,
+            "proofSeconds": 7.49,
+            "workVisits": 5839,
+            "boards": 639,
+            "legalMoveCalls": 659,
+            "cacheHits": 0
+          },
+          "optimized": {
+            "id": "2ff0b975f87a",
+            "verifier": "optimized",
+            "status": "proved",
+            "reason": null,
+            "wallSeconds": 7.567,
+            "proofSeconds": 7.544,
+            "workVisits": 5831,
+            "boards": 646,
+            "legalMoveCalls": 664,
+            "cacheHits": 2
+          },
+          "bothConclusive": true
+        },
+        {
+          "id": "654aa505765b",
+          "original": {
+            "id": "654aa505765b",
+            "verifier": "original",
+            "status": "unproven",
+            "reason": "proof-time-limit",
+            "wallSeconds": 15.024,
+            "proofSeconds": 15.005,
+            "workVisits": 11182,
+            "boards": 1249,
+            "legalMoveCalls": 637,
+            "cacheHits": 0
+          },
+          "optimized": {
+            "id": "654aa505765b",
+            "verifier": "optimized",
+            "status": "unproven",
+            "reason": "proof-time-limit",
+            "wallSeconds": 15.026,
+            "proofSeconds": 15.007,
+            "workVisits": 11352,
+            "boards": 1190,
+            "legalMoveCalls": 889,
+            "cacheHits": 1
+          },
+          "bothConclusive": false
+        }
+      ],
+      "totals": {
+        "original": {
+          "completed": 2,
+          "wallSeconds": 60.043000000000006,
+          "workVisits": 62270,
+          "boards": 4801,
+          "legalMoveCalls": 3447,
+          "cacheHits": 0
+        },
+        "optimized": {
+          "completed": 2,
+          "wallSeconds": 55.46300000000001,
+          "workVisits": 51795,
+          "boards": 4292,
+          "legalMoveCalls": 3622,
+          "cacheHits": 6
+        }
+      }
+    },
+    {
+      "label": "time-5s",
+      "limits": {
+        "workVisits": 20000,
+        "proofMs": 5000
+      },
+      "cases": [
+        {
+          "id": "251b84461527",
+          "original": {
+            "id": "251b84461527",
+            "verifier": "original",
+            "status": "unproven",
+            "reason": "proof-time-limit",
+            "wallSeconds": 5.067,
+            "proofSeconds": 5.01,
+            "workVisits": 6327,
+            "boards": 417,
+            "legalMoveCalls": 290,
+            "cacheHits": 0
+          },
+          "optimized": {
+            "id": "251b84461527",
+            "verifier": "optimized",
+            "status": "ambiguous",
+            "reason": null,
+            "wallSeconds": 3.04,
+            "proofSeconds": 3.016,
+            "workVisits": 1660,
+            "boards": 241,
+            "legalMoveCalls": 171,
+            "cacheHits": 2
+          },
+          "bothConclusive": false
+        },
+        {
+          "id": "c43bb095bf0b",
+          "original": {
+            "id": "c43bb095bf0b",
+            "verifier": "original",
+            "status": "unproven",
+            "reason": "proof-time-limit",
+            "wallSeconds": 5.057,
+            "proofSeconds": 5.008,
+            "workVisits": 3663,
+            "boards": 203,
+            "legalMoveCalls": 200,
+            "cacheHits": 0
+          },
+          "optimized": {
+            "id": "c43bb095bf0b",
+            "verifier": "optimized",
+            "status": "unproven",
+            "reason": "proof-time-limit",
+            "wallSeconds": 5.021,
+            "proofSeconds": 5,
+            "workVisits": 5263,
+            "boards": 318,
+            "legalMoveCalls": 321,
+            "cacheHits": 1
+          },
+          "bothConclusive": false
+        },
+        {
+          "id": "9f45b3385b33",
+          "original": {
+            "id": "9f45b3385b33",
+            "verifier": "original",
+            "status": "unproven",
+            "reason": "proof-time-limit",
+            "wallSeconds": 5.045,
+            "proofSeconds": 5.011,
+            "workVisits": 4382,
+            "boards": 227,
+            "legalMoveCalls": 179,
+            "cacheHits": 0
+          },
+          "optimized": {
+            "id": "9f45b3385b33",
+            "verifier": "optimized",
+            "status": "unproven",
+            "reason": "proof-time-limit",
+            "wallSeconds": 5.035,
+            "proofSeconds": 5.009,
+            "workVisits": 5633,
+            "boards": 377,
+            "legalMoveCalls": 313,
+            "cacheHits": 0
+          },
+          "bothConclusive": false
+        },
+        {
+          "id": "2ff0b975f87a",
+          "original": {
+            "id": "2ff0b975f87a",
+            "verifier": "original",
+            "status": "unproven",
+            "reason": "proof-time-limit",
+            "wallSeconds": 5.032,
+            "proofSeconds": 5.01,
+            "workVisits": 3161,
+            "boards": 440,
+            "legalMoveCalls": 457,
+            "cacheHits": 0
+          },
+          "optimized": {
+            "id": "2ff0b975f87a",
+            "verifier": "optimized",
+            "status": "unproven",
+            "reason": "proof-time-limit",
+            "wallSeconds": 5.029,
+            "proofSeconds": 5.008,
+            "workVisits": 3200,
+            "boards": 415,
+            "legalMoveCalls": 431,
+            "cacheHits": 1
+          },
+          "bothConclusive": false
+        },
+        {
+          "id": "654aa505765b",
+          "original": {
+            "id": "654aa505765b",
+            "verifier": "original",
+            "status": "unproven",
+            "reason": "proof-time-limit",
+            "wallSeconds": 5.021,
+            "proofSeconds": 5.004,
+            "workVisits": 5836,
+            "boards": 423,
+            "legalMoveCalls": 277,
+            "cacheHits": 0
+          },
+          "optimized": {
+            "id": "654aa505765b",
+            "verifier": "optimized",
+            "status": "unproven",
+            "reason": "proof-time-limit",
+            "wallSeconds": 5.026,
+            "proofSeconds": 5.008,
+            "workVisits": 2863,
+            "boards": 308,
+            "legalMoveCalls": 237,
+            "cacheHits": 0
+          },
+          "bothConclusive": false
+        }
+      ],
+      "totals": {
+        "original": {
+          "completed": 0,
+          "wallSeconds": 25.222,
+          "workVisits": 23369,
+          "boards": 1710,
+          "legalMoveCalls": 1403,
+          "cacheHits": 0
+        },
+        "optimized": {
+          "completed": 1,
+          "wallSeconds": 23.151,
+          "workVisits": 18619,
+          "boards": 1659,
+          "legalMoveCalls": 1473,
+          "cacheHits": 4
+        }
+      }
+    },
+    {
+      "label": "nodes-5m",
+      "limits": {
+        "workVisits": 5000000,
+        "proofMs": 0
+      },
+      "cases": [
+        {
+          "id": "251b84461527",
+          "original": {
+            "id": "251b84461527",
+            "verifier": "original",
+            "status": "ambiguous",
+            "reason": null,
+            "wallSeconds": 12.056,
+            "proofSeconds": 12.003,
+            "workVisits": 8697,
+            "boards": 615,
+            "legalMoveCalls": 410,
+            "cacheHits": 0
+          },
+          "optimized": {
+            "id": "251b84461527",
+            "verifier": "optimized",
+            "status": "ambiguous",
+            "reason": null,
+            "wallSeconds": 5.962,
+            "proofSeconds": 5.919,
+            "workVisits": 1660,
+            "boards": 241,
+            "legalMoveCalls": 171,
+            "cacheHits": 2
+          },
+          "bothConclusive": true
+        },
+        {
+          "id": "c43bb095bf0b",
+          "original": {
+            "id": "c43bb095bf0b",
+            "verifier": "original",
+            "status": "ambiguous",
+            "reason": null,
+            "wallSeconds": 78.182,
+            "proofSeconds": 78.134,
+            "workVisits": 59065,
+            "boards": 3490,
+            "legalMoveCalls": 3386,
+            "cacheHits": 0
+          },
+          "optimized": {
+            "id": "c43bb095bf0b",
+            "verifier": "optimized",
+            "status": "ambiguous",
+            "reason": null,
+            "wallSeconds": 73.24,
+            "proofSeconds": 73.195,
+            "workVisits": 53499,
+            "boards": 3216,
+            "legalMoveCalls": 3182,
+            "cacheHits": 2
+          },
+          "bothConclusive": true
+        },
+        {
+          "id": "9f45b3385b33",
+          "original": {
+            "id": "9f45b3385b33",
+            "verifier": "original",
+            "status": "ambiguous",
+            "reason": null,
+            "wallSeconds": 258.646,
+            "proofSeconds": 258.608,
+            "workVisits": 213797,
+            "boards": 11218,
+            "legalMoveCalls": 7640,
+            "cacheHits": 0
+          },
+          "optimized": {
+            "id": "9f45b3385b33",
+            "verifier": "optimized",
+            "status": "ambiguous",
+            "reason": null,
+            "wallSeconds": 130.025,
+            "proofSeconds": 129.993,
+            "workVisits": 92921,
+            "boards": 5827,
+            "legalMoveCalls": 4590,
+            "cacheHits": 1
+          },
+          "bothConclusive": true
+        },
+        {
+          "id": "2ff0b975f87a",
+          "original": {
+            "id": "2ff0b975f87a",
+            "verifier": "original",
+            "status": "proved",
+            "reason": null,
+            "wallSeconds": 13.114,
+            "proofSeconds": 13.069,
+            "workVisits": 5839,
+            "boards": 639,
+            "legalMoveCalls": 659,
+            "cacheHits": 0
+          },
+          "optimized": {
+            "id": "2ff0b975f87a",
+            "verifier": "optimized",
+            "status": "proved",
+            "reason": null,
+            "wallSeconds": 13.43,
+            "proofSeconds": 13.388,
+            "workVisits": 5831,
+            "boards": 646,
+            "legalMoveCalls": 664,
+            "cacheHits": 2
+          },
+          "bothConclusive": true
+        },
+        {
+          "id": "654aa505765b",
+          "original": {
+            "id": "654aa505765b",
+            "verifier": "original",
+            "status": "ambiguous",
+            "reason": null,
+            "wallSeconds": 992.752,
+            "proofSeconds": 992.719,
+            "workVisits": 584376,
+            "boards": 45606,
+            "legalMoveCalls": 21689,
+            "cacheHits": 0
+          },
+          "optimized": {
+            "id": "654aa505765b",
+            "verifier": "optimized",
+            "status": "ambiguous",
+            "reason": null,
+            "wallSeconds": 197.389,
+            "proofSeconds": 197.343,
+            "workVisits": 113326,
+            "boards": 10074,
+            "legalMoveCalls": 7648,
+            "cacheHits": 2
+          },
+          "bothConclusive": true
+        }
+      ],
+      "totals": {
+        "original": {
+          "completed": 5,
+          "wallSeconds": 1354.75,
+          "workVisits": 871774,
+          "boards": 61568,
+          "legalMoveCalls": 33784,
+          "cacheHits": 0
+        },
+        "optimized": {
+          "completed": 5,
+          "wallSeconds": 420.04600000000005,
+          "workVisits": 267237,
+          "boards": 20004,
+          "legalMoveCalls": 16255,
+          "cacheHits": 9
+        }
+      }
+    }
+  ],
+  "fullComparison": {
+    "originalSeconds": 1354.75,
+    "optimizedSeconds": 420.04600000000005,
+    "secondsSaved": 934.704,
+    "speedRatio": 3.225241997305057,
+    "timeReductionFraction": 0.689945746447684,
+    "boardReductionFraction": 0.6750909563409564,
+    "legalMoveCallReductionFraction": 0.5188550793274923
+  },
+  "verification": {
+    "allFiveCaseIdsMatch": true,
+    "allComparableConclusionsAgree": true,
+    "completedWorkCountersStableAcrossReports": true,
+    "scope": "Four Markdown reports only. No benchmark JSON implementation/input fingerprints, source states, ambiguity witnesses or certificates were supplied or replayed in this review. Classifications and timing are reported evidence, not independently rerun measurements."
+  },
+  "interpretation": [
+    "All five fully completed case conclusions agree in the five-million ceiling run; neither verifier used that entire ceiling.",
+    "The five cases were selected by previous cost and outcome, so their aggregate speed ratio is not an unbiased whole-miner forecast.",
+    "Most observed savings coincide with fewer board constructions and legal-move calls. Nine total cache hits do not support attributing the improvement mainly to transposition reuse.",
+    "The previously 500,000-visit-limited case is classified ambiguous in the completed diagnostic; the original mining decision remains unchanged.",
+    "Equal ceilings are not equal completed work when one verifier returns a conclusion and another remains unproven."
+  ]
+}

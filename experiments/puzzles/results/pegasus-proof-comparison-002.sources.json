@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-proof-benchmark-report-uploads-002",
+  "sources": [
+    {
+      "file": "pegasus-proof-comparison-002.nodes-100k.md",
+      "uploadedFileId": "file_000000001250821085c4a0bdd631999f",
+      "bytes": 2690,
+      "sha256": "4ca9b91c25fe6d20dea8db24844b51041d921358ae82b6c17bb1db15de7f11dd"
+    },
+    {
+      "file": "pegasus-proof-comparison-002.time-15s.md",
+      "uploadedFileId": "file_00000000552882109e78722c876a8a79",
+      "bytes": 2740,
+      "sha256": "f302396741754acab6f6188c53fde4ff3e5279bcfb152baa7a2fc19f9fac4434"
+    },
+    {
+      "file": "pegasus-proof-comparison-002.time-5s.md",
+      "uploadedFileId": "file_00000000abec820aa14e8905651402c6",
+      "bytes": 2795,
+      "sha256": "2b38d62816d93d9c457435f768d0c5788bc24748002052bb7ed9833a8ae683d8"
+    },
+    {
+      "file": "pegasus-proof-comparison-002.nodes-5m.md",
+      "uploadedFileId": "file_0000000029d4820aa43bcfb025af8503",
+      "bytes": 2625,
+      "sha256": "6af5c6e1b3c5939cf7229e74cb53d675dd1d5a53052fe1ac15476ec8c4a8fd90"
+    }
+  ]
+}

@@ -169,3 +169,5 @@ experiments/puzzles/results/pegasus-mate-three-node-only-001.*.json text eol=lf
 experiments/puzzles/results/pegasus-mate-three-node-only-001.*.md text eol=lf
 experiments/puzzles/results/pegasus-proof-comparison-001.json text eol=lf
 experiments/puzzles/results/pegasus-proof-comparison-001.md text eol=lf
+experiments/puzzles/results/pegasus-proof-comparison-002.*.json text eol=lf
+experiments/puzzles/results/pegasus-proof-comparison-002.*.md text eol=lf
