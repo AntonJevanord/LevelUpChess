@@ -58174,11 +58174,54 @@
     }
   });
 
+  // src/puzzle-played-line.js
+  var require_puzzle_played_line = __commonJS({
+    "src/puzzle-played-line.js"(exports, module) {
+      "use strict";
+      var METHOD = "bounded-mate-unique-played-line-v1";
+      var POLICY = "unique-played-line-v1";
+      var UCI = /^(?:[a-h][1-8][a-h][1-8][a-z]?|[A-Z]@[a-h][1-8])$/;
+      function validatePlayedLine3(puzzle) {
+        const proof = puzzle?.provenance?.proof;
+        if (!proof || typeof proof !== "object") return null;
+        const marked = Object.hasOwn(proof, "uniquenessPolicy") || Object.hasOwn(proof, "displayLine") || proof.method === METHOD;
+        if (!marked) return null;
+        const fail = () => {
+          throw new Error("This puzzle has invalid or unsupported displayed-line proof metadata.");
+        };
+        if (proof.method !== METHOD || proof.uniquenessPolicy !== POLICY || proof.status !== "proved" || proof.allLegalDefenses !== true || puzzle.goal?.type !== "mate" || !Number.isSafeInteger(puzzle.goal.moves) || puzzle.goal.moves < 1 || puzzle.goal.moves > 50 || proof.moves !== puzzle.goal.moves || !Array.isArray(proof.displayLine) || proof.displayLine.length !== puzzle.goal.moves * 2 - 1 || proof.displayLine.some((move) => typeof move !== "string" || !UCI.test(move))) fail();
+        let node2 = puzzle.solution;
+        for (let index = 0; index < proof.displayLine.length; index += 2) {
+          if (!node2 || node2.move !== proof.displayLine[index] || !Array.isArray(node2.replies)) fail();
+          if (index === proof.displayLine.length - 1) {
+            if (node2.replies.length) fail();
+          } else {
+            const reply = node2.replies.find((row) => row.move === proof.displayLine[index + 1]);
+            if (!reply?.next) fail();
+            node2 = reply.next;
+          }
+        }
+        return [...proof.displayLine];
+      }
+      module.exports = { METHOD, POLICY, validatePlayedLine: validatePlayedLine3 };
+    }
+  });
+
   // src/puzzle-practice.js
   var require_puzzle_practice = __commonJS({
     "src/puzzle-practice.js"(exports, module) {
       "use strict";
       var copy = (value) => JSON.parse(JSON.stringify(value));
+      var { POLICY, validatePlayedLine: validatePlayedLine3 } = require_puzzle_played_line();
+      function verificationDescriptor(puzzle) {
+        const line = validatePlayedLine3(puzzle), proof = puzzle.provenance?.proof, descriptor = {};
+        if (typeof proof?.method === "string" && proof.method.length <= 160) descriptor.method = proof.method;
+        if (line) {
+          descriptor.uniquenessPolicy = POLICY;
+          descriptor.displayLine = line;
+        }
+        return Object.keys(descriptor).length ? descriptor : null;
+      }
       function createPuzzlePractice({ now = () => performance.now(), wallNow = () => Date.now(), runId } = {}) {
         let run = null, current = null, since = null;
         const pauses = /* @__PURE__ */ new Set(), seenIds = /* @__PURE__ */ new Set(), seenGames = /* @__PURE__ */ new Set(), previousRuns = [];
@@ -58235,14 +58278,10 @@
           start({ pack, puzzles = pack?.puzzles, entries = [], name = "" } = {}) {
             if (!pack || !Array.isArray(pack.puzzles) || !Array.isArray(puzzles) || !puzzles.length) throw new Error("Choose puzzles before starting timed practice.");
             if (active()) throw new Error("End the current timed run before starting another.");
-            if (run) {
-              const previous = snapshot2();
-              delete previous.previousRuns;
-              previousRuns.push(previous);
-            }
             const byId = entries instanceof Map ? entries : new Map(entries.map((entry) => [entry.puzzle.id, entry]));
             const sequence = puzzles.map((puzzle) => {
               const entry = byId.get(puzzle.id);
+              const verification = verificationDescriptor(puzzle);
               return {
                 puzzleId: puzzle.id,
                 label: entry?.label || String(pack.puzzles.findIndex((row) => row.id === puzzle.id) + 1),
@@ -58265,9 +58304,15 @@
                 ].filter((key) => puzzle.provenance?.[key] !== void 0).map((key) => [key, puzzle.provenance[key]]))),
                 goal: copy(puzzle.goal),
                 fen: puzzle.fen,
-                variant: puzzle.variant
+                variant: puzzle.variant,
+                ...verification ? { verification: copy(verification) } : {}
               };
             });
+            if (run) {
+              const previous = snapshot2();
+              delete previous.previousRuns;
+              previousRuns.push(previous);
+            }
             run = {
               schemaVersion: 1,
               format: "levelup-puzzle-practice-v1",
@@ -67585,7 +67630,9 @@ pieceDrops = false
 
   // src/puzzle-session.js
   var import_puzzle_data2 = __toESM(require_puzzle_data());
+  var import_puzzle_played_line = __toESM(require_puzzle_played_line());
   var { validatePuzzlePack, derivePuzzlePieces, createPuzzleGame, playUci, uciOf } = import_puzzle_data2.default;
+  var { validatePlayedLine } = import_puzzle_played_line.default;
   async function puzzleGameFactory(fen, variant) {
     if (variant === "chess") return new Chess(fen);
     await initVariantRules(variant);
@@ -67598,12 +67645,13 @@ pieceDrops = false
     validatePuzzlePack(pack);
     const puzzle = pack.puzzles.find((row) => row.id === puzzleId);
     if (!puzzle) throw new Error("That puzzle is not in this library.");
+    const displayLine = validatePlayedLine(puzzle);
     const derived = await derivePuzzlePieces(puzzle, { createGame });
     for (const key of ["present", "moved", "involved", "stationary"]) {
       if (JSON.stringify([...derived[key]].sort()) !== JSON.stringify([...puzzle.pieces[key]].sort())) throw new Error("This puzzle has inconsistent piece participation tags.");
     }
     let game2 = await createPuzzleGame(puzzle, createGame), node2 = puzzle.solution;
-    let status = "playing", solverMovesPlayed = 0, shownHint = "", played = [], disposed = false, revision = 0, retrying = false;
+    let status = "playing", solverMovesPlayed = 0, shownHint = "", played = [], playedPlies = 0, disposed = false, revision = 0, retrying = false;
     const ensure = () => {
       if (disposed) throw new Error("The puzzle session is closed.");
     };
@@ -67623,19 +67671,23 @@ pieceDrops = false
       canMove: !disposed && !retrying && status === "playing" && game2.turn() === puzzle.solverColor
     });
     function advance() {
+      if (displayLine && displayLine[playedPlies] !== node2.move) throw new Error("The puzzle no longer matches its displayed line.");
       const moves = [], solver = playUci(game2, node2.move);
       moves.push(solver);
       played.push(solver.san);
+      playedPlies++;
       solverMovesPlayed++;
       shownHint = "";
       if (game2.isCheckmate()) {
         status = "solved";
         return moves;
       }
-      const reply = [...node2.replies].sort((a, b) => depth(b.next) - depth(a.next) || a.move.localeCompare(b.move))[0];
+      const reply = displayLine ? node2.replies.find((row) => row.move === displayLine[playedPlies]) : [...node2.replies].sort((a, b) => depth(b.next) - depth(a.next) || a.move.localeCompare(b.move))[0];
+      if (!reply) throw new Error("The puzzle has no matching displayed defense.");
       const defense = playUci(game2, reply.move);
       moves.push(defense);
       played.push(defense.san);
+      playedPlies++;
       node2 = reply.next;
       if (reply.leaf) status = "solved";
       return moves;
@@ -67675,6 +67727,7 @@ pieceDrops = false
           solverMovesPlayed = 0;
           shownHint = "";
           played = [];
+          playedPlies = 0;
         } finally {
           if (operation === revision) retrying = false;
         }
@@ -67712,6 +67765,7 @@ pieceDrops = false
   // src/app.js
   var import_puzzle_practice = __toESM(require_puzzle_practice());
   var import_puzzle_data3 = __toESM(require_puzzle_data());
+  var import_puzzle_played_line2 = __toESM(require_puzzle_played_line());
 
   // src/puzzle-examples.json
   var puzzle_examples_default = {
@@ -68133,6 +68187,7 @@ pieceDrops = false
 
   // src/app.js
   var { validatePuzzlePack: validatePuzzlePack2, MAX_PACK_BYTES: MAX_PACK_BYTES2 } = import_puzzle_data3.default;
+  var { validatePlayedLine: validatePlayedLine2 } = import_puzzle_played_line2.default;
   var puzzlePack = validatePuzzlePack2(puzzle_examples_default);
   var puzzleMenu;
   var puzzleSession = null;
@@ -68825,6 +68880,7 @@ pieceDrops = false
     }
   }
   function selectPuzzlePack(incoming) {
+    for (const puzzle of incoming.puzzles) validatePlayedLine2(puzzle);
     practice.end("pack-changed");
     const paused = navigationPaused;
     if (puzzleSession) leavePuzzle();

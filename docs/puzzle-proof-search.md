@@ -170,3 +170,14 @@ The [expanded Pegasus guide](puzzle-expanded-study.md) gives corrected commands
 for more recorded positions and mating-PV continuations, plus a separate
 bounded material pilot. The main miner still requires a positive proof clock;
 node-only verification is available in the study command.
+
+## Displayed-line uniqueness in 0.20.7
+
+The user's selected policy keeps unique opening and displayed solver moves,
+while allowing several wins after unplayed defenses. A separate prover and
+the `puzzles:mine-line` / `puzzles:study-line` adapters preserve every old strict
+implementation and receipt. The [policy guide](puzzle-line-policy.md) explains
+the full defensive certificates, selected full-length line and validation.
+The same 204-question comparison retained all 57 proved mates and all 119
+negative controls, accepting 16 of the 28 later ambiguities without a cap.
+This is an acceptance-policy change, separate from the earlier speed result.

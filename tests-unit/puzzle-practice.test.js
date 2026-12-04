@@ -179,3 +179,30 @@ test('starting another run retains finished observations in subsequent exports',
   report.previousRuns[0].attempts[0].elapsedMs = -1;
   assert.equal(f.tracker.export().previousRuns[0].attempts[0].elapsedMs, 1234);
 });
+
+test('practice exports distinguish the displayed-line policy and detach its exact defender choices', () => {
+  const { METHOD, POLICY } = require('../src/puzzle-played-line');
+  const f = fixture(), puzzle = f.puzzles[0];
+  puzzle.provenance.proof = { status: 'proved', method: METHOD, uniquenessPolicy: POLICY,
+    moves: puzzle.goal.moves, allLegalDefenses: true, displayLine: [puzzle.solution.move] };
+  f.puzzles[1].provenance.proof = { status: 'proved', method: 'exhaustive-bounded-mate', solution: 'not copied into observations' };
+  f.start();
+  const expected = { method: METHOD, uniquenessPolicy: POLICY, displayLine: [puzzle.solution.move] };
+  puzzle.provenance.proof.displayLine[0] = 'a1a2';
+  f.tracker.begin(puzzle); f.tick(100); f.tracker.finish('solved');
+  const report = f.tracker.export();
+  assert.deepEqual(report.sequence[0].verification, expected);
+  assert.deepEqual(report.attempts[0].verification, expected);
+  assert.deepEqual(report.sequence[1].verification, { method: 'exhaustive-bounded-mate' });
+  assert.equal(report.sequence[2].verification, undefined, 'legacy authored packs need no new field');
+  report.attempts[0].verification.displayLine[0] = 'b1b2';
+  assert.deepEqual(f.tracker.export().attempts[0].verification, expected);
+});
+
+test('failed policy validation leaves previous observations unchanged before a new practice run', () => {
+  const f = fixture(); f.start(); f.tracker.begin(f.puzzles[0]); f.tracker.finish('solved'); f.tracker.end();
+  const before = f.tracker.export();
+  f.puzzles[0].provenance.proof = { uniquenessPolicy: 'unsupported' };
+  assert.throws(() => f.start(), /displayed-line proof metadata/);
+  assert.deepEqual(f.tracker.export(), before);
+});

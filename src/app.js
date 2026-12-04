@@ -16,9 +16,11 @@ import { createPuzzleMenu } from './puzzle-menu';
 import { createPuzzleSession } from './puzzle-session';
 import puzzlePractice from './puzzle-practice';
 import puzzleData from './puzzle-data';
+import playedLineData from './puzzle-played-line';
 import puzzleExamples from './puzzle-examples.json';
 
 const { validatePuzzlePack, MAX_PACK_BYTES } = puzzleData;
+const { validatePlayedLine } = playedLineData;
 let puzzlePack = validatePuzzlePack(puzzleExamples);
 let puzzleMenu;
 let puzzleSession = null;
@@ -727,6 +729,8 @@ async function retryPuzzle() {
 }
 
 function selectPuzzlePack(incoming) {
+  // A rejected policy or line must leave both the current pack and game intact.
+  for (const puzzle of incoming.puzzles) validatePlayedLine(puzzle);
   practice.end('pack-changed');
   const paused = navigationPaused;
   if (puzzleSession) leavePuzzle();

@@ -178,3 +178,9 @@ experiments/puzzles/results/pegasus-proof-validation-001.md text eol=lf
 experiments/puzzles/results/pegasus-material-one-001.*.gz -text
 experiments/puzzles/results/pegasus-material-one-001.*.md text eol=lf
 experiments/puzzles/results/pegasus-material-one-001.md text eol=lf
+experiments/puzzles/results/pegasus-line-policy-001.*.gz -text
+experiments/puzzles/results/pegasus-line-policy-001.*.md text eol=lf
+experiments/puzzles/results/pegasus-line-policy-001.md text eol=lf
+experiments/puzzles/results/pegasus-line-uniqueness-001.*.gz -text
+experiments/puzzles/results/pegasus-line-uniqueness-001.*.md text eol=lf
+experiments/puzzles/results/pegasus-line-uniqueness-001.md text eol=lf

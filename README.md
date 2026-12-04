@@ -113,7 +113,10 @@ collecting games or changing mining results.
 
 For the next larger run, use the [expanded Pegasus study guide](docs/puzzle-expanded-study.md).
 It explains the per-game/PV limits, separate material pilot and selected
-`puzzles:mine-fast` / `puzzles:study-fast` commands. The puzzle library can
+`puzzles:mine-line` / `puzzles:study-line` commands. The [displayed-line policy](docs/puzzle-line-policy.md)
+allows multiple winning continuations after unplayed defenses while keeping
+the shown solver decisions unique and proving every defense loses.
+The puzzle library can
 hide solution continuations and sort from fewest moves to most.
 
 ## Version 19: accepted roster and tier panels

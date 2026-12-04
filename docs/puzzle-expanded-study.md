@@ -26,21 +26,23 @@ custom pieces remain, according to the original sampling receipts.
 
 ## Recommended mate run
 
-Use the selected verifier for new mate work. Its command and implementation
-hashes are stored in the run identity. Original commands and files remain
-available for resuming old experiments. A fast study can use an original or
-fast mining baseline, with matching source, engine and implementation receipts.
+Use the [displayed-line policy](puzzle-line-policy.md) for new mate work:
+unique solver decisions on the shown line, with forced mate still proved
+against every defense. Command and implementation hashes are stored in the
+run identity. Original and strict-fast commands remain available for their
+existing experiments. A line study can use original, strict-fast or line
+mining baselines with matching source, engine and implementation receipts.
 
 First expand the recorded-position sample, keeping material proofs separate:
 
 ```powershell
-npm.cmd run puzzles:mine-fast -- --run puzzle-results/pegasus-source --out puzzle-results/pegasus-puzzles-expanded --goals mate --min-moves 2 --max-moves 5 --variant-share 70 --proof-ms 60000 --proof-nodes 1000000 --positions-per-game 48 --max-positions 4800 --max-puzzles 1000 --max-games 104
+npm.cmd run puzzles:mine-line -- --run puzzle-results/pegasus-source --out puzzle-results/pegasus-puzzles-expanded --goals mate --min-moves 2 --max-moves 5 --variant-share 70 --proof-ms 60000 --proof-nodes 1000000 --positions-per-game 48 --max-positions 4800 --max-puzzles 1000 --max-games 104
 ```
 
 Then finish that run before freezing it as the continuation baseline:
 
 ```powershell
-npm.cmd run puzzles:study-fast -- --run puzzle-results/pegasus-source --baseline puzzle-results/pegasus-puzzles-expanded --out puzzle-results/pegasus-mate-pv-expanded --min-moves 2 --max-moves 5 --pv --pv-positions 2400 --pv-per-root 8 --pv-per-game 24 --proof-ms 0 --proof-nodes 1000000
+npm.cmd run puzzles:study-line -- --run puzzle-results/pegasus-source --baseline puzzle-results/pegasus-puzzles-expanded --out puzzle-results/pegasus-mate-pv-expanded --min-moves 2 --max-moves 5 --pv --pv-positions 2400 --pv-per-root 8 --pv-per-game 24 --proof-ms 0 --proof-nodes 1000000
 ```
 
 The first cap keeps broad verification economical. The second intentionally
@@ -49,7 +51,7 @@ long-mate proofs can still take a long time. Both preserve Ctrl+C and resume.
 For example:
 
 ```powershell
-npm.cmd run puzzles:study-fast -- --run puzzle-results/pegasus-source --baseline puzzle-results/pegasus-puzzles-expanded --resume puzzle-results/pegasus-mate-pv-expanded
+npm.cmd run puzzles:study-line -- --run puzzle-results/pegasus-source --baseline puzzle-results/pegasus-puzzles-expanded --resume puzzle-results/pegasus-mate-pv-expanded
 ```
 
 `--variant-share 70` sets the exported pack mixture, not the sampling or
@@ -57,9 +59,13 @@ verification mixture. Every verified overflow puzzle remains in the journal.
 The viewer accepts at most 1,000 puzzles / 20 MiB; the exporter reduces the
 pack if its byte limit is reached without deleting verified bank entries.
 
+If the expanded miner was already started with `puzzles:mine-fast`, finish or
+resume it with that command. Its completed output can still be the baseline
+for `puzzles:study-line`; use a new study output instead of changing ownership.
+
 ## Material wins and runtime
 
-The selected verifier accelerates **mate** existence/uniqueness and mate
+The new commands use optimized **mate** existence/uniqueness and mate
 relevance checks. Material verification is unchanged. In the original
 1,200-position run, 640 material attempts took **2h 37m** of main-proof time;
 45 mate attempts took **4m 34s**. Material hit the 15-second cap 617 times,
@@ -70,6 +76,8 @@ relevance. That is historical evidence, not a forecast for 2–5-move searches.
 Even a 3.2× speedup across all mate proofs would save only about **2%** of
 that old mixed-goal proof time. There is no measured speedup for material,
 and removing its time cap could make the proposed run substantially slower.
+The displayed-line policy also accepts work the strict verifier rejected, so
+its whole-run time cannot be predicted from the old five-case speed test.
 
 Before a broad material sweep, use a separate bounded pilot. Include one-move
 material tactics: twelve old candidates were rejected for being too short.

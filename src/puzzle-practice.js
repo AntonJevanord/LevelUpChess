@@ -2,6 +2,14 @@
 
 // Local practice observations, separate from engine evidence and puzzle rules.
 const copy = value => JSON.parse(JSON.stringify(value));
+const { POLICY, validatePlayedLine } = require('./puzzle-played-line');
+
+function verificationDescriptor(puzzle) {
+  const line = validatePlayedLine(puzzle), proof = puzzle.provenance?.proof, descriptor = {};
+  if (typeof proof?.method === 'string' && proof.method.length <= 160) descriptor.method = proof.method;
+  if (line) { descriptor.uniquenessPolicy = POLICY; descriptor.displayLine = line; }
+  return Object.keys(descriptor).length ? descriptor : null;
+}
 function createPuzzlePractice({ now = () => performance.now(), wallNow = () => Date.now(), runId } = {}) {
   let run = null, current = null, since = null;
   const pauses = new Set(), seenIds = new Set(), seenGames = new Set(), previousRuns = [];
@@ -40,17 +48,19 @@ function createPuzzlePractice({ now = () => performance.now(), wallNow = () => D
     start({ pack, puzzles = pack?.puzzles, entries = [], name = '' } = {}) {
       if (!pack || !Array.isArray(pack.puzzles) || !Array.isArray(puzzles) || !puzzles.length) throw new Error('Choose puzzles before starting timed practice.');
       if (active()) throw new Error('End the current timed run before starting another.');
-      if (run) { const previous = snapshot(); delete previous.previousRuns; previousRuns.push(previous); }
       const byId = entries instanceof Map ? entries : new Map(entries.map(entry => [entry.puzzle.id, entry]));
       const sequence = puzzles.map(puzzle => {
         const entry = byId.get(puzzle.id);
+        const verification = verificationDescriptor(puzzle);
         return { puzzleId: puzzle.id, label: entry?.label || String(pack.puzzles.findIndex(row => row.id === puzzle.id) + 1),
           packNumber: entry?.number || pack.puzzles.findIndex(row => row.id === puzzle.id) + 1,
           gameKey: entry?.gameKey || null, relatedIds: entry?.relations?.map(row => row.id) || [],
           source: copy(Object.fromEntries(['kind', 'runId', 'stageKey', 'cohort', 'gameId', 'attempt', 'ply', 'sourceProfileHash',
             'sourceRegistryHash', 'sourceEngineSha256', 'analysisEngineSha256', 'continuation'].filter(key => puzzle.provenance?.[key] !== undefined)
-            .map(key => [key, puzzle.provenance[key]]))), goal: copy(puzzle.goal), fen: puzzle.fen, variant: puzzle.variant };
+            .map(key => [key, puzzle.provenance[key]]))), goal: copy(puzzle.goal), fen: puzzle.fen, variant: puzzle.variant,
+          ...(verification ? { verification: copy(verification) } : {}) };
       });
+      if (run) { const previous = snapshot(); delete previous.previousRuns; previousRuns.push(previous); }
       run = { schemaVersion: 1, format: 'levelup-puzzle-practice-v1',
         runId: runId || globalThis.crypto?.randomUUID?.() || `practice-${wallNow()}`,
         startedAt: stamp(), endedAt: null, endingReason: null,
