@@ -107,8 +107,7 @@ completed all five cases and agreed. Their total wall time was 22m 35s versus
 67.5%, with only nine cache hits; avoiding unnecessary proof work appears
 to drive most savings. These are five deliberately selected cases, and the
 uploaded Markdown summaries omit the detailed JSON fingerprints and
-witnesses. The evidence supports a broader opt-in trial, while preserving
-the current miners and testing ordinary-movement relevance proofs too.
+witnesses. That evidence motivated the broader reference validation below.
 
 The new ambiguity witness in that first case occurs four plies after the
 root: the final solver turn offers two different mating moves. The opening
@@ -145,6 +144,29 @@ identities. Ctrl+C retains the available case results.
 Compare conclusive outcomes first, then wall time and rule calls. Work-visit
 counters are implementation-specific. One verifier completing while the
 other reaches a cap is useful diagnostic evidence; two capped results do not
-establish equal performance or a correctness disagreement. A full adoption
-decision needs broader agreement and runtime evidence, including the
-ordinary-movement relevance proofs, before another large mining run.
+establish equal performance or a correctness disagreement.
+
+## Selected for new mate runs in 0.20.6
+
+The [complete reference audit](../experiments/puzzles/results/pegasus-proof-validation-001.review.md)
+checked **204 questions**: all 203 previously conclusive outcomes matched,
+and the one previously capped case resolved as ambiguous. Every one of the
+57 returned mate certificates replayed successfully. All 32 ordinary-movement
+proof comparisons matched. No proof limit was reached.
+
+Use `puzzles:mine-fast` and `puzzles:study-fast` for new work. These separate
+adapters select the faster mate prover for both the main goal and mate
+relevance checks. Their own hashes are included in run identities. Original
+commands still resume original runs; they reject outputs owned by the new
+adapters. Material proof and material relevance remain unchanged.
+
+This is a bounded AND/OR existence and uniqueness algorithm, not a DFPN or
+reverse-position generator. The earlier five-case 3.2× timing result is
+promising for hard ambiguity searches, not a whole-miner forecast. The larger
+audit reused old exhaustive answers, so its 25m 56s runtime cannot be compared
+directly with historical timings on another machine.
+
+The [expanded Pegasus guide](puzzle-expanded-study.md) gives corrected commands
+for more recorded positions and mating-PV continuations, plus a separate
+bounded material pilot. The main miner still requires a positive proof clock;
+node-only verification is available in the study command.

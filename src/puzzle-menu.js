@@ -2,7 +2,7 @@ import puzzleData from './puzzle-data';
 import puzzleLibrary from './puzzle-library';
 
 const { filterPuzzles, pieceLabel, MAX_PACK_BYTES } = puzzleData;
-const { buildPuzzleLibrary, nextPuzzle } = puzzleLibrary;
+const { buildPuzzleLibrary, selectLibraryPuzzles, nextPuzzle } = puzzleLibrary;
 const CATEGORIES = ['involved', 'moved', 'present'];
 const side = color => color === 'b' ? 'Black' : 'White';
 const number = value => value === '' ? undefined : Number(value);
@@ -47,6 +47,7 @@ export function createPuzzleMenu({ root = document, onPause = () => {}, onResume
   function filters() {
     return { minMoves: number(find('#puzzle-min-moves').value), maxMoves: number(find('#puzzle-max-moves').value),
       goalType: find('#puzzle-goal-type').value, variantRelevance: find('#puzzle-variant-relevance').value,
+      continuations: find('#puzzle-continuations').value, sort: find('#puzzle-sort').value,
       ...Object.fromEntries(CATEGORIES.map(category => [category,
         [...find(`#puzzle-filter-${category}`).querySelectorAll('input:checked')].map(input => input.value)])) };
   }
@@ -78,10 +79,12 @@ export function createPuzzleMenu({ root = document, onPause = () => {}, onResume
   }
   function matchingPuzzles() {
     const practice = getPracticeState();
-    if (practice.active) return libraryData.orderedPuzzles.filter(puzzle => practice.sequenceIds.includes(puzzle.id));
-    const value = filters();
-    const ids = new Set(filtersError(value) ? [] : filterPuzzles(pack.puzzles, value).map(puzzle => puzzle.id));
-    return libraryData.orderedPuzzles.filter(puzzle => ids.has(puzzle.id));
+    if (practice.active) return practice.sequenceIds.map(id => libraryData.byId.get(id)?.puzzle).filter(Boolean);
+    return matchingPuzzlesWithoutPractice();
+  }
+  function navigationOrder() {
+    const practice = getPracticeState();
+    return practice.active ? matchingPuzzles() : selectLibraryPuzzles(libraryData, pack.puzzles, { sort: filters().sort });
   }
   function renderNavigation() {
     const button = find('#puzzle-next'), progress = find('#puzzle-progress'), related = find('#puzzle-related');
@@ -90,8 +93,8 @@ export function createPuzzleMenu({ root = document, onPause = () => {}, onResume
     find('#puzzle-game-label').textContent = entry ? `Game ${entry.gameNumber} · Puzzle ${entry.gameLetter} (${entry.label})` : '';
     related.textContent = entry?.relatedLabel || '';
     related.hidden = !related.textContent;
-    const matches = matchingPuzzles(), next = entry ? nextPuzzle(libraryData, session.id, matches) : matches[0];
-    const lastInPack = entry && entry.order === pack.puzzles.length - 1;
+    const matches = matchingPuzzles(), order = navigationOrder(), next = entry ? nextPuzzle(libraryData, session.id, matches, order) : matches[0];
+    const lastInPack = entry && order.at(-1)?.id === entry.puzzle.id;
     button.textContent = opening ? 'Opening…' : !entry ? 'Start selected pack' : next ? 'Next puzzle' : lastInPack ? 'Last puzzle' : 'Last matching puzzle';
     button.disabled = opening || importing || !next;
     button.title = !next && entry ? lastInPack ? 'You have reached the end of this pack.' : 'No later puzzles match your filters.' : '';
@@ -115,7 +118,7 @@ export function createPuzzleMenu({ root = document, onPause = () => {}, onResume
     find('#puzzle-clear-filters').disabled = Boolean(practice.active);
   }
   function matchingPuzzlesWithoutPractice() {
-    const value = filters(); return filtersError(value) ? [] : filterPuzzles(pack.puzzles, value);
+    const value = filters(); return filtersError(value) ? [] : selectLibraryPuzzles(libraryData, filterPuzzles(pack.puzzles, value), value);
   }
   async function openPuzzle(puzzle) {
     if (opening || importing) return false;
@@ -160,11 +163,14 @@ export function createPuzzleMenu({ root = document, onPause = () => {}, onResume
     // Keep an actionable import/start error until the user changes filters.
     if (invalid) error.textContent = invalid;
     for (const category of CATEGORIES) find(`#puzzle-${category}-count`).textContent = value[category].length ? `(${value[category].length})` : '';
-    const matches = invalid ? [] : filterPuzzles(pack.puzzles, value);
-    const ids = new Set(matches.map(puzzle => puzzle.id)), groups = [];
-    for (const group of libraryData.groups) {
-      const entries = group.entries.filter(entry => ids.has(entry.puzzle.id));
-      if (!entries.length) continue;
+    const matches = invalid ? [] : matchingPuzzles(), groups = [], blocks = [];
+    for (const puzzle of matches) {
+      const entry = libraryData.byId.get(puzzle.id);
+      if (blocks.at(-1)?.number === entry.gameNumber) blocks.at(-1).entries.push(entry);
+      else blocks.push({ number: entry.gameNumber, entries: [entry] });
+    }
+    for (const group of blocks) {
+      const entries = group.entries;
       const section = root.createElement('section'); section.className = 'puzzle-game-group';
       const heading = root.createElement('h3'); heading.className = 'puzzle-game-heading';
       heading.textContent = `Game ${group.number} · ${entries.length} puzzle${entries.length === 1 ? '' : 's'}`;
@@ -233,7 +239,7 @@ export function createPuzzleMenu({ root = document, onPause = () => {}, onResume
   find('#puzzle-reveal').addEventListener('click', () => onReveal());
   find('#puzzle-next').addEventListener('click', () => {
     const matches = matchingPuzzles(), entry = session && libraryData.byId.get(session.id);
-    const next = entry ? nextPuzzle(libraryData, session.id, matches) : matches[0];
+    const next = entry ? nextPuzzle(libraryData, session.id, matches, navigationOrder()) : matches[0];
     if (next) void openPuzzle(next);
   });
   find('#puzzle-practice-start').addEventListener('click', async () => {
@@ -255,6 +261,7 @@ export function createPuzzleMenu({ root = document, onPause = () => {}, onResume
   find('#puzzle-clear-filters').addEventListener('click', () => {
     find('#puzzle-min-moves').value = ''; find('#puzzle-max-moves').value = '';
     find('#puzzle-goal-type').value = 'any'; find('#puzzle-variant-relevance').value = 'any';
+    find('#puzzle-continuations').value = 'all'; find('#puzzle-sort').value = 'game';
     for (const input of find('#puzzle-filters').querySelectorAll('input[type=checkbox]')) input.checked = false;
     error.textContent = ''; renderResults();
   });

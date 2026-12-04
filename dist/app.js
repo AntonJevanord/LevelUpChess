@@ -58097,7 +58097,8 @@
           total: puzzles.length,
           relations: [],
           relationCounts: Object.fromEntries(RELATION_ORDER.map((kind) => [kind, 0])),
-          relatedLabel: ""
+          relatedLabel: "",
+          isContinuation: false
         }));
         const byId = new Map(entries.map((entry) => [entry.puzzle.id, entry]));
         const groups = [], byGame = /* @__PURE__ */ new Map();
@@ -58143,7 +58144,9 @@
           for (const target of targets) {
             if (entry === target) continue;
             const other = keys.get(target);
-            const kind = key.board !== null && key.board === other.board ? "same-board" : isSolutionContinuation(target.puzzle, entry.puzzle) ? "continuation" : isSolutionContinuation(entry.puzzle, target.puzzle) ? "earlier" : "same-game";
+            const continuesTarget = isSolutionContinuation(target.puzzle, entry.puzzle);
+            entry.isContinuation ||= continuesTarget;
+            const kind = key.board !== null && key.board === other.board ? "same-board" : continuesTarget ? "continuation" : isSolutionContinuation(entry.puzzle, target.puzzle) ? "earlier" : "same-game";
             entry.relationCounts[kind]++;
             if (entry.relations.filter((row) => row.kind === kind).length < 3) entry.relations.push({ kind, id: target.puzzle.id, number: target.number, label: target.label });
           }
@@ -58152,13 +58155,22 @@
         }
         return { puzzles, entries, byId, groups, orderedPuzzles };
       }
-      function nextPuzzle2(library, id, matches = library?.puzzles || []) {
+      function selectLibraryPuzzles2(library, matches = library?.puzzles || [], { continuations = "all", sort = "game" } = {}) {
+        if (!["all", "hide", "only"].includes(continuations) || !["game", "shortest"].includes(sort)) throw new Error("Choose a supported puzzle order and continuation filter.");
+        if (!library?.byId) return [];
+        const allowed = new Set(matches.map((puzzle) => puzzle.id));
+        const selected2 = library.orderedPuzzles.filter((puzzle) => allowed.has(puzzle.id) && (continuations === "all" || library.byId.get(puzzle.id).isContinuation === (continuations === "only")));
+        if (sort === "shortest") selected2.sort((a, b) => a.goal.moves - b.goal.moves || library.byId.get(a.id).order - library.byId.get(b.id).order);
+        return selected2;
+      }
+      function nextPuzzle2(library, id, matches = library?.puzzles || [], order = library?.orderedPuzzles || []) {
         const current = library?.byId.get(id);
         if (!current) return null;
         const allowed = new Set(matches.map((puzzle) => puzzle.id));
-        return library.orderedPuzzles.find((puzzle) => allowed.has(puzzle.id) && library.byId.get(puzzle.id).order > current.order) || null;
+        const index = order.findIndex((puzzle) => puzzle.id === id);
+        return index < 0 ? null : order.slice(index + 1).find((puzzle) => allowed.has(puzzle.id)) || null;
       }
-      module.exports = { buildPuzzleLibrary: buildPuzzleLibrary2, nextPuzzle: nextPuzzle2, sameSourceGame, isSolutionContinuation };
+      module.exports = { buildPuzzleLibrary: buildPuzzleLibrary2, selectLibraryPuzzles: selectLibraryPuzzles2, nextPuzzle: nextPuzzle2, sameSourceGame, isSolutionContinuation };
     }
   });
 
@@ -67155,7 +67167,7 @@ pieceDrops = false
   var import_puzzle_data = __toESM(require_puzzle_data());
   var import_puzzle_library = __toESM(require_puzzle_library());
   var { filterPuzzles, pieceLabel, MAX_PACK_BYTES } = import_puzzle_data.default;
-  var { buildPuzzleLibrary, nextPuzzle } = import_puzzle_library.default;
+  var { buildPuzzleLibrary, selectLibraryPuzzles, nextPuzzle } = import_puzzle_library.default;
   var CATEGORIES = ["involved", "moved", "present"];
   var side = (color) => color === "b" ? "Black" : "White";
   var number = (value) => value === "" ? void 0 : Number(value);
@@ -67230,6 +67242,8 @@ pieceDrops = false
         maxMoves: number(find("#puzzle-max-moves").value),
         goalType: find("#puzzle-goal-type").value,
         variantRelevance: find("#puzzle-variant-relevance").value,
+        continuations: find("#puzzle-continuations").value,
+        sort: find("#puzzle-sort").value,
         ...Object.fromEntries(CATEGORIES.map((category) => [
           category,
           [...find(`#puzzle-filter-${category}`).querySelectorAll("input:checked")].map((input) => input.value)
@@ -67270,10 +67284,12 @@ pieceDrops = false
     }
     function matchingPuzzles() {
       const practice2 = getPracticeState();
-      if (practice2.active) return libraryData.orderedPuzzles.filter((puzzle) => practice2.sequenceIds.includes(puzzle.id));
-      const value = filters();
-      const ids = new Set(filtersError(value) ? [] : filterPuzzles(pack.puzzles, value).map((puzzle) => puzzle.id));
-      return libraryData.orderedPuzzles.filter((puzzle) => ids.has(puzzle.id));
+      if (practice2.active) return practice2.sequenceIds.map((id) => libraryData.byId.get(id)?.puzzle).filter(Boolean);
+      return matchingPuzzlesWithoutPractice();
+    }
+    function navigationOrder() {
+      const practice2 = getPracticeState();
+      return practice2.active ? matchingPuzzles() : selectLibraryPuzzles(libraryData, pack.puzzles, { sort: filters().sort });
     }
     function renderNavigation() {
       const button = find("#puzzle-next"), progress = find("#puzzle-progress"), related = find("#puzzle-related");
@@ -67282,8 +67298,8 @@ pieceDrops = false
       find("#puzzle-game-label").textContent = entry ? `Game ${entry.gameNumber} \xB7 Puzzle ${entry.gameLetter} (${entry.label})` : "";
       related.textContent = entry?.relatedLabel || "";
       related.hidden = !related.textContent;
-      const matches = matchingPuzzles(), next = entry ? nextPuzzle(libraryData, session.id, matches) : matches[0];
-      const lastInPack = entry && entry.order === pack.puzzles.length - 1;
+      const matches = matchingPuzzles(), order = navigationOrder(), next = entry ? nextPuzzle(libraryData, session.id, matches, order) : matches[0];
+      const lastInPack = entry && order.at(-1)?.id === entry.puzzle.id;
       button.textContent = opening ? "Opening\u2026" : !entry ? "Start selected pack" : next ? "Next puzzle" : lastInPack ? "Last puzzle" : "Last matching puzzle";
       button.disabled = opening || importing || !next;
       button.title = !next && entry ? lastInPack ? "You have reached the end of this pack." : "No later puzzles match your filters." : "";
@@ -67308,7 +67324,7 @@ pieceDrops = false
     }
     function matchingPuzzlesWithoutPractice() {
       const value = filters();
-      return filtersError(value) ? [] : filterPuzzles(pack.puzzles, value);
+      return filtersError(value) ? [] : selectLibraryPuzzles(libraryData, filterPuzzles(pack.puzzles, value), value);
     }
     async function openPuzzle(puzzle) {
       if (opening || importing) return false;
@@ -67388,11 +67404,14 @@ pieceDrops = false
       const value = filters(), invalid = filtersError(value);
       if (invalid) error.textContent = invalid;
       for (const category of CATEGORIES) find(`#puzzle-${category}-count`).textContent = value[category].length ? `(${value[category].length})` : "";
-      const matches = invalid ? [] : filterPuzzles(pack.puzzles, value);
-      const ids = new Set(matches.map((puzzle) => puzzle.id)), groups = [];
-      for (const group of libraryData.groups) {
-        const entries = group.entries.filter((entry) => ids.has(entry.puzzle.id));
-        if (!entries.length) continue;
+      const matches = invalid ? [] : matchingPuzzles(), groups = [], blocks = [];
+      for (const puzzle of matches) {
+        const entry = libraryData.byId.get(puzzle.id);
+        if (blocks.at(-1)?.number === entry.gameNumber) blocks.at(-1).entries.push(entry);
+        else blocks.push({ number: entry.gameNumber, entries: [entry] });
+      }
+      for (const group of blocks) {
+        const entries = group.entries;
         const section = root.createElement("section");
         section.className = "puzzle-game-group";
         const heading = root.createElement("h3");
@@ -67474,7 +67493,7 @@ pieceDrops = false
     find("#puzzle-reveal").addEventListener("click", () => onReveal());
     find("#puzzle-next").addEventListener("click", () => {
       const matches = matchingPuzzles(), entry = session && libraryData.byId.get(session.id);
-      const next = entry ? nextPuzzle(libraryData, session.id, matches) : matches[0];
+      const next = entry ? nextPuzzle(libraryData, session.id, matches, navigationOrder()) : matches[0];
       if (next) void openPuzzle(next);
     });
     find("#puzzle-practice-start").addEventListener("click", async () => {
@@ -67506,6 +67525,8 @@ pieceDrops = false
       find("#puzzle-max-moves").value = "";
       find("#puzzle-goal-type").value = "any";
       find("#puzzle-variant-relevance").value = "any";
+      find("#puzzle-continuations").value = "all";
+      find("#puzzle-sort").value = "game";
       for (const input of find("#puzzle-filters").querySelectorAll("input[type=checkbox]")) input.checked = false;
       error.textContent = "";
       renderResults();

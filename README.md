@@ -106,10 +106,15 @@ shows that material verification dominated the first run. Start the
 [mate-only focus checks](docs/pegasus-puzzle-testing.md) before another mixed-goal sweep.
 
 The [mate-proof search guide](docs/puzzle-proof-search.md) explains five-ply
-mate-in-three verification, strict uniqueness, PN/DFPN and the separate
-experimental verifier. `npm.cmd run puzzles:proof-benchmark -- --help` compares
-the original and experimental proofs on completed study positions without
+mate-in-three verification, strict uniqueness, PN/DFPN and the selected
+bounded verifier. `npm.cmd run puzzles:proof-benchmark -- --help` compares
+the original and newer proofs on completed study positions without
 collecting games or changing mining results.
+
+For the next larger run, use the [expanded Pegasus study guide](docs/puzzle-expanded-study.md).
+It explains the per-game/PV limits, separate material pilot and selected
+`puzzles:mine-fast` / `puzzles:study-fast` commands. The puzzle library can
+hide solution continuations and sort from fewest moves to most.
 
 ## Version 19: accepted roster and tier panels
 

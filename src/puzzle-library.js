@@ -47,7 +47,7 @@ function relatedLabel(relations, counts) {
 function buildPuzzleLibrary(puzzles = []) {
   if (!Array.isArray(puzzles)) throw new Error('A puzzle library needs a puzzle list.');
   const entries = puzzles.map((puzzle, index) => ({ puzzle, index, number: index + 1, total: puzzles.length,
-    relations: [], relationCounts: Object.fromEntries(RELATION_ORDER.map(kind => [kind, 0])), relatedLabel: '' }));
+    relations: [], relationCounts: Object.fromEntries(RELATION_ORDER.map(kind => [kind, 0])), relatedLabel: '', isContinuation: false }));
   const byId = new Map(entries.map(entry => [entry.puzzle.id, entry]));
   const groups = [], byGame = new Map();
   const letter = index => { let label = ''; do { label = String.fromCharCode(97 + index % 26) + label; index = Math.floor(index / 26) - 1; } while (index >= 0); return label; };
@@ -69,8 +69,10 @@ function buildPuzzleLibrary(puzzles = []) {
     for (const target of targets) {
       if (entry === target) continue;
       const other = keys.get(target);
+      const continuesTarget = isSolutionContinuation(target.puzzle, entry.puzzle);
+      entry.isContinuation ||= continuesTarget;
       const kind = key.board !== null && key.board === other.board ? 'same-board'
-        : isSolutionContinuation(target.puzzle, entry.puzzle) ? 'continuation'
+        : continuesTarget ? 'continuation'
           : isSolutionContinuation(entry.puzzle, target.puzzle) ? 'earlier' : 'same-game';
       entry.relationCounts[kind]++;
       // Labels show three references per category. Keep storage bounded even
@@ -82,11 +84,21 @@ function buildPuzzleLibrary(puzzles = []) {
   }
   return { puzzles, entries, byId, groups, orderedPuzzles };
 }
-function nextPuzzle(library, id, matches = library?.puzzles || []) {
+function selectLibraryPuzzles(library, matches = library?.puzzles || [], { continuations = 'all', sort = 'game' } = {}) {
+  if (!['all', 'hide', 'only'].includes(continuations) || !['game', 'shortest'].includes(sort)) throw new Error('Choose a supported puzzle order and continuation filter.');
+  if (!library?.byId) return [];
+  const allowed = new Set(matches.map(puzzle => puzzle.id));
+  const selected = library.orderedPuzzles.filter(puzzle => allowed.has(puzzle.id)
+    && (continuations === 'all' || library.byId.get(puzzle.id).isContinuation === (continuations === 'only')));
+  if (sort === 'shortest') selected.sort((a, b) => a.goal.moves - b.goal.moves || library.byId.get(a.id).order - library.byId.get(b.id).order);
+  return selected;
+}
+function nextPuzzle(library, id, matches = library?.puzzles || [], order = library?.orderedPuzzles || []) {
   const current = library?.byId.get(id);
   if (!current) return null;
   const allowed = new Set(matches.map(puzzle => puzzle.id));
-  return library.orderedPuzzles.find(puzzle => allowed.has(puzzle.id) && library.byId.get(puzzle.id).order > current.order) || null;
+  const index = order.findIndex(puzzle => puzzle.id === id);
+  return index < 0 ? null : order.slice(index + 1).find(puzzle => allowed.has(puzzle.id)) || null;
 }
 
-module.exports = { buildPuzzleLibrary, nextPuzzle, sameSourceGame, isSolutionContinuation };
+module.exports = { buildPuzzleLibrary, selectLibraryPuzzles, nextPuzzle, sameSourceGame, isSolutionContinuation };

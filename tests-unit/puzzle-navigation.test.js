@@ -2,7 +2,7 @@
 
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { buildPuzzleLibrary, nextPuzzle, sameSourceGame, isSolutionContinuation } = require('../src/puzzle-library');
+const { buildPuzzleLibrary, selectLibraryPuzzles, nextPuzzle, sameSourceGame, isSolutionContinuation } = require('../src/puzzle-library');
 const examples = require('../src/puzzle-examples.json');
 const copy = value => structuredClone(value);
 const ordinary = (id, index = 0) => ({ ...copy(examples.puzzles[index]), id });
@@ -91,4 +91,40 @@ test('actual mined histories identify a later finish and related tactics across 
   }
   const changed = copy(child); changed.provenance.runId = 'unrelated-run';
   assert.equal(isSolutionContinuation(parent, changed), false);
+});
+
+test('continuation filters use actual solution branches, preserving separate tactics and unmatched PV nominations', () => {
+  const pack = require('../experiments/puzzles/results/pegasus-short-pv-001.puzzles.json');
+  const parent = pack.puzzles.find(puzzle => puzzle.id === 'mined-011114d20d989d4e90dd468f');
+  const child = pack.puzzles.find(puzzle => puzzle.id === 'mined-bd1c7d1b2433910f66394194');
+  const unrelated = pack.puzzles.find(puzzle => puzzle.id === 'mined-e707bee8a4721c754be2a54a');
+  const nominationOnly = ordinary('pv-without-parent');
+  nominationOnly.provenance = { kind: 'pv', continuation: { parentId: parent.id } };
+  const puzzles = [parent, child, unrelated, nominationOnly], before = JSON.stringify(puzzles), library = buildPuzzleLibrary(puzzles);
+  assert.equal(library.byId.get(child.id).isContinuation, true);
+  assert.equal(library.byId.get(nominationOnly.id).isContinuation, false);
+  assert.deepEqual(selectLibraryPuzzles(library, puzzles, { continuations: 'only' }).map(row => row.id), [child.id]);
+  assert.deepEqual(new Set(selectLibraryPuzzles(library, puzzles, { continuations: 'hide' }).map(row => row.id)),
+    new Set([parent.id, unrelated.id, nominationOnly.id]));
+  assert.equal(JSON.stringify(puzzles), before);
+  // Without a longer solution in the selected pack, there is no verified
+  // relationship to infer; a source/PV label alone is insufficient.
+  assert.equal(buildPuzzleLibrary([child]).byId.get(child.id).isContinuation, false);
+});
+
+test('shortest-first orders across source groups, preserves labels and supplies a stable filtered navigation order', () => {
+  const a = ordinary('long'), b = ordinary('middle'), c = ordinary('short'), d = ordinary('short-tie');
+  const source = { kind: 'panel', runId: 'run', stageKey: 'stage', attempt: 1, sourceProfileHash: 'profile' };
+  for (const puzzle of [a, c]) puzzle.provenance = { ...source, gameId: 'first-game' };
+  for (const puzzle of [b, d]) puzzle.provenance = { ...source, gameId: 'second-game' };
+  a.goal.moves = 3; b.goal.moves = 2; c.goal.moves = 1; d.goal.moves = 1;
+  const library = buildPuzzleLibrary([a, b, c, d]);
+  const order = selectLibraryPuzzles(library, library.puzzles, { sort: 'shortest' });
+  assert.deepEqual(order.map(puzzle => puzzle.id), ['short', 'short-tie', 'middle', 'long']);
+  assert.deepEqual(order.map(puzzle => library.byId.get(puzzle.id).label), ['1b', '2b', '2a', '1a']);
+  assert.equal(nextPuzzle(library, c.id, order, order).id, d.id);
+  assert.equal(nextPuzzle(library, c.id, [a, b], order).id, b.id);
+  assert.equal(nextPuzzle(library, a.id, order, order), null);
+  assert.deepEqual(library.orderedPuzzles.map(puzzle => puzzle.id), ['long', 'short', 'middle', 'short-tie']);
+  assert.throws(() => selectLibraryPuzzles(library, [], { sort: 'unknown' }), /supported/);
 });

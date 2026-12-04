@@ -171,3 +171,10 @@ experiments/puzzles/results/pegasus-proof-comparison-001.json text eol=lf
 experiments/puzzles/results/pegasus-proof-comparison-001.md text eol=lf
 experiments/puzzles/results/pegasus-proof-comparison-002.*.json text eol=lf
 experiments/puzzles/results/pegasus-proof-comparison-002.*.md text eol=lf
+experiments/puzzles/results/pegasus-proof-validation-001.*.gz -text
+experiments/puzzles/results/pegasus-proof-validation-001.*.json text eol=lf
+experiments/puzzles/results/pegasus-proof-validation-001.*.md text eol=lf
+experiments/puzzles/results/pegasus-proof-validation-001.md text eol=lf
+experiments/puzzles/results/pegasus-material-one-001.*.gz -text
+experiments/puzzles/results/pegasus-material-one-001.*.md text eol=lf
+experiments/puzzles/results/pegasus-material-one-001.md text eol=lf
