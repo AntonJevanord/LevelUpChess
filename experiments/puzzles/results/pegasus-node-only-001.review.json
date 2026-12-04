@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-pegasus-node-only-review-001",
+  "reviewedOn": "2026-12-04",
+  "sourceManifestSha256": "65ae4f61a90906c84d2db1b000e9de83997e9f4058117d8e942f53a11ee3af16",
+  "runId": "ebf0b615-b4d5-4ba0-a17a-918a99bbdba7",
+  "ownerHash": "e9023bf4257841ec81d112d57726f1711d42f99cc827828b085bd00c9469549e",
+  "baselineOwnerHash": "fc4e01b29b61a1971d4126d36747588e678d7455a38b4d049959cd3281b9ab4a",
+  "engineSha256": "848ad74c3fbc2684e57b42c581ee94e93e5ed832fb536846a37f9dddebbb8b16",
+  "settings": {
+    "goals": [
+      "mate"
+    ],
+    "minMoves": 2,
+    "maxMoves": 3,
+    "proofNodes": 500000,
+    "proofMs": 0,
+    "variantShare": 90
+  },
+  "selection": {
+    "method": "First three of fourteen original mate-timeout roots; no new positions or games.",
+    "totalOriginalMateTimeouts": 14,
+    "rootsRechecked": 3,
+    "remainingUnchecked": 11
+  },
+  "comparisons": [
+    {
+      "id": "363c7ec42b871b46ef58ed224a79c45948563f87cea92e95a8aaa50669df3597",
+      "gameId": "equal-4_open-e_w",
+      "ply": 47,
+      "oldProof": {
+        "goal": "mate",
+        "status": "unproven",
+        "reason": "proof-time-limit",
+        "nodes": 8752,
+        "elapsedMs": 15017,
+        "limits": {
+          "nodes": 500000,
+          "ms": 15000
+        }
+      },
+      "newProof": {
+        "goal": "mate",
+        "status": "ambiguous",
+        "nodes": 151967,
+        "elapsedMs": 217448,
+        "limits": {
+          "nodes": 500000,
+          "ms": 0
+        }
+      },
+      "status": "rejected",
+      "reason": "ambiguous",
+      "relevance": null
+    },
+    {
+      "id": "4a9ff94f119fcd060806d5f9bae1277aedf164bd232d4ea95e25437e4f55d7c1",
+      "gameId": "equal-4_quiet-e_w",
+      "ply": 65,
+      "oldProof": {
+        "goal": "mate",
+        "status": "unproven",
+        "reason": "proof-time-limit",
+        "nodes": 6443,
+        "elapsedMs": 15027,
+        "limits": {
+          "nodes": 500000,
+          "ms": 15000
+        }
+      },
+      "newProof": {
+        "goal": "mate",
+        "status": "proved",
+        "nodes": 54038,
+        "elapsedMs": 100418,
+        "moves": 3,
+        "limits": {
+          "nodes": 500000,
+          "ms": 0
+        }
+      },
+      "status": "verified",
+      "reason": "verified",
+      "relevance": "ordinary"
+    },
+    {
+      "id": "d0e67c80a54cfe59eb63cd190bc40b530d66186ef9a49b3abc731e2f499ad88c",
+      "gameId": "equal-12_open-e_w",
+      "ply": 193,
+      "oldProof": {
+        "goal": "mate",
+        "status": "unproven",
+        "reason": "proof-time-limit",
+        "nodes": 8612,
+        "elapsedMs": 15027,
+        "limits": {
+          "nodes": 500000,
+          "ms": 15000
+        }
+      },
+      "newProof": {
+        "goal": "mate",
+        "status": "ambiguous",
+        "nodes": 10307,
+        "elapsedMs": 13623,
+        "limits": {
+          "nodes": 500000,
+          "ms": 0
+        }
+      },
+      "status": "rejected",
+      "reason": "ambiguous",
+      "relevance": null
+    }
+  ],
+  "totals": {
+    "oldProofMs": 45071,
+    "mainProofMs": 331489,
+    "mainProofVisits": 216312,
+    "verified": 1,
+    "exclusive": 0,
+    "exported": 0,
+    "ambiguous": 2,
+    "limitsReached": 0
+  },
+  "verification": {
+    "ownerAndJournalHashesValid": true,
+    "rootsAndCachedScreensMatchBaseline": true,
+    "reportReproducedExactly": true,
+    "roundedPackSelectionMatches": true,
+    "bankReplay": [
+      {
+        "id": "mined-d1048238acafad2804561984",
+        "sourceHistoryPlies": 65,
+        "certificate": {
+          "moves": 3,
+          "leaves": 2,
+          "nodes": 4
+        },
+        "participationTagsMatch": true,
+        "matingTreeSurvivesOrdinaryDemotion": true
+      }
+    ],
+    "newEngineSearches": 0,
+    "scope": "All three supplied source histories, the accepted recorded legal-defense certificate, participation tags and the ordinary-demoted certificate replay. No exhaustive alternative-solver-move search was repeated, and no complete original collector runtime or study nominations file was supplied.",
+    "sourceHistories": [
+      {
+        "candidateId": "363c7ec42b871b46ef58ed224a79c45948563f87cea92e95a8aaa50669df3597",
+        "plies": 47,
+        "exactRootMatch": true
+      },
+      {
+        "candidateId": "4a9ff94f119fcd060806d5f9bae1277aedf164bd232d4ea95e25437e4f55d7c1",
+        "plies": 65,
+        "exactRootMatch": true
+      },
+      {
+        "candidateId": "d0e67c80a54cfe59eb63cd190bc40b530d66186ef9a49b3abc731e2f499ad88c",
+        "plies": 193,
+        "exactRootMatch": true
+      }
+    ]
+  },
+  "interpretation": [
+    "Removing the proof time cap resolved all three prior timeouts, but produced no additional variant-exclusive puzzle.",
+    "Ambiguous means more than one qualifying solver move at the root or a later solver turn; it does not identify the ambiguous turn.",
+    "The one ordinary mate remains in the candidate bank. At a one-puzzle pack size, the rounded 90% exclusive target requires one exclusive puzzle, so the original export is correctly empty.",
+    "Recorded proof time excludes screening, source replay and other overhead. Same-root visit counts also grew; this is not a controlled machine-speed benchmark.",
+    "Use node-only verification selectively for mate proofs. These three roots do not establish the yield of the other eleven, nor justify removing material-proof time caps."
+  ]
+}

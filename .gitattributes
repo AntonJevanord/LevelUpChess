@@ -155,3 +155,6 @@ experiments/puzzles/results/pegasus-mining-001.*.gz -text
 experiments/puzzles/results/pegasus-mining-001.*.json text eol=lf
 experiments/puzzles/results/pegasus-mining-001.*.md text eol=lf
 experiments/puzzles/results/pegasus-mate-time-001.json text eol=lf
+experiments/puzzles/results/pegasus-node-only-001.*.gz -text
+experiments/puzzles/results/pegasus-node-only-001.*.json text eol=lf
+experiments/puzzles/results/pegasus-node-only-001.*.md text eol=lf

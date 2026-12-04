@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-puzzle-pack",
+  "profiles": {},
+  "puzzles": [],
+  "mining": {
+    "requestedVariantShare": 90,
+    "actualVariantShare": null,
+    "selected": {
+      "exclusive": 0,
+      "ordinary": 0
+    },
+    "available": {
+      "exclusive": 0,
+      "ordinary": 1
+    },
+    "target": 30,
+    "experiment": "frozen-roots-and-bounded-pv",
+    "familyCap": 1
+  }
+}

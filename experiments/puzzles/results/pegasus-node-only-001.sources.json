@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-pegasus-node-only-upload-sources-001",
+  "sources": [
+    {
+      "role": "mining.json",
+      "uploadedFileId": "file_000000001abc820a8fb33a2dcb0f0629",
+      "file": "pegasus-node-only-001.mining.json.gz",
+      "compression": "gzip",
+      "rawBytes": 151429,
+      "rawSha256": "946cc71a1e6652e5cd20c77355ac374240db492dba6bebafc68d0507e6197546",
+      "archiveBytes": 26291,
+      "archiveSha256": "1ad74e71d29ee0d52e0f28f2ad93d283fcad2bd77c6151dea770e87e233a11b2"
+    },
+    {
+      "role": "candidates.jsonl",
+      "uploadedFileId": "file_00000000d000820a88704a7bb2afef24",
+      "file": "pegasus-node-only-001.candidates.jsonl.gz",
+      "compression": "gzip",
+      "rawBytes": 11625,
+      "rawSha256": "4eeb5d5253bf417da46f15bfbed3802c64218c2e31e8939a32ff741d98b11449",
+      "archiveBytes": 3333,
+      "archiveSha256": "b71f8cd709eb8474cd2e9c983dfe3deecd22cb13dabcace3621dc6644b1da86c"
+    },
+    {
+      "role": "puzzles.json",
+      "uploadedFileId": "file_0000000094b0820aa76176b423b2049a",
+      "file": "pegasus-node-only-001.puzzles.json",
+      "compression": "none",
+      "rawBytes": 400,
+      "rawSha256": "3c89660b1fa37e72f71c6cbee32332c88f9d987a18a1ff0101c01fc5e5c2990e",
+      "archiveBytes": 400,
+      "archiveSha256": "3c89660b1fa37e72f71c6cbee32332c88f9d987a18a1ff0101c01fc5e5c2990e"
+    },
+    {
+      "role": "mining-report.md",
+      "uploadedFileId": "file_0000000026a4820aa674c6fa904f51cf",
+      "file": "pegasus-node-only-001.mining-report.md",
+      "compression": "none",
+      "rawBytes": 1390,
+      "rawSha256": "72c80e23eba01762b8b63dbf898640abf45fee97437d5e7c35c09d224ab602a4",
+      "archiveBytes": 1390,
+      "archiveSha256": "72c80e23eba01762b8b63dbf898640abf45fee97437d5e7c35c09d224ab602a4"
+    }
+  ]
+}

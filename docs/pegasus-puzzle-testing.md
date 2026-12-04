@@ -64,6 +64,27 @@ forecast. Relevance and pack acceptance were not rechecked, so it is a
 recovered mating proof rather than an additional accepted puzzle. These
 results support a bounded follow-up, not a blanket increase for all failures.
 
+## Completed node-only pilot
+
+The [three-root laptop follow-up](../experiments/puzzles/results/pegasus-node-only-001.review.md)
+removed the proof time cap while retaining 500k visits. All three prior
+timeouts resolved: two were ambiguous and one was a valid **ordinary** mate
+in three. Main proofs took **5m 31s** total; none reached the node cap.
+The longest needed 217 seconds to establish ambiguity. Multiple winning
+solver moves can occur at the root or later in the solution.
+
+The new ordinary mating tree survives replacing Pegasus movement with an
+ordinary knight. It remains in the verified bank, but the rounded 90%
+exclusive quota correctly exports an empty pack from this one-puzzle bank.
+All source histories, recorded legal defenses and ordinary-demoted mating
+branches replay correctly; no new engine searches were needed for review.
+
+This supports selective `--proof-ms 0` mate-only verification, not a blanket
+node-only material rerun. Eleven original mate timeouts remain unchecked.
+The current CLI cannot skip the completed prefix: a full fourteen-root run
+would repeat these three. Keep that distinct from the next short/PV study,
+which tests candidate yield rather than only giving existing roots more time.
+
 ## Next: simpler mate-only continuations, then wider bounds
 
 All three current exports are check-first mate-in-two puzzles. A 1–2-move
@@ -84,7 +105,8 @@ finishes; all verified alternatives remain in the bank.
 For the original wider comparison after reviewing proof costs, use the same
 command with `--max-moves 5` and a fresh output folder. Omit `--pv` for the
 recorded-root control. The node-only option `--proof-ms 0` remains available,
-but should first be tested on a small matched subset.
+and the small pilot above establishes feasibility for mate-only proofs.
+It does not establish a runtime bound for longer mates or material puzzles.
 
 Use `puzzles:compare` with two or more stopped outputs to inspect overlap,
 new goals, related continuations and proof cost. Compare banks as well as
