@@ -182,3 +182,11 @@ All source games are reused; only those 23 analyses repeat. Code and adapter
 fingerprints changed, so the old mining identity deliberately cannot resume
 under the new implementation. New mining outputs support normal `--resume`.
 The ongoing army panel keeps using its original owned runtime.
+
+## Controlled puzzle follow-ups
+
+Version 0.20.2 adds separate `puzzles:study` and `puzzles:compare` commands for
+[fixed-root and PV-expansion experiments](puzzle-continuation-study.md).
+All version-0.20.1 analysis files remain byte-identical, so an active original
+miner keeps its resume identity. The commands wait for a completed or paused,
+unlocked baseline and reuse its games and matching saved screening results.

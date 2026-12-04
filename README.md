@@ -93,6 +93,13 @@ Files contains **Save game**, **Load saved**, **Export PGN** and **Import PGN**.
 
 Browser saves belong to the current browser and site address. Use PGN when moving between direct-file and server play. New releases may require fresh saves. Checkmate, stalemate, repetition and the fifty-move rule end games automatically; experimental low-material limits are documented in the [rules guide](variants/README.md).
 
+## Compare puzzle mining approaches
+
+The [controlled puzzle study](docs/puzzle-continuation-study.md) reuses a finished
+mining run's exact positions and saved screening. Compare wider 1–5-move bounds,
+then bounded PV continuations, using `puzzles:study` and `puzzles:compare`.
+The current miner and its resume fingerprints remain unchanged.
+
 ## Version 19: accepted roster and tier panels
 
 The [expanded roster 005](docs/v19-expanded-panels.md) adds **BD**, **NfhZ**,
