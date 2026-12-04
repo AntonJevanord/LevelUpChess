@@ -1,0 +1,488 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-puzzle-proof-benchmark-v1",
+  "createdAt": "2026-12-04T17:19:33.411Z",
+  "sourceOwnerHash": "9e965fa88403c271cdf38ab2b81547daba843d5c764be685f26252956b9e945c",
+  "sourceAnalysisEngineSha256": "848ad74c3fbc2684e57b42c581ee94e93e5ed832fb536846a37f9dddebbb8b16",
+  "inputs": [
+    {
+      "file": "mining.json",
+      "sha256": "3344752ff4fcc7ba37439f2e11dc8d230be926156f76c4b21d20f16d35147361",
+      "bytes": 242388
+    },
+    {
+      "file": "candidates.jsonl",
+      "sha256": "8925940c42e27fe2677d4ce657bda7a07fbcd92ab1844258c851154dece70542",
+      "bytes": 2316533
+    },
+    {
+      "file": "puzzles.json",
+      "sha256": "b5dddbb5f8a310575c6da5a632ecefeddea39582941b164e17ccbab8dbdd21b4",
+      "bytes": 37844
+    }
+  ],
+  "implementations": [
+    {
+      "file": "scripts/benchmark-puzzle-proof.js",
+      "sha256": "d25db78d1aa1e6687cd77db3e152e89f762297dadae7fe566f30371676331775"
+    },
+    {
+      "file": "scripts/puzzles/mate-proof.js",
+      "sha256": "c6a9d36623a6c70d0f5ca623c3aa7100d8e6cd31da4e20711b8cb0b2c98cc569"
+    },
+    {
+      "file": "scripts/puzzles/mate-proof-optimized.js",
+      "sha256": "24769ef127bf1a889987aa51c2093b8ccd5330fe77f89f7de33d16200136c9bd"
+    },
+    {
+      "file": "dist/balance-rules.cjs",
+      "sha256": "5359a946df87f79d8fd84320ef016a04cf7012f67e27a8e154b392d265d579b1"
+    },
+    {
+      "file": "dist/rules-node.cjs",
+      "sha256": "94e2fcc1012b835c04afc4158906874f0ce28422bd38330fb9117bb565f343c3"
+    }
+  ],
+  "settings": {
+    "proofMs": 15000,
+    "proofNodes": 50000,
+    "minMoves": 3,
+    "maxMoves": 3
+  },
+  "selected": [
+    {
+      "id": "251b84461527290ff2076a8e35a86ca98860dab887d802b718bd4d3518fc010e",
+      "reason": "lowest recorded ambiguity cost",
+      "recorded": {
+        "goal": "mate",
+        "status": "ambiguous",
+        "nodes": 8697,
+        "elapsedMs": 19965,
+        "limits": {
+          "nodes": 500000,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "id": "c43bb095bf0b65c1e98d03b4198c9ffc5ca0eb011c7a6bcd536451a0b25c0c07",
+      "reason": "middle recorded ambiguity cost",
+      "recorded": {
+        "goal": "mate",
+        "status": "ambiguous",
+        "nodes": 59065,
+        "elapsedMs": 112009,
+        "limits": {
+          "nodes": 500000,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "id": "9f45b3385b33804d58f8b06ffa94dc511e9161666e6515e644c81bd2f320bab4",
+      "reason": "highest recorded ambiguity cost",
+      "recorded": {
+        "goal": "mate",
+        "status": "ambiguous",
+        "nodes": 213797,
+        "elapsedMs": 389308,
+        "limits": {
+          "nodes": 500000,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "id": "2ff0b975f87abe52828ff3d417963136395549a0d90cfb30ecd5cd96c276e233",
+      "reason": "lowest recorded proved-mate cost",
+      "recorded": {
+        "goal": "mate",
+        "status": "proved",
+        "nodes": 5839,
+        "elapsedMs": 14658,
+        "moves": 3,
+        "limits": {
+          "nodes": 500000,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "id": "654aa505765b4b379a026ee2866e73d52484f579bac44db4e0a1d003a9b686d3",
+      "reason": "recorded unresolved proof",
+      "recorded": {
+        "goal": "mate",
+        "status": "unproven",
+        "reason": "proof-node-limit",
+        "nodes": 500001,
+        "elapsedMs": 1332086,
+        "limits": {
+          "nodes": 500000,
+          "ms": 0
+        }
+      }
+    }
+  ],
+  "cases": [
+    {
+      "id": "251b84461527290ff2076a8e35a86ca98860dab887d802b718bd4d3518fc010e",
+      "selection": "lowest recorded ambiguity cost",
+      "source": {
+        "gameId": "mixed-12-20_open-d_b",
+        "ply": 90,
+        "kind": "recorded",
+        "profileHash": "b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0"
+      },
+      "results": {
+        "original": {
+          "status": "ambiguous",
+          "nodes": 8697,
+          "elapsedMs": 7097,
+          "wallMs": 7142.084859,
+          "ruleCalls": {
+            "boardCreations": 615,
+            "fen": 1524,
+            "turn": 400,
+            "moves": 410,
+            "push": 708,
+            "san": 7879,
+            "outcome": 712,
+            "dispose": 615
+          }
+        },
+        "optimized": {
+          "status": "ambiguous",
+          "ambiguity": {
+            "fen": "4R3/8/k7/1FP2p2/PP6/6P1/5P1P/3B2K1[] w - - 0 48",
+            "ply": 4,
+            "remainingPlies": 1,
+            "line": [
+              "g2g1",
+              "d8d1",
+              "f3d1",
+              "f6f5"
+            ],
+            "movesFromRoot": [
+              "g2g1",
+              "d8d1",
+              "f3d1",
+              "f6f5"
+            ],
+            "winningMoves": [
+              "e8a8",
+              "e8e6"
+            ]
+          },
+          "nodes": 1660,
+          "elapsedMs": 2565,
+          "metrics": {
+            "existenceQueries": 161,
+            "auditQueries": 5,
+            "cacheHits": 2,
+            "cacheStores": 155,
+            "boardCreations": 241,
+            "maxCacheEntries": 2048,
+            "cacheEntries": 155
+          },
+          "wallMs": 2585.537219,
+          "ruleCalls": {
+            "boardCreations": 241,
+            "fen": 826,
+            "turn": 161,
+            "moves": 171,
+            "push": 334,
+            "san": 1333,
+            "outcome": 337,
+            "dispose": 241
+          }
+        }
+      },
+      "agreement": "same conclusive result"
+    },
+    {
+      "id": "c43bb095bf0b65c1e98d03b4198c9ffc5ca0eb011c7a6bcd536451a0b25c0c07",
+      "selection": "middle recorded ambiguity cost",
+      "source": {
+        "gameId": "equal-8_start_w",
+        "ply": 89,
+        "kind": "recorded",
+        "profileHash": "b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0"
+      },
+      "results": {
+        "optimized": {
+          "status": "unproven",
+          "reason": "proof-time-limit",
+          "phase": "uniqueness",
+          "nodes": 20845,
+          "elapsedMs": 15006,
+          "metrics": {
+            "existenceQueries": 1216,
+            "auditQueries": 1,
+            "cacheHits": 1,
+            "cacheStores": 1210,
+            "boardCreations": 1248,
+            "maxCacheEntries": 2048,
+            "cacheEntries": 1210
+          },
+          "wallMs": 15027.223184999999,
+          "ruleCalls": {
+            "boardCreations": 1248,
+            "fen": 5008,
+            "turn": 1215,
+            "moves": 1243,
+            "push": 1340,
+            "san": 18416,
+            "outcome": 1343,
+            "dispose": 1248
+          }
+        },
+        "original": {
+          "status": "unproven",
+          "reason": "proof-time-limit",
+          "nodes": 22091,
+          "elapsedMs": 15000,
+          "wallMs": 15028.095716,
+          "ruleCalls": {
+            "boardCreations": 1293,
+            "fen": 3816,
+            "turn": 1206,
+            "moves": 1230,
+            "push": 1385,
+            "san": 19682,
+            "outcome": 1389,
+            "dispose": 1293
+          }
+        }
+      },
+      "agreement": "limited; no conclusive comparison"
+    },
+    {
+      "id": "9f45b3385b33804d58f8b06ffa94dc511e9161666e6515e644c81bd2f320bab4",
+      "selection": "highest recorded ambiguity cost",
+      "source": {
+        "gameId": "mixed-4-20_fianchetto_w",
+        "ply": 57,
+        "kind": "pv",
+        "profileHash": "b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0"
+      },
+      "results": {
+        "original": {
+          "status": "unproven",
+          "reason": "proof-time-limit",
+          "nodes": 15069,
+          "elapsedMs": 15011,
+          "wallMs": 15028.986336999995,
+          "ruleCalls": {
+            "boardCreations": 985,
+            "fen": 2191,
+            "turn": 553,
+            "moves": 592,
+            "push": 1045,
+            "san": 13981,
+            "outcome": 1048,
+            "dispose": 985
+          }
+        },
+        "optimized": {
+          "status": "unproven",
+          "reason": "proof-time-limit",
+          "phase": "existence",
+          "nodes": 15255,
+          "elapsedMs": 15000,
+          "metrics": {
+            "existenceQueries": 807,
+            "auditQueries": 0,
+            "cacheHits": 0,
+            "cacheStores": 796,
+            "boardCreations": 1169,
+            "maxCacheEntries": 2048,
+            "cacheEntries": 796
+          },
+          "wallMs": 15020.331368,
+          "ruleCalls": {
+            "boardCreations": 1169,
+            "fen": 3681,
+            "turn": 800,
+            "moves": 845,
+            "push": 1229,
+            "san": 13676,
+            "outcome": 1232,
+            "dispose": 1169
+          }
+        }
+      },
+      "agreement": "limited; no conclusive comparison"
+    },
+    {
+      "id": "2ff0b975f87abe52828ff3d417963136395549a0d90cfb30ecd5cd96c276e233",
+      "selection": "lowest recorded proved-mate cost",
+      "source": {
+        "gameId": "mixed-16-20_open-d_w",
+        "ply": 93,
+        "kind": "recorded",
+        "profileHash": "b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0"
+      },
+      "results": {
+        "optimized": {
+          "status": "proved",
+          "solution": {
+            "move": "e2e1",
+            "replies": [
+              {
+                "move": "g1h2",
+                "next": {
+                  "move": "d2f1",
+                  "replies": [
+                    {
+                      "move": "h2g1",
+                      "next": {
+                        "move": "f1f3",
+                        "replies": []
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "moves": 3,
+          "method": "bounded-and-or-existence-and-uniqueness-v1",
+          "allLegalDefenses": true,
+          "uniqueness": "one solver move mates within the remaining bound at every solver turn; slower wins outside the bound are not excluded",
+          "nodes": 5831,
+          "elapsedMs": 7560,
+          "metrics": {
+            "existenceQueries": 640,
+            "auditQueries": 5,
+            "cacheHits": 2,
+            "cacheStores": 638,
+            "boardCreations": 646,
+            "maxCacheEntries": 2048,
+            "cacheEntries": 638
+          },
+          "wallMs": 7584.1700830000045,
+          "ruleCalls": {
+            "boardCreations": 646,
+            "fen": 2684,
+            "turn": 644,
+            "moves": 664,
+            "push": 742,
+            "san": 4554,
+            "outcome": 745,
+            "dispose": 646
+          },
+          "certificateReplay": {
+            "moves": 3,
+            "leaves": 1,
+            "nodes": 3
+          }
+        },
+        "original": {
+          "status": "proved",
+          "solution": {
+            "move": "e2e1",
+            "replies": [
+              {
+                "move": "g1h2",
+                "next": {
+                  "move": "d2f1",
+                  "replies": [
+                    {
+                      "move": "h2g1",
+                      "next": {
+                        "move": "f1f3",
+                        "replies": []
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "moves": 3,
+          "nodes": 5839,
+          "elapsedMs": 7630,
+          "method": "exhaustive-bounded-mate",
+          "allLegalDefenses": true,
+          "uniqueness": "one solver move mates within the remaining bound at every solver turn; slower wins outside the bound are not excluded",
+          "wallMs": 7654.065176000004,
+          "ruleCalls": {
+            "boardCreations": 639,
+            "fen": 2027,
+            "turn": 639,
+            "moves": 659,
+            "push": 735,
+            "san": 4575,
+            "outcome": 739,
+            "dispose": 639
+          },
+          "certificateReplay": {
+            "moves": 3,
+            "leaves": 1,
+            "nodes": 3
+          }
+        }
+      },
+      "agreement": "same conclusive result"
+    },
+    {
+      "id": "654aa505765b4b379a026ee2866e73d52484f579bac44db4e0a1d003a9b686d3",
+      "selection": "recorded unresolved proof",
+      "source": {
+        "gameId": "mixed-8-20_e-d_w",
+        "ply": 51,
+        "kind": "pv",
+        "profileHash": "b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0"
+      },
+      "results": {
+        "original": {
+          "status": "unproven",
+          "reason": "proof-time-limit",
+          "nodes": 11106,
+          "elapsedMs": 15005,
+          "wallMs": 15025.185035000002,
+          "ruleCalls": {
+            "boardCreations": 1241,
+            "fen": 2524,
+            "turn": 575,
+            "moves": 633,
+            "push": 1295,
+            "san": 9909,
+            "outcome": 1298,
+            "dispose": 1241
+          }
+        },
+        "optimized": {
+          "status": "unproven",
+          "reason": "proof-time-limit",
+          "phase": "uniqueness",
+          "nodes": 12688,
+          "elapsedMs": 15000,
+          "metrics": {
+            "existenceQueries": 909,
+            "auditQueries": 1,
+            "cacheHits": 1,
+            "cacheStores": 881,
+            "boardCreations": 1270,
+            "maxCacheEntries": 2048,
+            "cacheEntries": 881
+          },
+          "wallMs": 15018.273317999992,
+          "ruleCalls": {
+            "boardCreations": 1270,
+            "fen": 4086,
+            "turn": 887,
+            "moves": 950,
+            "push": 1324,
+            "san": 10873,
+            "outcome": 1328,
+            "dispose": 1270
+          }
+        }
+      },
+      "agreement": "limited; no conclusive comparison"
+    }
+  ],
+  "stopped": false,
+  "scope": "This standalone diagnostic validates owner-bound study rows, pack profiles and complete per-candidate source prefixes. It does not revalidate the original collector terminal-game/runtime receipts or reuse cached native screening as proof. Existing PVs only order legal moves. Input hashes are checked before and after the comparison."
+}

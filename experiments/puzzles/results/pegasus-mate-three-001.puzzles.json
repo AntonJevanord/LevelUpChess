@@ -1,0 +1,854 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-puzzle-pack",
+  "profiles": {
+    "levelup-gated-aa42fefbdca54126f693": {
+      "schemaVersion": 1,
+      "variant": "levelup-gated-aa42fefbdca54126f693",
+      "hash": "b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0",
+      "registryHash": "ad27b20826980d0e847acb24a34b15d5746bf14253bbeade47823f0778ef56ae",
+      "registry": {
+        "schemaVersion": 1,
+        "definitions": [
+          {
+            "id": "bishop.blue@3",
+            "family": "bishop",
+            "level": 1,
+            "revision": 3,
+            "movement": "BsW",
+            "legacyType": "e",
+            "legacySlot": 4,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "bishop.orange@2",
+            "family": "bishop",
+            "level": 2,
+            "revision": 2,
+            "movement": "BvN",
+            "legacyType": "c",
+            "legacySlot": 2,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "bishop.purple@13",
+            "family": "bishop",
+            "level": 3,
+            "revision": 13,
+            "movement": "BsR2nsN",
+            "legacyType": "m",
+            "legacySlot": 22,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            }
+          },
+          {
+            "id": "king.grant-six-directional-slider@1",
+            "family": "king",
+            "level": 6,
+            "revision": 1,
+            "movement": "KfBbR",
+            "legacyType": "o",
+            "legacySlot": 11,
+            "placement": "reserve",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "king.roster-revision-selected-a-l1@1",
+            "family": "king",
+            "level": 1,
+            "revision": 1,
+            "movement": "FimfnD",
+            "legacyType": "a",
+            "legacySlot": 1,
+            "placement": "reserve",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "king.roster-revision-selected-h-l4@1",
+            "family": "king",
+            "level": 4,
+            "revision": 1,
+            "movement": "bhNfK2",
+            "legacyType": "h",
+            "legacySlot": 7,
+            "placement": "reserve",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "knight.level3-nad@1",
+            "family": "knight",
+            "level": 3,
+            "revision": 1,
+            "movement": "NAD",
+            "legacyType": "f",
+            "legacySlot": 5,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "knight.nightrider-level2@1",
+            "family": "knight",
+            "level": 2,
+            "revision": 1,
+            "movement": "N0",
+            "legacyType": "d",
+            "legacySlot": 3,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "knight.wazzap@1",
+            "family": "knight",
+            "level": 1,
+            "revision": 1,
+            "movement": "NW",
+            "legacyType": "a",
+            "legacySlot": 1,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "pawn.blue@5",
+            "family": "pawn",
+            "level": 1,
+            "revision": 5,
+            "movement": "fmW2fceF2",
+            "legacyType": "e",
+            "legacySlot": 4,
+            "placement": "replace",
+            "roles": {
+              "pawn": true,
+              "castlingRook": false,
+              "enPassant": true
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "pawn.purple@13",
+            "family": "pawn",
+            "level": 3,
+            "revision": 13,
+            "movement": "mRcfB",
+            "legacyType": "d",
+            "legacySlot": 3,
+            "placement": "replace",
+            "roles": {
+              "pawn": true,
+              "castlingRook": false,
+              "enPassant": true
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "pawn.rank-current@1",
+            "family": "pawn",
+            "level": 2,
+            "revision": 1,
+            "movement": "ifmnDmfWfceFsR",
+            "legacyType": "a",
+            "legacySlot": 1,
+            "placement": "replace",
+            "roles": {
+              "pawn": true,
+              "castlingRook": false,
+              "enPassant": true
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "queen.level1-wide-forward-knight@1",
+            "family": "queen",
+            "level": 1,
+            "revision": 1,
+            "movement": "QfsN",
+            "legacyType": "a",
+            "legacySlot": 1,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "queen.level2-side-knight-side-dabbaba-alfil@1",
+            "family": "queen",
+            "level": 2,
+            "revision": 1,
+            "movement": "QsDsNA",
+            "legacyType": "c",
+            "legacySlot": 2,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "queen.purple@1",
+            "family": "queen",
+            "level": 3,
+            "revision": 1,
+            "movement": "QN",
+            "legacyType": "u",
+            "legacySlot": 8,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            }
+          },
+          {
+            "id": "rook.blue@3",
+            "family": "rook",
+            "level": 1,
+            "revision": 3,
+            "movement": "RceF",
+            "legacyType": "e",
+            "legacySlot": 4,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": true,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "rook.orange@2",
+            "family": "rook",
+            "level": 2,
+            "revision": 2,
+            "movement": "RmFmDmAmHmGmNmCmZ",
+            "legacyType": "c",
+            "legacySlot": 2,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": true,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "rook.purple@10",
+            "family": "rook",
+            "level": 3,
+            "revision": 10,
+            "movement": "RfB",
+            "legacyType": "x",
+            "legacySlot": 18,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": true,
+              "enPassant": false
+            }
+          }
+        ],
+        "allocations": [
+          {
+            "id": "bishop.blue@3",
+            "letter": "e",
+            "slot": 4
+          },
+          {
+            "id": "bishop.orange@2",
+            "letter": "c",
+            "slot": 2
+          },
+          {
+            "id": "bishop.purple@13",
+            "letter": "m",
+            "slot": 22
+          },
+          {
+            "id": "king.grant-six-directional-slider@1",
+            "letter": "o",
+            "slot": 11
+          },
+          {
+            "id": "king.roster-revision-selected-a-l1@1",
+            "letter": "a",
+            "slot": 1
+          },
+          {
+            "id": "king.roster-revision-selected-h-l4@1",
+            "letter": "h",
+            "slot": 7
+          },
+          {
+            "id": "knight.level3-nad@1",
+            "letter": "f",
+            "slot": 5
+          },
+          {
+            "id": "knight.nightrider-level2@1",
+            "letter": "d",
+            "slot": 3
+          },
+          {
+            "id": "knight.wazzap@1",
+            "letter": "g",
+            "slot": 6
+          },
+          {
+            "id": "pawn.blue@5",
+            "letter": "i",
+            "slot": 9
+          },
+          {
+            "id": "pawn.purple@13",
+            "letter": "j",
+            "slot": 10
+          },
+          {
+            "id": "pawn.rank-current@1",
+            "letter": "l",
+            "slot": 12
+          },
+          {
+            "id": "queen.level1-wide-forward-knight@1",
+            "letter": "s",
+            "slot": 13
+          },
+          {
+            "id": "queen.level2-side-knight-side-dabbaba-alfil@1",
+            "letter": "t",
+            "slot": 14
+          },
+          {
+            "id": "queen.purple@1",
+            "letter": "u",
+            "slot": 8
+          },
+          {
+            "id": "rook.blue@3",
+            "letter": "v",
+            "slot": 15
+          },
+          {
+            "id": "rook.orange@2",
+            "letter": "w",
+            "slot": 16
+          },
+          {
+            "id": "rook.purple@10",
+            "letter": "x",
+            "slot": 18
+          }
+        ],
+        "hash": "ad27b20826980d0e847acb24a34b15d5746bf14253bbeade47823f0778ef56ae"
+      },
+      "config": "# Dynamic experiment profile. Meanings belong to the archived registry.\n[levelup-gated-aa42fefbdca54126f693:chess]\ncustomPiece1 = a:FimfnD\ncustomPiece2 = c:BvN\ncustomPiece3 = d:N0\ncustomPiece4 = e:BsW\ncustomPiece5 = f:NAD\ncustomPiece6 = g:NW\ncustomPiece7 = h:bhNfK2\ncustomPiece8 = u:QN\ncustomPiece9 = i:fmW2fceF2\ncustomPiece10 = j:mRcfB\ncustomPiece11 = o:KfBbR\ncustomPiece12 = l:ifmnDmfWfceFsR\ncustomPiece13 = s:QfsN\ncustomPiece14 = t:QsDsNA\ncustomPiece15 = v:RceF\ncustomPiece16 = w:RmFmDmAmHmGmNmCmZ\ncustomPiece18 = x:RfB\ncustomPiece22 = m:BsR2nsN\npieceValueMg = e:1277 c:1506 m:1858 o:1722 a:373 h:717 f:1663 d:1203 g:984 i:189 j:762 l:773 s:2771 t:3738 u:3738 v:1584 w:1904 x:1904\npieceValueEg = e:1252 c:1506 m:1903 o:1816 a:416 h:772 f:1877 d:1352 g:1105 i:206 j:808 l:808 s:2833 t:4155 u:3875 v:1636 w:1959 x:1932\npieceToCharTable = -\ncastlingRookPiece = rvwx\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\npawnTypes = pijl\nenPassantTypes = pijl\npromotionPieceTypes = nbrq\n# Finite nonroyal Seirawan grants: optional same-turn gates; captures disappear.\ntwoBoards = false\npieceDrops = false\ncapturesToHand = false\nmustDrop = false\ndropChecks = false\ndropRegionWhite = *1\ndropRegionBlack = *8\nstartFen = rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1\n\n# Checking gates are legal; dropChecks=false affects standalone drops only.\ngating = true\nseirawanGating = true\n"
+    }
+  },
+  "puzzles": [
+    {
+      "id": "mined-3d2a1aa458d89577b6bef5de",
+      "title": "Mate in 3",
+      "variant": "levelup-gated-aa42fefbdca54126f693",
+      "initialFen": "rfbqkbfr/pppppppp/8/8/8/8/PPPPPPPP/RFBQKBFR[] w KQkq - 0 1",
+      "initialMoves": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "c7c6",
+        "h2h3",
+        "e7e6",
+        "b1d2",
+        "b8d7",
+        "e2e4",
+        "g7g6",
+        "f1d3",
+        "f8h6",
+        "d2b3",
+        "d5e4",
+        "d3e4",
+        "h6c1",
+        "d1c1",
+        "g8e7",
+        "e1g1",
+        "e8g8",
+        "f3h4",
+        "e7f5",
+        "h4f4",
+        "f5h4",
+        "f4h4",
+        "d8h4",
+        "e4f3",
+        "d7f6",
+        "c1e3",
+        "h4h6",
+        "e3h6",
+        "f6h6",
+        "f1d1",
+        "h6f6",
+        "c2c3",
+        "f8d8",
+        "b3c5",
+        "a7a5",
+        "d1d2",
+        "a5a4",
+        "d2e2",
+        "f6d6",
+        "c5a3",
+        "g8h8",
+        "a1d1",
+        "c8d7",
+        "d1c1",
+        "b7b6",
+        "c1d1",
+        "h8g7",
+        "c3c4",
+        "b6b5",
+        "d4d5",
+        "e6d5",
+        "c4d5",
+        "c6d5",
+        "d1d5",
+        "d6f6",
+        "a3c5",
+        "d7e6",
+        "d5d3",
+        "a8c8",
+        "c5e5",
+        "g7f8",
+        "d3c3",
+        "e6a2",
+        "e2e1",
+        "b5b4",
+        "c3d3",
+        "d8e8",
+        "e5g3",
+        "a2c4",
+        "e1e8",
+        "c8e8",
+        "d3d1",
+        "c4b3",
+        "d1d2",
+        "h7h5",
+        "f3d1",
+        "f6f4",
+        "d1b3",
+        "f4d2",
+        "b3a4",
+        "h5h4",
+        "g3f1",
+        "e8e1",
+        "a4b5",
+        "d2b2",
+        "b5e2",
+        "e1e2",
+        "f1f3",
+        "b2d2",
+        "f3h4"
+      ],
+      "fen": "5k2/5p2/6p1/8/1p5F/7P/3frPP1/6K1[] b - - 0 47",
+      "solverColor": "b",
+      "goal": {
+        "type": "mate",
+        "moves": 3
+      },
+      "solution": {
+        "move": "e2e1",
+        "replies": [
+          {
+            "move": "g1h2",
+            "next": {
+              "move": "d2f1",
+              "replies": [
+                {
+                  "move": "h2g1",
+                  "next": {
+                    "move": "f1f3",
+                    "replies": []
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "provenance": {
+        "kind": "panel",
+        "runId": "fedc5715-07a7-46a8-9c09-2b6c85289cb6",
+        "stageKey": "full-family",
+        "cohort": "puzzle-only-full-family",
+        "gameId": "mixed-16-20_open-d_w",
+        "attempt": 1,
+        "ply": 93,
+        "sourceProfileHash": "b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0",
+        "sourceRegistryHash": "ad27b20826980d0e847acb24a34b15d5746bf14253bbeade47823f0778ef56ae",
+        "sourceEngineSha256": "848ad74c3fbc2684e57b42c581ee94e93e5ed832fb536846a37f9dddebbb8b16",
+        "analysisEngineSha256": "848ad74c3fbc2684e57b42c581ee94e93e5ed832fb536846a37f9dddebbb8b16",
+        "searchNodes": 320000,
+        "proof": {
+          "status": "proved",
+          "solution": {
+            "move": "e2e1",
+            "replies": [
+              {
+                "move": "g1h2",
+                "next": {
+                  "move": "d2f1",
+                  "replies": [
+                    {
+                      "move": "h2g1",
+                      "next": {
+                        "move": "f1f3",
+                        "replies": []
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "moves": 3,
+          "nodes": 5839,
+          "elapsedMs": 15038,
+          "method": "exhaustive-bounded-mate",
+          "allLegalDefenses": true,
+          "uniqueness": "one solver move mates within the remaining bound at every solver turn; slower wins outside the bound are not excluded"
+        },
+        "openingId": "open-d"
+      },
+      "pieces": {
+        "present": [
+          "king",
+          "knight.level3-nad@1",
+          "pawn",
+          "rook"
+        ],
+        "moved": [
+          "king",
+          "knight.level3-nad@1",
+          "rook"
+        ],
+        "involved": [
+          "king",
+          "knight.level3-nad@1",
+          "pawn",
+          "rook"
+        ],
+        "stationary": [
+          "pawn"
+        ],
+        "method": "mate-tree-effects",
+        "effects": [
+          {
+            "id": "pawn",
+            "square": "f2",
+            "reason": "Removing this stationary unit changes the mating tree or its legal defenses."
+          },
+          {
+            "id": "pawn",
+            "square": "g2",
+            "reason": "Removing this stationary unit changes the mating tree or its legal defenses."
+          }
+        ]
+      },
+      "relevance": {
+        "schemaVersion": 1,
+        "method": "ordinary-movement-counterfactual-v1",
+        "historyPolicy": "Compare movement at the puzzle root with unchanged pieces, colors, pockets, castling/en-passant rights and halfmove clock. The upgraded-only pre-root move sequence is not replayed under ordinary movement; any repeated pre-root position makes the comparison inconclusive.",
+        "sourceProfileHash": "b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0",
+        "alteredIds": [
+          "knight.level3-nad@1"
+        ],
+        "changes": [
+          {
+            "id": "knight.level3-nad@1",
+            "letter": "f",
+            "family": "knight",
+            "from": "NAD",
+            "to": "N"
+          }
+        ],
+        "baselineProfileHash": "0c5972fd2eba477367bf4f707694d8bbd985f4effcd9d7d8a4b5d7925a21d977",
+        "reservePolicy": "Custom king-family grants become nonroyal king-step pieces; the ordinary royal king is unchanged.",
+        "rulesImplementation": {
+          "package": "ffish-es6",
+          "version": "0.7.10",
+          "moduleSha256": "7816fc7f51614cb5b6128dc5173d0343b60dfc4e80583bb761e3a916f53d21ad",
+          "wasmSha256": "260b052e0b63150528c947c666675912be45126e227a07edce34360b39bf6483"
+        },
+        "classification": "exclusive",
+        "reason": "ordinary-goal-exhaustively-refuted",
+        "proof": {
+          "status": "no-forced-mate",
+          "nodes": 5752,
+          "elapsedMs": 8875
+        }
+      }
+    },
+    {
+      "id": "mined-86c4465bcafcffec199ca73c",
+      "title": "Mate in 3",
+      "variant": "levelup-gated-aa42fefbdca54126f693",
+      "initialFen": "rfbqkbfr/pppppppp/8/8/8/8/PPPPPPPP/RFBQKBFR[] w KQkq - 0 1",
+      "initialMoves": [
+        "g2g3",
+        "g7g6",
+        "b2b3",
+        "f8g7",
+        "d2d4",
+        "c7c5",
+        "c1b2",
+        "g8e6",
+        "g1f3",
+        "b7b5",
+        "d4d5",
+        "g7b2",
+        "d5e6",
+        "d7e6",
+        "f3d3",
+        "b2a1",
+        "f1g2",
+        "c5c4",
+        "d3f4",
+        "c4b3",
+        "b1b3",
+        "a1c3",
+        "e1f1",
+        "e6e5",
+        "d1d8",
+        "b8d8",
+        "f4d5",
+        "c8e6",
+        "d5c3",
+        "e6b3",
+        "g2a8",
+        "b3c4",
+        "c3e5",
+        "f7f6",
+        "e5c7",
+        "e8f7",
+        "h2h4",
+        "d8b6",
+        "a8e4",
+        "f6f5",
+        "e4c6",
+        "h8d8",
+        "c6b5",
+        "c4b5",
+        "c7b5",
+        "b6c4",
+        "h1h2",
+        "d8d1",
+        "f1g2",
+        "c4e2",
+        "g2f3",
+        "e2g4",
+        "h2h3",
+        "e7e5",
+        "b5b3",
+        "e5e4",
+        "f3f4",
+        "g4f2",
+        "f4e3"
+      ],
+      "fen": "8/p4k1p/6p1/5p2/4p2P/1F2K1PR/P1P2f2/3r4[] b - - 1 30",
+      "solverColor": "b",
+      "goal": {
+        "type": "mate",
+        "moves": 3
+      },
+      "solution": {
+        "move": "f2g4",
+        "replies": [
+          {
+            "move": "e3f4",
+            "next": {
+              "move": "d1f1",
+              "replies": [
+                {
+                  "move": "f4g5",
+                  "next": {
+                    "move": "h7h6",
+                    "replies": []
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "provenance": {
+        "kind": "panel",
+        "runId": "fedc5715-07a7-46a8-9c09-2b6c85289cb6",
+        "stageKey": "full-family",
+        "cohort": "puzzle-only-full-family",
+        "gameId": "mixed-8-20_fianchetto_w",
+        "attempt": 1,
+        "ply": 59,
+        "sourceProfileHash": "b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0",
+        "sourceRegistryHash": "ad27b20826980d0e847acb24a34b15d5746bf14253bbeade47823f0778ef56ae",
+        "sourceEngineSha256": "848ad74c3fbc2684e57b42c581ee94e93e5ed832fb536846a37f9dddebbb8b16",
+        "analysisEngineSha256": "848ad74c3fbc2684e57b42c581ee94e93e5ed832fb536846a37f9dddebbb8b16",
+        "searchNodes": 320000,
+        "proof": {
+          "status": "proved",
+          "solution": {
+            "move": "f2g4",
+            "replies": [
+              {
+                "move": "e3f4",
+                "next": {
+                  "move": "d1f1",
+                  "replies": [
+                    {
+                      "move": "f4g5",
+                      "next": {
+                        "move": "h7h6",
+                        "replies": []
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "moves": 3,
+          "nodes": 18634,
+          "elapsedMs": 55271,
+          "method": "exhaustive-bounded-mate",
+          "allLegalDefenses": true,
+          "uniqueness": "one solver move mates within the remaining bound at every solver turn; slower wins outside the bound are not excluded"
+        },
+        "openingId": "fianchetto",
+        "continuation": {
+          "kind": "engine-principal-variation",
+          "parentCandidateId": "20959b82ec58f9913fea1717659f659a55fc6b0498a97c43f5157223a8967b41",
+          "sourcePly": 57,
+          "pvPrefix": [
+            "g4f2",
+            "f4e3"
+          ]
+        }
+      },
+      "pieces": {
+        "present": [
+          "king",
+          "knight.level3-nad@1",
+          "pawn",
+          "rook"
+        ],
+        "moved": [
+          "king",
+          "knight.level3-nad@1",
+          "pawn",
+          "rook"
+        ],
+        "involved": [
+          "king",
+          "knight.level3-nad@1",
+          "pawn",
+          "rook"
+        ],
+        "stationary": [],
+        "method": "mate-tree-effects",
+        "effects": []
+      },
+      "relevance": {
+        "schemaVersion": 1,
+        "method": "ordinary-movement-counterfactual-v1",
+        "historyPolicy": "Compare movement at the puzzle root with unchanged pieces, colors, pockets, castling/en-passant rights and halfmove clock. The upgraded-only pre-root move sequence is not replayed under ordinary movement; any repeated pre-root position makes the comparison inconclusive.",
+        "sourceProfileHash": "b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0",
+        "alteredIds": [
+          "knight.level3-nad@1"
+        ],
+        "changes": [
+          {
+            "id": "knight.level3-nad@1",
+            "letter": "f",
+            "family": "knight",
+            "from": "NAD",
+            "to": "N"
+          }
+        ],
+        "baselineProfileHash": "0c5972fd2eba477367bf4f707694d8bbd985f4effcd9d7d8a4b5d7925a21d977",
+        "reservePolicy": "Custom king-family grants become nonroyal king-step pieces; the ordinary royal king is unchanged.",
+        "rulesImplementation": {
+          "package": "ffish-es6",
+          "version": "0.7.10",
+          "moduleSha256": "7816fc7f51614cb5b6128dc5173d0343b60dfc4e80583bb761e3a916f53d21ad",
+          "wasmSha256": "260b052e0b63150528c947c666675912be45126e227a07edce34360b39bf6483"
+        },
+        "classification": "exclusive",
+        "reason": "ordinary-goal-exhaustively-refuted",
+        "proof": {
+          "status": "no-forced-mate",
+          "nodes": 20169,
+          "elapsedMs": 23429
+        }
+      }
+    }
+  ],
+  "mining": {
+    "requestedVariantShare": 90,
+    "actualVariantShare": 100,
+    "selected": {
+      "exclusive": 2,
+      "ordinary": 0
+    },
+    "available": {
+      "exclusive": 2,
+      "ordinary": 0
+    },
+    "target": 30,
+    "experiment": "frozen-roots-and-bounded-pv",
+    "familyCap": 1
+  }
+}

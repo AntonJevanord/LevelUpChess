@@ -1,0 +1,2165 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-pegasus-mate-three-budget-comparison-001",
+  "reviewedOn": "2026-12-04",
+  "sourceManifests": [
+    {
+      "file": "pegasus-mate-three-001.sources.json",
+      "sha256": "0eeb645b95211900a96dda896419a675d8bcc95e0a12f3e8f61f84c6fe19d792"
+    },
+    {
+      "file": "pegasus-mate-three-node-only-001.sources.json",
+      "sha256": "cba8a66d56ec1638ef0d957d0a672b04070ab72a4829057801084584057c58c0"
+    }
+  ],
+  "matching": {
+    "sameCandidateIdsInOrder": true,
+    "recordedRoots": 1200,
+    "pvNominations": 27,
+    "sameProvenanceAndScreens": true,
+    "sameIdentityInputs": true,
+    "sameNominationsBytes": true,
+    "onlyChangedSetting": {
+      "proofMs": {
+        "before": 60000,
+        "after": 0
+      }
+    },
+    "interpretation": "The proof cap is the only changed declaration. Wall times are observations on an uncontrolled host, not an isolated machine-speed benchmark."
+  },
+  "runs": [
+    {
+      "prefix": "pegasus-mate-three-001",
+      "ownerHash": "a9a0325dbd5d55d3409025ef72468fe8936f0753e7288ea831be19ec2d9580c3",
+      "runId": "a3d36272-c098-46c7-93a3-90c4702d2d5e",
+      "settings": {
+        "minMoves": 3,
+        "maxMoves": 3,
+        "goals": [
+          "mate"
+        ],
+        "screeningNodes": 320000,
+        "proofNodes": 500000,
+        "proofMs": 60000,
+        "variantShare": 90
+      },
+      "phases": {
+        "recorded": {
+          "examined": 1200,
+          "proofs": 45,
+          "verified": 1,
+          "outcomes": {
+            "ambiguous": 4,
+            "proof-time-limit": 9,
+            "proved": 1,
+            "too-short": 31
+          },
+          "visits": 472980,
+          "elapsedMs": 685127
+        },
+        "pv": {
+          "examined": 27,
+          "proofs": 27,
+          "verified": 1,
+          "outcomes": {
+            "ambiguous": 8,
+            "proof-time-limit": 18,
+            "proved": 1
+          },
+          "visits": 852039,
+          "elapsedMs": 1357808
+        }
+      },
+      "costByOutcome": {
+        "ambiguous": {
+          "count": 12,
+          "visits": 228429,
+          "elapsedMs": 314385
+        },
+        "proof-time-limit": {
+          "count": 27,
+          "visits": 1041541,
+          "elapsedMs": 1620570
+        },
+        "proved": {
+          "count": 2,
+          "visits": 24473,
+          "elapsedMs": 70309
+        },
+        "too-short": {
+          "count": 31,
+          "visits": 30576,
+          "elapsedMs": 37671
+        }
+      },
+      "mainVisits": 1325019,
+      "mainElapsedMs": 2042935,
+      "relevanceVisits": 25921,
+      "relevanceElapsedMs": 32304,
+      "bank": {
+        "count": 2,
+        "relevance": {
+          "exclusive": 2
+        },
+        "ids": [
+          "mined-3d2a1aa458d89577b6bef5de",
+          "mined-86c4465bcafcffec199ca73c"
+        ]
+      },
+      "exported": {
+        "count": 2,
+        "relevance": {
+          "exclusive": 2
+        },
+        "ids": [
+          "mined-3d2a1aa458d89577b6bef5de",
+          "mined-86c4465bcafcffec199ca73c"
+        ]
+      },
+      "practice": {
+        "summary": {
+          "attempts": 2,
+          "solved": 2,
+          "cleanSolved": 2,
+          "hints": 0,
+          "wrongMoves": 0,
+          "skipped": 0,
+          "revealed": 0,
+          "elapsedMs": 149999
+        },
+        "attemptCount": 2,
+        "previousRuns": 0,
+        "wallElapsedMs": 155765,
+        "attempts": [
+          {
+            "label": "1a",
+            "puzzleId": "mined-3d2a1aa458d89577b6bef5de",
+            "outcome": "solved",
+            "elapsedMs": 15779,
+            "hints": 0,
+            "wrongMoves": 0,
+            "seenInRecordedRuns": false,
+            "sameGameSeenInRecordedRuns": false
+          },
+          {
+            "label": "2a",
+            "puzzleId": "mined-86c4465bcafcffec199ca73c",
+            "outcome": "solved",
+            "elapsedMs": 134220,
+            "hints": 0,
+            "wrongMoves": 0,
+            "seenInRecordedRuns": false,
+            "sameGameSeenInRecordedRuns": false
+          }
+        ],
+        "interpretation": "These are recorded outcomes, not a calibrated human difficulty sample. Logger familiarity covers only recorded runs; prior human exposure is unknown unless explicitly reported. Prior-pack overlap is not inferred to be a first encounter."
+      }
+    },
+    {
+      "prefix": "pegasus-mate-three-node-only-001",
+      "ownerHash": "9e965fa88403c271cdf38ab2b81547daba843d5c764be685f26252956b9e945c",
+      "runId": "307955ab-6c2f-4f19-a576-6b3f61e42d45",
+      "settings": {
+        "minMoves": 3,
+        "maxMoves": 3,
+        "goals": [
+          "mate"
+        ],
+        "screeningNodes": 320000,
+        "proofNodes": 500000,
+        "proofMs": 0,
+        "variantShare": 90
+      },
+      "phases": {
+        "recorded": {
+          "examined": 1200,
+          "proofs": 45,
+          "verified": 2,
+          "outcomes": {
+            "ambiguous": 12,
+            "proved": 2,
+            "too-short": 31
+          },
+          "visits": 882799,
+          "elapsedMs": 1531003
+        },
+        "pv": {
+          "examined": 27,
+          "proofs": 27,
+          "verified": 4,
+          "outcomes": {
+            "ambiguous": 22,
+            "proof-node-limit": 1,
+            "proved": 4
+          },
+          "visits": 2575414,
+          "elapsedMs": 5385010
+        }
+      },
+      "costByOutcome": {
+        "ambiguous": {
+          "count": 34,
+          "visits": 2557422,
+          "elapsedMs": 4771900
+        },
+        "proof-node-limit": {
+          "count": 1,
+          "visits": 500001,
+          "elapsedMs": 1332086
+        },
+        "proved": {
+          "count": 6,
+          "visits": 370214,
+          "elapsedMs": 755996
+        },
+        "too-short": {
+          "count": 31,
+          "visits": 30576,
+          "elapsedMs": 56031
+        }
+      },
+      "mainVisits": 3458213,
+      "mainElapsedMs": 6916013,
+      "relevanceVisits": 79851,
+      "relevanceElapsedMs": 122654,
+      "bank": {
+        "count": 6,
+        "relevance": {
+          "exclusive": 4,
+          "ordinary": 2
+        },
+        "ids": [
+          "mined-d1048238acafad2804561984",
+          "mined-3d2a1aa458d89577b6bef5de",
+          "mined-253014211aa2b43a8163f0c5",
+          "mined-86c4465bcafcffec199ca73c",
+          "mined-4c5fa855a8ed46ad458e1216",
+          "mined-43f35780313c43cd829ef7bf"
+        ]
+      },
+      "exported": {
+        "count": 4,
+        "relevance": {
+          "exclusive": 4
+        },
+        "ids": [
+          "mined-3d2a1aa458d89577b6bef5de",
+          "mined-253014211aa2b43a8163f0c5",
+          "mined-86c4465bcafcffec199ca73c",
+          "mined-43f35780313c43cd829ef7bf"
+        ]
+      },
+      "practice": {
+        "summary": {
+          "attempts": 4,
+          "solved": 4,
+          "cleanSolved": 3,
+          "hints": 1,
+          "wrongMoves": 2,
+          "skipped": 0,
+          "revealed": 0,
+          "elapsedMs": 169919
+        },
+        "attemptCount": 4,
+        "previousRuns": 0,
+        "wallElapsedMs": 182268,
+        "attempts": [
+          {
+            "label": "1a",
+            "puzzleId": "mined-3d2a1aa458d89577b6bef5de",
+            "outcome": "solved",
+            "elapsedMs": 7414,
+            "hints": 0,
+            "wrongMoves": 0,
+            "seenInRecordedRuns": false,
+            "sameGameSeenInRecordedRuns": false
+          },
+          {
+            "label": "2a",
+            "puzzleId": "mined-253014211aa2b43a8163f0c5",
+            "outcome": "solved",
+            "elapsedMs": 12460,
+            "hints": 0,
+            "wrongMoves": 0,
+            "seenInRecordedRuns": false,
+            "sameGameSeenInRecordedRuns": false
+          },
+          {
+            "label": "3a",
+            "puzzleId": "mined-86c4465bcafcffec199ca73c",
+            "outcome": "solved",
+            "elapsedMs": 21199,
+            "hints": 0,
+            "wrongMoves": 0,
+            "seenInRecordedRuns": false,
+            "sameGameSeenInRecordedRuns": false
+          },
+          {
+            "label": "4a",
+            "puzzleId": "mined-43f35780313c43cd829ef7bf",
+            "outcome": "solved",
+            "elapsedMs": 128846,
+            "hints": 1,
+            "wrongMoves": 2,
+            "seenInRecordedRuns": false,
+            "sameGameSeenInRecordedRuns": false
+          }
+        ],
+        "interpretation": "These are recorded outcomes, not a calibrated human difficulty sample. Logger familiarity covers only recorded runs; prior human exposure is unknown unless explicitly reported. Prior-pack overlap is not inferred to be a first encounter."
+      }
+    }
+  ],
+  "transitions": [
+    {
+      "candidateId": "363c7ec42b871b46ef58ed224a79c45948563f87cea92e95a8aaa50669df3597",
+      "kind": "recorded",
+      "gameId": "equal-4_open-e_w",
+      "ply": 47,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 55107,
+        "elapsedMs": 60082
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 151967,
+        "elapsedMs": 239627
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "4a9ff94f119fcd060806d5f9bae1277aedf164bd232d4ea95e25437e4f55d7c1",
+      "kind": "recorded",
+      "gameId": "equal-4_quiet-e_w",
+      "ply": 65,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 40326,
+        "elapsedMs": 60009
+      },
+      "after": {
+        "status": "proved",
+        "visits": 54038,
+        "elapsedMs": 113690
+      },
+      "puzzleId": "mined-d1048238acafad2804561984",
+      "relevance": "ordinary"
+    },
+    {
+      "candidateId": "c43bb095bf0b65c1e98d03b4198c9ffc5ca0eb011c7a6bcd536451a0b25c0c07",
+      "kind": "recorded",
+      "gameId": "equal-8_start_w",
+      "ply": 89,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 42294,
+        "elapsedMs": 60004
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 59065,
+        "elapsedMs": 112009
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "52f7fa2c8ee6a75eeb26dff5ea08779b49a2304116b37f22721af6fc9de35f53",
+      "kind": "recorded",
+      "gameId": "mixed-12-20_open-d_w",
+      "ply": 55,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 47970,
+        "elapsedMs": 60006
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 201692,
+        "elapsedMs": 365633
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "843e14dbf9aa903fbccd8c3b94afbd05640ce51228418a49c7f4798f46d6a7d2",
+      "kind": "recorded",
+      "gameId": "mixed-12-20_fianchetto_b",
+      "ply": 102,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 50909,
+        "elapsedMs": 60000
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 78330,
+        "elapsedMs": 129136
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "759a4a109923304193b352398106224e7e2c9ec280451cb3321e77c893fef465",
+      "kind": "recorded",
+      "gameId": "mixed-4-20_e-d_w",
+      "ply": 59,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 32290,
+        "elapsedMs": 60053
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 85427,
+        "elapsedMs": 130436
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "4565a6d71276c887994be3a9eb314b46038da7d730b2393b58d85387491c88a6",
+      "kind": "recorded",
+      "gameId": "equal-12_start_w",
+      "ply": 301,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 3481,
+        "elapsedMs": 60207
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 9042,
+        "elapsedMs": 13171
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "7c1177b81aa23517732bd34fb3d1fe4783045371c78882a7aff77d94269b8c95",
+      "kind": "recorded",
+      "gameId": "mixed-4-20_open-e_b",
+      "ply": 64,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 43838,
+        "elapsedMs": 60002
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 85245,
+        "elapsedMs": 124761
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "4f38eb8bdd241e565c917529334eaf5216fdcb7246b0b12617fc791de2e7a5f8",
+      "kind": "recorded",
+      "gameId": "equal-20_open-d_w",
+      "ply": 101,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 42342,
+        "elapsedMs": 60006
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 43570,
+        "elapsedMs": 95441
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "8bc267806e53879524a77de678b4c69f5eff9cc6afba58f1da9e1529ce29b701",
+      "kind": "pv",
+      "gameId": "equal-4_d-e_w",
+      "ply": 64,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 41164,
+        "elapsedMs": 60029
+      },
+      "after": {
+        "status": "proved",
+        "visits": 58084,
+        "elapsedMs": 140841
+      },
+      "puzzleId": "mined-253014211aa2b43a8163f0c5",
+      "relevance": "exclusive"
+    },
+    {
+      "candidateId": "562ca3303a87481341feedaebef93d8c40b6ff1631cd3b174cf8aa123896b977",
+      "kind": "pv",
+      "gameId": "mixed-4-20_d-e_b",
+      "ply": 58,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 26677,
+        "elapsedMs": 60017
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 35413,
+        "elapsedMs": 68433
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "67a16a9f4b717b0d7ad67e194fc4761e5d20e99e34ec5f9c724146b7f005558a",
+      "kind": "pv",
+      "gameId": "mixed-8-20_open-c_b",
+      "ply": 72,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 48080,
+        "elapsedMs": 60010
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 89403,
+        "elapsedMs": 178637
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "7c1276116cc71d663c0439c6b607e2c4ac938c71344f925440115921da2f619f",
+      "kind": "pv",
+      "gameId": "mixed-4-20_quiet-e_w",
+      "ply": 77,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 63028,
+        "elapsedMs": 60000
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 150644,
+        "elapsedMs": 220555
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "aa0657fe8e33579f3b493869926f0456869d1e80b6ace70750912cf0f1038aed",
+      "kind": "pv",
+      "gameId": "mixed-16-20_open-c_b",
+      "ply": 70,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 50327,
+        "elapsedMs": 60009
+      },
+      "after": {
+        "status": "proved",
+        "visits": 166751,
+        "elapsedMs": 310247
+      },
+      "puzzleId": "mined-4c5fa855a8ed46ad458e1216",
+      "relevance": "ordinary"
+    },
+    {
+      "candidateId": "a7b9914c39271d00752ad8ac02f26ab5f341e57ad10ef4767e7c3c4ae6fde720",
+      "kind": "pv",
+      "gameId": "mixed-12-20_e-d_b",
+      "ply": 84,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 37098,
+        "elapsedMs": 60007
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 75467,
+        "elapsedMs": 154378
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "777538cf6b7edb527eaeee34ac0773abf1c15bc1db255cfd729d608f085cb142",
+      "kind": "pv",
+      "gameId": "mixed-12-20_open-d_w",
+      "ply": 57,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 38430,
+        "elapsedMs": 60008
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 54746,
+        "elapsedMs": 99889
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "6ba97519cfc56f5703836d9c51db1a160f1d3823e40d6b249692fd48d194110c",
+      "kind": "pv",
+      "gameId": "mixed-16-20_quiet-e_w",
+      "ply": 51,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 19716,
+        "elapsedMs": 60016
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 133781,
+        "elapsedMs": 459487
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "5f95f02b6a6f0a494ea399cb6368600739ca6efd37b054090b79c5c5cbd5dbe3",
+      "kind": "pv",
+      "gameId": "mixed-4-20_e-d_w",
+      "ply": 63,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 33940,
+        "elapsedMs": 60000
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 55463,
+        "elapsedMs": 110431
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "654aa505765b4b379a026ee2866e73d52484f579bac44db4e0a1d003a9b686d3",
+      "kind": "pv",
+      "gameId": "mixed-8-20_e-d_w",
+      "ply": 51,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 22782,
+        "elapsedMs": 60019
+      },
+      "after": {
+        "status": "proof-node-limit",
+        "visits": 500001,
+        "elapsedMs": 1332086
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "9f45b3385b33804d58f8b06ffa94dc511e9161666e6515e644c81bd2f320bab4",
+      "kind": "pv",
+      "gameId": "mixed-4-20_fianchetto_w",
+      "ply": 57,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 28513,
+        "elapsedMs": 60020
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 213797,
+        "elapsedMs": 389308
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "145e75b5cd04a64846773e3a2e1629bc2d96d37fb2e10d8c92466f6463718b7e",
+      "kind": "pv",
+      "gameId": "equal-16_e-d_w",
+      "ply": 65,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 48100,
+        "elapsedMs": 60017
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 183175,
+        "elapsedMs": 242310
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "6eba6460b4d4f79087401e6be21d2c71ca435a63be25934d3a4deda61f48afd4",
+      "kind": "pv",
+      "gameId": "mixed-4-20_d-e_w",
+      "ply": 75,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 44753,
+        "elapsedMs": 60011
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 93186,
+        "elapsedMs": 161413
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "7aece83527e21f0914103b61c19892da8ee2d39c729ec2474eb8cb39b80d5790",
+      "kind": "pv",
+      "gameId": "equal-4_d-e_w",
+      "ply": 62,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 30723,
+        "elapsedMs": 60017
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 159402,
+        "elapsedMs": 354838
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "d42c43579e881bbc25961f222dc43eddb8fb6666a6973ab75119bbde44b99d88",
+      "kind": "pv",
+      "gameId": "mixed-8-20_open-c_b",
+      "ply": 72,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 31643,
+        "elapsedMs": 60010
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 69276,
+        "elapsedMs": 154871
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "7422811adde1aa3cbeff371427a42e041848df1cbca96bebf2b7316aeba9670c",
+      "kind": "pv",
+      "gameId": "mixed-16-20_open-c_b",
+      "ply": 70,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 38749,
+        "elapsedMs": 60001
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 117340,
+        "elapsedMs": 204136
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "7b910cee3da96cf54d06a03afdd1d207db197b4ab4662090bca52d40b84db36f",
+      "kind": "pv",
+      "gameId": "mixed-12-20_open-d_w",
+      "ply": 61,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 41089,
+        "elapsedMs": 60008
+      },
+      "after": {
+        "status": "proved",
+        "visits": 66868,
+        "elapsedMs": 113480
+      },
+      "puzzleId": "mined-43f35780313c43cd829ef7bf",
+      "relevance": "exclusive"
+    },
+    {
+      "candidateId": "0ebb4207d69b09c4af179f0284fb948efb399f0e813dbff09cad0c49e67017a7",
+      "kind": "pv",
+      "gameId": "mixed-4-20_quiet-e_b",
+      "ply": 68,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 38172,
+        "elapsedMs": 60002
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 183562,
+        "elapsedMs": 351685
+      },
+      "puzzleId": null,
+      "relevance": null
+    }
+  ],
+  "cases": [
+    {
+      "candidateId": "65cabd19b3bf0aa4382f8a8787d5046302d4412f45789fe930dd6e68163e7e78",
+      "kind": "recorded",
+      "gameId": "equal-4_d-e_w",
+      "ply": 60,
+      "before": {
+        "status": "too-short",
+        "visits": 2038,
+        "elapsedMs": 2537
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 2038,
+        "elapsedMs": 3003
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "fdb75e6f77d7be7998d5ef65721162c27efa9bd8bb8ec195ea6945e6e385fb18",
+      "kind": "recorded",
+      "gameId": "mixed-4-20_d-e_b",
+      "ply": 58,
+      "before": {
+        "status": "too-short",
+        "visits": 4546,
+        "elapsedMs": 4750
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 4546,
+        "elapsedMs": 6185
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "90de87694be1c56b49c24144440eb9634e5e3130c5eac7a79dade20cbd74dbd2",
+      "kind": "recorded",
+      "gameId": "mixed-8-20_fianchetto_w",
+      "ply": 59,
+      "before": {
+        "status": "too-short",
+        "visits": 1628,
+        "elapsedMs": 2831
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 1628,
+        "elapsedMs": 3870
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "545c53b2baf26aa602b7793924d04013500d6423668b76febe28f327ea707ed4",
+      "kind": "recorded",
+      "gameId": "mixed-8-20_open-c_b",
+      "ply": 66,
+      "before": {
+        "status": "too-short",
+        "visits": 2545,
+        "elapsedMs": 2770
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 2545,
+        "elapsedMs": 3699
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "a766ac3993863cff9b59ca03717551834777be11f5a072001a6ba04d2c38220e",
+      "kind": "recorded",
+      "gameId": "mixed-8-20_open-c_b",
+      "ply": 68,
+      "before": {
+        "status": "too-short",
+        "visits": 40,
+        "elapsedMs": 47
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 40,
+        "elapsedMs": 49
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "363c7ec42b871b46ef58ed224a79c45948563f87cea92e95a8aaa50669df3597",
+      "kind": "recorded",
+      "gameId": "equal-4_open-e_w",
+      "ply": 47,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 55107,
+        "elapsedMs": 60082
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 151967,
+        "elapsedMs": 239627
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "34c2890a89dfbb9ec5922cf55c50b8878ec1187487badc0e4992de3cc9f38d61",
+      "kind": "recorded",
+      "gameId": "equal-4_open-e_w",
+      "ply": 51,
+      "before": {
+        "status": "too-short",
+        "visits": 48,
+        "elapsedMs": 57
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 48,
+        "elapsedMs": 63
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "4a9ff94f119fcd060806d5f9bae1277aedf164bd232d4ea95e25437e4f55d7c1",
+      "kind": "recorded",
+      "gameId": "equal-4_quiet-e_w",
+      "ply": 65,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 40326,
+        "elapsedMs": 60009
+      },
+      "after": {
+        "status": "proved",
+        "visits": 54038,
+        "elapsedMs": 113690
+      },
+      "puzzleId": "mined-d1048238acafad2804561984",
+      "relevance": "ordinary"
+    },
+    {
+      "candidateId": "477af9b1fb13b85e695e5416b65c2ad8514993b0b0ec72527d8e96fd519b506e",
+      "kind": "recorded",
+      "gameId": "equal-8_open-c_w",
+      "ply": 76,
+      "before": {
+        "status": "too-short",
+        "visits": 192,
+        "elapsedMs": 520
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 192,
+        "elapsedMs": 493
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "944414029412b0e6d15d0b8cb1459fca8ee67857c4f164c7a776a28274037b7e",
+      "kind": "recorded",
+      "gameId": "equal-8_open-c_w",
+      "ply": 80,
+      "before": {
+        "status": "too-short",
+        "visits": 15,
+        "elapsedMs": 100
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 15,
+        "elapsedMs": 102
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "d0e67c80a54cfe59eb63cd190bc40b530d66186ef9a49b3abc731e2f499ad88c",
+      "kind": "recorded",
+      "gameId": "equal-12_open-e_w",
+      "ply": 193,
+      "before": {
+        "status": "ambiguous",
+        "visits": 10307,
+        "elapsedMs": 11686
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 10307,
+        "elapsedMs": 15353
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "2eb0d7265b5d53e2cd6009e022202942f3be60f2dc9193a07ccfd73949f3c1bc",
+      "kind": "recorded",
+      "gameId": "equal-12_open-e_w",
+      "ply": 195,
+      "before": {
+        "status": "too-short",
+        "visits": 243,
+        "elapsedMs": 386
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 243,
+        "elapsedMs": 527
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "0bd435840628a2684a6421f0dfcdaf08360458d0068315f2004ec1693ff6e389",
+      "kind": "recorded",
+      "gameId": "equal-12_open-e_w",
+      "ply": 197,
+      "before": {
+        "status": "too-short",
+        "visits": 61,
+        "elapsedMs": 61
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 61,
+        "elapsedMs": 73
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "7bc73d65418b9f9c4d63372cbf051036d46a45213b19913c6af6c7a3ecfacc5e",
+      "kind": "recorded",
+      "gameId": "mixed-4-20_start_w",
+      "ply": 33,
+      "before": {
+        "status": "too-short",
+        "visits": 5721,
+        "elapsedMs": 4925
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 5721,
+        "elapsedMs": 7122
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "8be89164ae7008ef54a488cfc90d0f371120c43df348b84c4a923f03a409f973",
+      "kind": "recorded",
+      "gameId": "mixed-4-20_start_w",
+      "ply": 35,
+      "before": {
+        "status": "too-short",
+        "visits": 52,
+        "elapsedMs": 76
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 52,
+        "elapsedMs": 68
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "12b58fc58f8fe3adcd97d6e634133d0e44fada84de3d5fc2a3463a50c3a5ba99",
+      "kind": "recorded",
+      "gameId": "equal-8_open-d_w",
+      "ply": 152,
+      "before": {
+        "status": "too-short",
+        "visits": 35,
+        "elapsedMs": 52
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 35,
+        "elapsedMs": 64
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "b0da744027181fbcfdc6a3c350c2775724410aa96e117b56d926f68a46c1d80a",
+      "kind": "recorded",
+      "gameId": "equal-8_open-d_w",
+      "ply": 156,
+      "before": {
+        "status": "too-short",
+        "visits": 33,
+        "elapsedMs": 46
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 33,
+        "elapsedMs": 62
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "b837f2df7255c0d936554d81844d7ddbf46f7e326f492235ca848c2b8343558f",
+      "kind": "recorded",
+      "gameId": "equal-8_open-d_w",
+      "ply": 160,
+      "before": {
+        "status": "too-short",
+        "visits": 1271,
+        "elapsedMs": 1748
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 1271,
+        "elapsedMs": 2422
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "251b84461527290ff2076a8e35a86ca98860dab887d802b718bd4d3518fc010e",
+      "kind": "recorded",
+      "gameId": "mixed-12-20_open-d_b",
+      "ply": 90,
+      "before": {
+        "status": "ambiguous",
+        "visits": 8697,
+        "elapsedMs": 14715
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 8697,
+        "elapsedMs": 19965
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "cc28ba3f6d460749650819aaf440c7f689636dbcea3277939ba47ea5dccd4357",
+      "kind": "recorded",
+      "gameId": "mixed-4-20_open-d_w",
+      "ply": 57,
+      "before": {
+        "status": "too-short",
+        "visits": 42,
+        "elapsedMs": 61
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 42,
+        "elapsedMs": 74
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "c43bb095bf0b65c1e98d03b4198c9ffc5ca0eb011c7a6bcd536451a0b25c0c07",
+      "kind": "recorded",
+      "gameId": "equal-8_start_w",
+      "ply": 89,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 42294,
+        "elapsedMs": 60004
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 59065,
+        "elapsedMs": 112009
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "d283cdd7b5326cea691528ec9f2706a21175230100158d312d6ea0878cc79c4d",
+      "kind": "recorded",
+      "gameId": "equal-8_start_w",
+      "ply": 93,
+      "before": {
+        "status": "too-short",
+        "visits": 1231,
+        "elapsedMs": 1950
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 1231,
+        "elapsedMs": 2460
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "b95860280dec8cbc8bbacd471ff795593437e1272727e4d27575679c71bbb7ae",
+      "kind": "recorded",
+      "gameId": "mixed-16-20_open-c_b",
+      "ply": 70,
+      "before": {
+        "status": "too-short",
+        "visits": 1887,
+        "elapsedMs": 2328
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 1887,
+        "elapsedMs": 3160
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "3b845425eb9c119a0ab43a21e2013896dd6f93331c799afb853df858de407fb7",
+      "kind": "recorded",
+      "gameId": "mixed-12-20_e-d_b",
+      "ply": 86,
+      "before": {
+        "status": "too-short",
+        "visits": 1684,
+        "elapsedMs": 2162
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 1684,
+        "elapsedMs": 2851
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "52f7fa2c8ee6a75eeb26dff5ea08779b49a2304116b37f22721af6fc9de35f53",
+      "kind": "recorded",
+      "gameId": "mixed-12-20_open-d_w",
+      "ply": 55,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 47970,
+        "elapsedMs": 60006
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 201692,
+        "elapsedMs": 365633
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "cb1a03bf57f76bb5fc1903da7db102eef34c4e6d755e57095c4ceaa2b207e0f2",
+      "kind": "recorded",
+      "gameId": "mixed-12-20_open-d_w",
+      "ply": 57,
+      "before": {
+        "status": "too-short",
+        "visits": 2774,
+        "elapsedMs": 2737
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 2774,
+        "elapsedMs": 6936
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "bcaeb827234810e33f624203d9f18a3e340a2ba467c3034b06ee9fbd5540f25e",
+      "kind": "recorded",
+      "gameId": "mixed-12-20_open-d_w",
+      "ply": 59,
+      "before": {
+        "status": "too-short",
+        "visits": 26,
+        "elapsedMs": 84
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 26,
+        "elapsedMs": 133
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "521492827882fa0f92fcc2508f079528b00929319f28f75ad56c5bee94c1639d",
+      "kind": "recorded",
+      "gameId": "equal-12_e-d_w",
+      "ply": 147,
+      "before": {
+        "status": "too-short",
+        "visits": 663,
+        "elapsedMs": 764
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 663,
+        "elapsedMs": 1399
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "502c5e6201abe3db3e738dd8e3ef620eaca3cdc7bbbd3cfdd6443b9ff007192c",
+      "kind": "recorded",
+      "gameId": "mixed-12-20_e-d_w",
+      "ply": 97,
+      "before": {
+        "status": "too-short",
+        "visits": 1154,
+        "elapsedMs": 1614
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 1154,
+        "elapsedMs": 3091
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "3c9f82a0fc8ef337d0ef01ce19f61cd6bb88df388a3da468f927906f9c6734f7",
+      "kind": "recorded",
+      "gameId": "mixed-16-20_quiet-e_w",
+      "ply": 51,
+      "before": {
+        "status": "too-short",
+        "visits": 1502,
+        "elapsedMs": 3425
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 1502,
+        "elapsedMs": 6134
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "d03962a426515dfd62188b1156ca6794bc1db67a54c3ef8ed0d4dfbff1897381",
+      "kind": "recorded",
+      "gameId": "mixed-16-20_quiet-e_w",
+      "ply": 53,
+      "before": {
+        "status": "too-short",
+        "visits": 26,
+        "elapsedMs": 80
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 26,
+        "elapsedMs": 117
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "843e14dbf9aa903fbccd8c3b94afbd05640ce51228418a49c7f4798f46d6a7d2",
+      "kind": "recorded",
+      "gameId": "mixed-12-20_fianchetto_b",
+      "ply": 102,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 50909,
+        "elapsedMs": 60000
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 78330,
+        "elapsedMs": 129136
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "759a4a109923304193b352398106224e7e2c9ec280451cb3321e77c893fef465",
+      "kind": "recorded",
+      "gameId": "mixed-4-20_e-d_w",
+      "ply": 59,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 32290,
+        "elapsedMs": 60053
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 85427,
+        "elapsedMs": 130436
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "4565a6d71276c887994be3a9eb314b46038da7d730b2393b58d85387491c88a6",
+      "kind": "recorded",
+      "gameId": "equal-12_start_w",
+      "ply": 301,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 3481,
+        "elapsedMs": 60207
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 9042,
+        "elapsedMs": 13171
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "2ff0b975f87abe52828ff3d417963136395549a0d90cfb30ecd5cd96c276e233",
+      "kind": "recorded",
+      "gameId": "mixed-16-20_open-d_w",
+      "ply": 93,
+      "before": {
+        "status": "proved",
+        "visits": 5839,
+        "elapsedMs": 15038
+      },
+      "after": {
+        "status": "proved",
+        "visits": 5839,
+        "elapsedMs": 14658
+      },
+      "puzzleId": "mined-3d2a1aa458d89577b6bef5de",
+      "relevance": "exclusive"
+    },
+    {
+      "candidateId": "7c1177b81aa23517732bd34fb3d1fe4783045371c78882a7aff77d94269b8c95",
+      "kind": "recorded",
+      "gameId": "mixed-4-20_open-e_b",
+      "ply": 64,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 43838,
+        "elapsedMs": 60002
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 85245,
+        "elapsedMs": 124761
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "4bcadf99248ea5493cfd47404db24cdefcd974f6d23e0bd3defeb2b2634d8a6f",
+      "kind": "recorded",
+      "gameId": "equal-12_fianchetto_w",
+      "ply": 75,
+      "before": {
+        "status": "too-short",
+        "visits": 40,
+        "elapsedMs": 41
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 40,
+        "elapsedMs": 53
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "089e80b91d69c141cdb7f531c45f6068ebd937dbc38ecbf6fd53590eccb6d8c9",
+      "kind": "recorded",
+      "gameId": "mixed-4-20_fianchetto_b",
+      "ply": 46,
+      "before": {
+        "status": "too-short",
+        "visits": 10,
+        "elapsedMs": 63
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 10,
+        "elapsedMs": 73
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "f8076db9fe4135d0bba104f79b9b15a62f6a3a6093e2a345339d5606d807a298",
+      "kind": "recorded",
+      "gameId": "equal-16_quiet-e_w",
+      "ply": 135,
+      "before": {
+        "status": "too-short",
+        "visits": 5,
+        "elapsedMs": 59
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 5,
+        "elapsedMs": 71
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "b9563561e44fe2523500e337e3ba127b4446ff913d255ddf442aa57dcd8528e5",
+      "kind": "recorded",
+      "gameId": "equal-12_d-e_w",
+      "ply": 117,
+      "before": {
+        "status": "too-short",
+        "visits": 1000,
+        "elapsedMs": 1295
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 1000,
+        "elapsedMs": 1537
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "044c33578d9406365abdd9b8d778c40513e7f24aa5ef8428170976532c9c964a",
+      "kind": "recorded",
+      "gameId": "equal-12_d-e_w",
+      "ply": 121,
+      "before": {
+        "status": "too-short",
+        "visits": 5,
+        "elapsedMs": 59
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 5,
+        "elapsedMs": 71
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "da6ddfc6966a72233059354a7738e7ef398e84cf0d90814dbae1cd07243e57a9",
+      "kind": "recorded",
+      "gameId": "mixed-8-20_start_w",
+      "ply": 69,
+      "before": {
+        "status": "ambiguous",
+        "visits": 24214,
+        "elapsedMs": 23901
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 24214,
+        "elapsedMs": 28972
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "4f38eb8bdd241e565c917529334eaf5216fdcb7246b0b12617fc791de2e7a5f8",
+      "kind": "recorded",
+      "gameId": "equal-20_open-d_w",
+      "ply": 101,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 42342,
+        "elapsedMs": 60006
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 43570,
+        "elapsedMs": 95441
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "934d77b4f4db8e74249d22b01d62e8af56bdb06c40eda13a0ad9a077e83d9fd6",
+      "kind": "recorded",
+      "gameId": "equal-16_e-d_w",
+      "ply": 67,
+      "before": {
+        "status": "too-short",
+        "visits": 59,
+        "elapsedMs": 43
+      },
+      "after": {
+        "status": "too-short",
+        "visits": 59,
+        "elapsedMs": 69
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "db886c57239502a73c233c70c0b2f374b7ae0adbd15d8a86638e9d324126fe98",
+      "kind": "recorded",
+      "gameId": "equal-16_fianchetto_w",
+      "ply": 143,
+      "before": {
+        "status": "ambiguous",
+        "visits": 34790,
+        "elapsedMs": 41747
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 34790,
+        "elapsedMs": 72120
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "8bc267806e53879524a77de678b4c69f5eff9cc6afba58f1da9e1529ce29b701",
+      "kind": "pv",
+      "gameId": "equal-4_d-e_w",
+      "ply": 64,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 41164,
+        "elapsedMs": 60029
+      },
+      "after": {
+        "status": "proved",
+        "visits": 58084,
+        "elapsedMs": 140841
+      },
+      "puzzleId": "mined-253014211aa2b43a8163f0c5",
+      "relevance": "exclusive"
+    },
+    {
+      "candidateId": "562ca3303a87481341feedaebef93d8c40b6ff1631cd3b174cf8aa123896b977",
+      "kind": "pv",
+      "gameId": "mixed-4-20_d-e_b",
+      "ply": 58,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 26677,
+        "elapsedMs": 60017
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 35413,
+        "elapsedMs": 68433
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "44e8cb307edb4caf6319c71c6b0a5c31c57dff284694281895d470aa42e10fa0",
+      "kind": "pv",
+      "gameId": "mixed-8-20_fianchetto_w",
+      "ply": 59,
+      "before": {
+        "status": "proved",
+        "visits": 18634,
+        "elapsedMs": 55271
+      },
+      "after": {
+        "status": "proved",
+        "visits": 18634,
+        "elapsedMs": 63080
+      },
+      "puzzleId": "mined-86c4465bcafcffec199ca73c",
+      "relevance": "exclusive"
+    },
+    {
+      "candidateId": "67a16a9f4b717b0d7ad67e194fc4761e5d20e99e34ec5f9c724146b7f005558a",
+      "kind": "pv",
+      "gameId": "mixed-8-20_open-c_b",
+      "ply": 72,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 48080,
+        "elapsedMs": 60010
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 89403,
+        "elapsedMs": 178637
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "8b906e07b64d387d967a6491d61728085b4b61d03135dfe47434d1771b0e7bee",
+      "kind": "pv",
+      "gameId": "equal-8_open-c_w",
+      "ply": 74,
+      "before": {
+        "status": "ambiguous",
+        "visits": 12970,
+        "elapsedMs": 13926
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 12970,
+        "elapsedMs": 21642
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "7c1276116cc71d663c0439c6b607e2c4ac938c71344f925440115921da2f619f",
+      "kind": "pv",
+      "gameId": "mixed-4-20_quiet-e_w",
+      "ply": 77,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 63028,
+        "elapsedMs": 60000
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 150644,
+        "elapsedMs": 220555
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "200e74c7165e4c8be82517e439f47c6fd6f3e9555add63e1b48628c5027562e4",
+      "kind": "pv",
+      "gameId": "mixed-12-20_open-d_b",
+      "ply": 92,
+      "before": {
+        "status": "ambiguous",
+        "visits": 15002,
+        "elapsedMs": 23450
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 15002,
+        "elapsedMs": 36141
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "5c53f44646067b80e21e082fc98a46860ebdca98c1a637417b0b05d9eab554d0",
+      "kind": "pv",
+      "gameId": "equal-8_start_w",
+      "ply": 91,
+      "before": {
+        "status": "ambiguous",
+        "visits": 14002,
+        "elapsedMs": 18625
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 14002,
+        "elapsedMs": 28996
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "aa0657fe8e33579f3b493869926f0456869d1e80b6ace70750912cf0f1038aed",
+      "kind": "pv",
+      "gameId": "mixed-16-20_open-c_b",
+      "ply": 70,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 50327,
+        "elapsedMs": 60009
+      },
+      "after": {
+        "status": "proved",
+        "visits": 166751,
+        "elapsedMs": 310247
+      },
+      "puzzleId": "mined-4c5fa855a8ed46ad458e1216",
+      "relevance": "ordinary"
+    },
+    {
+      "candidateId": "a7b9914c39271d00752ad8ac02f26ab5f341e57ad10ef4767e7c3c4ae6fde720",
+      "kind": "pv",
+      "gameId": "mixed-12-20_e-d_b",
+      "ply": 84,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 37098,
+        "elapsedMs": 60007
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 75467,
+        "elapsedMs": 154378
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "777538cf6b7edb527eaeee34ac0773abf1c15bc1db255cfd729d608f085cb142",
+      "kind": "pv",
+      "gameId": "mixed-12-20_open-d_w",
+      "ply": 57,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 38430,
+        "elapsedMs": 60008
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 54746,
+        "elapsedMs": 99889
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "554f2a3aa5434f87d3c348c1828d4d18b9dbffe0ba094115e9e125c9729709ee",
+      "kind": "pv",
+      "gameId": "mixed-12-20_e-d_w",
+      "ply": 99,
+      "before": {
+        "status": "ambiguous",
+        "visits": 20502,
+        "elapsedMs": 41065
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 20502,
+        "elapsedMs": 46339
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "6ba97519cfc56f5703836d9c51db1a160f1d3823e40d6b249692fd48d194110c",
+      "kind": "pv",
+      "gameId": "mixed-16-20_quiet-e_w",
+      "ply": 51,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 19716,
+        "elapsedMs": 60016
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 133781,
+        "elapsedMs": 459487
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "1c8bc28db2bac46da7c1d4c05c9f896ee7bbe185fb111560c6dc5decee054cd5",
+      "kind": "pv",
+      "gameId": "mixed-12-20_fianchetto_b",
+      "ply": 104,
+      "before": {
+        "status": "ambiguous",
+        "visits": 26504,
+        "elapsedMs": 32128
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 26504,
+        "elapsedMs": 37986
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "5f95f02b6a6f0a494ea399cb6368600739ca6efd37b054090b79c5c5cbd5dbe3",
+      "kind": "pv",
+      "gameId": "mixed-4-20_e-d_w",
+      "ply": 63,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 33940,
+        "elapsedMs": 60000
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 55463,
+        "elapsedMs": 110431
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "654aa505765b4b379a026ee2866e73d52484f579bac44db4e0a1d003a9b686d3",
+      "kind": "pv",
+      "gameId": "mixed-8-20_e-d_w",
+      "ply": 51,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 22782,
+        "elapsedMs": 60019
+      },
+      "after": {
+        "status": "proof-node-limit",
+        "visits": 500001,
+        "elapsedMs": 1332086
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "1b04ee498bcc33d2923ca937b7f6772f3e1441d3f10270cfa4bbf3090b2dedcb",
+      "kind": "pv",
+      "gameId": "mixed-4-20_quiet-e_b",
+      "ply": 72,
+      "before": {
+        "status": "ambiguous",
+        "visits": 22825,
+        "elapsedMs": 34312
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 22825,
+        "elapsedMs": 36669
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "fc2c74f335a7db4876532ad69b4b8e2d8ebf650a71d7f0b30eecb721a0e902b2",
+      "kind": "pv",
+      "gameId": "mixed-8-20_start_w",
+      "ply": 69,
+      "before": {
+        "status": "ambiguous",
+        "visits": 24664,
+        "elapsedMs": 34771
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 24664,
+        "elapsedMs": 39513
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "9f45b3385b33804d58f8b06ffa94dc511e9161666e6515e644c81bd2f320bab4",
+      "kind": "pv",
+      "gameId": "mixed-4-20_fianchetto_w",
+      "ply": 57,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 28513,
+        "elapsedMs": 60020
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 213797,
+        "elapsedMs": 389308
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "145e75b5cd04a64846773e3a2e1629bc2d96d37fb2e10d8c92466f6463718b7e",
+      "kind": "pv",
+      "gameId": "equal-16_e-d_w",
+      "ply": 65,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 48100,
+        "elapsedMs": 60017
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 183175,
+        "elapsedMs": 242310
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "6eba6460b4d4f79087401e6be21d2c71ca435a63be25934d3a4deda61f48afd4",
+      "kind": "pv",
+      "gameId": "mixed-4-20_d-e_w",
+      "ply": 75,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 44753,
+        "elapsedMs": 60011
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 93186,
+        "elapsedMs": 161413
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "7aece83527e21f0914103b61c19892da8ee2d39c729ec2474eb8cb39b80d5790",
+      "kind": "pv",
+      "gameId": "equal-4_d-e_w",
+      "ply": 62,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 30723,
+        "elapsedMs": 60017
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 159402,
+        "elapsedMs": 354838
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "d42c43579e881bbc25961f222dc43eddb8fb6666a6973ab75119bbde44b99d88",
+      "kind": "pv",
+      "gameId": "mixed-8-20_open-c_b",
+      "ply": 72,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 31643,
+        "elapsedMs": 60010
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 69276,
+        "elapsedMs": 154871
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "b0d88c548968f09f7472113cf489da8efd00fc338c82a4213a416ec910cbc793",
+      "kind": "pv",
+      "gameId": "mixed-12-20_open-d_b",
+      "ply": 90,
+      "before": {
+        "status": "ambiguous",
+        "visits": 13952,
+        "elapsedMs": 24059
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 13952,
+        "elapsedMs": 27619
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "7422811adde1aa3cbeff371427a42e041848df1cbca96bebf2b7316aeba9670c",
+      "kind": "pv",
+      "gameId": "mixed-16-20_open-c_b",
+      "ply": 70,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 38749,
+        "elapsedMs": 60001
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 117340,
+        "elapsedMs": 204136
+      },
+      "puzzleId": null,
+      "relevance": null
+    },
+    {
+      "candidateId": "7b910cee3da96cf54d06a03afdd1d207db197b4ab4662090bca52d40b84db36f",
+      "kind": "pv",
+      "gameId": "mixed-12-20_open-d_w",
+      "ply": 61,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 41089,
+        "elapsedMs": 60008
+      },
+      "after": {
+        "status": "proved",
+        "visits": 66868,
+        "elapsedMs": 113480
+      },
+      "puzzleId": "mined-43f35780313c43cd829ef7bf",
+      "relevance": "exclusive"
+    },
+    {
+      "candidateId": "0ebb4207d69b09c4af179f0284fb948efb399f0e813dbff09cad0c49e67017a7",
+      "kind": "pv",
+      "gameId": "mixed-4-20_quiet-e_b",
+      "ply": 68,
+      "before": {
+        "status": "proof-time-limit",
+        "visits": 38172,
+        "elapsedMs": 60002
+      },
+      "after": {
+        "status": "ambiguous",
+        "visits": 183562,
+        "elapsedMs": 351685
+      },
+      "puzzleId": null,
+      "relevance": null
+    }
+  ],
+  "verification": {
+    "ownerAndCandidateHashesValid": true,
+    "ownerBoundRows": 1227,
+    "analysisFilesPerRun": 22,
+    "privateRulesFilesPerRun": 2,
+    "reportsAndPackSelectionsReproduced": true,
+    "replay": [
+      {
+        "prefix": "pegasus-mate-three-001",
+        "bankPuzzles": 2,
+        "historyPlies": 152,
+        "solverNodes": 6,
+        "mateLeaves": 2,
+        "participationTagsMatch": true,
+        "practice": {
+          "attempts": 2,
+          "acceptedSolverMoves": 6,
+          "playedPlies": 10,
+          "wrongMoves": 0,
+          "hints": 0
+        }
+      },
+      {
+        "prefix": "pegasus-mate-three-node-only-001",
+        "bankPuzzles": 6,
+        "historyPlies": 412,
+        "solverNodes": 20,
+        "mateLeaves": 8,
+        "participationTagsMatch": true,
+        "practice": {
+          "attempts": 4,
+          "acceptedSolverMoves": 12,
+          "playedPlies": 20,
+          "wrongMoves": 2,
+          "hints": 1
+        }
+      }
+    ],
+    "scope": "All accepted source prefixes, complete recorded legal-defense certificates, participation tags and uploaded practice actions were replayed in the trusted rules. No new native searches, rejected-proof reruns, exhaustive uniqueness reruns or ordinary-movement searches were performed. Nominations match the previously audited 60-second set byte-for-byte; they were not regenerated in this comparison. Complete terminal collector runtimes were not supplied."
+  },
+  "interpretation": [
+    "Removing the time cap recovered four bank puzzles, two exclusive and two ordinary. The pack grew from two to four exclusive puzzles.",
+    "Twenty-two former timeouts were resolved as ambiguous. A timeout was not evidence of a valid lost puzzle.",
+    "The one 500001-visit result is unproven within the cap, not a no-mate result. The counter stops on its first over-budget visit.",
+    "Most main-proof time was spent establishing ambiguity; finding a mating line and proving a unique puzzle are separate tasks.",
+    "Mate in three allows five plies. The visit cap is a work limit over that bounded tree and iterative shorter-bound checks, not a requested search depth or mandatory target.",
+    "The current 90% mixture exports four exclusive puzzles and retains both ordinary puzzles in the bank.",
+    "Practice labels identify the uploaded packs, not globally fixed game numbers. Retained prior puzzle IDs show overlap; familiarity before a recorded run is otherwise unknown."
+  ],
+  "packOverlap": {
+    "sharedIds": [
+      "mined-3d2a1aa458d89577b6bef5de",
+      "mined-86c4465bcafcffec199ca73c"
+    ],
+    "addedIds": [
+      "mined-253014211aa2b43a8163f0c5",
+      "mined-43f35780313c43cd829ef7bf"
+    ],
+    "removedIds": []
+  },
+  "practiceExposure": {
+    "knownPreviouslyAttemptedIds": [
+      "mined-3d2a1aa458d89577b6bef5de",
+      "mined-86c4465bcafcffec199ca73c"
+    ],
+    "note": "The earlier uploaded practice confirms prior attempts for these exact IDs. Absence from that file does not establish a fresh tactical family or an unfamiliar position."
+  }
+}

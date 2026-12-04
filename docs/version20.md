@@ -255,3 +255,18 @@ parked game. The 24 original mining/study/focus and frozen balance-runtime
 files retain their committed bytes. Direct `file://` browser checks were
 blocked by the cloud browser's administrator policy; the generated page was
 tested through the local server.
+
+## Experimental mate-proof comparison
+
+Version **0.20.5** archives the matched exact-mate-three studies and adds a
+separate [proof comparison laboratory](puzzle-proof-search.md). It tests
+bounded mate existence before strict uniqueness, records ambiguity witnesses
+and caches completed answers with depth and draw-history context. It is a
+first AND/OR optimization prototype rather than DFPN, and existing mining
+commands retain their original verifier and resume identities. Use
+`npm.cmd run test:puzzle-proof` for its regression checks and
+`npm.cmd run puzzles:proof-benchmark -- --help` for the bounded comparison.
+All 17 targeted proof/command checks pass. The five-case diagnostic returned
+two matching conclusive answers and three pairs of time-limited unknowns;
+one ambiguity rejection improved from 7.14 to 2.59 seconds, while the proved
+mate remained essentially tied. Existing miners have not been switched.

@@ -105,6 +105,12 @@ The [completed Pegasus review](experiments/puzzles/results/pegasus-mining-001.re
 shows that material verification dominated the first run. Start the
 [mate-only focus checks](docs/pegasus-puzzle-testing.md) before another mixed-goal sweep.
 
+The [mate-proof search guide](docs/puzzle-proof-search.md) explains five-ply
+mate-in-three verification, strict uniqueness, PN/DFPN and the separate
+experimental verifier. `npm.cmd run puzzles:proof-benchmark -- --help` compares
+the original and experimental proofs on completed study positions without
+collecting games or changing mining results.
+
 ## Version 19: accepted roster and tier panels
 
 The [expanded roster 005](docs/v19-expanded-panels.md) adds **BD**, **NfhZ**,

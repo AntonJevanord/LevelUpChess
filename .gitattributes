@@ -161,3 +161,11 @@ experiments/puzzles/results/pegasus-node-only-001.*.md text eol=lf
 experiments/puzzles/results/pegasus-short-pv-001.*.gz -text
 experiments/puzzles/results/pegasus-short-pv-001.*.json text eol=lf
 experiments/puzzles/results/pegasus-short-pv-001.*.md text eol=lf
+experiments/puzzles/results/pegasus-mate-three-001.*.gz -text
+experiments/puzzles/results/pegasus-mate-three-001.*.json text eol=lf
+experiments/puzzles/results/pegasus-mate-three-001.*.md text eol=lf
+experiments/puzzles/results/pegasus-mate-three-node-only-001.*.gz -text
+experiments/puzzles/results/pegasus-mate-three-node-only-001.*.json text eol=lf
+experiments/puzzles/results/pegasus-mate-three-node-only-001.*.md text eol=lf
+experiments/puzzles/results/pegasus-proof-comparison-001.json text eol=lf
+experiments/puzzles/results/pegasus-proof-comparison-001.md text eol=lf

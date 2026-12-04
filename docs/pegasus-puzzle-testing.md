@@ -79,8 +79,9 @@ exclusive quota correctly exports an empty pack from this one-puzzle bank.
 All source histories, recorded legal defenses and ordinary-demoted mating
 branches replay correctly; no new engine searches were needed for review.
 
-This supports selective `--proof-ms 0` mate-only verification, not a blanket
-node-only material rerun. Eleven original mate timeouts remain unchecked.
+This supported selective `--proof-ms 0` mate-only verification, not a blanket
+node-only material rerun. At that point eleven original mate timeouts remained
+unchecked; the complete mate-three comparison below now covers them.
 The current CLI cannot skip the completed prefix: a full fourteen-root run
 would repeat these three. Keep that distinct from the next short/PV study,
 which tests candidate yield rather than only giving existing roots more time.
@@ -107,11 +108,29 @@ in the bank, before another larger collection. Use a fresh human sample
 and record prior familiarity. The successful short/PV pass supplies no
 timeout evidence that would justify raising its proof cap.
 
-### Reproduce the short/PV pass
+## Completed: mate-three time versus node-only comparison
 
-All three current exports are check-first mate-in-two puzzles. A 1–2-move
-mate-only/PV pass can supply simpler examples for learning Pegasus patterns,
-while avoiding the currently expensive mate-three/four/five verification:
+The [matched comparison](../experiments/puzzles/results/pegasus-mate-three-node-only-001.review.md)
+examined identical recorded roots and 27 PV candidates with exact three-move
+goals. Removing the 60-second proof cap increased the verified bank from
+two to six and the exclusive export from two to four. It also raised
+recorded main-proof work from 34m 03s to 1h 55m 16s. The 27 previous timeouts
+became 22 ambiguous decisions, four verified puzzles and one node-limited
+unknown. All fourteen original recorded mate-three timeouts are now resolved:
+twelve ambiguous, one ordinary mate and one exclusive mate.
+
+The next priority is [verification and ambiguity diagnostics](puzzle-proof-search.md),
+not another blanket cap increase. Version 0.20.5 adds a separate bounded
+existence/uniqueness prototype and comparison command, leaving active miners
+unchanged. Its first five-case diagnostic found one faster ambiguity rejection,
+one essentially unchanged proof, and three cases still limited in both
+verifiers. It has not established a general runtime improvement.
+
+## Reproduce the earlier short/PV pass
+
+The original three exports were check-first mate-in-two puzzles. The short
+mate-only/PV study explored simpler examples for learning Pegasus patterns
+without the expensive mate-three/four/five verification:
 
 ```powershell
 npm.cmd run puzzles:focus -- --run puzzle-results/pegasus-source --baseline puzzle-results/pegasus-puzzles-fixed --out puzzle-results/pegasus-mate-short-pv --subset all --min-moves 1 --max-moves 2 --pv
@@ -138,7 +157,7 @@ the shared history and independent extra-candidate budget.
 ## Estimating human difficulty
 
 Use two provisional descriptions: **tactical complexity** and **variant
-familiarity**. Current examples require only two solver moves and one or two
+familiarity**. The first three examples require only two solver moves and one or two
 defenses, but include rook/Pegasus sacrifices and stationary control from
 NAD's added jumps. Short calculation can still demand unfamiliar recognition.
 Proof visits and elapsed time do not measure human difficulty: the stationary

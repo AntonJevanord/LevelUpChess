@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-pegasus-mate-three-upload-sources-001",
+  "sources": [
+    {
+      "role": "mining-report.md",
+      "uploadedFileId": "file_000000002924820a9aaa07fb2b0aabb9",
+      "uploadedFileName": "mining-report.md",
+      "file": "pegasus-mate-three-node-only-001.mining-report.md",
+      "compression": "none",
+      "rawBytes": 1499,
+      "rawSha256": "7eeb9ae3f1ef407df287dcbd7e5436a1233d0c4255d6787f58760a48e6b58143",
+      "archiveBytes": 1499,
+      "archiveSha256": "7eeb9ae3f1ef407df287dcbd7e5436a1233d0c4255d6787f58760a48e6b58143"
+    },
+    {
+      "role": "mining.json",
+      "uploadedFileId": "file_000000008b98820a94f063be7d26fcb7",
+      "uploadedFileName": "mining.json",
+      "file": "pegasus-mate-three-node-only-001.mining.json.gz",
+      "compression": "gzip",
+      "rawBytes": 242388,
+      "rawSha256": "3344752ff4fcc7ba37439f2e11dc8d230be926156f76c4b21d20f16d35147361",
+      "archiveBytes": 70249,
+      "archiveSha256": "45a2951ae08399795bf940f3779699376eaa80e5b868861d1303784ddcec4f54"
+    },
+    {
+      "role": "nominations.json",
+      "uploadedFileId": "file_000000006ec4820a8727704b2a881cfd",
+      "uploadedFileName": "nominations.json",
+      "file": "pegasus-mate-three-node-only-001.nominations.json.gz",
+      "compression": "gzip",
+      "rawBytes": 42724,
+      "rawSha256": "30080a7fee5fcf8d51de2124b467be536456f2d5a24283199eab18d9e863dfd4",
+      "archiveBytes": 7590,
+      "archiveSha256": "055f50c3d3d2835332703ac2efcb351a6213233910f04d8bd662b4d721b6019d"
+    },
+    {
+      "role": "puzzles.json",
+      "uploadedFileId": "file_00000000b92c820abfaa66398d9a2a81",
+      "uploadedFileName": "puzzles.json",
+      "file": "pegasus-mate-three-node-only-001.puzzles.json",
+      "compression": "none",
+      "rawBytes": 37844,
+      "rawSha256": "b5dddbb5f8a310575c6da5a632ecefeddea39582941b164e17ccbab8dbdd21b4",
+      "archiveBytes": 37844,
+      "archiveSha256": "b5dddbb5f8a310575c6da5a632ecefeddea39582941b164e17ccbab8dbdd21b4"
+    },
+    {
+      "role": "candidates.jsonl",
+      "uploadedFileId": "file_000000002f20820abeffa68b0cf9facd",
+      "uploadedFileName": "candidates.jsonl",
+      "file": "pegasus-mate-three-node-only-001.candidates.jsonl.gz",
+      "compression": "gzip",
+      "rawBytes": 2316533,
+      "rawSha256": "8925940c42e27fe2677d4ce657bda7a07fbcd92ab1844258c851154dece70542",
+      "archiveBytes": 239754,
+      "archiveSha256": "d2f0608e7d7e0b475aa40da8b0d43192fd91ab4cce48a35c710df20772837115"
+    },
+    {
+      "role": "practice.json",
+      "uploadedFileId": "file_00000000519082109c5d1349b5e327d6",
+      "uploadedFileName": "puzzle-practice-2026-12-04T16-55-42-297Z.json",
+      "file": "pegasus-mate-three-node-only-001.practice.json.gz",
+      "compression": "gzip",
+      "rawBytes": 21044,
+      "rawSha256": "2239d4db64348f56bc4b7cacaa46c9597038f6f437a5d69965c595d2dc1d122b",
+      "archiveBytes": 2581,
+      "archiveSha256": "35ea2b820a47c903f58b8a5051269ffbd14e8a0d03ae6666c30cb872ba295a2d"
+    }
+  ]
+}

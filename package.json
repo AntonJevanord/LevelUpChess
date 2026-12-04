@@ -1,6 +1,6 @@
 {
   "name": "levelupchess",
-  "version": "0.20.4",
+  "version": "0.20.5",
   "private": true,
   "description": "Local chess and a foundation for upgradeable pieces.",
   "scripts": {
@@ -99,13 +99,15 @@
     "test:gated-playable": "node --test --test-concurrency=2 tests-unit/gated-playable.test.js tests-unit/gated-playable-engine.test.js",
     "balance:v20:armies": "node scripts/v20-armies.js",
     "puzzles:collect": "node scripts/puzzle-collect.js",
-    "test:v20": "node --test --test-concurrency=2 tests-unit/v20-army-command.test.js tests-unit/v20-army-plan.test.js tests-unit/v20-army-stats.test.js tests-unit/v20-army-run.test.js tests-unit/v20-army-game.test.js tests-unit/puzzle-collection.test.js tests-unit/gated-fen-serialization.test.js tests-unit/v20-army-pieces.test.js tests-unit/v20-army-report.test.js tests-unit/puzzle-mining-comparison.test.js tests-unit/puzzle-pv-candidates.test.js tests-unit/puzzle-study-command.test.js tests-unit/puzzle-study-inputs.test.js tests-unit/puzzle-study-runner.test.js tests-unit/puzzle-focus-command.test.js tests-unit/pegasus-mining-review.test.js tests-unit/puzzle-navigation.test.js tests-unit/puzzle-practice.test.js",
+    "test:v20": "node --test --test-concurrency=2 tests-unit/v20-army-command.test.js tests-unit/v20-army-plan.test.js tests-unit/v20-army-stats.test.js tests-unit/v20-army-run.test.js tests-unit/v20-army-game.test.js tests-unit/puzzle-collection.test.js tests-unit/gated-fen-serialization.test.js tests-unit/v20-army-pieces.test.js tests-unit/v20-army-report.test.js tests-unit/puzzle-mining-comparison.test.js tests-unit/puzzle-pv-candidates.test.js tests-unit/puzzle-study-command.test.js tests-unit/puzzle-study-inputs.test.js tests-unit/puzzle-study-runner.test.js tests-unit/puzzle-focus-command.test.js tests-unit/pegasus-mining-review.test.js tests-unit/puzzle-navigation.test.js tests-unit/puzzle-practice.test.js tests-unit/puzzle-optimized-mate-proof.test.js tests-unit/puzzle-proof-benchmark.test.js",
     "balance:v20:report": "node scripts/v20-army-report.js",
     "puzzles:study": "node scripts/study-puzzles.js",
     "puzzles:compare": "node scripts/compare-puzzle-mining.js",
     "test:puzzle-study": "node --test --test-concurrency=2 tests-unit/puzzle-mining-comparison.test.js tests-unit/puzzle-pv-candidates.test.js tests-unit/puzzle-study-command.test.js tests-unit/puzzle-study-inputs.test.js tests-unit/puzzle-study-runner.test.js tests-unit/puzzle-focus-command.test.js tests-unit/pegasus-mining-review.test.js",
     "puzzles:focus": "node scripts/focus-puzzles.js",
-    "puzzles:review-pegasus": "node scripts/review-pegasus-puzzles-001.js --check"
+    "puzzles:review-pegasus": "node scripts/review-pegasus-puzzles-001.js --check",
+    "puzzles:proof-benchmark": "node scripts/benchmark-puzzle-proof.js",
+    "test:puzzle-proof": "node --test --test-concurrency=2 tests-unit/puzzle-optimized-mate-proof.test.js tests-unit/puzzle-proof-benchmark.test.js"
   },
   "dependencies": {
     "chess.js": "1.4.0",
