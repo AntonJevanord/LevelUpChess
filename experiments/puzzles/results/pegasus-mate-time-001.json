@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-pegasus-cloud-proof-probe-001",
+  "purpose": "small same-host verification-budget diagnostic; not laptop-runtime calibration",
+  "profileHash": "b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0",
+  "baselineOwnerHash": "fc4e01b29b61a1971d4126d36747588e678d7455a38b4d049959cd3281b9ab4a",
+  "settings": {
+    "minMoves": 2,
+    "maxMoves": 3,
+    "proofNodes": 500000
+  },
+  "cases": [
+    {
+      "id": "2ff0b975f87abe52828ff3d417963136395549a0d90cfb30ecd5cd96c276e233",
+      "gameId": "mixed-16-20_open-d_w",
+      "ply": 93,
+      "original": {
+        "goal": "mate",
+        "status": "unproven",
+        "reason": "proof-time-limit",
+        "nodes": 2715,
+        "elapsedMs": 15033,
+        "limits": {
+          "nodes": 500000,
+          "ms": 15000
+        }
+      },
+      "checks": [
+        {
+          "timeLimitMs": 15000,
+          "status": "unproven",
+          "reason": "proof-time-limit",
+          "nodes": 4199,
+          "elapsedMs": 15005
+        },
+        {
+          "timeLimitMs": 60000,
+          "status": "proved",
+          "nodes": 5839,
+          "elapsedMs": 12579,
+          "moves": 3
+        }
+      ]
+    },
+    {
+      "id": "843e14dbf9aa903fbccd8c3b94afbd05640ce51228418a49c7f4798f46d6a7d2",
+      "gameId": "mixed-12-20_fianchetto_b",
+      "ply": 102,
+      "original": {
+        "goal": "mate",
+        "status": "unproven",
+        "reason": "proof-time-limit",
+        "nodes": 7538,
+        "elapsedMs": 15016,
+        "limits": {
+          "nodes": 500000,
+          "ms": 15000
+        }
+      },
+      "checks": [
+        {
+          "timeLimitMs": 15000,
+          "status": "unproven",
+          "reason": "proof-time-limit",
+          "nodes": 15786,
+          "elapsedMs": 15005
+        },
+        {
+          "timeLimitMs": 60000,
+          "status": "unproven",
+          "reason": "proof-time-limit",
+          "nodes": 62489,
+          "elapsedMs": 60005
+        }
+      ]
+    },
+    {
+      "id": "7c1177b81aa23517732bd34fb3d1fe4783045371c78882a7aff77d94269b8c95",
+      "gameId": "mixed-4-20_open-e_b",
+      "ply": 64,
+      "original": {
+        "goal": "mate",
+        "status": "unproven",
+        "reason": "proof-time-limit",
+        "nodes": 10269,
+        "elapsedMs": 15000,
+        "limits": {
+          "nodes": 500000,
+          "ms": 15000
+        }
+      },
+      "checks": [
+        {
+          "timeLimitMs": 15000,
+          "status": "unproven",
+          "reason": "proof-time-limit",
+          "nodes": 12401,
+          "elapsedMs": 15027
+        },
+        {
+          "timeLimitMs": 60000,
+          "status": "unproven",
+          "reason": "proof-time-limit",
+          "nodes": 49741,
+          "elapsedMs": 60007
+        }
+      ]
+    }
+  ],
+  "host": "Codex Cloud",
+  "selection": "Distinct games near low, middle and high original proof-visit counts among the fourteen mate timeouts.",
+  "orderAndScope": "Each position was tried at 15 seconds and then 60 seconds, sequentially. Warm-up, order and scheduling were not controlled; the first successful rerun finished below 15 seconds. These results do not isolate a causal time-budget effect or predict laptop runtime. Counterfactual relevance and pack acceptance were not rechecked.",
+  "implementation": [
+    {
+      "file": "scripts/puzzles/mate-proof.js",
+      "sha256": "c6a9d36623a6c70d0f5ca623c3aa7100d8e6cd31da4e20711b8cb0b2c98cc569"
+    },
+    {
+      "file": "scripts/balance/grant-gating.js",
+      "sha256": "8e8aedebcba90bf4c3d1ebf16ec618c5f56e5c7caa7621de93b701e37bdca94b"
+    },
+    {
+      "file": "src/gated-fen.js",
+      "sha256": "6fecd9f453e8e7074d1acd3321d7836ad8fa5166dc530f1cf0911e0c8dee5d85"
+    }
+  ]
+}

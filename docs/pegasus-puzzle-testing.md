@@ -1,0 +1,118 @@
+# Pegasus puzzle testing
+
+The [archived baseline review](../experiments/puzzles/results/pegasus-mining-001.review.md)
+retains the five exact uploads, four accepted bank certificates and the
+original report. Reproduce its read-only checks with `npm.cmd run puzzles:review-pegasus`.
+
+## What the run establishes
+
+| Goal | Proof attempts | Timed out | Recorded proof time | Verified bank |
+| --- | ---: | ---: | ---: | ---: |
+| Mate | 45 | 14 | 4m 34s | 4 |
+| Material | 640 | 617 | 2h 37m | 0 |
+
+The run examined 1,200 candidates from all 104 games. There were 631 actual
+timeouts; the other eleven `unproven` results had unresolved material
+settling/core branches. A timed-out candidate is not a known valid puzzle.
+Five mate proofs succeeded: three exclusive puzzles, one ordinary bank-only
+puzzle and one withheld because the pre-root history repeated a position.
+All fourteen mate timeouts had a mate-in-three screening score.
+
+Material accounted for **97.18%** of recorded main-proof time. Its median
+timeout visited only **599** proof nodes before the 15-second cap. The
+500,000-node allowance was never reached. Broadly increasing node or time
+limits would not be an efficient next experiment. The native screen is broad
+for material: a capture in the PV does not itself establish a unique,
+settled material-winning tactic. Improve nomination or verifier performance
+before another large material sweep.
+
+## First: recheck mate timeouts only
+
+This new adapter leaves both the original miner and version-0.20.2 study
+files unchanged. It freezes the exact selected IDs in its own receipt and
+always uses mate-only goals. It reuses validated cached screening; source
+games and the baseline remain read only.
+
+```powershell
+git pull --ff-only
+npm.cmd run puzzles:focus -- --run puzzle-results/pegasus-source --baseline puzzle-results/pegasus-puzzles-fixed --out puzzle-results/pegasus-mate-retry
+```
+
+Defaults select the **fourteen mate timeouts**, retain the original 2–3-move
+bounds and 500k proof-node cap, and allow **60 seconds per proof**. Main and
+ordinary-movement relevance proofs each have this cap. This tests whether
+more verification time recovers useful mates without redoing 617 material
+failures. `--limit-roots 3` makes a smaller pilot; use a different output
+folder for the later full batch.
+
+Resume with the same source and baseline directories:
+
+```powershell
+npm.cmd run puzzles:focus -- --run puzzle-results/pegasus-source --baseline puzzle-results/pegasus-puzzles-fixed --resume puzzle-results/pegasus-mate-retry
+```
+
+Omit new-run flags. Selected roots, source/engine identity, adapter hash and
+proof settings remain fixed. A proof can still time out or reveal alternative
+solutions; a larger allowance does not guarantee another accepted puzzle.
+
+A separate [three-position cloud diagnostic](../experiments/puzzles/results/pegasus-mate-time-001.json)
+rechecked low/middle/high-visit examples at 15 seconds and then 60 seconds.
+One mating proof completed on rerun; two still reached the 60-second cap.
+The successful rerun itself took 12.6 seconds, showing warm-up/order effects:
+this is not an isolated estimate of the time-cap change or a laptop runtime
+forecast. Relevance and pack acceptance were not rechecked, so it is a
+recovered mating proof rather than an additional accepted puzzle. These
+results support a bounded follow-up, not a blanket increase for all failures.
+
+## Next: simpler mate-only continuations, then wider bounds
+
+All three current exports are check-first mate-in-two puzzles. A 1–2-move
+mate-only/PV pass can supply simpler examples for learning Pegasus patterns,
+while avoiding the currently expensive mate-three/four/five verification:
+
+```powershell
+npm.cmd run puzzles:focus -- --run puzzle-results/pegasus-source --baseline puzzle-results/pegasus-puzzles-fixed --out puzzle-results/pegasus-mate-short-pv --subset all --min-moves 1 --max-moves 2 --pv
+```
+
+This examines the same frozen recorded roots and separately budgeted PV
+positions, but skips all material proofs. The `all` subset inherits the
+baseline's 15-second proof cap unless explicitly changed. Every extra root
+still needs legal-defense, uniqueness and relevance verification. Parent-root
+export limits prevent one analyzed line from filling the pack with related
+finishes; all verified alternatives remain in the bank.
+
+For the original wider comparison after reviewing proof costs, use the same
+command with `--max-moves 5` and a fresh output folder. Omit `--pv` for the
+recorded-root control. The node-only option `--proof-ms 0` remains available,
+but should first be tested on a small matched subset.
+
+Use `puzzles:compare` with two or more stopped outputs to inspect overlap,
+new goals, related continuations and proof cost. Compare banks as well as
+90/10 exported packs. The [study guide](puzzle-continuation-study.md) explains
+the shared history and independent extra-candidate budget.
+
+## Estimating human difficulty
+
+Use two provisional descriptions: **tactical complexity** and **variant
+familiarity**. Current examples require only two solver moves and one or two
+defenses, but include rook/Pegasus sacrifices and stationary control from
+NAD's added jumps. Short calculation can still demand unfamiliar recognition.
+Proof visits and elapsed time do not measure human difficulty: the stationary
+Pegasus example needed the fewest proof visits, yet its contribution can be
+hard to notice.
+
+Useful transparent features are solution length, defensive branches, checking
+versus quiet first moves, sacrifices, plausible wrong moves and whether the
+variant contribution is a moved attack or stationary support. An engine
+search-budget ladder can describe computer sensitivity, but cannot by itself
+supply a calibrated Chess.com-equivalent rating. Longer or slower-to-prove
+puzzles are not automatically harder or better for people.
+
+Start with broad relative labels rather than numeric Elo. Teach the NAD
+movement first, then test different fresh positions using the same motifs.
+Record first-attempt time, wrong moves, hints and movement-guide use, plus
+whether the solver found the idea clear and enjoyable. Your own attempts can
+order puzzles for you; a small pilot of roughly 5–10 solvers trying around
+20 fresh puzzles each can support broad bands without a large deployment.
+Repeating known solutions primarily measures memory. Keep the familiarity
+component visible rather than treating every early failure as weak tactics.

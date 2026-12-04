@@ -6,6 +6,14 @@ The current miner and its analysis-file hashes remain unchanged; its active
 run can finish or resume under this version. Dependencies and native engine
 are unchanged, so pulling does not require reinstalling packages.
 
+## Recommendation after the first Pegasus results
+
+The completed baseline spent 97.18% of recorded proof time on material and
+found no verified material puzzle. Prefer the [mate-only focus plan](pegasus-puzzle-testing.md)
+for this dataset. The general commands below inherit the original goals;
+if the baseline included material, they repeat that work. The separate
+`puzzles:focus` adapter avoids it without changing existing study files.
+
 ## Bank and exported pack
 
 **Bank** counts every verified puzzle saved in `candidates.jsonl`. **Pack**

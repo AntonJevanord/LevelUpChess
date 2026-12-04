@@ -149,3 +149,9 @@ experiments/balance/results/grant-six-followup-001.*.gz -text
 # Frozen version-20 army declarations retain portable bytes.
 experiments/designs/v20-army-selection-001.json text eol=lf
 experiments/balance/v20-army-openings-001.json text eol=lf
+
+# Exact uploaded Pegasus mining evidence and reproducible review outputs.
+experiments/puzzles/results/pegasus-mining-001.*.gz -text
+experiments/puzzles/results/pegasus-mining-001.*.json text eol=lf
+experiments/puzzles/results/pegasus-mining-001.*.md text eol=lf
+experiments/puzzles/results/pegasus-mate-time-001.json text eol=lf

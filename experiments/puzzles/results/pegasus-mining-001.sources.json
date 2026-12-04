@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-pegasus-mining-upload-sources-001",
+  "sources": [
+    {
+      "role": "mining.json",
+      "uploadedFileId": "file_0000000023d4820a900f3d71ed1fa2c0",
+      "file": "pegasus-mining-001.mining.json.gz",
+      "compression": "gzip",
+      "rawBytes": 149948,
+      "rawSha256": "cd0141e3bebed20047f3449cb7a00ba6c06b381e288a6d674ffb593e6aa561e8",
+      "archiveBytes": 27250,
+      "archiveSha256": "0915a0d061c7d0bb0f2e50d3095736f882c3285194d23157734dcbcd3ea4f2c0"
+    },
+    {
+      "role": "candidates.jsonl",
+      "uploadedFileId": "file_000000007cd8820a9a759247603078de",
+      "file": "pegasus-mining-001.candidates.jsonl.gz",
+      "compression": "gzip",
+      "rawBytes": 1991751,
+      "rawSha256": "592080b9d592d30101f8885bc7b022bd4757c987ceda263ae639ff20e2c8242a",
+      "archiveBytes": 179171,
+      "archiveSha256": "3bf001faa50fe7dcc053053c3c3e18f7e5682e5cf910a636fce6d9c51136c696"
+    },
+    {
+      "role": "sampling.jsonl",
+      "uploadedFileId": "file_000000005170820abe6f46fc8df1e1cc",
+      "file": "pegasus-mining-001.sampling.jsonl.gz",
+      "compression": "gzip",
+      "rawBytes": 40384,
+      "rawSha256": "f70c26a0982e88267ea1a65b0ecd639651c8a279249f3d8ffbae46ea79a1883a",
+      "archiveBytes": 5337,
+      "archiveSha256": "bc18b35864905369f779bd18d7e9c04ab975ad1bd3b541a7c0b05241433afdb4"
+    },
+    {
+      "role": "puzzles.json",
+      "uploadedFileId": "file_00000000ba04820ab407da73ebf5f554",
+      "file": "pegasus-mining-001.puzzles.json",
+      "compression": "none",
+      "rawBytes": 29024,
+      "rawSha256": "6aed315951c557b19479c27e67a23c127121447cfbd621e815dd525d5c8b576a",
+      "archiveBytes": 29024,
+      "archiveSha256": "6aed315951c557b19479c27e67a23c127121447cfbd621e815dd525d5c8b576a"
+    },
+    {
+      "role": "mining-report.md",
+      "uploadedFileId": "file_00000000a28c820aaa57d03ac94ecee6",
+      "file": "pegasus-mining-001.mining-report.md",
+      "compression": "none",
+      "rawBytes": 2558,
+      "rawSha256": "fffa1cca89725cc4a9a5b4d5175d2c88821cdcfae4c08f102de93f04efe9f04c",
+      "archiveBytes": 2558,
+      "archiveSha256": "fffa1cca89725cc4a9a5b4d5175d2c88821cdcfae4c08f102de93f04efe9f04c"
+    }
+  ]
+}

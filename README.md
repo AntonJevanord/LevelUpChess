@@ -99,6 +99,9 @@ The [controlled puzzle study](docs/puzzle-continuation-study.md) reuses a finish
 mining run's exact positions and saved screening. Compare wider 1–5-move bounds,
 then bounded PV continuations, using `puzzles:study` and `puzzles:compare`.
 The current miner and its resume fingerprints remain unchanged.
+The [completed Pegasus review](experiments/puzzles/results/pegasus-mining-001.review.md)
+shows that material verification dominated the first run. Start the
+[mate-only focus checks](docs/pegasus-puzzle-testing.md) before another mixed-goal sweep.
 
 ## Version 19: accepted roster and tier panels
 

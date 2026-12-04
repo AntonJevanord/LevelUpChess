@@ -190,3 +190,12 @@ Version 0.20.2 adds separate `puzzles:study` and `puzzles:compare` commands for
 All version-0.20.1 analysis files remain byte-identical, so an active original
 miner keeps its resume identity. The commands wait for a completed or paused,
 unlocked baseline and reuse its games and matching saved screening results.
+
+## Pegasus results and mate-only follow-up
+
+Version 0.20.3 archives the [completed first collection](../experiments/puzzles/results/pegasus-mining-001.review.md)
+and adds a separate `puzzles:focus` adapter. The 631 actual timeouts were 617
+material and fourteen mate-in-three candidates; material consumed 97.18% of
+recorded main-proof time and produced no verified puzzles. Follow the
+[targeted testing plan](pegasus-puzzle-testing.md) instead of repeating all
+material attempts while widening the mate bounds.
