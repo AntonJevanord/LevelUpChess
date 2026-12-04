@@ -58043,6 +58043,301 @@
     }
   });
 
+  // src/puzzle-library.js
+  var require_puzzle_library = __commonJS({
+    "src/puzzle-library.js"(exports, module) {
+      "use strict";
+      function sourceKey(puzzle) {
+        const source = puzzle?.provenance;
+        if (!source || !["runId", "stageKey", "gameId", "sourceProfileHash"].every((key) => typeof source[key] === "string" && source[key]) || !Number.isSafeInteger(source.attempt) || source.attempt < 1 || typeof puzzle.variant !== "string") return null;
+        return JSON.stringify([puzzle.variant, source.runId, source.stageKey, source.gameId, source.attempt, source.sourceProfileHash]);
+      }
+      function sameSourceGame(a, b) {
+        const key = sourceKey(a);
+        return key !== null && key === sourceKey(b);
+      }
+      function boardKey(puzzle) {
+        if (typeof puzzle?.fen !== "string" || typeof puzzle?.variant !== "string") return null;
+        const fields = puzzle.fen.trim().split(/\s+/);
+        if (fields.length !== 6) return null;
+        const profile = puzzle.variant === "chess" ? "chess" : puzzle.provenance?.sourceProfileHash;
+        if (typeof profile !== "string" || !profile) return null;
+        return JSON.stringify([puzzle.variant, profile, ...fields.slice(0, 4)]);
+      }
+      function isSolutionContinuation(parent, child) {
+        if (!sameSourceGame(parent, child) || parent.solverColor !== child.solverColor || parent.initialFen !== child.initialFen || !Array.isArray(parent.initialMoves) || !Array.isArray(child.initialMoves)) return false;
+        const offset = child.initialMoves.length - parent.initialMoves.length;
+        if (offset <= 0 || offset % 2 || offset > 14 || !parent.initialMoves.every((move, index) => child.initialMoves[index] === move)) return false;
+        let tree = parent.solution;
+        for (let index = parent.initialMoves.length; index < child.initialMoves.length; index += 2) {
+          if (tree?.move !== child.initialMoves[index] || !Array.isArray(tree.replies)) return false;
+          const reply = tree.replies.find((row) => row.move === child.initialMoves[index + 1]);
+          if (!reply?.next) return false;
+          tree = reply.next;
+        }
+        return Boolean(tree);
+      }
+      var RELATION_ORDER = ["same-board", "continuation", "earlier", "same-game"];
+      function relatedLabel(relations, counts) {
+        const labels = [];
+        for (const [kind, text] of [["same-board", "Same board as"], ["continuation", "Continuation of"], ["earlier", "Earlier version of"], ["same-game", "Same source game as"]]) {
+          const selected2 = relations.filter((row) => row.kind === kind);
+          if (!selected2.length) continue;
+          const numbers = selected2.map((row) => row.label || row.number).join(", "), total = counts[kind];
+          labels.push(`${text} puzzle${total === 1 ? "" : "s"} ${numbers}${total > selected2.length ? ` + ${total - selected2.length} more` : ""}`);
+        }
+        return labels.join(" \xB7 ");
+      }
+      function buildPuzzleLibrary2(puzzles = []) {
+        if (!Array.isArray(puzzles)) throw new Error("A puzzle library needs a puzzle list.");
+        const entries = puzzles.map((puzzle, index) => ({
+          puzzle,
+          index,
+          number: index + 1,
+          total: puzzles.length,
+          relations: [],
+          relationCounts: Object.fromEntries(RELATION_ORDER.map((kind) => [kind, 0])),
+          relatedLabel: ""
+        }));
+        const byId = new Map(entries.map((entry) => [entry.puzzle.id, entry]));
+        const groups = [], byGame = /* @__PURE__ */ new Map();
+        const letter = (index) => {
+          let label = "";
+          do {
+            label = String.fromCharCode(97 + index % 26) + label;
+            index = Math.floor(index / 26) - 1;
+          } while (index >= 0);
+          return label;
+        };
+        for (const entry of entries) {
+          const key = sourceKey(entry.puzzle) || JSON.stringify(["individual", entry.puzzle.variant, entry.puzzle.id]);
+          if (!byGame.has(key)) {
+            const group2 = { number: groups.length + 1, key, entries: [] };
+            byGame.set(key, group2);
+            groups.push(group2);
+          }
+          const group = byGame.get(key);
+          entry.gameKey = key;
+          entry.gameNumber = group.number;
+          entry.gameLetter = letter(group.entries.length);
+          entry.label = `${group.number}${entry.gameLetter}`;
+          group.entries.push(entry);
+        }
+        const orderedPuzzles = groups.flatMap((group) => group.entries.map((entry) => entry.puzzle));
+        orderedPuzzles.forEach((puzzle, index) => {
+          byId.get(puzzle.id).order = index;
+        });
+        const sources = /* @__PURE__ */ new Map(), boards = /* @__PURE__ */ new Map();
+        const keys = new Map(entries.map((entry) => [entry, { source: sourceKey(entry.puzzle), board: boardKey(entry.puzzle) }]));
+        const add = (map, key, entry) => {
+          if (key === null) return;
+          if (!map.has(key)) map.set(key, []);
+          map.get(key).push(entry);
+        };
+        for (const entry of entries) {
+          add(sources, keys.get(entry).source, entry);
+          add(boards, keys.get(entry).board, entry);
+        }
+        for (const entry of entries) {
+          const key = keys.get(entry), targets = /* @__PURE__ */ new Set([...sources.get(key.source) || [], ...boards.get(key.board) || []]);
+          for (const target of targets) {
+            if (entry === target) continue;
+            const other = keys.get(target);
+            const kind = key.board !== null && key.board === other.board ? "same-board" : isSolutionContinuation(target.puzzle, entry.puzzle) ? "continuation" : isSolutionContinuation(entry.puzzle, target.puzzle) ? "earlier" : "same-game";
+            entry.relationCounts[kind]++;
+            if (entry.relations.filter((row) => row.kind === kind).length < 3) entry.relations.push({ kind, id: target.puzzle.id, number: target.number, label: target.label });
+          }
+          entry.relations.sort((a, b) => RELATION_ORDER.indexOf(a.kind) - RELATION_ORDER.indexOf(b.kind) || a.number - b.number);
+          entry.relatedLabel = relatedLabel(entry.relations, entry.relationCounts);
+        }
+        return { puzzles, entries, byId, groups, orderedPuzzles };
+      }
+      function nextPuzzle2(library, id, matches = library?.puzzles || []) {
+        const current = library?.byId.get(id);
+        if (!current) return null;
+        const allowed = new Set(matches.map((puzzle) => puzzle.id));
+        return library.orderedPuzzles.find((puzzle) => allowed.has(puzzle.id) && library.byId.get(puzzle.id).order > current.order) || null;
+      }
+      module.exports = { buildPuzzleLibrary: buildPuzzleLibrary2, nextPuzzle: nextPuzzle2, sameSourceGame, isSolutionContinuation };
+    }
+  });
+
+  // src/puzzle-practice.js
+  var require_puzzle_practice = __commonJS({
+    "src/puzzle-practice.js"(exports, module) {
+      "use strict";
+      var copy = (value) => JSON.parse(JSON.stringify(value));
+      function createPuzzlePractice({ now = () => performance.now(), wallNow = () => Date.now(), runId } = {}) {
+        let run = null, current = null, since = null;
+        const pauses = /* @__PURE__ */ new Set(), seenIds = /* @__PURE__ */ new Set(), seenGames = /* @__PURE__ */ new Set(), previousRuns = [];
+        const stamp = () => new Date(wallNow()).toISOString();
+        const active = () => Boolean(run && !run.endedAt);
+        const elapsed = () => current ? current.elapsedMs + (since === null ? 0 : Math.max(0, now() - since)) : 0;
+        const settle = () => {
+          if (current && since !== null) current.elapsedMs = elapsed();
+          since = null;
+        };
+        function snapshot2() {
+          if (!run) return null;
+          const value = copy(run);
+          value.previousRuns = copy(previousRuns);
+          if (current) value.attempts[value.attempts.length - 1].elapsedMs = Math.round(elapsed());
+          const attempts = value.attempts;
+          value.summary = {
+            attempts: attempts.length,
+            solved: attempts.filter((row) => row.outcome === "solved").length,
+            cleanSolved: attempts.filter((row) => row.outcome === "solved" && !row.hints && !row.wrongMoves && !row.seenInRecordedRuns).length,
+            hints: attempts.reduce((sum, row) => sum + row.hints, 0),
+            wrongMoves: attempts.reduce((sum, row) => sum + row.wrongMoves, 0),
+            skipped: attempts.filter((row) => row.outcome === "skipped").length,
+            revealed: attempts.filter((row) => row.outcome === "revealed").length,
+            elapsedMs: attempts.reduce((sum, row) => sum + row.elapsedMs, 0)
+          };
+          return value;
+        }
+        function state() {
+          const attempts = run?.attempts || [];
+          return {
+            available: Boolean(run),
+            active: active(),
+            paused: active() && pauses.size > 0,
+            currentPuzzleId: current?.puzzleId || null,
+            sequenceIds: run?.sequence.map((row) => row.puzzleId) || [],
+            elapsedMs: attempts.reduce((sum, row) => sum + (row === current ? elapsed() : row.elapsedMs), 0),
+            solved: attempts.filter((row) => row.outcome === "solved").length,
+            hints: attempts.reduce((sum, row) => sum + row.hints, 0),
+            wrongMoves: attempts.reduce((sum, row) => sum + row.wrongMoves, 0),
+            attempts: attempts.length
+          };
+        }
+        function finish(outcome = "skipped") {
+          if (!current) return;
+          if (!["solved", "revealed", "skipped", "retry", "left"].includes(outcome)) throw new Error("Unknown practice outcome.");
+          settle();
+          current.elapsedMs = Math.round(current.elapsedMs);
+          current.outcome = outcome;
+          current.endedAt = stamp();
+          current = null;
+        }
+        return {
+          start({ pack, puzzles = pack?.puzzles, entries = [], name = "" } = {}) {
+            if (!pack || !Array.isArray(pack.puzzles) || !Array.isArray(puzzles) || !puzzles.length) throw new Error("Choose puzzles before starting timed practice.");
+            if (active()) throw new Error("End the current timed run before starting another.");
+            if (run) {
+              const previous = snapshot2();
+              delete previous.previousRuns;
+              previousRuns.push(previous);
+            }
+            const byId = entries instanceof Map ? entries : new Map(entries.map((entry) => [entry.puzzle.id, entry]));
+            const sequence = puzzles.map((puzzle) => {
+              const entry = byId.get(puzzle.id);
+              return {
+                puzzleId: puzzle.id,
+                label: entry?.label || String(pack.puzzles.findIndex((row) => row.id === puzzle.id) + 1),
+                packNumber: entry?.number || pack.puzzles.findIndex((row) => row.id === puzzle.id) + 1,
+                gameKey: entry?.gameKey || null,
+                relatedIds: entry?.relations?.map((row) => row.id) || [],
+                source: copy(Object.fromEntries([
+                  "kind",
+                  "runId",
+                  "stageKey",
+                  "cohort",
+                  "gameId",
+                  "attempt",
+                  "ply",
+                  "sourceProfileHash",
+                  "sourceRegistryHash",
+                  "sourceEngineSha256",
+                  "analysisEngineSha256",
+                  "continuation"
+                ].filter((key) => puzzle.provenance?.[key] !== void 0).map((key) => [key, puzzle.provenance[key]]))),
+                goal: copy(puzzle.goal),
+                fen: puzzle.fen,
+                variant: puzzle.variant
+              };
+            });
+            run = {
+              schemaVersion: 1,
+              format: "levelup-puzzle-practice-v1",
+              runId: runId || globalThis.crypto?.randomUUID?.() || `practice-${wallNow()}`,
+              startedAt: stamp(),
+              endedAt: null,
+              endingReason: null,
+              timing: "Active solving time; pauses, hidden tabs, menus and time between finished puzzles are excluded.",
+              familiarity: "Only earlier attempts in recorded runs on this page are known; prior human exposure is not inferred.",
+              cleanSolvePolicy: "Solved without hints, wrong attempts or an earlier recorded attempt at the same puzzle ID; this does not establish that the tactic was unfamiliar.",
+              pack: {
+                name,
+                puzzleIds: pack.puzzles.map((puzzle) => puzzle.id),
+                profiles: Object.entries(pack.profiles || {}).map(([variant, profile]) => ({ variant, hash: profile.hash }))
+              },
+              sequence,
+              attempts: []
+            };
+            current = null;
+            since = null;
+            pauses.clear();
+            return state();
+          },
+          begin(puzzle) {
+            if (!active()) return;
+            const descriptor = run.sequence.find((row) => row.puzzleId === puzzle.id);
+            if (!descriptor) return;
+            finish("skipped");
+            current = {
+              ...copy(descriptor),
+              number: run.attempts.length + 1,
+              startedAt: stamp(),
+              endedAt: null,
+              outcome: "in-progress",
+              elapsedMs: 0,
+              hints: 0,
+              wrongMoves: 0,
+              moveAttempts: 0,
+              seenInRecordedRuns: seenIds.has(puzzle.id),
+              sameGameSeenInRecordedRuns: Boolean(descriptor.gameKey && seenGames.has(descriptor.gameKey)),
+              relatedSeenIds: descriptor.relatedIds.filter((id) => seenIds.has(id)),
+              events: []
+            };
+            run.attempts.push(current);
+            seenIds.add(puzzle.id);
+            if (descriptor.gameKey) seenGames.add(descriptor.gameKey);
+            since = pauses.size ? null : now();
+          },
+          event(kind, detail = {}) {
+            if (!active() || !current || pauses.size) return;
+            current.events.push({ ...copy(detail), kind, atMs: Math.round(elapsed()), at: stamp() });
+            if (kind === "hint") current.hints++;
+            if (kind === "move") {
+              current.moveAttempts++;
+              if (!detail.accepted) current.wrongMoves++;
+            }
+          },
+          finish,
+          pause(reason = "manual") {
+            if (pauses.has(reason)) return;
+            settle();
+            pauses.add(reason);
+          },
+          resume(reason = "manual") {
+            pauses.delete(reason);
+            if (current && !pauses.size && since === null) since = now();
+          },
+          end(reason = "finished") {
+            if (!active()) return;
+            finish("skipped");
+            run.endedAt = stamp();
+            run.endingReason = reason;
+            pauses.clear();
+          },
+          export: snapshot2,
+          state
+        };
+      }
+      module.exports = { createPuzzlePractice };
+    }
+  });
+
   // node_modules/chess.js/dist/esm/chess.js
   function rootNode(comment) {
     return comment !== null ? { comment, variations: [] } : { variations: [] };
@@ -66858,7 +67153,9 @@ pieceDrops = false
 
   // src/puzzle-menu.js
   var import_puzzle_data = __toESM(require_puzzle_data());
+  var import_puzzle_library = __toESM(require_puzzle_library());
   var { filterPuzzles, pieceLabel, MAX_PACK_BYTES } = import_puzzle_data.default;
+  var { buildPuzzleLibrary, nextPuzzle } = import_puzzle_library.default;
   var CATEGORIES = ["involved", "moved", "present"];
   var side = (color) => color === "b" ? "Black" : "White";
   var number = (value) => value === "" ? void 0 : Number(value);
@@ -66880,14 +67177,27 @@ pieceDrops = false
     onReveal = () => {
     },
     onLeave = () => {
-    }
+    },
+    onExamples = () => {
+    },
+    onPracticeStart = () => {
+    },
+    onPracticePause = () => {
+    },
+    onPracticeEnd = () => {
+    },
+    onPracticeExport = () => {
+    },
+    getPracticeState = () => ({ active: false, available: false })
   } = {}) {
     const find = (selector) => root.querySelector(selector);
     const main = find("#main-menu"), library = find("#puzzle-library");
     const toolbar = find("#puzzle-toolbar"), list = find("#puzzle-list"), empty = find("#puzzle-empty");
     const count = find("#puzzle-result-count"), error = find("#puzzle-filter-error");
     const importStatus = find("#puzzle-import-status"), fileInput = find("#puzzle-pack-file");
-    let pack = { puzzles: [] }, session = null, opening = false, importing = false;
+    let pack = { puzzles: [] }, libraryData = buildPuzzleLibrary([]), session = null, opening = false, importing = false;
+    let navigationError = "";
+    let packName = "";
     let menuActive = false;
     function close({ resume = true, force = false } = {}) {
       if (opening && !force) return;
@@ -66958,10 +67268,88 @@ pieceDrops = false
         }
       }
     }
+    function matchingPuzzles() {
+      const practice2 = getPracticeState();
+      if (practice2.active) return libraryData.orderedPuzzles.filter((puzzle) => practice2.sequenceIds.includes(puzzle.id));
+      const value = filters();
+      const ids = new Set(filtersError(value) ? [] : filterPuzzles(pack.puzzles, value).map((puzzle) => puzzle.id));
+      return libraryData.orderedPuzzles.filter((puzzle) => ids.has(puzzle.id));
+    }
+    function renderNavigation() {
+      const button = find("#puzzle-next"), progress = find("#puzzle-progress"), related = find("#puzzle-related");
+      const entry = session && libraryData.byId.get(session.id);
+      progress.textContent = entry ? `Puzzle ${entry.number} of ${entry.total}` : session ? "Puzzle from previous pack" : "";
+      find("#puzzle-game-label").textContent = entry ? `Game ${entry.gameNumber} \xB7 Puzzle ${entry.gameLetter} (${entry.label})` : "";
+      related.textContent = entry?.relatedLabel || "";
+      related.hidden = !related.textContent;
+      const matches = matchingPuzzles(), next = entry ? nextPuzzle(libraryData, session.id, matches) : matches[0];
+      const lastInPack = entry && entry.order === pack.puzzles.length - 1;
+      button.textContent = opening ? "Opening\u2026" : !entry ? "Start selected pack" : next ? "Next puzzle" : lastInPack ? "Last puzzle" : "Last matching puzzle";
+      button.disabled = opening || importing || !next;
+      button.title = !next && entry ? lastInPack ? "You have reached the end of this pack." : "No later puzzles match your filters." : "";
+      button.dataset.nextPuzzleId = next?.id || "";
+      renderPractice();
+    }
+    function renderPractice() {
+      const practice2 = getPracticeState(), seconds = Math.floor((practice2.elapsedMs || 0) / 1e3);
+      const elapsed = `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, "0")}`;
+      const message = practice2.available ? `${practice2.active ? practice2.paused ? "Paused" : "Timed practice" : "Run finished"} \xB7 ${practice2.solved} solved \xB7 ${elapsed} \xB7 ${practice2.wrongMoves} wrong moves \xB7 ${practice2.hints} hints` : "";
+      find("#puzzle-practice-summary").textContent = message;
+      find("#puzzle-run-summary").textContent = message;
+      find("#puzzle-run-controls").hidden = !practice2.available || !session;
+      find("#puzzle-run-pause").textContent = practice2.paused ? "Resume timer" : "Pause timer";
+      find("#puzzle-run-pause").disabled = !practice2.active;
+      find("#puzzle-run-end").disabled = !practice2.active;
+      find("#puzzle-practice-start").disabled = opening || importing || practice2.active || !matchingPuzzlesWithoutPractice().length;
+      find("#puzzle-practice-export").disabled = !practice2.available;
+      find("#puzzle-show-examples").disabled = opening || importing;
+      for (const input of find("#puzzle-filters").querySelectorAll("select, input:not([type=file])")) input.disabled = Boolean(practice2.active);
+      find("#puzzle-clear-filters").disabled = Boolean(practice2.active);
+    }
+    function matchingPuzzlesWithoutPractice() {
+      const value = filters();
+      return filtersError(value) ? [] : filterPuzzles(pack.puzzles, value);
+    }
+    async function openPuzzle(puzzle) {
+      if (opening || importing) return false;
+      if (getPracticeState().active && !getPracticeState().sequenceIds.includes(puzzle.id)) {
+        error.textContent = "End the timed run before selecting a puzzle outside its list.";
+        return false;
+      }
+      opening = true;
+      error.textContent = "";
+      navigationError = "";
+      renderResults();
+      renderNavigation();
+      count.textContent = "Opening puzzle\u2026";
+      try {
+        await onStart(puzzle);
+        close({ resume: false, force: true });
+        return true;
+      } catch (reason) {
+        const message = `This puzzle could not be opened. ${reason.message || reason}`;
+        error.textContent = message;
+        navigationError = message;
+        return false;
+      } finally {
+        opening = false;
+        renderResults();
+        renderSession(session);
+      }
+    }
     function card(puzzle) {
+      const entry = libraryData.byId.get(puzzle.id);
       const article = root.createElement("article");
       article.className = "puzzle-card";
       article.dataset.puzzleId = puzzle.id;
+      article.dataset.puzzleNumber = String(entry.number);
+      article.dataset.gameLabel = entry.label;
+      const position = root.createElement("span");
+      position.className = "puzzle-card-number";
+      position.textContent = `Puzzle ${entry.number} of ${entry.total}`;
+      const label = root.createElement("strong");
+      label.className = "puzzle-game-label";
+      label.textContent = entry.label;
       const heading = root.createElement("div");
       heading.className = "puzzle-card-heading";
       const title = root.createElement("h3");
@@ -66979,25 +67367,19 @@ pieceDrops = false
       button.type = "button";
       button.className = "primary";
       button.textContent = "Start puzzle";
-      button.setAttribute("aria-label", `Start puzzle: ${title.textContent}`);
-      button.disabled = opening;
-      button.addEventListener("click", async () => {
-        if (opening) return;
-        opening = true;
-        error.textContent = "";
-        renderResults();
-        count.textContent = "Opening puzzle\u2026";
-        try {
-          await onStart(puzzle);
-          close({ resume: false, force: true });
-        } catch (reason) {
-          error.textContent = `This puzzle could not be opened. ${reason.message || reason}`;
-        } finally {
-          opening = false;
-          renderResults();
-        }
+      button.setAttribute("aria-label", `Start puzzle ${entry.label}: ${title.textContent}`);
+      button.disabled = opening || importing;
+      button.addEventListener("click", () => {
+        void openPuzzle(puzzle);
       });
-      article.append(heading, turn, pieces, button);
+      article.append(label, position, heading, turn);
+      if (entry.relatedLabel) {
+        const related = root.createElement("p");
+        related.className = "puzzle-related-summary";
+        related.textContent = entry.relatedLabel;
+        article.append(related);
+      }
+      article.append(pieces, button);
       return article;
     }
     function renderResults() {
@@ -67007,7 +67389,22 @@ pieceDrops = false
       if (invalid) error.textContent = invalid;
       for (const category of CATEGORIES) find(`#puzzle-${category}-count`).textContent = value[category].length ? `(${value[category].length})` : "";
       const matches = invalid ? [] : filterPuzzles(pack.puzzles, value);
-      list.replaceChildren(...matches.map(card));
+      const ids = new Set(matches.map((puzzle) => puzzle.id)), groups = [];
+      for (const group of libraryData.groups) {
+        const entries = group.entries.filter((entry) => ids.has(entry.puzzle.id));
+        if (!entries.length) continue;
+        const section = root.createElement("section");
+        section.className = "puzzle-game-group";
+        const heading = root.createElement("h3");
+        heading.className = "puzzle-game-heading";
+        heading.textContent = `Game ${group.number} \xB7 ${entries.length} puzzle${entries.length === 1 ? "" : "s"}`;
+        const cards = root.createElement("div");
+        cards.className = "puzzle-game-cards";
+        cards.append(...entries.map((entry) => card(entry.puzzle)));
+        section.append(heading, cards);
+        groups.push(section);
+      }
+      list.replaceChildren(...groups);
       count.textContent = pack.puzzles.length ? `${matches.length} of ${pack.puzzles.length} puzzles` : "No puzzles loaded.";
       empty.hidden = Boolean(matches.length);
       if (pack.puzzles.length) {
@@ -67017,17 +67414,24 @@ pieceDrops = false
         empty.querySelector("h3").textContent = "Your next tactic is on its way.";
         empty.querySelector("p").textContent = "Import a puzzle pack after generating puzzles from your completed games.";
       }
+      renderNavigation();
     }
-    function setLibrary(value) {
+    function setLibrary(value, { name = "", examples = false } = {}) {
       if (!value || !Array.isArray(value.puzzles)) throw new Error("A puzzle library requires validated puzzles.");
       pack = value;
+      packName = examples ? "Practice examples" : name || "Selected puzzle pack";
+      libraryData = buildPuzzleLibrary(pack.puzzles);
       error.textContent = "";
+      navigationError = "";
+      find("#puzzle-library-source").textContent = examples ? "Practice examples" : name || "Selected puzzle pack";
+      find("#puzzle-show-examples").hidden = examples;
       renderPieceFilters();
       renderResults();
     }
     function renderSession(value) {
       session = value;
       toolbar.hidden = !value;
+      renderNavigation();
       if (!value) return;
       toolbar.dataset.status = value.status;
       find("#puzzle-title").textContent = value.title || "Find the winning move";
@@ -67035,9 +67439,11 @@ pieceDrops = false
       const base = value.status === "solved" ? "Puzzle solved. Nicely found." : value.status === "revealed" ? "Solution revealed. Retry to solve it yourself." : value.goal.type === "material" ? "Find the line that wins material and survives the tactical replies." : "Find the move that keeps the forced mate.";
       const hint = typeof value.hint === "string" && value.hint ? `Hint: ${value.hint}` : "";
       const solution = value.status === "revealed" && Array.isArray(value.solution) ? `Solution: ${value.solution.join(" ")}` : "";
-      find("#puzzle-feedback").textContent = value.message || value.feedback || [base, hint, solution].filter(Boolean).join(" ");
-      find("#puzzle-hint").disabled = value.status !== "playing";
-      find("#puzzle-reveal").disabled = value.status === "revealed";
+      find("#puzzle-feedback").textContent = navigationError || value.message || value.feedback || [base, hint, solution].filter(Boolean).join(" ");
+      const paused = getPracticeState().paused;
+      find("#puzzle-hint").disabled = value.status !== "playing" || paused;
+      find("#puzzle-reveal").disabled = value.status === "revealed" || paused;
+      find("#puzzle-retry").disabled = Boolean(paused);
       const notes = find("#puzzle-piece-notes");
       notes.replaceChildren();
       const moved = new Set(value.pieces?.moved || []), stationary = new Set(value.pieces?.stationary || []);
@@ -67066,6 +67472,28 @@ pieceDrops = false
     find("#puzzle-retry").addEventListener("click", () => onRetry());
     find("#puzzle-hint").addEventListener("click", () => onHint());
     find("#puzzle-reveal").addEventListener("click", () => onReveal());
+    find("#puzzle-next").addEventListener("click", () => {
+      const matches = matchingPuzzles(), entry = session && libraryData.byId.get(session.id);
+      const next = entry ? nextPuzzle(libraryData, session.id, matches) : matches[0];
+      if (next) void openPuzzle(next);
+    });
+    find("#puzzle-practice-start").addEventListener("click", async () => {
+      if (opening || importing || getPracticeState().active) return;
+      const puzzles = matchingPuzzles();
+      if (!puzzles.length) return;
+      onPracticeStart({ puzzles, entries: libraryData.entries, name: packName });
+      if (!await openPuzzle(puzzles[0])) onPracticeEnd("opening-failed");
+      renderPractice();
+    });
+    for (const id of ["#puzzle-practice-export", "#puzzle-run-export"]) find(id).addEventListener("click", () => onPracticeExport());
+    find("#puzzle-run-pause").addEventListener("click", () => {
+      onPracticePause();
+      renderPractice();
+    });
+    find("#puzzle-run-end").addEventListener("click", () => {
+      onPracticeEnd("manual");
+      renderPractice();
+    });
     find("#puzzle-leave").addEventListener("click", () => onLeave());
     find("#puzzle-filters").addEventListener("submit", (event) => event.preventDefault());
     for (const name of ["input", "change"]) find("#puzzle-filters").addEventListener(name, (event) => {
@@ -67089,10 +67517,11 @@ pieceDrops = false
       fileInput.disabled = true;
       importStatus.classList.remove("error");
       importStatus.textContent = `Loading ${file2.name}\u2026`;
+      renderResults();
       try {
         if (file2.size > MAX_PACK_BYTES) throw new Error(`Choose a pack no larger than ${MAX_PACK_BYTES / 1024 / 1024} MB.`);
         const loaded = await onImport(await file2.text(), { name: file2.name });
-        if (loaded) setLibrary(loaded);
+        if (loaded) setLibrary(loaded, { name: file2.name });
         importStatus.textContent = `${file2.name} loaded. ${pack.puzzles.length} puzzles available.`;
       } catch (reason) {
         importStatus.classList.add("error");
@@ -67101,10 +67530,23 @@ pieceDrops = false
         importing = false;
         fileInput.disabled = false;
         fileInput.value = "";
+        renderResults();
+      }
+    });
+    find("#puzzle-show-examples").addEventListener("click", () => {
+      if (opening || importing) return;
+      const examples = onExamples();
+      if (examples) {
+        setLibrary(examples, { examples: true });
+        importStatus.classList.remove("error");
+        importStatus.textContent = "Practice examples loaded.";
       }
     });
     renderPieceFilters();
     renderResults();
+    setInterval(() => {
+      if (getPracticeState().available) renderPractice();
+    }, 500);
     return {
       setLibrary,
       showMain,
@@ -67247,6 +67689,7 @@ pieceDrops = false
   }
 
   // src/app.js
+  var import_puzzle_practice = __toESM(require_puzzle_practice());
   var import_puzzle_data3 = __toESM(require_puzzle_data());
 
   // src/puzzle-examples.json
@@ -67676,6 +68119,7 @@ pieceDrops = false
   var navigationPaused = false;
   var puzzleFeedback = "";
   var puzzleRequest = 0;
+  var practice = import_puzzle_practice.default.createPuzzlePractice();
   var game = new Chess();
   var board = document.querySelector("#board");
   var promotion = document.querySelector("#promotion");
@@ -68079,7 +68523,7 @@ pieceDrops = false
   var isTimed = () => clock.control !== "none";
   var isFinished = () => game.isGameOver() || Boolean(clock.expired);
   var canPlay = () => !isTimed() || clock.running;
-  var mayHumanPlay = () => !navigationPaused && (puzzleSession ? puzzleSession.state().canMove : (0, import_engine_play2.canHumanMove)(opponent.value, game.turn(), humanSide.value));
+  var mayHumanPlay = () => !navigationPaused && (puzzleSession ? puzzleSession.state().canMove && !practice.state().paused : (0, import_engine_play2.canHumanMove)(opponent.value, game.turn(), humanSide.value));
   function timeoutResult() {
     if (!clock.expired) return null;
     const winner = clock.expired === "w" ? "b" : "w";
@@ -68130,6 +68574,13 @@ pieceDrops = false
   function playMove(move) {
     if (puzzleSession) {
       const result2 = puzzleSession.tryMove(move);
+      practice.event("move", {
+        request: move,
+        accepted: result2.accepted,
+        reason: result2.reason || null,
+        played: result2.moves.map((row) => ({ uci: import_puzzle_data3.default.uciOf(row), san: row.san, color: row.color }))
+      });
+      if (result2.state.status === "solved") finishPracticeAttempt("solved");
       puzzleFeedback = result2.accepted ? "" : result2.reason || "Try another move for this puzzle\u2019s goal.";
       selected = null;
       selectedDrop = null;
@@ -68248,6 +68699,7 @@ pieceDrops = false
     selectedDrop = null;
   }
   function pauseForMenu() {
+    practice.pause("menu");
     navigationPaused = true;
     cancelEngine();
     pauseClocks("Game paused. Resume the clock when ready.");
@@ -68259,7 +68711,13 @@ pieceDrops = false
   async function startPuzzle(puzzle) {
     if (buildingGame || pending) throw new Error("Finish the current board action before opening a puzzle.");
     const request = ++puzzleRequest;
-    const next = await createPuzzleSession(puzzlePack, puzzle.id);
+    practice.pause("loading");
+    let next;
+    try {
+      next = await createPuzzleSession(puzzlePack, puzzle.id);
+    } finally {
+      practice.resume("loading");
+    }
     if (request !== puzzleRequest) {
       next.dispose();
       return;
@@ -68292,12 +68750,15 @@ pieceDrops = false
     handledFlag = null;
     puzzleFeedback = "";
     navigationPaused = false;
+    practice.begin(puzzle);
+    practice.resume("menu");
     workspaceTabs.show("game");
     render();
     document.querySelector("#board").scrollIntoView({ block: "nearest" });
   }
   function leavePuzzle() {
     if (!puzzleSession || !parkedGame) return;
+    practice.end("return-to-game");
     puzzleRequest++;
     puzzleSession.dispose();
     puzzleSession = null;
@@ -68322,9 +68783,12 @@ pieceDrops = false
   async function retryPuzzle() {
     const current = puzzleSession, request = ++puzzleRequest;
     if (!current) return;
+    practice.event("retry");
+    practice.finish("retry");
     try {
       await current.retry();
       if (request !== puzzleRequest || current !== puzzleSession) return;
+      practice.begin(current.puzzle);
       game = current.game;
       selected = null;
       selectedDrop = null;
@@ -68339,21 +68803,34 @@ pieceDrops = false
       }
     }
   }
+  function selectPuzzlePack(incoming) {
+    practice.end("pack-changed");
+    const paused = navigationPaused;
+    if (puzzleSession) leavePuzzle();
+    puzzlePack = incoming;
+    navigationPaused = paused;
+    return incoming;
+  }
   function importPuzzlePack(text) {
     if (typeof text !== "string" || text.length > MAX_PACK_BYTES2) throw new Error("Choose a puzzle pack up to 20 MB.");
-    const incoming = validatePuzzlePack2(text), puzzles = new Map(puzzlePack.puzzles.map((row) => [row.id, row]));
-    for (const row of incoming.puzzles) {
-      if (puzzles.has(row.id) && JSON.stringify(puzzles.get(row.id)) !== JSON.stringify(row)) throw new Error("This pack conflicts with an existing puzzle ID.");
-      puzzles.set(row.id, row);
-    }
-    const merged = validatePuzzlePack2({
-      schemaVersion: 1,
-      format: "levelup-puzzle-pack",
-      profiles: { ...puzzlePack.profiles, ...incoming.profiles },
-      puzzles: [...puzzles.values()]
-    });
-    puzzlePack = merged;
-    return merged;
+    return selectPuzzlePack(validatePuzzlePack2(text));
+  }
+  function finishPracticeAttempt(outcome) {
+    const state = practice.state(), id = state.currentPuzzleId;
+    practice.finish(outcome);
+    if (id && id === state.sequenceIds.at(-1)) practice.end("completed");
+  }
+  function exportPractice() {
+    const data = practice.export();
+    if (!data) return;
+    const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2) + "\n"], { type: "application/json" }));
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = `puzzle-practice-${data.startedAt.replace(/[:.]/g, "-")}.json`;
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1e3);
   }
   function renderPuzzleWorkspace() {
     const active = Boolean(puzzleSession);
@@ -69116,31 +69593,57 @@ pieceDrops = false
   puzzleMenu = createPuzzleMenu({
     onPause: pauseForMenu,
     onResume: () => {
+      practice.resume("menu");
       navigationPaused = false;
       render();
     },
     onImport: importPuzzlePack,
+    onExamples: () => selectPuzzlePack(validatePuzzlePack2(puzzle_examples_default)),
     onStart: startPuzzle,
     onRetry: () => {
       void retryPuzzle();
     },
     onHint: () => {
+      if (practice.state().paused) return;
+      const state = puzzleSession?.hint();
+      practice.event("hint", { text: state?.hint || "" });
       puzzleFeedback = "";
-      puzzleSession?.hint();
       render();
     },
     onReveal: () => {
+      if (practice.state().paused) return;
+      practice.event("reveal");
       puzzleFeedback = "";
       puzzleSession?.reveal();
+      finishPracticeAttempt("revealed");
       selected = null;
       selectedDrop = null;
       clearInspection();
       boardAnnotations?.clear();
       render();
     },
-    onLeave: leavePuzzle
+    onLeave: leavePuzzle,
+    getPracticeState: () => practice.state(),
+    onPracticeStart: (options) => practice.start({ ...options, pack: puzzlePack }),
+    onPracticePause: () => {
+      if (practice.state().paused) practice.resume();
+      else practice.pause();
+      selected = null;
+      selectedDrop = null;
+      render();
+    },
+    onPracticeEnd: (reason) => {
+      practice.end(reason);
+      render();
+    },
+    onPracticeExport: exportPractice
   });
-  puzzleMenu.setLibrary(puzzlePack);
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) practice.pause("hidden");
+    else practice.resume("hidden");
+    if (practice.state().active) render();
+  });
+  puzzleMenu.setLibrary(puzzlePack, { examples: true });
   appearancePreferences = (0, import_board_appearance.createAppearancePreferences)({ document, onChange: () => {
     boardAnnotations?.render();
     render();

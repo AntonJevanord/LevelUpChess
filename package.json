@@ -1,6 +1,6 @@
 {
   "name": "levelupchess",
-  "version": "0.20.3",
+  "version": "0.20.4",
   "private": true,
   "description": "Local chess and a foundation for upgradeable pieces.",
   "scripts": {
@@ -71,7 +71,7 @@
     "balance:v19:minors": "node scripts/v19-minor-followup.js",
     "balance:v19:expanded": "node scripts/v19-expanded-panels.js",
     "puzzles:generate": "node scripts/generate-puzzles.js",
-    "test:puzzles": "node --test --test-concurrency=2 tests-unit/piece-guide.test.js tests-unit/puzzle-data.test.js tests-unit/puzzle-generation-proof.test.js tests-unit/puzzle-generation-sources.test.js tests-unit/puzzle-generation.test.js tests-unit/puzzle-material.test.js tests-unit/puzzle-mining-sources.test.js tests-unit/puzzle-mining.test.js tests-unit/puzzle-relevance.test.js tests-unit/puzzle-engine-resolution.test.js tests-unit/puzzle-mining-coverage.test.js",
+    "test:puzzles": "node --test --test-concurrency=2 tests-unit/piece-guide.test.js tests-unit/puzzle-data.test.js tests-unit/puzzle-generation-proof.test.js tests-unit/puzzle-generation-sources.test.js tests-unit/puzzle-generation.test.js tests-unit/puzzle-material.test.js tests-unit/puzzle-mining-sources.test.js tests-unit/puzzle-mining.test.js tests-unit/puzzle-relevance.test.js tests-unit/puzzle-engine-resolution.test.js tests-unit/puzzle-mining-coverage.test.js tests-unit/puzzle-navigation.test.js tests-unit/puzzle-practice.test.js",
     "puzzles:mine": "node scripts/mine-puzzles.js",
     "balance:v19:cross": "node scripts/v19-cross-level.js",
     "test:cross": "node --test --test-concurrency=2 tests-unit/v19-cross-level-plan.test.js tests-unit/v19-cross-level-rules.test.js tests-unit/v19-cross-level-report.test.js tests-unit/v19-cross-level-command.test.js tests-unit/v19-cross-level-002-plan.test.js tests-unit/v19-cross-level-002-rules.test.js tests-unit/v19-cross-level-002-report.test.js",
@@ -99,7 +99,7 @@
     "test:gated-playable": "node --test --test-concurrency=2 tests-unit/gated-playable.test.js tests-unit/gated-playable-engine.test.js",
     "balance:v20:armies": "node scripts/v20-armies.js",
     "puzzles:collect": "node scripts/puzzle-collect.js",
-    "test:v20": "node --test --test-concurrency=2 tests-unit/v20-army-command.test.js tests-unit/v20-army-plan.test.js tests-unit/v20-army-stats.test.js tests-unit/v20-army-run.test.js tests-unit/v20-army-game.test.js tests-unit/puzzle-collection.test.js tests-unit/gated-fen-serialization.test.js tests-unit/v20-army-pieces.test.js tests-unit/v20-army-report.test.js tests-unit/puzzle-mining-comparison.test.js tests-unit/puzzle-pv-candidates.test.js tests-unit/puzzle-study-command.test.js tests-unit/puzzle-study-inputs.test.js tests-unit/puzzle-study-runner.test.js tests-unit/puzzle-focus-command.test.js tests-unit/pegasus-mining-review.test.js",
+    "test:v20": "node --test --test-concurrency=2 tests-unit/v20-army-command.test.js tests-unit/v20-army-plan.test.js tests-unit/v20-army-stats.test.js tests-unit/v20-army-run.test.js tests-unit/v20-army-game.test.js tests-unit/puzzle-collection.test.js tests-unit/gated-fen-serialization.test.js tests-unit/v20-army-pieces.test.js tests-unit/v20-army-report.test.js tests-unit/puzzle-mining-comparison.test.js tests-unit/puzzle-pv-candidates.test.js tests-unit/puzzle-study-command.test.js tests-unit/puzzle-study-inputs.test.js tests-unit/puzzle-study-runner.test.js tests-unit/puzzle-focus-command.test.js tests-unit/pegasus-mining-review.test.js tests-unit/puzzle-navigation.test.js tests-unit/puzzle-practice.test.js",
     "balance:v20:report": "node scripts/v20-army-report.js",
     "puzzles:study": "node scripts/study-puzzles.js",
     "puzzles:compare": "node scripts/compare-puzzle-mining.js",

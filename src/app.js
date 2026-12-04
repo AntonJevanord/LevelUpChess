@@ -14,6 +14,7 @@ import { getPieceGuide } from './piece-guide';
 import { isEngineMode, canHumanMove, canRequestEngineMove } from './engine-play';
 import { createPuzzleMenu } from './puzzle-menu';
 import { createPuzzleSession } from './puzzle-session';
+import puzzlePractice from './puzzle-practice';
 import puzzleData from './puzzle-data';
 import puzzleExamples from './puzzle-examples.json';
 
@@ -25,6 +26,7 @@ let parkedGame = null;
 let navigationPaused = false;
 let puzzleFeedback = '';
 let puzzleRequest = 0;
+const practice = puzzlePractice.createPuzzlePractice();
 
 let game = new Chess();
 const board = document.querySelector('#board');
@@ -452,7 +454,7 @@ let handledFlag = null;
 const isTimed = () => clock.control !== 'none';
 const isFinished = () => game.isGameOver() || Boolean(clock.expired);
 const canPlay = () => !isTimed() || clock.running;
-const mayHumanPlay = () => !navigationPaused && (puzzleSession ? puzzleSession.state().canMove : canHumanMove(opponent.value, game.turn(), humanSide.value));
+const mayHumanPlay = () => !navigationPaused && (puzzleSession ? puzzleSession.state().canMove && !practice.state().paused : canHumanMove(opponent.value, game.turn(), humanSide.value));
 
 function timeoutResult() {
   if (!clock.expired) return null;
@@ -506,6 +508,9 @@ function pauseClocks(message = '') {
 function playMove(move) {
   if (puzzleSession) {
     const result = puzzleSession.tryMove(move);
+    practice.event('move', { request: move, accepted: result.accepted, reason: result.reason || null,
+      played: result.moves.map(row => ({ uci: puzzleData.uciOf(row), san: row.san, color: row.color })) });
+    if (result.state.status === 'solved') finishPracticeAttempt('solved');
     puzzleFeedback = result.accepted ? '' : result.reason || 'Try another move for this puzzle’s goal.';
     selected = null;
     selectedDrop = null;
@@ -629,6 +634,7 @@ function cancelEngine() {
 }
 
 function pauseForMenu() {
+  practice.pause('menu');
   navigationPaused = true;
   cancelEngine();
   pauseClocks('Game paused. Resume the clock when ready.');
@@ -641,7 +647,10 @@ function pauseForMenu() {
 async function startPuzzle(puzzle) {
   if (buildingGame || pending) throw new Error('Finish the current board action before opening a puzzle.');
   const request = ++puzzleRequest;
-  const next = await createPuzzleSession(puzzlePack, puzzle.id);
+  practice.pause('loading');
+  let next;
+  try { next = await createPuzzleSession(puzzlePack, puzzle.id); }
+  finally { practice.resume('loading'); }
   if (request !== puzzleRequest) { next.dispose(); return; }
   cancelEngine();
   if (!parkedGame) parkedGame = { game, clock: clock.snapshot(), flipped, editingSetup,
@@ -664,6 +673,8 @@ async function startPuzzle(puzzle) {
   handledFlag = null;
   puzzleFeedback = '';
   navigationPaused = false;
+  practice.begin(puzzle);
+  practice.resume('menu');
   workspaceTabs.show('game');
   render();
   document.querySelector('#board').scrollIntoView({ block: 'nearest' });
@@ -671,6 +682,7 @@ async function startPuzzle(puzzle) {
 
 function leavePuzzle() {
   if (!puzzleSession || !parkedGame) return;
+  practice.end('return-to-game');
   puzzleRequest++;
   puzzleSession.dispose();
   puzzleSession = null;
@@ -696,9 +708,12 @@ function leavePuzzle() {
 async function retryPuzzle() {
   const current = puzzleSession, request = ++puzzleRequest;
   if (!current) return;
+  practice.event('retry');
+  practice.finish('retry');
   try {
     await current.retry();
     if (request !== puzzleRequest || current !== puzzleSession) return;
+    practice.begin(current.puzzle);
     game = current.game;
     selected = null;
     selectedDrop = null;
@@ -711,17 +726,32 @@ async function retryPuzzle() {
   }
 }
 
+function selectPuzzlePack(incoming) {
+  practice.end('pack-changed');
+  const paused = navigationPaused;
+  if (puzzleSession) leavePuzzle();
+  puzzlePack = incoming;
+  navigationPaused = paused;
+  return incoming;
+}
+
 function importPuzzlePack(text) {
   if (typeof text !== 'string' || text.length > MAX_PACK_BYTES) throw new Error('Choose a puzzle pack up to 20 MB.');
-  const incoming = validatePuzzlePack(text), puzzles = new Map(puzzlePack.puzzles.map(row => [row.id, row]));
-  for (const row of incoming.puzzles) {
-    if (puzzles.has(row.id) && JSON.stringify(puzzles.get(row.id)) !== JSON.stringify(row)) throw new Error('This pack conflicts with an existing puzzle ID.');
-    puzzles.set(row.id, row);
-  }
-  const merged = validatePuzzlePack({ schemaVersion: 1, format: 'levelup-puzzle-pack',
-    profiles: { ...puzzlePack.profiles, ...incoming.profiles }, puzzles: [...puzzles.values()] });
-  puzzlePack = merged;
-  return merged;
+  // Validate first: a failed import must preserve the current pack/session.
+  return selectPuzzlePack(validatePuzzlePack(text));
+}
+
+function finishPracticeAttempt(outcome) {
+  const state = practice.state(), id = state.currentPuzzleId;
+  practice.finish(outcome);
+  if (id && id === state.sequenceIds.at(-1)) practice.end('completed');
+}
+function exportPractice() {
+  const data = practice.export(); if (!data) return;
+  const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2) + '\n'], { type: 'application/json' }));
+  const link = document.createElement('a'); link.href = url;
+  link.download = `puzzle-practice-${data.startedAt.replace(/[:.]/g, '-')}.json`;
+  document.body.append(link); link.click(); link.remove(); setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
 function renderPuzzleWorkspace() {
@@ -1439,15 +1469,25 @@ for (const square of upgradeSquares) document.querySelector(`#upgrade-${square}`
 workspaceTabs = createWorkspaceTabs(document);
 puzzleMenu = createPuzzleMenu({
   onPause: pauseForMenu,
-  onResume: () => { navigationPaused = false; render(); },
+  onResume: () => { practice.resume('menu'); navigationPaused = false; render(); },
   onImport: importPuzzlePack,
+  onExamples: () => selectPuzzlePack(validatePuzzlePack(puzzleExamples)),
   onStart: startPuzzle,
   onRetry: () => { void retryPuzzle(); },
-  onHint: () => { puzzleFeedback = ''; puzzleSession?.hint(); render(); },
-  onReveal: () => { puzzleFeedback = ''; puzzleSession?.reveal(); selected = null; selectedDrop = null; clearInspection(); boardAnnotations?.clear(); render(); },
+  onHint: () => { if (practice.state().paused) return; const state = puzzleSession?.hint(); practice.event('hint', { text: state?.hint || '' }); puzzleFeedback = ''; render(); },
+  onReveal: () => { if (practice.state().paused) return; practice.event('reveal'); puzzleFeedback = ''; puzzleSession?.reveal(); finishPracticeAttempt('revealed'); selected = null; selectedDrop = null; clearInspection(); boardAnnotations?.clear(); render(); },
   onLeave: leavePuzzle,
+  getPracticeState: () => practice.state(),
+  onPracticeStart: options => practice.start({ ...options, pack: puzzlePack }),
+  onPracticePause: () => { if (practice.state().paused) practice.resume(); else practice.pause(); selected = null; selectedDrop = null; render(); },
+  onPracticeEnd: reason => { practice.end(reason); render(); },
+  onPracticeExport: exportPractice,
 });
-puzzleMenu.setLibrary(puzzlePack);
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) practice.pause('hidden'); else practice.resume('hidden');
+  if (practice.state().active) render();
+});
+puzzleMenu.setLibrary(puzzlePack, { examples: true });
 appearancePreferences = createAppearancePreferences({ document, onChange: () => {
   boardAnnotations?.render();
   render();

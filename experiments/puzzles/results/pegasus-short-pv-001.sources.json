@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-pegasus-short-pv-upload-sources-001",
+  "sources": [
+    {
+      "role": "mining-report.md",
+      "uploadedFileId": "file_000000005b50820a963d1a091606f5cc",
+      "file": "pegasus-short-pv-001.mining-report.md",
+      "compression": "none",
+      "rawBytes": 1486,
+      "rawSha256": "02c3c6471a99337025cb42123a92cdd3572f921bfb7be412e62fd255509e311b",
+      "archiveBytes": 1486,
+      "archiveSha256": "02c3c6471a99337025cb42123a92cdd3572f921bfb7be412e62fd255509e311b"
+    },
+    {
+      "role": "mining.json",
+      "uploadedFileId": "file_000000009d6882108b81afba92af90a1",
+      "file": "pegasus-short-pv-001.mining.json.gz",
+      "compression": "gzip",
+      "rawBytes": 242392,
+      "rawSha256": "33daf48d2ea68fba0ca70a56d6d1fc2f8e3d08feae21b3797a7a8f0781e66de3",
+      "archiveBytes": 70250,
+      "archiveSha256": "9b0a8e11bc01335985d0b7c00bed19ff0b4c3bbdbeadb1c6d7f0d99e947cc852"
+    },
+    {
+      "role": "nominations.json",
+      "uploadedFileId": "file_00000000672882109af42e23a31a9f4d",
+      "file": "pegasus-short-pv-001.nominations.json.gz",
+      "compression": "gzip",
+      "rawBytes": 114722,
+      "rawSha256": "7f31839650d45c9635988296b202ae6fa3c4a214f80e760bcc48490087ac80b8",
+      "archiveBytes": 19074,
+      "archiveSha256": "500c7a7e381927afd552152053e5e2552572630f7b0ef77c0754c3466c959ddf"
+    },
+    {
+      "role": "puzzles.json",
+      "uploadedFileId": "file_0000000058bc820abe7b02677fea0ca7",
+      "file": "pegasus-short-pv-001.puzzles.json",
+      "compression": "none",
+      "rawBytes": 140854,
+      "rawSha256": "435bf96c6bc99bee52fd29ff1d76ff010dba9fcadeb229297c0ccee09b5c422c",
+      "archiveBytes": 140854,
+      "archiveSha256": "435bf96c6bc99bee52fd29ff1d76ff010dba9fcadeb229297c0ccee09b5c422c"
+    },
+    {
+      "role": "candidates.jsonl",
+      "uploadedFileId": "file_000000004b648246a7aef56acf16defc",
+      "file": "pegasus-short-pv-001.candidates.jsonl.gz",
+      "compression": "gzip",
+      "rawBytes": 2590510,
+      "rawSha256": "9d06b51f4c791f17de94a62e3e57408d1f12396328616ba024a284238042e02f",
+      "archiveBytes": 267701,
+      "archiveSha256": "f2e65f30dd0d08515c7660b87b211f90a1934e8a9b9b0297ad804f46e04d2841"
+    }
+  ]
+}

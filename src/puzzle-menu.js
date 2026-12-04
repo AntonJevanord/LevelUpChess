@@ -1,6 +1,8 @@
 import puzzleData from './puzzle-data';
+import puzzleLibrary from './puzzle-library';
 
 const { filterPuzzles, pieceLabel, MAX_PACK_BYTES } = puzzleData;
+const { buildPuzzleLibrary, nextPuzzle } = puzzleLibrary;
 const CATEGORIES = ['involved', 'moved', 'present'];
 const side = color => color === 'b' ? 'Black' : 'White';
 const number = value => value === '' ? undefined : Number(value);
@@ -11,13 +13,17 @@ const goalLabel = goal => goal.type === 'material' ? `Win +${goal.minimumGain / 
  * the board. All imported text is validated by the app before setLibrary. */
 export function createPuzzleMenu({ root = document, onPause = () => {}, onResume = () => {},
   onImport = async () => {}, onStart = async () => {}, onRetry = () => {},
-  onHint = () => {}, onReveal = () => {}, onLeave = () => {} } = {}) {
+  onHint = () => {}, onReveal = () => {}, onLeave = () => {}, onExamples = () => {},
+  onPracticeStart = () => {}, onPracticePause = () => {}, onPracticeEnd = () => {}, onPracticeExport = () => {},
+  getPracticeState = () => ({ active: false, available: false }) } = {}) {
   const find = selector => root.querySelector(selector);
   const main = find('#main-menu'), library = find('#puzzle-library');
   const toolbar = find('#puzzle-toolbar'), list = find('#puzzle-list'), empty = find('#puzzle-empty');
   const count = find('#puzzle-result-count'), error = find('#puzzle-filter-error');
   const importStatus = find('#puzzle-import-status'), fileInput = find('#puzzle-pack-file');
-  let pack = { puzzles: [] }, session = null, opening = false, importing = false;
+  let pack = { puzzles: [] }, libraryData = buildPuzzleLibrary([]), session = null, opening = false, importing = false;
+  let navigationError = '';
+  let packName = '';
   let menuActive = false;
 
   function close({ resume = true, force = false } = {}) {
@@ -70,8 +76,67 @@ export function createPuzzleMenu({ root = document, onPause = () => {}, onResume
       }
     }
   }
+  function matchingPuzzles() {
+    const practice = getPracticeState();
+    if (practice.active) return libraryData.orderedPuzzles.filter(puzzle => practice.sequenceIds.includes(puzzle.id));
+    const value = filters();
+    const ids = new Set(filtersError(value) ? [] : filterPuzzles(pack.puzzles, value).map(puzzle => puzzle.id));
+    return libraryData.orderedPuzzles.filter(puzzle => ids.has(puzzle.id));
+  }
+  function renderNavigation() {
+    const button = find('#puzzle-next'), progress = find('#puzzle-progress'), related = find('#puzzle-related');
+    const entry = session && libraryData.byId.get(session.id);
+    progress.textContent = entry ? `Puzzle ${entry.number} of ${entry.total}` : session ? 'Puzzle from previous pack' : '';
+    find('#puzzle-game-label').textContent = entry ? `Game ${entry.gameNumber} · Puzzle ${entry.gameLetter} (${entry.label})` : '';
+    related.textContent = entry?.relatedLabel || '';
+    related.hidden = !related.textContent;
+    const matches = matchingPuzzles(), next = entry ? nextPuzzle(libraryData, session.id, matches) : matches[0];
+    const lastInPack = entry && entry.order === pack.puzzles.length - 1;
+    button.textContent = opening ? 'Opening…' : !entry ? 'Start selected pack' : next ? 'Next puzzle' : lastInPack ? 'Last puzzle' : 'Last matching puzzle';
+    button.disabled = opening || importing || !next;
+    button.title = !next && entry ? lastInPack ? 'You have reached the end of this pack.' : 'No later puzzles match your filters.' : '';
+    button.dataset.nextPuzzleId = next?.id || '';
+    renderPractice();
+  }
+  function renderPractice() {
+    const practice = getPracticeState(), seconds = Math.floor((practice.elapsedMs || 0) / 1000);
+    const elapsed = `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`;
+    const message = practice.available ? `${practice.active ? practice.paused ? 'Paused' : 'Timed practice' : 'Run finished'} · ${practice.solved} solved · ${elapsed} · ${practice.wrongMoves} wrong moves · ${practice.hints} hints` : '';
+    find('#puzzle-practice-summary').textContent = message;
+    find('#puzzle-run-summary').textContent = message;
+    find('#puzzle-run-controls').hidden = !practice.available || !session;
+    find('#puzzle-run-pause').textContent = practice.paused ? 'Resume timer' : 'Pause timer';
+    find('#puzzle-run-pause').disabled = !practice.active;
+    find('#puzzle-run-end').disabled = !practice.active;
+    find('#puzzle-practice-start').disabled = opening || importing || practice.active || !matchingPuzzlesWithoutPractice().length;
+    find('#puzzle-practice-export').disabled = !practice.available;
+    find('#puzzle-show-examples').disabled = opening || importing;
+    for (const input of find('#puzzle-filters').querySelectorAll('select, input:not([type=file])')) input.disabled = Boolean(practice.active);
+    find('#puzzle-clear-filters').disabled = Boolean(practice.active);
+  }
+  function matchingPuzzlesWithoutPractice() {
+    const value = filters(); return filtersError(value) ? [] : filterPuzzles(pack.puzzles, value);
+  }
+  async function openPuzzle(puzzle) {
+    if (opening || importing) return false;
+    if (getPracticeState().active && !getPracticeState().sequenceIds.includes(puzzle.id)) {
+      error.textContent = 'End the timed run before selecting a puzzle outside its list.'; return false;
+    }
+    opening = true; error.textContent = ''; navigationError = ''; renderResults(); renderNavigation();
+    count.textContent = 'Opening puzzle…';
+    try { await onStart(puzzle); close({ resume: false, force: true }); return true; }
+    catch (reason) {
+      const message = `This puzzle could not be opened. ${reason.message || reason}`;
+      error.textContent = message; navigationError = message; return false;
+    } finally { opening = false; renderResults(); renderSession(session); }
+  }
   function card(puzzle) {
+    const entry = libraryData.byId.get(puzzle.id);
     const article = root.createElement('article'); article.className = 'puzzle-card'; article.dataset.puzzleId = puzzle.id;
+    article.dataset.puzzleNumber = String(entry.number);
+    article.dataset.gameLabel = entry.label;
+    const position = root.createElement('span'); position.className = 'puzzle-card-number'; position.textContent = `Puzzle ${entry.number} of ${entry.total}`;
+    const label = root.createElement('strong'); label.className = 'puzzle-game-label'; label.textContent = entry.label;
     const heading = root.createElement('div'); heading.className = 'puzzle-card-heading';
     const title = root.createElement('h3'); title.textContent = puzzle.title || 'Find the winning move';
     const badge = root.createElement('span'); badge.className = 'puzzle-length-badge'; badge.textContent = goalLabel(puzzle.goal);
@@ -80,16 +145,13 @@ export function createPuzzleMenu({ root = document, onPause = () => {}, onResume
     const pieces = root.createElement('p'); pieces.className = 'puzzle-pieces-summary';
     pieces.textContent = (puzzle.pieces?.involved || []).map(pieceName).join(' · ') || 'Find the tactic on the board.';
     const button = root.createElement('button'); button.type = 'button'; button.className = 'primary'; button.textContent = 'Start puzzle';
-    button.setAttribute('aria-label', `Start puzzle: ${title.textContent}`); button.disabled = opening;
-    button.addEventListener('click', async () => {
-      if (opening) return;
-      opening = true; error.textContent = ''; renderResults();
-      count.textContent = 'Opening puzzle…';
-      try { await onStart(puzzle); close({ resume: false, force: true }); }
-      catch (reason) { error.textContent = `This puzzle could not be opened. ${reason.message || reason}`; }
-      finally { opening = false; renderResults(); }
-    });
-    article.append(heading, turn, pieces, button); return article;
+    button.setAttribute('aria-label', `Start puzzle ${entry.label}: ${title.textContent}`); button.disabled = opening || importing;
+    button.addEventListener('click', () => { void openPuzzle(puzzle); });
+    article.append(label, position, heading, turn);
+    if (entry.relatedLabel) {
+      const related = root.createElement('p'); related.className = 'puzzle-related-summary'; related.textContent = entry.relatedLabel; article.append(related);
+    }
+    article.append(pieces, button); return article;
   }
   function renderResults() {
     find('#puzzle-library-close').disabled = opening;
@@ -99,7 +161,17 @@ export function createPuzzleMenu({ root = document, onPause = () => {}, onResume
     if (invalid) error.textContent = invalid;
     for (const category of CATEGORIES) find(`#puzzle-${category}-count`).textContent = value[category].length ? `(${value[category].length})` : '';
     const matches = invalid ? [] : filterPuzzles(pack.puzzles, value);
-    list.replaceChildren(...matches.map(card));
+    const ids = new Set(matches.map(puzzle => puzzle.id)), groups = [];
+    for (const group of libraryData.groups) {
+      const entries = group.entries.filter(entry => ids.has(entry.puzzle.id));
+      if (!entries.length) continue;
+      const section = root.createElement('section'); section.className = 'puzzle-game-group';
+      const heading = root.createElement('h3'); heading.className = 'puzzle-game-heading';
+      heading.textContent = `Game ${group.number} · ${entries.length} puzzle${entries.length === 1 ? '' : 's'}`;
+      const cards = root.createElement('div'); cards.className = 'puzzle-game-cards'; cards.append(...entries.map(entry => card(entry.puzzle)));
+      section.append(heading, cards); groups.push(section);
+    }
+    list.replaceChildren(...groups);
     count.textContent = pack.puzzles.length ? `${matches.length} of ${pack.puzzles.length} puzzles` : 'No puzzles loaded.';
     empty.hidden = Boolean(matches.length);
     if (pack.puzzles.length) {
@@ -109,14 +181,20 @@ export function createPuzzleMenu({ root = document, onPause = () => {}, onResume
       empty.querySelector('h3').textContent = 'Your next tactic is on its way.';
       empty.querySelector('p').textContent = 'Import a puzzle pack after generating puzzles from your completed games.';
     }
+    renderNavigation();
   }
-  function setLibrary(value) {
+  function setLibrary(value, { name = '', examples = false } = {}) {
     if (!value || !Array.isArray(value.puzzles)) throw new Error('A puzzle library requires validated puzzles.');
-    pack = value; error.textContent = ''; renderPieceFilters(); renderResults();
+    pack = value; packName = examples ? 'Practice examples' : name || 'Selected puzzle pack';
+    libraryData = buildPuzzleLibrary(pack.puzzles); error.textContent = ''; navigationError = '';
+    find('#puzzle-library-source').textContent = examples ? 'Practice examples' : name || 'Selected puzzle pack';
+    find('#puzzle-show-examples').hidden = examples;
+    renderPieceFilters(); renderResults();
   }
   function renderSession(value) {
     session = value;
     toolbar.hidden = !value;
+    renderNavigation();
     if (!value) return;
     toolbar.dataset.status = value.status;
     find('#puzzle-title').textContent = value.title || 'Find the winning move';
@@ -125,9 +203,11 @@ export function createPuzzleMenu({ root = document, onPause = () => {}, onResume
       : value.status === 'revealed' ? 'Solution revealed. Retry to solve it yourself.' : value.goal.type === 'material' ? 'Find the line that wins material and survives the tactical replies.' : 'Find the move that keeps the forced mate.';
     const hint = typeof value.hint === 'string' && value.hint ? `Hint: ${value.hint}` : '';
     const solution = value.status === 'revealed' && Array.isArray(value.solution) ? `Solution: ${value.solution.join(' ')}` : '';
-    find('#puzzle-feedback').textContent = value.message || value.feedback || [base, hint, solution].filter(Boolean).join(' ');
-    find('#puzzle-hint').disabled = value.status !== 'playing';
-    find('#puzzle-reveal').disabled = value.status === 'revealed';
+    find('#puzzle-feedback').textContent = navigationError || value.message || value.feedback || [base, hint, solution].filter(Boolean).join(' ');
+    const paused = getPracticeState().paused;
+    find('#puzzle-hint').disabled = value.status !== 'playing' || paused;
+    find('#puzzle-reveal').disabled = value.status === 'revealed' || paused;
+    find('#puzzle-retry').disabled = Boolean(paused);
     const notes = find('#puzzle-piece-notes'); notes.replaceChildren();
     const moved = new Set(value.pieces?.moved || []), stationary = new Set(value.pieces?.stationary || []);
     for (const id of value.pieces?.involved || []) {
@@ -151,6 +231,21 @@ export function createPuzzleMenu({ root = document, onPause = () => {}, onResume
   find('#puzzle-retry').addEventListener('click', () => onRetry());
   find('#puzzle-hint').addEventListener('click', () => onHint());
   find('#puzzle-reveal').addEventListener('click', () => onReveal());
+  find('#puzzle-next').addEventListener('click', () => {
+    const matches = matchingPuzzles(), entry = session && libraryData.byId.get(session.id);
+    const next = entry ? nextPuzzle(libraryData, session.id, matches) : matches[0];
+    if (next) void openPuzzle(next);
+  });
+  find('#puzzle-practice-start').addEventListener('click', async () => {
+    if (opening || importing || getPracticeState().active) return;
+    const puzzles = matchingPuzzles(); if (!puzzles.length) return;
+    onPracticeStart({ puzzles, entries: libraryData.entries, name: packName });
+    if (!await openPuzzle(puzzles[0])) onPracticeEnd('opening-failed');
+    renderPractice();
+  });
+  for (const id of ['#puzzle-practice-export', '#puzzle-run-export']) find(id).addEventListener('click', () => onPracticeExport());
+  find('#puzzle-run-pause').addEventListener('click', () => { onPracticePause(); renderPractice(); });
+  find('#puzzle-run-end').addEventListener('click', () => { onPracticeEnd('manual'); renderPractice(); });
   find('#puzzle-leave').addEventListener('click', () => onLeave());
   find('#puzzle-filters').addEventListener('submit', event => event.preventDefault());
   for (const name of ['input', 'change']) find('#puzzle-filters').addEventListener(name, event => {
@@ -166,17 +261,23 @@ export function createPuzzleMenu({ root = document, onPause = () => {}, onResume
   fileInput.addEventListener('change', async () => {
     const file = fileInput.files?.[0];
     if (!file || importing) return;
-    importing = true; fileInput.disabled = true; importStatus.classList.remove('error'); importStatus.textContent = `Loading ${file.name}…`;
+    importing = true; fileInput.disabled = true; importStatus.classList.remove('error'); importStatus.textContent = `Loading ${file.name}…`; renderResults();
     try {
       if (file.size > MAX_PACK_BYTES) throw new Error(`Choose a pack no larger than ${MAX_PACK_BYTES / 1024 / 1024} MB.`);
       const loaded = await onImport(await file.text(), { name: file.name });
-      if (loaded) setLibrary(loaded);
+      if (loaded) setLibrary(loaded, { name: file.name });
       importStatus.textContent = `${file.name} loaded. ${pack.puzzles.length} puzzles available.`;
     } catch (reason) {
       importStatus.classList.add('error'); importStatus.textContent = `Could not load this puzzle pack. ${reason.message || reason}`;
-    } finally { importing = false; fileInput.disabled = false; fileInput.value = ''; }
+    } finally { importing = false; fileInput.disabled = false; fileInput.value = ''; renderResults(); }
+  });
+  find('#puzzle-show-examples').addEventListener('click', () => {
+    if (opening || importing) return;
+    const examples = onExamples();
+    if (examples) { setLibrary(examples, { examples: true }); importStatus.classList.remove('error'); importStatus.textContent = 'Practice examples loaded.'; }
   });
   renderPieceFilters(); renderResults();
+  setInterval(() => { if (getPracticeState().available) renderPractice(); }, 500);
   return { setLibrary, showMain, showLibrary, close, renderSession,
     get isOpen() { return menuActive; }, get activePuzzle() { return session?.id || null; } };
 }

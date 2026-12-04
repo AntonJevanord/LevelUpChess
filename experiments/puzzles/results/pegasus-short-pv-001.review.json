@@ -1,0 +1,894 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-pegasus-short-pv-review-001",
+  "reviewedOn": "2026-12-04",
+  "runId": "e37c512e-e29d-4599-98dc-aaf89c3ffd82",
+  "ownerHash": "33ba0852fee93bd322c361150b27d02596b69fcdd6a8cc6d4bbd42f0844c4a48",
+  "baselineOwnerHash": "fc4e01b29b61a1971d4126d36747588e678d7455a38b4d049959cd3281b9ab4a",
+  "engineSha256": "848ad74c3fbc2684e57b42c581ee94e93e5ed832fb536846a37f9dddebbb8b16",
+  "settings": {
+    "minMoves": 1,
+    "maxMoves": 2,
+    "proofNodes": 500000,
+    "proofMs": 15000,
+    "goals": [
+      "mate"
+    ],
+    "variantShare": 90,
+    "pvPositions": 240,
+    "pvMaxPlies": 12,
+    "pvPerRoot": 2,
+    "pvPerGame": 4
+  },
+  "recorded": {
+    "candidates": 1200,
+    "decisions": {
+      "ambiguous": 17,
+      "duplicate-position": 3,
+      "no-tactical-screen": 1166,
+      "unknown-variant-relevance": 5,
+      "verified": 9
+    },
+    "proofAttempts": 31,
+    "mainProofMs": 42458,
+    "proofVisits": 30576,
+    "relevanceProofMs": 6566,
+    "verified": 9,
+    "relevance": {
+      "exclusive": 6,
+      "ordinary": 3
+    },
+    "solverMoves": {
+      "1": 5,
+      "2": 4
+    },
+    "distinctVerifiedParents": 9,
+    "distinctVerifiedSourceGames": 7
+  },
+  "pv": {
+    "candidates": 69,
+    "decisions": {
+      "ambiguous": 32,
+      "verified": 37
+    },
+    "proofAttempts": 69,
+    "mainProofMs": 86134,
+    "proofVisits": 52057,
+    "relevanceProofMs": 10370,
+    "verified": 37,
+    "relevance": {
+      "exclusive": 22,
+      "ordinary": 15
+    },
+    "solverMoves": {
+      "1": 25,
+      "2": 12
+    },
+    "distinctVerifiedParents": 28,
+    "distinctVerifiedSourceGames": 20
+  },
+  "bank": {
+    "puzzles": 46,
+    "relevance": {
+      "exclusive": 28,
+      "ordinary": 18
+    },
+    "solverMoves": {
+      "1": 30,
+      "2": 16
+    },
+    "parentFamilies": 35,
+    "sourceGames": 21,
+    "withheldByParentCap": 11
+  },
+  "pack": {
+    "puzzles": 23,
+    "relevance": {
+      "exclusive": 21,
+      "ordinary": 2
+    },
+    "solverMoves": {
+      "1": 12,
+      "2": 11
+    },
+    "sourceGames": 13,
+    "exactPositionDuplicateGroups": [],
+    "sourceFamilies": [
+      {
+        "gameId": "mixed-4-20_d-e_b",
+        "puzzleNumbers": [
+          1
+        ]
+      },
+      {
+        "gameId": "mixed-8-20_open-c_b",
+        "puzzleNumbers": [
+          2,
+          6,
+          8
+        ]
+      },
+      {
+        "gameId": "equal-4_open-e_w",
+        "puzzleNumbers": [
+          3,
+          12,
+          17
+        ]
+      },
+      {
+        "gameId": "mixed-4-20_start_w",
+        "puzzleNumbers": [
+          4,
+          18
+        ]
+      },
+      {
+        "gameId": "mixed-12-20_e-d_w",
+        "puzzleNumbers": [
+          5,
+          21
+        ]
+      },
+      {
+        "gameId": "equal-16_e-d_w",
+        "puzzleNumbers": [
+          7
+        ]
+      },
+      {
+        "gameId": "equal-8_start_w",
+        "puzzleNumbers": [
+          9,
+          19
+        ]
+      },
+      {
+        "gameId": "mixed-16-20_open-d_w",
+        "puzzleNumbers": [
+          10
+        ]
+      },
+      {
+        "gameId": "mixed-8-20_start_w",
+        "puzzleNumbers": [
+          11,
+          23
+        ]
+      },
+      {
+        "gameId": "mixed-12-20_e-d_b",
+        "puzzleNumbers": [
+          13,
+          20
+        ]
+      },
+      {
+        "gameId": "mixed-4-20_e-d_w",
+        "puzzleNumbers": [
+          14,
+          22
+        ]
+      },
+      {
+        "gameId": "mixed-4-20_d-e_w",
+        "puzzleNumbers": [
+          15
+        ]
+      },
+      {
+        "gameId": "equal-4_d-e_w",
+        "puzzleNumbers": [
+          16
+        ]
+      }
+    ],
+    "recordedSolutionContinuationEdges": [
+      {
+        "earlier": 4,
+        "continuation": 18,
+        "prefix": [
+          "e4g3",
+          "f2g3"
+        ]
+      },
+      {
+        "earlier": 6,
+        "continuation": 2,
+        "prefix": [
+          "f4g4",
+          "e8g6"
+        ]
+      },
+      {
+        "earlier": 9,
+        "continuation": 19,
+        "prefix": [
+          "a1d1",
+          "d3e3"
+        ]
+      }
+    ],
+    "sameSourceAndFirstMoveGroups": [
+      [
+        3,
+        17
+      ],
+      [
+        11,
+        23
+      ],
+      [
+        13,
+        20
+      ]
+    ],
+    "parentFilteredAvailable": {
+      "exclusive": 21,
+      "ordinary": 14
+    },
+    "withheldByRelevanceQuota": 12
+  },
+  "verification": {
+    "ownerAndJournalChecksumsValid": true,
+    "analysisAndRuleIdentitiesMatch": true,
+    "recordedRootsAndCachedScreensMatchBaseline": true,
+    "nominationsReproducedExactly": true,
+    "reportReproducedExactly": true,
+    "packSelectionReproducedExactly": true,
+    "acceptedBankReplays": [
+      {
+        "id": "mined-1ca5ef21e3adbb3f1cdad840",
+        "sourceHistoryPlies": 58,
+        "certificate": {
+          "moves": 2,
+          "leaves": 2,
+          "nodes": 3
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-2325f2f5698e61f80205a1b6",
+        "sourceHistoryPlies": 66,
+        "certificate": {
+          "moves": 2,
+          "leaves": 1,
+          "nodes": 2
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-7d53dce203a835c9e08170ea",
+        "sourceHistoryPlies": 68,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-e707bee8a4721c754be2a54a",
+        "sourceHistoryPlies": 51,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-011114d20d989d4e90dd468f",
+        "sourceHistoryPlies": 33,
+        "certificate": {
+          "moves": 2,
+          "leaves": 1,
+          "nodes": 2
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-bd1c7d1b2433910f66394194",
+        "sourceHistoryPlies": 35,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-bdb09ee239b4a6ff5209d9f7",
+        "sourceHistoryPlies": 97,
+        "certificate": {
+          "moves": 2,
+          "leaves": 1,
+          "nodes": 2
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-10d590905db699b250b5bcd8",
+        "sourceHistoryPlies": 75,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-b22b8a578c31a715372b9e00",
+        "sourceHistoryPlies": 67,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-39507044fce24cb5877c10f2",
+        "sourceHistoryPlies": 61,
+        "certificate": {
+          "moves": 2,
+          "leaves": 1,
+          "nodes": 2
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-1d68851cc65098f0105dbd85",
+        "sourceHistoryPlies": 74,
+        "certificate": {
+          "moves": 2,
+          "leaves": 1,
+          "nodes": 2
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-15a30511bcab63959349e4e7",
+        "sourceHistoryPlies": 93,
+        "certificate": {
+          "moves": 2,
+          "leaves": 2,
+          "nodes": 3
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-639046e35ab4ac7a0a0dae36",
+        "sourceHistoryPlies": 72,
+        "certificate": {
+          "moves": 2,
+          "leaves": 1,
+          "nodes": 2
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-09a2ba297f1cfe14603b64aa",
+        "sourceHistoryPlies": 63,
+        "certificate": {
+          "moves": 2,
+          "leaves": 1,
+          "nodes": 2
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-809a33888a130995366b07c1",
+        "sourceHistoryPlies": 99,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-fddda05733efdbc267f81e1d",
+        "sourceHistoryPlies": 95,
+        "certificate": {
+          "moves": 2,
+          "leaves": 1,
+          "nodes": 2
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-10b0505f3d01bc2a90ce6e08",
+        "sourceHistoryPlies": 66,
+        "certificate": {
+          "moves": 2,
+          "leaves": 1,
+          "nodes": 2
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-f416bb9237cdfb2e2227c0d9",
+        "sourceHistoryPlies": 75,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-65647fc3f9d2d734e757119b",
+        "sourceHistoryPlies": 71,
+        "certificate": {
+          "moves": 2,
+          "leaves": 3,
+          "nodes": 4
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-6d3eaada9f52be62a03daaf3",
+        "sourceHistoryPlies": 105,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-4af4e0c18769aa0a98b8949d",
+        "sourceHistoryPlies": 67,
+        "certificate": {
+          "moves": 2,
+          "leaves": 1,
+          "nodes": 2
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-de769228fa46113ad7ea54bf",
+        "sourceHistoryPlies": 76,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-ff6627775f0b8841bef62b6c",
+        "sourceHistoryPlies": 51,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-fc76f644b8d4d8e1ab611190",
+        "sourceHistoryPlies": 74,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-bbb47c3adae823d37f29a2d6",
+        "sourceHistoryPlies": 88,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-50ffa822d76713c772057da4",
+        "sourceHistoryPlies": 63,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-deed6e451292aeb09e89df22",
+        "sourceHistoryPlies": 97,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-0c3356a044743c02340d9333",
+        "sourceHistoryPlies": 68,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-e6d0ece9ce0ca6979ead3c35",
+        "sourceHistoryPlies": 73,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-3a8cd6876b66f5ac45af0ff7",
+        "sourceHistoryPlies": 61,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-463ea745f2923a0ad9164f8e",
+        "sourceHistoryPlies": 69,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-c7c82e50b4d6e8be3815ed06",
+        "sourceHistoryPlies": 79,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-d31139a6e6d022321d13097f",
+        "sourceHistoryPlies": 66,
+        "certificate": {
+          "moves": 2,
+          "leaves": 1,
+          "nodes": 2
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-2534e78d84a4b466b04fb0c6",
+        "sourceHistoryPlies": 60,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-90cc81e7145c4a1aba38fe67",
+        "sourceHistoryPlies": 63,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-89d8870493cd5fbf6b1cc1bb",
+        "sourceHistoryPlies": 51,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-609b4d1aca7d25de5aae96d5",
+        "sourceHistoryPlies": 95,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-3b71b40ce22d652a85a24619",
+        "sourceHistoryPlies": 72,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-b28c86a529e37361a4d85883",
+        "sourceHistoryPlies": 88,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-629b7f87890b826282083caf",
+        "sourceHistoryPlies": 103,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-c1cb42f496cf8aa949ed4b12",
+        "sourceHistoryPlies": 106,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-534b2cfab779df5a5c83b236",
+        "sourceHistoryPlies": 65,
+        "certificate": {
+          "moves": 2,
+          "leaves": 2,
+          "nodes": 3
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-ddd39778cdc19ad403e34396",
+        "sourceHistoryPlies": 71,
+        "certificate": {
+          "moves": 2,
+          "leaves": 2,
+          "nodes": 3
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-e3977b140b5b15816ba5c075",
+        "sourceHistoryPlies": 68,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-c8abe6a2790d94aec3be1743",
+        "sourceHistoryPlies": 67,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      },
+      {
+        "id": "mined-9bc065c707bee93292cc8110",
+        "sourceHistoryPlies": 73,
+        "certificate": {
+          "moves": 1,
+          "leaves": 1,
+          "nodes": 1
+        },
+        "tagsMatch": true
+      }
+    ],
+    "acceptedSourceHistoryPlies": 3338,
+    "certificateSolverNodes": 68,
+    "certificateMatingLeaves": 52,
+    "newNativeSearches": 0,
+    "exhaustiveReproofs": 0,
+    "scope": "All accepted histories/complete recorded legal-defense certificates/tags replayed in the exact validated profile. All 69 PV nominations reproduced from pinned source prefixes and saved screens. This audit does not repeat exhaustive alternative-solver-move or relevance searches, and full original terminal collector runtime files were not supplied."
+  },
+  "humanPilot": {
+    "provenance": "User self-reported attempt notes; skipped/revisited/reordered puzzles prevent reliable assignment to pack IDs.",
+    "notes": [
+      {
+        "userNoteNumber": 1,
+        "seconds": 120,
+        "success": false,
+        "explicitlyFamiliarOrRelated": false,
+        "mappedPuzzleId": null
+      },
+      {
+        "userNoteNumber": 2,
+        "seconds": 40,
+        "success": true,
+        "explicitlyFamiliarOrRelated": false,
+        "mappedPuzzleId": null
+      },
+      {
+        "userNoteNumber": 3,
+        "seconds": 60,
+        "success": true,
+        "explicitlyFamiliarOrRelated": false,
+        "mappedPuzzleId": null
+      },
+      {
+        "userNoteNumber": 4,
+        "seconds": 250,
+        "success": true,
+        "explicitlyFamiliarOrRelated": false,
+        "mappedPuzzleId": null
+      },
+      {
+        "userNoteNumber": 5,
+        "seconds": 300,
+        "success": false,
+        "explicitlyFamiliarOrRelated": false,
+        "mappedPuzzleId": null
+      },
+      {
+        "userNoteNumber": 6,
+        "seconds": 10,
+        "success": true,
+        "explicitlyFamiliarOrRelated": true,
+        "mappedPuzzleId": null
+      },
+      {
+        "userNoteNumber": 7,
+        "seconds": 50,
+        "success": false,
+        "explicitlyFamiliarOrRelated": false,
+        "mappedPuzzleId": null
+      },
+      {
+        "userNoteNumber": 8,
+        "seconds": 20,
+        "success": true,
+        "explicitlyFamiliarOrRelated": false,
+        "mappedPuzzleId": null
+      },
+      {
+        "userNoteNumber": 9,
+        "seconds": 40,
+        "success": true,
+        "explicitlyFamiliarOrRelated": false,
+        "mappedPuzzleId": null
+      },
+      {
+        "userNoteNumber": 10,
+        "seconds": 130,
+        "success": true,
+        "explicitlyFamiliarOrRelated": false,
+        "mappedPuzzleId": null
+      },
+      {
+        "userNoteNumber": 11,
+        "seconds": 130,
+        "success": true,
+        "explicitlyFamiliarOrRelated": false,
+        "mappedPuzzleId": null
+      },
+      {
+        "userNoteNumber": 12,
+        "seconds": 20,
+        "success": false,
+        "explicitlyFamiliarOrRelated": false,
+        "mappedPuzzleId": null
+      },
+      {
+        "userNoteNumber": 13,
+        "seconds": 50,
+        "success": true,
+        "explicitlyFamiliarOrRelated": false,
+        "mappedPuzzleId": null
+      },
+      {
+        "userNoteNumber": 14,
+        "seconds": 20,
+        "success": true,
+        "explicitlyFamiliarOrRelated": false,
+        "mappedPuzzleId": null
+      },
+      {
+        "userNoteNumber": 15,
+        "seconds": 10,
+        "success": true,
+        "explicitlyFamiliarOrRelated": false,
+        "mappedPuzzleId": null
+      },
+      {
+        "userNoteNumber": 16,
+        "seconds": 90,
+        "success": false,
+        "explicitlyFamiliarOrRelated": false,
+        "mappedPuzzleId": null
+      },
+      {
+        "userNoteNumber": 17,
+        "seconds": 10,
+        "success": true,
+        "explicitlyFamiliarOrRelated": false,
+        "mappedPuzzleId": null
+      },
+      {
+        "userNoteNumber": 18,
+        "seconds": 10,
+        "success": true,
+        "explicitlyFamiliarOrRelated": true,
+        "mappedPuzzleId": null
+      },
+      {
+        "userNoteNumber": 19,
+        "seconds": 10,
+        "success": true,
+        "explicitlyFamiliarOrRelated": false,
+        "mappedPuzzleId": null
+      },
+      {
+        "userNoteNumber": 20,
+        "seconds": 10,
+        "success": true,
+        "explicitlyFamiliarOrRelated": true,
+        "mappedPuzzleId": null
+      },
+      {
+        "userNoteNumber": 21,
+        "seconds": 10,
+        "success": true,
+        "explicitlyFamiliarOrRelated": true,
+        "mappedPuzzleId": null
+      },
+      {
+        "userNoteNumber": 22,
+        "seconds": 10,
+        "success": false,
+        "explicitlyFamiliarOrRelated": false,
+        "mappedPuzzleId": null
+      },
+      {
+        "userNoteNumber": 23,
+        "seconds": 10,
+        "success": true,
+        "explicitlyFamiliarOrRelated": true,
+        "mappedPuzzleId": null
+      }
+    ],
+    "attempts": 23,
+    "successes": 17,
+    "totalSeconds": 1410,
+    "medianSeconds": 20,
+    "explicitlyRelatedOrFamiliarAttempts": 5,
+    "limit": "Not an independent fresh-position sample or a calibrated difficulty rating. Do not infer puzzle-specific difficulty or Chess.com-equivalent Elo."
+  },
+  "interpretation": [
+    "The PV arm adds 37 verified bank entries from only 69 additional screened positions, including 22 variant-exclusive entries. These are not 37 independent tactical ideas.",
+    "No proof timeouts or node-limit failures remain in this short-goal run. The recorded roots and extra PV candidates are different cohorts; their yields are not an unbiased randomized strategy comparison.",
+    "The per-parent cap reduces 46 bank entries to 35; the rounded 90/10 quota then exports 23 (21 exclusive, two ordinary).",
+    "All 23 exported positions are distinct by profile and board/turn/legal-rights identity. Related motifs and direct continuations still occur across different parent roots from the same source game.",
+    "Preserve all verified alternatives in the research bank; group related source/solution families for review before choosing which solution length to publish."
+  ],
+  "sourceManifestSha256": "d9647b8593db2d7c680caa8ac6d7f4adfc81ecd2aa1046d97bb57c46c8da3fae",
+  "baselineOverlap": {
+    "originalVerifiedBank": 4,
+    "originalBankPuzzleIdsRetained": 4,
+    "originalExclusiveExportsRetained": 3,
+    "comparison": "Exact puzzle ID overlap; every original accepted bank puzzle reappears in the new bank, and all three original exclusive exports remain exported."
+  }
+}

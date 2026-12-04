@@ -199,3 +199,59 @@ material and fourteen mate-in-three candidates; material consumed 97.18% of
 recorded main-proof time and produced no verified puzzles. Follow the
 [targeted testing plan](pegasus-puzzle-testing.md) instead of repeating all
 material attempts while widening the mate bounds.
+
+## Numbered puzzle packs
+
+Version **0.20.4** gives imported packs their own list, replacing the practice
+examples and any previously imported pack. Numbers follow the file's puzzle
+order and remain stable when filters hide entries. The list groups puzzles
+by source game, using labels **1a, 1b, 2a**. A game can contain unrelated
+tactics as well as related versions; grouping does not classify them as one
+tactical idea. The solving toolbar shows the game label and original pack
+number. **Next puzzle** follows the grouped matching entries and stops at
+the end instead of wrapping.
+
+Related-position labels help distinguish longer versions, continuations and
+positions from the same source game. These labels do not reveal solution
+moves or establish independent tactical ideas. A mate-in-one and its longer
+parent can remain available for different learning stages. Changing the
+viewer does not alter existing generated packs or their mining identities.
+
+The short/PV Pegasus study examined 1,200 recorded roots and 69 continuation
+nominations. Its verified bank grew from nine recorded-position puzzles to
+46 total; the rounded relevance mix and parent limit exported 23. Main-proof
+work took 128.59 seconds and reached no proof time or node limits. See the
+[archived study review](../experiments/puzzles/results/pegasus-short-pv-001.review.md)
+for coverage, related positions and verification scope. Review independent
+tactics and related variants separately before collecting more games.
+
+### Timed practice and testing logs
+
+**Start timed practice** freezes the matching puzzle sequence. There is no
+time limit or automatic failure after a wrong move. Next records a skip;
+Retry creates a separate attempt; showing the solution records a reveal.
+The last solved or revealed puzzle ends the run. End run also stops it,
+and returning to the game or changing packs ends it safely.
+
+The timer counts active solving time, excluding menus, hidden tabs, manual
+pauses, puzzle loading and time spent on a completed solution. Pausing also
+disables move entry and hints until resumed. **Export results** downloads
+`levelup-puzzle-practice-v1` JSON with puzzle IDs, original pack numbers,
+game labels, source identities, positions, goals, solver move attempts,
+automatic defensive replies, hints, outcomes and timings. Exporting during
+a run takes a snapshot without ending it. Earlier finished runs on the same
+page are included when a later run is exported. Export before closing or
+reloading the page; these observations are not uploaded automatically.
+
+Known revisits and earlier same-game exposure are logged separately. Exposure
+before recording began is unknown. A clean solve means no recorded wrong
+attempts, hints or prior attempt at that puzzle ID; it is not proof that the
+tactic was unfamiliar. Use first encounters and familiar continuations as
+separate groups when reviewing difficulty.
+
+Validation: 100 puzzle unit checks and 13 browser cases pass, including
+timed JSON export, grouped navigation, clock/menu pauses and restoring the
+parked game. The 24 original mining/study/focus and frozen balance-runtime
+files retain their committed bytes. Direct `file://` browser checks were
+blocked by the cloud browser's administrator policy; the generated page was
+tested through the local server.

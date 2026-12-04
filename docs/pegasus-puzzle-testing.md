@@ -85,7 +85,29 @@ The current CLI cannot skip the completed prefix: a full fourteen-root run
 would repeat these three. Keep that distinct from the next short/PV study,
 which tests candidate yield rather than only giving existing roots more time.
 
-## Next: simpler mate-only continuations, then wider bounds
+## Completed: simpler mate-only continuations
+
+The [short/PV study](../experiments/puzzles/results/pegasus-short-pv-001.review.md)
+completed all 1,200 recorded roots and 69 continuation nominations. Recorded
+positions yielded nine verified puzzles, while continuations added 37.
+The bank contains 46 puzzles (28 exclusive, 18 ordinary); the parent cap and
+rounded relevance target export 23. None of the 100 main proofs hit a time
+or node limit. Main-proof work took 128.592 seconds, excluding screening,
+source replay and the additional 16.936 seconds of recorded relevance proofs.
+
+The 23 exported positions are distinct boards, but several share a tactical
+idea or form a shorter/longer solution pair. Game groups and continuation
+labels make those relationships visible. The user's 23 manual notes include
+17 successes and a 20-second median, but skipped/revisited numbering prevents
+reliable ID assignment. Version 0.20.4 adds timed practice with exact-ID JSON
+exports to automate subsequent feedback.
+
+Next compare independent tactical families, retaining alternative lengths
+in the bank, before another larger collection. Use a fresh human sample
+and record prior familiarity. The successful short/PV pass supplies no
+timeout evidence that would justify raising its proof cap.
+
+### Reproduce the short/PV pass
 
 All three current exports are check-first mate-in-two puzzles. A 1–2-move
 mate-only/PV pass can supply simpler examples for learning Pegasus patterns,
