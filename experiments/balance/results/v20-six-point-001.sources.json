@@ -1,0 +1,52 @@
+{
+  "format": "levelup-v20-upload-cell-sources-001",
+  "receivedDate": "2026-12-07",
+  "scope": "Exact user-uploaded aggregate cells, JSON report and selected Markdown standings. Descriptive composition metadata is reconstructed from the frozen declaration. The owned run manifest and move histories were not supplied.",
+  "sources": [
+    {
+      "role": "cells.csv",
+      "file": "v20-six-point-001.cells.csv.gz",
+      "pointer": "sediment://file_0000000011bc820aaf790ec27a66cdf4",
+      "compression": "gzip",
+      "rawSha256": "fdd2973d884fe0a4f7b2d5bcd789eb34ad63ac6027f2b72465f5baa2900059f7",
+      "rawBytes": 1840326,
+      "archiveSha256": "66284fbd4f0aa44ad328120859b60274a5ce471f52ca531b4da3ac7cc4212b14",
+      "archiveBytes": 79148
+    },
+    {
+      "role": "report.md",
+      "file": "v20-six-point-001.report.md",
+      "pointer": "sediment://file_0000000020e0820abf033a700fc0a940",
+      "compression": "none",
+      "rawSha256": "5808400efd53bde03c9b99f45445064cab516b4d6e15147f5af055bfe9e7d24e",
+      "rawBytes": 4129,
+      "archiveSha256": "5808400efd53bde03c9b99f45445064cab516b4d6e15147f5af055bfe9e7d24e",
+      "archiveBytes": 4129
+    },
+    {
+      "role": "report.json",
+      "file": "v20-six-point-001.report.json.gz",
+      "pointer": "sediment://file_00000000a088820aa77afd0766bdc8ce",
+      "compression": "gzip",
+      "rawSha256": "6d7ac77c0078fe93b23ab60364ea7af60147f7c0aa5441553c5b89a11eeda30c",
+      "rawBytes": 5381648,
+      "archiveSha256": "5fd4792a1078a63fc7df5d7eeaa11fa5b0cd4b0bdfcddb5e24af0e2e4f922da4",
+      "archiveBytes": 134901
+    }
+  ],
+  "declarationContext": [
+    {
+      "file": "experiments/designs/v20-army-selection-001.json",
+      "sha256LF": "e374027bc026d947203b6078bc7f81a901ee1c96b72a1624fd6c9d655b32c4b0"
+    },
+    {
+      "file": "scripts/balance/six-point-armies.js",
+      "sha256LF": "015ee0ef0e521f1d07f0d5a1f2b9df6661c696bdd69875e848fb6ef430595967"
+    }
+  ],
+  "limitations": [
+    "The JSON report declares executable/settings/plan identities; the owned army-panel.json and game histories are absent.",
+    "Aggregate latest-outcome counts resolve truncated totals, but not pair-specific reasons or histories.",
+    "One shared case does not establish opening- or placement-independent balance."
+  ]
+}

@@ -184,3 +184,7 @@ experiments/puzzles/results/pegasus-line-policy-001.md text eol=lf
 experiments/puzzles/results/pegasus-line-uniqueness-001.*.gz -text
 experiments/puzzles/results/pegasus-line-uniqueness-001.*.md text eol=lf
 experiments/puzzles/results/pegasus-line-uniqueness-001.md text eol=lf
+experiments/balance/results/v20-six-point-001.*.gz -text
+experiments/balance/results/v20-six-point-001.*.json text eol=lf
+experiments/balance/results/v20-six-point-001.*.md text eol=lf
+experiments/balance/results/v20-six-point-001.*.csv text eol=lf

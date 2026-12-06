@@ -108,6 +108,16 @@ These are associations within tested armies, not isolated piece values or
 proof of synergy: third purchases, placement and opponent mixtures differ.
 Piece rows overlap, so their average need not be 50%.
 
+The [initial-case review](../experiments/balance/results/v20-six-point-001.review.md)
+archives 36,560 scored games across all 192 armies, with reproducible full
+standings, piece summaries and common-partner contrasts. Duchess and Harrier
+are the clearest weak candidates; Ranger leads level three. These are
+composition/placement results from one case. Confirm useful signals on a
+smaller declared basket before extending the whole matrix: moving from one
+to eight cases adds 256,704 games. The uploaded JSON matches declared plan,
+engine and settings identities and resolves 56 truncated games, each with an
+excluded completed partner. Game histories and per-game reasons remain absent.
+
 ## Full-family puzzle pilot
 
 The default collector upgrades **all four starting knights to Pegasus**.
