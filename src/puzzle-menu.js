@@ -1,12 +1,11 @@
-import puzzleData from './puzzle-data';
+import puzzleData from './puzzle-tactics-data';
 import puzzleLibrary from './puzzle-library';
 
-const { filterPuzzles, pieceLabel, MAX_PACK_BYTES } = puzzleData;
+const { filterPuzzles, pieceLabel, MAX_PACK_BYTES, goalLabel } = puzzleData;
 const { buildPuzzleLibrary, selectLibraryPuzzles, nextPuzzle } = puzzleLibrary;
 const CATEGORIES = ['involved', 'moved', 'present'];
 const side = color => color === 'b' ? 'Black' : 'White';
 const number = value => value === '' ? undefined : Number(value);
-const goalLabel = goal => goal.type === 'material' ? `Win +${goal.minimumGain / 100}` : `Mate in ${goal.moves}`;
 
 /** Presentation only: the app owns the parked game, validated packs and
  * puzzle session. Opening a menu pauses its context; browsing never replaces
@@ -142,7 +141,7 @@ export function createPuzzleMenu({ root = document, onPause = () => {}, onResume
     const label = root.createElement('strong'); label.className = 'puzzle-game-label'; label.textContent = entry.label;
     const heading = root.createElement('div'); heading.className = 'puzzle-card-heading';
     const title = root.createElement('h3'); title.textContent = puzzle.title || 'Find the winning move';
-    const badge = root.createElement('span'); badge.className = 'puzzle-length-badge'; badge.textContent = goalLabel(puzzle.goal);
+    const badge = root.createElement('span'); badge.className = 'puzzle-length-badge'; badge.textContent = goalLabel(puzzle);
     heading.append(title, badge);
     const turn = root.createElement('p'); turn.textContent = `${side(puzzle.solverColor)} to move${puzzle.provenance?.kind === 'authored' ? ' · Practice example' : ''}`;
     const pieces = root.createElement('p'); pieces.className = 'puzzle-pieces-summary';
@@ -204,9 +203,10 @@ export function createPuzzleMenu({ root = document, onPause = () => {}, onResume
     if (!value) return;
     toolbar.dataset.status = value.status;
     find('#puzzle-title').textContent = value.title || 'Find the winning move';
-    find('#puzzle-goal').textContent = `${side(value.solverColor)} to move · ${value.goal.type === 'material' ? `Win at least ${value.goal.minimumGain / 100} material points` : goalLabel(value.goal)} · ${value.solverMovesPlayed || 0}/${value.solverMovesTotal || value.goal.moves} moves`;
+    find('#puzzle-goal').textContent = `${side(value.solverColor)} to move · ${value.goal.type === 'material' ? `Win at least ${value.goal.minimumGain / 100} material points` : value.goalLabel || goalLabel(value.goal)} · ${value.solverMovesPlayed || 0}/${value.solverMovesTotal || value.goal.moves} moves`;
     const base = value.status === 'solved' ? 'Puzzle solved. Nicely found.'
-      : value.status === 'revealed' ? 'Solution revealed. Retry to solve it yourself.' : value.goal.type === 'material' ? 'Find the line that wins material and survives the tactical replies.' : 'Find the move that keeps the forced mate.';
+      : value.status === 'revealed' ? 'Solution revealed. Retry to solve it yourself.' : value.goal.type === 'material' ? 'Find the line that wins material and survives the tactical replies.'
+        : value.goal.type === 'rescue' ? 'Prevent the immediate capture of the named piece. This goal does not promise long-term safety.' : 'Find the move that keeps the forced mate.';
     const hint = typeof value.hint === 'string' && value.hint ? `Hint: ${value.hint}` : '';
     const solution = value.status === 'revealed' && Array.isArray(value.solution) ? `Solution: ${value.solution.join(' ')}` : '';
     find('#puzzle-feedback').textContent = navigationError || value.message || value.feedback || [base, hint, solution].filter(Boolean).join(' ');

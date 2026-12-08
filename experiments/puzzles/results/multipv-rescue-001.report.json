@@ -1,0 +1,120 @@
+{
+  "format": "levelup-multipv-verification-v1",
+  "ownerHash": "dfc79767811eb38c7e238bfdb80ccc08a8a382d58ee4bbb7ded0e9fcf53fa27b",
+  "completedNominations": 2,
+  "scheduledNominations": 21,
+  "stopped": true,
+  "sourceVerification": {
+    "embeddedResults": 208,
+    "replayedHistories": 104,
+    "historyPlies": 4096,
+    "legalNativePVPlies": 3684,
+    "declaredEngineAndCodeReceiptsMatch": true,
+    "trustedProfileMatches": true,
+    "reportJsonReproduced": true,
+    "retainedSourceJournalMatches": false,
+    "scope": "Uploaded metadata checksums, raw transcript snapshots and trusted-rule histories/PVs replayed. A supplied source journal is checked against its original digest. Collector runtime and native searches are not repeated."
+  },
+  "settings": {
+    "goals": [
+      "rescue"
+    ],
+    "maxMoves": 2,
+    "proofNodes": 25000,
+    "proofMs": 0,
+    "minimumGain": 200,
+    "rescueShare": 20
+  },
+  "bankPuzzles": 1,
+  "attackingPuzzles": 0,
+  "defensivePuzzles": 1,
+  "mixedDefenseCount": 0,
+  "mainProofNodes": 1302,
+  "rows": [
+    {
+      "id": "5fd2f7f6ce6d6e967b0a878d1ae519bbc1f780c95ff63b5dc726799c7c84a604",
+      "positionId": "18fbbf1ec1465ae683f8af60575640c5f2efffe42601c0de1e44d70bfce3d236",
+      "gameId": "equal-16_open-e_w",
+      "cohort": "equal-16",
+      "nomination": {
+        "status": "unverified-screening-nomination",
+        "move": "f5h4",
+        "fenAfterMove": "r1bqk2r/1p1p3p/1fpbfpp1/p7/P2pP2F/1F1B4/1PPB1PPP/R2QK2R[] b KQkq - 1 10",
+        "scoreLossCp": 167,
+        "opponentToMove": "b",
+        "possibleMissedRecapture": false,
+        "explanation": "Second-ranked plausible engine move, not the worst legal move. No forced tactic, uniqueness, material gain or ordinary-movement relevance has been proved."
+      },
+      "proofs": [
+        {
+          "goal": "rescue",
+          "square": "a5",
+          "status": "refuted",
+          "reason": "no-immediate-save",
+          "nodes": 279
+        },
+        {
+          "goal": "rescue",
+          "square": "d4",
+          "status": "refuted",
+          "reason": "no-immediate-save",
+          "nodes": 279
+        },
+        {
+          "goal": "rescue",
+          "square": "f6",
+          "status": "refuted",
+          "reason": "no-immediate-save",
+          "nodes": 279
+        },
+        {
+          "goal": "rescue",
+          "square": "g6",
+          "status": "refuted",
+          "reason": "no-immediate-save",
+          "nodes": 279
+        }
+      ],
+      "scope": "Proofs apply to the stated bounds only; native centipawn gaps do not certify a tactic.",
+      "ownerHash": "dfc79767811eb38c7e238bfdb80ccc08a8a382d58ee4bbb7ded0e9fcf53fa27b",
+      "hash": "141ec700e8c34a49d9cb1f97aaa92f28a6a75dffe4b0735be23989b48c8fa0ef",
+      "acceptedIds": []
+    },
+    {
+      "id": "4fc267f948412db2bb657799c701fbf6a5b85db85c2fb16dc93c726a45933159",
+      "positionId": "a58fd4f5401067cd91b7e19617dba2f08ba6a3dce85951a8f4e431f3ecfc6cd3",
+      "gameId": "equal-12_e-d_w",
+      "cohort": "equal-12",
+      "nomination": {
+        "status": "unverified-screening-nomination",
+        "move": "e5c6",
+        "fenAfterMove": "6R1/6pk/2f5/8/P2p2pP/3P2P1/1PPBB3/2K5[] w - - 1 40",
+        "scoreLossCp": 846,
+        "opponentToMove": "w",
+        "possibleMissedRecapture": true,
+        "explanation": "Second-ranked plausible engine move, not the worst legal move. No forced tactic, uniqueness, material gain or ordinary-movement relevance has been proved."
+      },
+      "proofs": [
+        {
+          "goal": "rescue",
+          "square": "g8",
+          "status": "proved",
+          "nodes": 93
+        },
+        {
+          "goal": "rescue",
+          "square": "a4",
+          "status": "ambiguous",
+          "reason": "multiple-immediate-saves",
+          "nodes": 93
+        }
+      ],
+      "scope": "Proofs apply to the stated bounds only; native centipawn gaps do not certify a tactic.",
+      "ownerHash": "dfc79767811eb38c7e238bfdb80ccc08a8a382d58ee4bbb7ded0e9fcf53fa27b",
+      "hash": "f5546143a91be73b265611b21d2291bcdccc78fe92b7938aa14aafa751c9f283",
+      "acceptedIds": [
+        "multipv-6fdc991d1c92e5e027ceb47a"
+      ]
+    }
+  ]
+}

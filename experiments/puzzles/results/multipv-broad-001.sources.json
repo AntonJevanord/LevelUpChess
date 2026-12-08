@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-multipv-broad-upload-sources-001",
+  "receivedOn": "2026-12-08",
+  "scope": "Exact uploaded owner/report and previously retained source journal. Embedded transcript audit, not original collector/runtime or positions journal validation.",
+  "sources": [
+    {
+      "role": "probe.json",
+      "file": "multipv-broad-001.probe.json.gz",
+      "compression": "gzip",
+      "rawBytes": 870541,
+      "rawSha256": "5dd67bc98523e2671e81534912ea5ddcc9b4be94d6a7686906414069fbc60ac4",
+      "archiveBytes": 109787,
+      "archiveSha256": "a3d44121c1dd1c34a53dd1979c126262495d51c6f65f6bfdb56b24594ac555a9",
+      "pointer": "sediment://file_0000000092888210aa4a6c550cde5937"
+    },
+    {
+      "role": "report.json",
+      "file": "multipv-broad-001.report.json.gz",
+      "compression": "gzip",
+      "rawBytes": 1420518,
+      "rawSha256": "52821a2d1c89acc0c8eb80ba59a1856d73a86552da72e3f6805e3afee388e6cf",
+      "archiveBytes": 160418,
+      "archiveSha256": "481976930290d099e89d289ab3aa7649d77d0e0b437376df3e8c9814de18f12b",
+      "pointer": "sediment://file_00000000e1948212bc9e04e3a6bea4f3"
+    },
+    {
+      "role": "source-games.jsonl",
+      "file": "multipv-pilot-001.full.source-games.jsonl.gz",
+      "compression": "gzip",
+      "pointer": "sediment://file_0000000011d0820aab3bf330acda1048",
+      "rawBytes": 278810,
+      "rawSha256": "cb7cbbfc704dc7a133058b6abc2a59338b576321ef62deed6fe1672bf4c2c7dd",
+      "archiveBytes": 60456,
+      "archiveSha256": "1565a097de316ba539eece595c77d9b6902615bd5ab94eed79341facfab00f76",
+      "note": "Earlier user upload retained now because its whole-journal digest exactly matches the probe source receipt."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "name": "levelupchess",
-  "version": "0.20.8",
+  "version": "0.20.9",
   "private": true,
   "description": "Local chess and a foundation for upgradeable pieces.",
   "scripts": {
@@ -117,7 +117,9 @@
     "puzzles:line-audit": "node scripts/audit-played-line-uniqueness.js",
     "puzzles:cost": "node scripts/analyze-puzzle-cost.js",
     "puzzles:multipv": "node scripts/puzzle-multipv-probe.js",
-    "test:puzzle-search": "node --test --test-concurrency=2 tests-unit/puzzle-cost-analysis.test.js tests-unit/puzzle-multipv-uci.test.js tests-unit/puzzle-multipv-probe.test.js"
+    "test:puzzle-search": "node --test --test-concurrency=2 tests-unit/puzzle-cost-analysis.test.js tests-unit/puzzle-multipv-uci.test.js tests-unit/puzzle-multipv-probe.test.js tests-unit/puzzle-multipv-verify.test.js tests-unit/puzzle-rescue.test.js tests-unit/puzzle-tactics-data.test.js tests-unit/puzzle-multipv-wide.test.js",
+    "puzzles:multipv:verify": "node scripts/puzzle-multipv-verify.js",
+    "puzzles:multipv:wide": "node scripts/puzzle-multipv-wide.js"
   },
   "dependencies": {
     "chess.js": "1.4.0",

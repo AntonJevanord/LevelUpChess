@@ -58043,6 +58043,455 @@
     }
   });
 
+  // src/puzzle-played-line.js
+  var require_puzzle_played_line = __commonJS({
+    "src/puzzle-played-line.js"(exports, module) {
+      "use strict";
+      var METHOD = "bounded-mate-unique-played-line-v1";
+      var POLICY = "unique-played-line-v1";
+      var UCI = /^(?:[a-h][1-8][a-h][1-8][a-z]?|[A-Z]@[a-h][1-8])$/;
+      function validatePlayedLine3(puzzle) {
+        const proof = puzzle?.provenance?.proof;
+        if (!proof || typeof proof !== "object") return null;
+        const marked = Object.hasOwn(proof, "uniquenessPolicy") || Object.hasOwn(proof, "displayLine") || proof.method === METHOD;
+        if (!marked) return null;
+        const fail = () => {
+          throw new Error("This puzzle has invalid or unsupported displayed-line proof metadata.");
+        };
+        if (proof.method !== METHOD || proof.uniquenessPolicy !== POLICY || proof.status !== "proved" || proof.allLegalDefenses !== true || puzzle.goal?.type !== "mate" || !Number.isSafeInteger(puzzle.goal.moves) || puzzle.goal.moves < 1 || puzzle.goal.moves > 50 || proof.moves !== puzzle.goal.moves || !Array.isArray(proof.displayLine) || proof.displayLine.length !== puzzle.goal.moves * 2 - 1 || proof.displayLine.some((move) => typeof move !== "string" || !UCI.test(move))) fail();
+        let node2 = puzzle.solution;
+        for (let index = 0; index < proof.displayLine.length; index += 2) {
+          if (!node2 || node2.move !== proof.displayLine[index] || !Array.isArray(node2.replies)) fail();
+          if (index === proof.displayLine.length - 1) {
+            if (node2.replies.length) fail();
+          } else {
+            const reply = node2.replies.find((row) => row.move === proof.displayLine[index + 1]);
+            if (!reply?.next) fail();
+            node2 = reply.next;
+          }
+        }
+        return [...proof.displayLine];
+      }
+      module.exports = { METHOD, POLICY, validatePlayedLine: validatePlayedLine3 };
+    }
+  });
+
+  // src/puzzle-rescue.js
+  var require_puzzle_rescue = __commonJS({
+    "src/puzzle-rescue.js"(exports, module) {
+      "use strict";
+      var { pieceMap: pieceMap2 } = require_profile_fen();
+      var METHOD = "exhaustive-immediate-piece-rescue-v1";
+      var SCOPE = "immediate-capture";
+      var LIMIT = 1e5;
+      var MOVE = /^(?:[a-h][1-8][a-h][1-8][a-z]?|[A-Z]@[a-h][1-8])$/;
+      var colorOf = (letter) => letter === letter.toUpperCase() ? "w" : "b";
+      function cancelled() {
+        const error = new Error("Rescue verification cancelled.");
+        error.name = "AbortError";
+        return error;
+      }
+      function validateInput({ fen, square, solverColor, initialFen, initialMoves = [], nodeLimit = LIMIT } = {}) {
+        if (typeof fen !== "string" || fen.trim().split(/\s+/).length !== 6 || !/^[a-h][1-8]$/.test(square || "") || solverColor !== void 0 && !["w", "b"].includes(solverColor) || initialFen !== void 0 && typeof initialFen !== "string" || !Array.isArray(initialMoves) || initialMoves.length > 800 || initialMoves.some((move) => typeof move !== "string" || !MOVE.test(move)) || !Number.isSafeInteger(nodeLimit) || nodeLimit < 1 || nodeLimit > LIMIT) throw new Error("Choose a valid bounded rescue position.");
+        if (initialMoves.length && initialFen === void 0) throw new Error("Rescue history needs its initial position.");
+        const pieces = pieceMap2(fen), trackedPiece = pieces.get(square), side3 = fen.trim().split(/\s+/)[1];
+        solverColor ||= side3;
+        if (!["w", "b"].includes(solverColor) || solverColor !== side3 || !trackedPiece || colorOf(trackedPiece) !== solverColor || trackedPiece.toLowerCase() === "k") throw new Error("Track an own nonroyal piece on the solver turn.");
+        return { fen, square, solverColor, trackedPiece, initialFen: initialFen ?? fen, initialMoves: [...initialMoves], nodeLimit };
+      }
+      function* enumeration(options) {
+        const input = validateInput(options), { fen, square, solverColor, trackedPiece, initialFen, initialMoves, nodeLimit } = input;
+        const branches = [], goal = { type: "rescue", moves: 1, square, scope: SCOPE };
+        let nodes = 0, replyMoves = 0;
+        const request = function* (position, history = false, reuse = null) {
+          if (options.signal?.aborted) throw cancelled();
+          if (++nodes > nodeLimit) return null;
+          return yield { fen: history ? initialFen : position, moves: history ? initialMoves : [], expectedFen: position, reuse };
+        };
+        const result = (status, reason) => ({
+          status,
+          method: METHOD,
+          goal,
+          fen,
+          solverColor,
+          trackedPiece,
+          ...reason ? { reason } : {},
+          legalSolverMoves: branches.length,
+          replyMoves,
+          safeMoves: branches.filter((row) => row.safeFromImmediateCapture).map((row) => row.move),
+          branches,
+          nodes,
+          scope: "One solver move, then every immediate legal opponent capture. No deeper survival, net-material, or best-play claim."
+        });
+        const root = yield* request(fen, true);
+        if (!root) return result("unproven", "rescue-node-limit");
+        try {
+          if (root.fen() !== fen || root.turn() !== solverColor) throw new Error("Rescue root differs from its replayed history.");
+          if (root.outcome()) return result("ineligible", "terminal-root");
+          const moves = [...root.moves()].sort();
+          if (!moves.length || moves.length > 512 || new Set(moves).size !== moves.length || moves.some((move) => !MOVE.test(move))) {
+            throw new Error("Unsupported rescue move list.");
+          }
+          let unsupportedTracking = false, terminalAlternative = false;
+          for (const move of moves) {
+            const child = yield* request(fen, true);
+            if (!child) return result("unproven", "rescue-node-limit");
+            try {
+              if (!child.push(move)) throw new Error("Rescue rules rejected a listed legal move.");
+              const trackedSquare = move.slice(0, 2) === square ? move.slice(2, 4) : square;
+              const afterFen = child.fen(), afterPieces = pieceMap2(afterFen), outcome = child.outcome();
+              const branch = {
+                move,
+                san: root.san(move),
+                fenAfterSolverMove: afterFen,
+                trackedSquare,
+                captures: [],
+                safeFromImmediateCapture: false,
+                outcomeAfterSolverMove: outcome
+              };
+              branches.push(branch);
+              if (afterPieces.get(trackedSquare) !== trackedPiece) {
+                branch.unsupportedTracking = true;
+                unsupportedTracking = true;
+                continue;
+              }
+              if (outcome) {
+                terminalAlternative = true;
+                branch.terminalAlternative = true;
+                continue;
+              }
+              const replies = [...child.moves()].sort();
+              if (!replies.length || replies.length > 512 || new Set(replies).size !== replies.length || replies.some((reply) => !MOVE.test(reply))) {
+                throw new Error("Unsupported rescue reply list.");
+              }
+              for (const reply of replies) {
+                const replySan = child.san(reply);
+                replyMoves++;
+                if (replySan.endsWith("#")) {
+                  (branch.matingReplies ||= []).push({ move: reply, san: replySan });
+                }
+                if (!replySan.includes("x")) continue;
+                const replyBoard = yield* request(afterFen, false, child);
+                if (!replyBoard) return result("unproven", "rescue-node-limit");
+                try {
+                  if (!replyBoard.push(reply)) throw new Error("Rescue rules rejected a listed legal reply.");
+                  if (pieceMap2(replyBoard.fen()).get(trackedSquare) !== trackedPiece) {
+                    branch.captures.push({
+                      move: reply,
+                      san: replySan,
+                      fenAfterCapture: replyBoard.fen(),
+                      attacker: afterPieces.get(reply.slice(0, 2)) || null
+                    });
+                  }
+                } finally {
+                  replyBoard.dispose();
+                }
+              }
+              branch.safeFromImmediateCapture = branch.captures.length === 0;
+            } finally {
+              child.dispose();
+            }
+          }
+          if (unsupportedTracking) return result("ineligible", "piece-transformation-or-castling");
+          if (terminalAlternative) return result("ineligible", "terminal-alternative");
+          const safeMoves = branches.filter((row) => row.safeFromImmediateCapture).map((row) => row.move);
+          if (!safeMoves.length) return result("refuted", "no-immediate-save");
+          if (safeMoves.length > 1) return result("ambiguous", "multiple-immediate-saves");
+          if (branches.find((row) => row.move === safeMoves[0]).matingReplies?.length) {
+            return result("ineligible", "immediate-opponent-mate-after-save");
+          }
+          if (!branches.some((row) => row.captures.length)) return result("ineligible", "no-capturable-alternative");
+          return { ...result("proved"), solution: { move: safeMoves[0], replies: [] } };
+        } finally {
+          root.dispose();
+        }
+      }
+      function replayBoard(board2, descriptor) {
+        try {
+          for (const move of descriptor.moves) {
+            if (board2.outcome() || !board2.push(move)) throw new Error("The rescue source history cannot be replayed legally.");
+          }
+          if (board2.fen() !== descriptor.expectedFen) throw new Error("Rescue position differs from its replayed history.");
+          return board2;
+        } catch (error) {
+          board2.dispose();
+          throw error;
+        }
+      }
+      function closeGenerator(iterator, error) {
+        try {
+          iterator.throw(error);
+        } catch {
+        }
+      }
+      function analyzeRescue(options = {}) {
+        if (typeof options.rules?.createBoard !== "function") throw new Error("Rescue verification requires a rules factory.");
+        const iterator = enumeration(options);
+        try {
+          let step = iterator.next();
+          while (!step.done) {
+            const descriptor = step.value;
+            step = iterator.next(replayBoard(descriptor.reuse?.fork ? descriptor.reuse.fork() : options.rules.createBoard(descriptor.fen), descriptor));
+          }
+          return step.value;
+        } catch (error) {
+          closeGenerator(iterator, error);
+          throw error;
+        }
+      }
+      function uciOf2(move) {
+        return move.uci || move.lan || (move.drop ? move.drop.toUpperCase() + "@" + move.to : move.from + move.to + (move.promotion || ""));
+      }
+      function wrapGame(game2) {
+        let cachedFen, cachedRecords;
+        const records = () => {
+          const fen = game2.fen();
+          if (fen !== cachedFen) {
+            cachedFen = fen;
+            cachedRecords = game2.moves({ verbose: true });
+          }
+          return cachedRecords;
+        };
+        const view = {
+          fen: () => game2.fen(),
+          turn: () => game2.turn(),
+          moves: () => records().map(uciOf2),
+          push(uci) {
+            const move = records().find((row) => uciOf2(row) === uci);
+            if (!move) return false;
+            return Boolean(game2.move(move));
+          },
+          san(uci) {
+            const move = records().find((row) => uciOf2(row) === uci);
+            if (!move) throw new Error("Illegal rescue SAN move.");
+            return move.san;
+          },
+          outcome() {
+            if (game2.isCheckmate()) return { result: game2.turn() === "w" ? "0-1" : "1-0", reason: "checkmate" };
+            if (game2.isStalemate()) return { result: "1/2-1/2", reason: "stalemate" };
+            if (game2.isInsufficientMaterial()) return { result: "1/2-1/2", reason: "insufficient-material" };
+            if (game2.isThreefoldRepetition()) return { result: "1/2-1/2", reason: "threefold-repetition" };
+            if (Number(game2.fen().trim().split(/\s+/)[4]) >= 100) return { result: "1/2-1/2", reason: "fifty-move-rule" };
+            if (game2.isDraw()) return { result: "1/2-1/2", reason: "draw" };
+            return null;
+          },
+          dispose() {
+            game2.dispose?.();
+          }
+        };
+        view.fork = () => {
+          const historyLength = game2.history().length, beforeFen = game2.fen();
+          const beforeCachedFen = cachedFen, beforeCachedRecords = cachedRecords;
+          let closed = false;
+          return { ...view, fork: void 0, dispose() {
+            if (closed) return;
+            while (game2.history().length > historyLength) {
+              if (!game2.undo()) throw new Error("Rescue reply probe could not restore its position.");
+            }
+            closed = true;
+            cachedFen = beforeCachedFen;
+            cachedRecords = beforeCachedRecords;
+            if (game2.fen() !== beforeFen) throw new Error("Rescue reply probe changed its parent position.");
+          } };
+        };
+        return view;
+      }
+      async function analyzeRescueAsync(options = {}) {
+        if (typeof options.createGame !== "function" || typeof options.variant !== "string") throw new Error("Rescue verification requires a game factory and variant.");
+        const iterator = enumeration(options);
+        try {
+          let step = iterator.next(), visited = 0;
+          while (!step.done) {
+            if (++visited % 128 === 0) await new Promise((resolve) => setTimeout(resolve, 0));
+            const descriptor = step.value, board2 = descriptor.reuse?.fork ? descriptor.reuse.fork() : wrapGame(await options.createGame(descriptor.fen, options.variant));
+            step = iterator.next(replayBoard(board2, descriptor));
+          }
+          return step.value;
+        } catch (error) {
+          closeGenerator(iterator, error);
+          throw error;
+        }
+      }
+      function compareRescueMovement(original, ordinary) {
+        const complete = (result) => ["proved", "ambiguous", "refuted"].includes(result?.status) && Array.isArray(result.safeMoves);
+        if (!complete(original) || !complete(ordinary)) return {
+          classification: "unknown",
+          uniquenessDependsOnVariant: null,
+          reason: "Both movement analyses must complete without unsupported or terminal alternatives."
+        };
+        return {
+          classification: ordinary.safeMoves.length ? "ordinary" : "exclusive",
+          uniquenessDependsOnVariant: original.safeMoves.length === 1 && ordinary.safeMoves.length > 1,
+          originalSafeMoves: [...original.safeMoves],
+          ordinarySafeMoves: [...ordinary.safeMoves],
+          scope: "Movement counterfactual at the same root. Goal dependency and uniqueness dependency are separate; no per-side causal claim."
+        };
+      }
+      function validateRescueCertificate(options, certificate) {
+        const actual = analyzeRescue(options);
+        if (actual.status !== "proved" || JSON.stringify(actual) !== JSON.stringify(certificate)) throw new Error("The rescue certificate does not match exhaustive replay.");
+        return actual;
+      }
+      async function validateRescueCertificateAsync(options, certificate) {
+        const actual = await analyzeRescueAsync(options);
+        if (actual.status !== "proved" || JSON.stringify(actual) !== JSON.stringify(certificate)) throw new Error("The rescue certificate does not match exhaustive replay.");
+        return actual;
+      }
+      module.exports = {
+        METHOD,
+        SCOPE,
+        LIMIT,
+        analyzeRescue,
+        analyzeRescueAsync,
+        compareRescueMovement,
+        validateRescueCertificate,
+        validateRescueCertificateAsync
+      };
+    }
+  });
+
+  // src/puzzle-tactics-data.js
+  var require_puzzle_tactics_data = __commonJS({
+    "src/puzzle-tactics-data.js"(exports, module) {
+      "use strict";
+      var legacy = require_puzzle_data();
+      var playedLine = require_puzzle_played_line();
+      var rescue = require_puzzle_rescue();
+      var { pieceMap: pieceMap2, pocketLetters: pocketLetters2 } = require_profile_fen();
+      var fail = (message) => {
+        throw new Error(`Puzzle pack: ${message}`);
+      };
+      var object = (value) => value && typeof value === "object" && !Array.isArray(value);
+      var unique = (values) => [...new Set(values)].sort();
+      var canonical = (value) => JSON.stringify(value, function(_key, item) {
+        return object(item) ? Object.fromEntries(Object.keys(item).sort().map((key) => [key, item[key]])) : item;
+      });
+      var isRescue = (puzzle) => puzzle?.goal?.type === "rescue";
+      function validateRescuePuzzle(puzzle, profiles = {}) {
+        if (!isRescue(puzzle) || puzzle.goal.moves !== 1 || puzzle.goal.scope !== "immediate-capture" || !/^[a-h][1-8]$/.test(puzzle.goal.square || "") || Object.keys(puzzle.goal).sort().join(",") !== "moves,scope,square,type") fail("unsupported rescue goal.");
+        if (!object(puzzle.solution) || !Array.isArray(puzzle.solution.replies) || puzzle.solution.replies.length) fail("a rescue has exactly one solver move.");
+        if (puzzle.pieces?.method !== "rescue-tree-effects") fail("missing rescue participation metadata.");
+        legacy.validatePuzzle({
+          ...puzzle,
+          goal: { type: "mate", moves: 1 },
+          pieces: { ...puzzle.pieces, method: "mate-tree-effects" }
+        }, profiles);
+        const tracked = pieceMap2(puzzle.fen).get(puzzle.goal.square);
+        if (!tracked || tracked.toLowerCase() === "k" || (tracked === tracked.toUpperCase() ? "w" : "b") !== puzzle.solverColor) fail("the rescue target must be your nonroyal piece.");
+        const proof = puzzle.provenance?.proof;
+        if (!object(proof) || proof.status !== "proved" || proof.method !== rescue.METHOD || !object(proof.certificate) || proof.certificate.status !== "proved" || !Array.isArray(proof.certificate.safeMoves) || proof.certificate.safeMoves.length !== 1 || proof.certificate.safeMoves[0] !== puzzle.solution.move || !Array.isArray(proof.certificate.branches) || !proof.certificate.branches.length || proof.certificate.branches.length > 512 || canonical(proof.certificate.goal) !== canonical(puzzle.goal) || canonical(proof.certificate.solution) !== canonical(puzzle.solution)) fail("invalid bounded rescue proof metadata.");
+        return puzzle;
+      }
+      function validatePuzzlePack3(value) {
+        let pack = value;
+        if (typeof value === "string") {
+          if (value.length > legacy.MAX_PACK_BYTES) fail("file is too large.");
+          try {
+            pack = JSON.parse(value);
+          } catch {
+            fail("file is not valid JSON.");
+          }
+        }
+        if (pack?.schemaVersion !== 2) return legacy.validatePuzzlePack(pack);
+        if (!object(pack) || pack.format !== legacy.FORMAT || !object(pack.profiles) || !Array.isArray(pack.puzzles) || pack.puzzles.length > legacy.MAX_PUZZLES) fail("unsupported file format.");
+        legacy.validatePuzzlePack({ ...pack, schemaVersion: 1, puzzles: pack.puzzles.filter((puzzle) => !isRescue(puzzle)) });
+        const ids = /* @__PURE__ */ new Set();
+        for (const puzzle of pack.puzzles) {
+          if (isRescue(puzzle)) validateRescuePuzzle(puzzle, pack.profiles);
+          if (ids.has(puzzle.id)) fail("duplicate puzzle id.");
+          ids.add(puzzle.id);
+        }
+        return pack;
+      }
+      function validatePuzzle(puzzle, profiles = {}) {
+        return isRescue(puzzle) ? validateRescuePuzzle(puzzle, profiles) : legacy.validatePuzzle(puzzle, profiles);
+      }
+      function validatePlayedLine3(puzzle) {
+        if (!isRescue(puzzle)) return playedLine.validatePlayedLine(puzzle);
+        const proof = puzzle.provenance?.proof;
+        if (proof?.method !== rescue.METHOD || proof.status !== "proved" || Object.hasOwn(proof, "displayLine") || Object.hasOwn(proof, "uniquenessPolicy")) fail("invalid rescue policy metadata.");
+        return [puzzle.solution.move];
+      }
+      async function verifyRescue(puzzle, { createGame } = {}) {
+        if (typeof createGame !== "function") fail("rules replay requires a game factory.");
+        const source = await legacy.createPuzzleGame(puzzle, createGame);
+        source.dispose?.();
+        const certificate = await rescue.analyzeRescueAsync({
+          createGame,
+          variant: puzzle.variant,
+          fen: puzzle.fen,
+          square: puzzle.goal.square,
+          solverColor: puzzle.solverColor,
+          initialFen: puzzle.initialFen,
+          initialMoves: puzzle.initialMoves
+        });
+        if (certificate.status !== "proved" || canonical(certificate) !== canonical(puzzle.provenance.proof.certificate) || canonical(certificate.solution) !== canonical(puzzle.solution) || canonical(certificate.goal) !== canonical(puzzle.goal)) fail("rescue certificate differs from its exhaustive legal replay.");
+        return certificate;
+      }
+      async function replayPuzzle(puzzle, options = {}) {
+        if (!isRescue(puzzle)) return legacy.replayPuzzle(puzzle, options);
+        const certificate = await verifyRescue(puzzle, options);
+        return { moves: 1, leaves: 1, nodes: certificate.branches.length, certificate };
+      }
+      async function derivePuzzlePieces2(puzzle, options = {}) {
+        if (!isRescue(puzzle)) return legacy.derivePuzzlePieces(puzzle, options);
+        const certificate = await verifyRescue(puzzle, options), root = pieceMap2(puzzle.fen);
+        const id = (letter) => legacy.pieceIdForType(letter, puzzle.variant);
+        const present = unique([...root.values(), ...pocketLetters2(puzzle.fen)].map(id));
+        const moved = /* @__PURE__ */ new Set(), involved = /* @__PURE__ */ new Set([id(root.get(puzzle.goal.square))]), witnesses = /* @__PURE__ */ new Map();
+        const mover = root.get(puzzle.solution.move.slice(0, 2));
+        if (mover) {
+          moved.add(id(mover));
+          involved.add(id(mover));
+        }
+        for (const branch of certificate.branches) {
+          const after = pieceMap2(branch.fenAfterSolverMove);
+          for (const capture of branch.captures || []) {
+            const square = capture.move.slice(0, 2), attacker = after.get(square);
+            if (!attacker) continue;
+            const piece = id(attacker);
+            involved.add(piece);
+            if (root.get(square) === attacker) witnesses.set(`${piece}:${square}`, {
+              id: piece,
+              square,
+              reason: "This piece has an immediate legal capture after an unsuccessful rescue move."
+            });
+          }
+        }
+        const stationary = unique([...involved].filter((piece) => !moved.has(piece)));
+        return {
+          present,
+          moved: unique([...moved]),
+          involved: unique([...involved]),
+          stationary,
+          method: "rescue-tree-effects",
+          effects: [...witnesses.values()].filter((row) => stationary.includes(row.id)).sort((a, b) => a.id.localeCompare(b.id) || a.square.localeCompare(b.square))
+        };
+      }
+      function goalLabel3(puzzleOrGoal) {
+        const goal = puzzleOrGoal.goal || puzzleOrGoal;
+        if (goal.type === "rescue") {
+          const letter = puzzleOrGoal.fen && pieceMap2(puzzleOrGoal.fen).get(goal.square);
+          const name = letter ? legacy.pieceLabel(legacy.pieceIdForType(letter, puzzleOrGoal.variant)).toLowerCase() : "piece";
+          return `Save your ${name} from immediate capture`;
+        }
+        return goal.type === "material" ? `Win +${goal.minimumGain / 100}` : `Mate in ${goal.moves}`;
+      }
+      module.exports = {
+        ...legacy,
+        validatePuzzle,
+        validatePuzzlePack: validatePuzzlePack3,
+        validateRescuePuzzle,
+        validatePlayedLine: validatePlayedLine3,
+        verifyRescue,
+        replayPuzzle,
+        derivePuzzlePieces: derivePuzzlePieces2,
+        goalLabel: goalLabel3,
+        isRescue
+      };
+    }
+  });
+
   // src/puzzle-library.js
   var require_puzzle_library = __commonJS({
     "src/puzzle-library.js"(exports, module) {
@@ -58171,39 +58620,6 @@
         return index < 0 ? null : order.slice(index + 1).find((puzzle) => allowed.has(puzzle.id)) || null;
       }
       module.exports = { buildPuzzleLibrary: buildPuzzleLibrary2, selectLibraryPuzzles: selectLibraryPuzzles2, nextPuzzle: nextPuzzle2, sameSourceGame, isSolutionContinuation };
-    }
-  });
-
-  // src/puzzle-played-line.js
-  var require_puzzle_played_line = __commonJS({
-    "src/puzzle-played-line.js"(exports, module) {
-      "use strict";
-      var METHOD = "bounded-mate-unique-played-line-v1";
-      var POLICY = "unique-played-line-v1";
-      var UCI = /^(?:[a-h][1-8][a-h][1-8][a-z]?|[A-Z]@[a-h][1-8])$/;
-      function validatePlayedLine3(puzzle) {
-        const proof = puzzle?.provenance?.proof;
-        if (!proof || typeof proof !== "object") return null;
-        const marked = Object.hasOwn(proof, "uniquenessPolicy") || Object.hasOwn(proof, "displayLine") || proof.method === METHOD;
-        if (!marked) return null;
-        const fail = () => {
-          throw new Error("This puzzle has invalid or unsupported displayed-line proof metadata.");
-        };
-        if (proof.method !== METHOD || proof.uniquenessPolicy !== POLICY || proof.status !== "proved" || proof.allLegalDefenses !== true || puzzle.goal?.type !== "mate" || !Number.isSafeInteger(puzzle.goal.moves) || puzzle.goal.moves < 1 || puzzle.goal.moves > 50 || proof.moves !== puzzle.goal.moves || !Array.isArray(proof.displayLine) || proof.displayLine.length !== puzzle.goal.moves * 2 - 1 || proof.displayLine.some((move) => typeof move !== "string" || !UCI.test(move))) fail();
-        let node2 = puzzle.solution;
-        for (let index = 0; index < proof.displayLine.length; index += 2) {
-          if (!node2 || node2.move !== proof.displayLine[index] || !Array.isArray(node2.replies)) fail();
-          if (index === proof.displayLine.length - 1) {
-            if (node2.replies.length) fail();
-          } else {
-            const reply = node2.replies.find((row) => row.move === proof.displayLine[index + 1]);
-            if (!reply?.next) fail();
-            node2 = reply.next;
-          }
-        }
-        return [...proof.displayLine];
-      }
-      module.exports = { METHOD, POLICY, validatePlayedLine: validatePlayedLine3 };
     }
   });
 
@@ -67209,14 +67625,13 @@ pieceDrops = false
   var import_engine_play2 = __toESM(require_engine_play());
 
   // src/puzzle-menu.js
-  var import_puzzle_data = __toESM(require_puzzle_data());
+  var import_puzzle_tactics_data = __toESM(require_puzzle_tactics_data());
   var import_puzzle_library = __toESM(require_puzzle_library());
-  var { filterPuzzles, pieceLabel, MAX_PACK_BYTES } = import_puzzle_data.default;
+  var { filterPuzzles, pieceLabel, MAX_PACK_BYTES, goalLabel } = import_puzzle_tactics_data.default;
   var { buildPuzzleLibrary, selectLibraryPuzzles, nextPuzzle } = import_puzzle_library.default;
   var CATEGORIES = ["involved", "moved", "present"];
   var side = (color) => color === "b" ? "Black" : "White";
   var number = (value) => value === "" ? void 0 : Number(value);
-  var goalLabel = (goal) => goal.type === "material" ? `Win +${goal.minimumGain / 100}` : `Mate in ${goal.moves}`;
   function createPuzzleMenu({
     root = document,
     onPause = () => {
@@ -67417,7 +67832,7 @@ pieceDrops = false
       title.textContent = puzzle.title || "Find the winning move";
       const badge = root.createElement("span");
       badge.className = "puzzle-length-badge";
-      badge.textContent = goalLabel(puzzle.goal);
+      badge.textContent = goalLabel(puzzle);
       heading.append(title, badge);
       const turn = root.createElement("p");
       turn.textContent = `${side(puzzle.solverColor)} to move${puzzle.provenance?.kind === "authored" ? " \xB7 Practice example" : ""}`;
@@ -67499,8 +67914,8 @@ pieceDrops = false
       if (!value) return;
       toolbar.dataset.status = value.status;
       find("#puzzle-title").textContent = value.title || "Find the winning move";
-      find("#puzzle-goal").textContent = `${side(value.solverColor)} to move \xB7 ${value.goal.type === "material" ? `Win at least ${value.goal.minimumGain / 100} material points` : goalLabel(value.goal)} \xB7 ${value.solverMovesPlayed || 0}/${value.solverMovesTotal || value.goal.moves} moves`;
-      const base = value.status === "solved" ? "Puzzle solved. Nicely found." : value.status === "revealed" ? "Solution revealed. Retry to solve it yourself." : value.goal.type === "material" ? "Find the line that wins material and survives the tactical replies." : "Find the move that keeps the forced mate.";
+      find("#puzzle-goal").textContent = `${side(value.solverColor)} to move \xB7 ${value.goal.type === "material" ? `Win at least ${value.goal.minimumGain / 100} material points` : value.goalLabel || goalLabel(value.goal)} \xB7 ${value.solverMovesPlayed || 0}/${value.solverMovesTotal || value.goal.moves} moves`;
+      const base = value.status === "solved" ? "Puzzle solved. Nicely found." : value.status === "revealed" ? "Solution revealed. Retry to solve it yourself." : value.goal.type === "material" ? "Find the line that wins material and survives the tactical replies." : value.goal.type === "rescue" ? "Prevent the immediate capture of the named piece. This goal does not promise long-term safety." : "Find the move that keeps the forced mate.";
       const hint = typeof value.hint === "string" && value.hint ? `Hint: ${value.hint}` : "";
       const solution = value.status === "revealed" && Array.isArray(value.solution) ? `Solution: ${value.solution.join(" ")}` : "";
       find("#puzzle-feedback").textContent = navigationError || value.message || value.feedback || [base, hint, solution].filter(Boolean).join(" ");
@@ -67629,10 +68044,8 @@ pieceDrops = false
   }
 
   // src/puzzle-session.js
-  var import_puzzle_data2 = __toESM(require_puzzle_data());
-  var import_puzzle_played_line = __toESM(require_puzzle_played_line());
-  var { validatePuzzlePack, derivePuzzlePieces, createPuzzleGame, playUci, uciOf } = import_puzzle_data2.default;
-  var { validatePlayedLine } = import_puzzle_played_line.default;
+  var import_puzzle_tactics_data2 = __toESM(require_puzzle_tactics_data());
+  var { validatePuzzlePack, derivePuzzlePieces, createPuzzleGame, playUci, uciOf, validatePlayedLine, goalLabel: goalLabel2 } = import_puzzle_tactics_data2.default;
   async function puzzleGameFactory(fen, variant) {
     if (variant === "chess") return new Chess(fen);
     await initVariantRules(variant);
@@ -67661,6 +68074,7 @@ pieceDrops = false
       variant: puzzle.variant,
       solverColor: puzzle.solverColor,
       goal: { ...puzzle.goal },
+      goalLabel: goalLabel2(puzzle),
       status,
       solverMovesPlayed,
       solverMovesTotal: puzzle.goal.moves,
@@ -67678,6 +68092,10 @@ pieceDrops = false
       playedPlies++;
       solverMovesPlayed++;
       shownHint = "";
+      if (puzzle.goal.type === "rescue") {
+        status = "solved";
+        return moves;
+      }
       if (game2.isCheckmate()) {
         status = "solved";
         return moves;
@@ -67706,7 +68124,7 @@ pieceDrops = false
         if (retrying || status !== "playing" || game2.turn() !== puzzle.solverColor) return { accepted: false, reason: retrying ? "The puzzle is restarting." : "This puzzle is finished.", moves: [], state: state() };
         const legal = game2.moves({ verbose: true }).find((row) => typeof request === "string" ? uciOf(row) === request || row.san === request : (request?.drop ? row.drop === request.drop.toLowerCase() : row.from === request?.from) && row.to === request?.to && row.promotion === request?.promotion);
         if (!legal) return { accepted: false, reason: "That move is not legal.", moves: [], state: state() };
-        if (uciOf(legal) !== node2.move) return { accepted: false, reason: puzzle.goal.type === "mate" ? "Try another move in the mating line." : "Try another move that wins the required material.", moves: [], state: state() };
+        if (uciOf(legal) !== node2.move) return { accepted: false, reason: puzzle.goal.type === "mate" ? "Try another move in the mating line." : puzzle.goal.type === "rescue" ? "Try another move that prevents the immediate capture." : "Try another move that wins the required material.", moves: [], state: state() };
         const moves = advance();
         return { accepted: true, moves, state: state() };
       },
@@ -67764,8 +68182,7 @@ pieceDrops = false
 
   // src/app.js
   var import_puzzle_practice = __toESM(require_puzzle_practice());
-  var import_puzzle_data3 = __toESM(require_puzzle_data());
-  var import_puzzle_played_line2 = __toESM(require_puzzle_played_line());
+  var import_puzzle_tactics_data3 = __toESM(require_puzzle_tactics_data());
 
   // src/puzzle-examples.json
   var puzzle_examples_default = {
@@ -68186,8 +68603,7 @@ pieceDrops = false
   };
 
   // src/app.js
-  var { validatePuzzlePack: validatePuzzlePack2, MAX_PACK_BYTES: MAX_PACK_BYTES2 } = import_puzzle_data3.default;
-  var { validatePlayedLine: validatePlayedLine2 } = import_puzzle_played_line2.default;
+  var { validatePuzzlePack: validatePuzzlePack2, MAX_PACK_BYTES: MAX_PACK_BYTES2, validatePlayedLine: validatePlayedLine2 } = import_puzzle_tactics_data3.default;
   var puzzlePack = validatePuzzlePack2(puzzle_examples_default);
   var puzzleMenu;
   var puzzleSession = null;
@@ -68654,7 +69070,7 @@ pieceDrops = false
         request: move,
         accepted: result2.accepted,
         reason: result2.reason || null,
-        played: result2.moves.map((row) => ({ uci: import_puzzle_data3.default.uciOf(row), san: row.san, color: row.color }))
+        played: result2.moves.map((row) => ({ uci: import_puzzle_tactics_data3.default.uciOf(row), san: row.san, color: row.color }))
       });
       if (result2.state.status === "solved") finishPracticeAttempt("solved");
       puzzleFeedback = result2.accepted ? "" : result2.reason || "Try another move for this puzzle\u2019s goal.";

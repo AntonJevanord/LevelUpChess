@@ -1,10 +1,8 @@
 import { Chess } from 'chess.js';
 import { VariantGame, initVariantRules } from './variant-game';
-import puzzleData from './puzzle-data';
-import playedLineData from './puzzle-played-line';
+import puzzleData from './puzzle-tactics-data';
 
-const { validatePuzzlePack, derivePuzzlePieces, createPuzzleGame, playUci, uciOf } = puzzleData;
-const { validatePlayedLine } = playedLineData;
+const { validatePuzzlePack, derivePuzzlePieces, createPuzzleGame, playUci, uciOf, validatePlayedLine, goalLabel } = puzzleData;
 
 export async function puzzleGameFactory(fen, variant) {
   if (variant === 'chess') return new Chess(fen);
@@ -31,7 +29,7 @@ export async function createPuzzleSession(pack, puzzleId, { createGame = puzzleG
   let status = 'playing', solverMovesPlayed = 0, shownHint = '', played = [], playedPlies = 0, disposed = false, revision = 0, retrying = false;
   const ensure = () => { if (disposed) throw new Error('The puzzle session is closed.'); };
   const state = () => ({ id: puzzle.id, title: puzzle.title, variant: puzzle.variant,
-    solverColor: puzzle.solverColor, goal: { ...puzzle.goal }, status,
+    solverColor: puzzle.solverColor, goal: { ...puzzle.goal }, goalLabel: goalLabel(puzzle), status,
     solverMovesPlayed, solverMovesTotal: puzzle.goal.moves, hint: shownHint,
     solution: [...played], pieces: puzzle.pieces, provenance: puzzle.provenance,
     canMove: !disposed && !retrying && status === 'playing' && game.turn() === puzzle.solverColor });
@@ -39,6 +37,7 @@ export async function createPuzzleSession(pack, puzzleId, { createGame = puzzleG
     if (displayLine && displayLine[playedPlies] !== node.move) throw new Error('The puzzle no longer matches its displayed line.');
     const moves = [], solver = playUci(game, node.move);
     moves.push(solver); played.push(solver.san); playedPlies++; solverMovesPlayed++; shownHint = '';
+    if (puzzle.goal.type === 'rescue') { status = 'solved'; return moves; }
     if (game.isCheckmate()) { status = 'solved'; return moves; }
     // A displayed-line proof guarantees unique solver moves only on its
     // selected response path. Legacy packs keep the longest defense and stable
@@ -62,7 +61,8 @@ export async function createPuzzleSession(pack, puzzleId, { createGame = puzzleG
         : (request?.drop ? row.drop === request.drop.toLowerCase() : row.from === request?.from)
           && row.to === request?.to && row.promotion === request?.promotion);
       if (!legal) return { accepted: false, reason: 'That move is not legal.', moves: [], state: state() };
-      if (uciOf(legal) !== node.move) return { accepted: false, reason: puzzle.goal.type === 'mate' ? 'Try another move in the mating line.' : 'Try another move that wins the required material.', moves: [], state: state() };
+      if (uciOf(legal) !== node.move) return { accepted: false, reason: puzzle.goal.type === 'mate' ? 'Try another move in the mating line.'
+        : puzzle.goal.type === 'rescue' ? 'Try another move that prevents the immediate capture.' : 'Try another move that wins the required material.', moves: [], state: state() };
       const moves = advance();
       return { accepted: true, moves, state: state() };
     },

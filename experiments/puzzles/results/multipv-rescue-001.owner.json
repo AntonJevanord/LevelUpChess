@@ -1,0 +1,154 @@
+{
+  "format": "levelup-multipv-verification-v1",
+  "createdAt": "2026-12-08T18:50:41.868Z",
+  "identity": {
+    "format": "levelup-multipv-verification-v1",
+    "sourceHash": "6a9fa7d2393611f04a45c603eb87946fdbc8afc253dfa6e2ac43f905fd3088bf",
+    "sourceFiles": [
+      {
+        "file": "probe.json",
+        "bytes": 870541,
+        "sha256": "5dd67bc98523e2671e81534912ea5ddcc9b4be94d6a7686906414069fbc60ac4"
+      },
+      {
+        "file": "report.json",
+        "bytes": 1420518,
+        "sha256": "52821a2d1c89acc0c8eb80ba59a1856d73a86552da72e3f6805e3afee388e6cf"
+      }
+    ],
+    "nominations": [
+      "5fd2f7f6ce6d6e967b0a878d1ae519bbc1f780c95ff63b5dc726799c7c84a604",
+      "4fc267f948412db2bb657799c701fbf6a5b85db85c2fb16dc93c726a45933159",
+      "60391392ce6aa4e5edeeba67500652ddbe30d1460b301d0907ba47b559c61ecb",
+      "c9e5397bf3c134566b618627ad74b6031c2ffad58b0b05a30b94dae0f3e8ae99",
+      "1995831f53df57e409a456e5fb001292bcc40a2bb05a5a50cb2b3b8d27d08dc2",
+      "e743b51393901fc74cdc31ad6f29b017b9bf772686bab04ef414455d224ca4f6",
+      "d0dfc54aefce22978ae5f943e5a64758f5c0471d2d91e8e08bcf32fb7215cb76",
+      "e12187f2a2aba2fa157cff74ba48323ebf4b7d21057b70084b1f52f1d3e56d9e",
+      "3fe699a470f57f3a209decdee2163011c385d4bb507970907b9acf0ac02315ed",
+      "4e2abacb3e70ad4d3852dc10a134548cb2cea4a7b18b78ac0e621b9f34709b25",
+      "148ffd896207aaea1ad9c009137e1bf5b04e2595b692cfe442ff34c73ad1faa8",
+      "aa6312ad5b302f01a6b0aacc8a1caa9a618134a6911285117c610359b40957db",
+      "f2d8328df4a572c4dec11c9b738c959f8ec90ba65ee58a517606232610862b3a",
+      "f3d082e323a5d71ff76b8b37cc143c364d029bb3f59bb96d710ff2b4f2f62e5d",
+      "08020e3588c3ab01f963a9d84a924fadcb6c8be20c2f699ce1a413385c3860b1",
+      "4f70edc89c441b559873bf35fcf707adde6f2cebe3bdc6ef96ca66482555abc5",
+      "6d9614e40a0d24315a38cb57b49910f433ca4c7098d0b38dcff55d50f255692c",
+      "94b52c1e7d3da069d20e286353700232a0ef2f9628df5aa90b1d6d7b8549738b",
+      "24051a07cbc495db0519ee128d50f6f800fa503d53c148b4e7fc0eaca9ba62a3",
+      "8c39b0bb84e4663b68900fcbf45e7bec2e1f8d64f2a6034904bd93bb2c767bf0",
+      "b1ba0d1b7fd9c27ad27559cfc8d3606f6dc5018e182511cd4fa4619779ba64b4"
+    ],
+    "implementations": [
+      {
+        "file": "scripts/puzzle-multipv-verify.js",
+        "sha256LF": "2bb9e9407b3b438010bfcddf64cf45d39cac52a21fe181f1ab3d00cda7c825fd"
+      },
+      {
+        "file": "scripts/puzzles/multipv-verify.js",
+        "sha256LF": "fb818130bac4994ad158530780a51b0c0ccd11d564ace5a24f1c99349b0dfb8d"
+      },
+      {
+        "file": "scripts/puzzles/multipv-evidence.js",
+        "sha256LF": "6a42bf461b886ddba65637754f7106a0192fe9e95cb6cfe0a6c7eb7f56eb0e6c"
+      },
+      {
+        "file": "scripts/puzzles/mate-proof-line.js",
+        "sha256LF": "e78832a521eb0ee18d24479e6bebd80d0263b8c720ebbd5685d6384cfac7fdae"
+      },
+      {
+        "file": "scripts/puzzle-multipv-wide.js",
+        "sha256LF": "3e6eb0ae7c64ff691a285fb7b77f7f3b444027cd999f6507f0ad1da52469721f"
+      },
+      {
+        "file": "scripts/puzzles/multipv-wide.js",
+        "sha256LF": "326a31369c05bd5c491fdb2b3cda902eed519f700ab4d60830726ba09d8709a8"
+      },
+      {
+        "file": "scripts/puzzles/mate-proof.js",
+        "sha256LF": "c6a9d36623a6c70d0f5ca623c3aa7100d8e6cd31da4e20711b8cb0b2c98cc569"
+      },
+      {
+        "file": "scripts/puzzles/material-proof.js",
+        "sha256LF": "b5d009e659594c99ef81691721a246d5e27ac4a278e311966691f6c4913a5f01"
+      },
+      {
+        "file": "scripts/puzzles/variant-relevance.js",
+        "sha256LF": "19b5823a1cb8fa2dfe8abb071c374fa87a31a71257633430950832939d5313bf"
+      },
+      {
+        "file": "scripts/balance/grant-gating.js",
+        "sha256LF": "8e8aedebcba90bf4c3d1ebf16ec618c5f56e5c7caa7621de93b701e37bdca94b"
+      },
+      {
+        "file": "scripts/balance/storage.js",
+        "sha256LF": "6ab2623e2877c3caec418c27fefa737d108cf0e0e8dab805caaa404d72c563fc"
+      },
+      {
+        "file": "scripts/balance/files.js",
+        "sha256LF": "25cd2624c6e08fb674bf06c0a71614606d7d414fc0bacec881e69719f42feedc"
+      },
+      {
+        "file": "src/profile-fen.js",
+        "sha256LF": "a722c9e26090c252e89d69da92501466f125a18e263588f7b9e09f03c99c7442"
+      },
+      {
+        "file": "src/gated-fen.js",
+        "sha256LF": "6fecd9f453e8e7074d1acd3321d7836ad8fa5166dc530f1cf0911e0c8dee5d85"
+      },
+      {
+        "file": "src/design-options.js",
+        "sha256LF": "d32147faa76b1dbeee9e94671c595b9b4435fd01167904ad3da957c8c1e38193"
+      },
+      {
+        "file": "src/design-catalog.js",
+        "sha256LF": "b9ef090814d15a8045eaa26555543f44aa9b4e55e057b643731d9e4188d356e4"
+      },
+      {
+        "file": "src/puzzle-rescue.js",
+        "sha256LF": "4adfaf177b5d9c12d37d88aa0601b6cf7189d74610afee5023976d19311ce6ba"
+      },
+      {
+        "file": "src/puzzle-tactics-data.js",
+        "sha256LF": "af6ccc70bd1e9f4e865e34216108b27e6b926551dfc8819e1f036ae9bc1d942a"
+      },
+      {
+        "file": "src/puzzle-data.js",
+        "sha256LF": "ac9286fd14e3e32df776e0db8a6163c22d1819650c811425d427a5f777fdbb74"
+      },
+      {
+        "file": "src/puzzle-played-line.js",
+        "sha256LF": "17178faf41dac9e9a3cc8d331a7a394b9233b41f5ecc14df4de4a05c9b96f41c"
+      },
+      {
+        "file": "dist/rules-node.cjs",
+        "sha256LF": "94e2fcc1012b835c04afc4158906874f0ce28422bd38330fb9117bb565f343c3"
+      },
+      {
+        "file": "dist/balance-rules.cjs",
+        "sha256LF": "5359a946df87f79d8fd84320ef016a04cf7012f67e27a8e154b392d265d579b1"
+      }
+    ],
+    "rulesBinaries": [
+      {
+        "file": "node_modules/ffish-es6/ffish.js",
+        "sha256": "7816fc7f51614cb5b6128dc5173d0343b60dfc4e80583bb761e3a916f53d21ad"
+      },
+      {
+        "file": "node_modules/ffish-es6/ffish.wasm",
+        "sha256": "260b052e0b63150528c947c666675912be45126e227a07edce34360b39bf6483"
+      }
+    ]
+  },
+  "settings": {
+    "goals": [
+      "rescue"
+    ],
+    "maxMoves": 2,
+    "proofNodes": 25000,
+    "proofMs": 0,
+    "minimumGain": 200,
+    "rescueShare": 20
+  },
+  "hash": "dfc79767811eb38c7e238bfdb80ccc08a8a382d58ee4bbb7ded0e9fcf53fa27b"
+}

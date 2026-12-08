@@ -1,0 +1,1482 @@
+{
+  "schemaVersion": 2,
+  "format": "levelup-puzzle-pack",
+  "profiles": {
+    "levelup-gated-aa42fefbdca54126f693": {
+      "schemaVersion": 1,
+      "variant": "levelup-gated-aa42fefbdca54126f693",
+      "hash": "b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0",
+      "registryHash": "ad27b20826980d0e847acb24a34b15d5746bf14253bbeade47823f0778ef56ae",
+      "registry": {
+        "schemaVersion": 1,
+        "definitions": [
+          {
+            "id": "bishop.blue@3",
+            "family": "bishop",
+            "level": 1,
+            "revision": 3,
+            "movement": "BsW",
+            "legacyType": "e",
+            "legacySlot": 4,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "bishop.orange@2",
+            "family": "bishop",
+            "level": 2,
+            "revision": 2,
+            "movement": "BvN",
+            "legacyType": "c",
+            "legacySlot": 2,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "bishop.purple@13",
+            "family": "bishop",
+            "level": 3,
+            "revision": 13,
+            "movement": "BsR2nsN",
+            "legacyType": "m",
+            "legacySlot": 22,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            }
+          },
+          {
+            "id": "king.grant-six-directional-slider@1",
+            "family": "king",
+            "level": 6,
+            "revision": 1,
+            "movement": "KfBbR",
+            "legacyType": "o",
+            "legacySlot": 11,
+            "placement": "reserve",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "king.roster-revision-selected-a-l1@1",
+            "family": "king",
+            "level": 1,
+            "revision": 1,
+            "movement": "FimfnD",
+            "legacyType": "a",
+            "legacySlot": 1,
+            "placement": "reserve",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "king.roster-revision-selected-h-l4@1",
+            "family": "king",
+            "level": 4,
+            "revision": 1,
+            "movement": "bhNfK2",
+            "legacyType": "h",
+            "legacySlot": 7,
+            "placement": "reserve",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "knight.level3-nad@1",
+            "family": "knight",
+            "level": 3,
+            "revision": 1,
+            "movement": "NAD",
+            "legacyType": "f",
+            "legacySlot": 5,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "knight.nightrider-level2@1",
+            "family": "knight",
+            "level": 2,
+            "revision": 1,
+            "movement": "N0",
+            "legacyType": "d",
+            "legacySlot": 3,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "knight.wazzap@1",
+            "family": "knight",
+            "level": 1,
+            "revision": 1,
+            "movement": "NW",
+            "legacyType": "a",
+            "legacySlot": 1,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "pawn.blue@5",
+            "family": "pawn",
+            "level": 1,
+            "revision": 5,
+            "movement": "fmW2fceF2",
+            "legacyType": "e",
+            "legacySlot": 4,
+            "placement": "replace",
+            "roles": {
+              "pawn": true,
+              "castlingRook": false,
+              "enPassant": true
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "pawn.purple@13",
+            "family": "pawn",
+            "level": 3,
+            "revision": 13,
+            "movement": "mRcfB",
+            "legacyType": "d",
+            "legacySlot": 3,
+            "placement": "replace",
+            "roles": {
+              "pawn": true,
+              "castlingRook": false,
+              "enPassant": true
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "pawn.rank-current@1",
+            "family": "pawn",
+            "level": 2,
+            "revision": 1,
+            "movement": "ifmnDmfWfceFsR",
+            "legacyType": "a",
+            "legacySlot": 1,
+            "placement": "replace",
+            "roles": {
+              "pawn": true,
+              "castlingRook": false,
+              "enPassant": true
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "queen.level1-wide-forward-knight@1",
+            "family": "queen",
+            "level": 1,
+            "revision": 1,
+            "movement": "QfsN",
+            "legacyType": "a",
+            "legacySlot": 1,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "queen.level2-side-knight-side-dabbaba-alfil@1",
+            "family": "queen",
+            "level": 2,
+            "revision": 1,
+            "movement": "QsDsNA",
+            "legacyType": "c",
+            "legacySlot": 2,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "queen.purple@1",
+            "family": "queen",
+            "level": 3,
+            "revision": 1,
+            "movement": "QN",
+            "legacyType": "u",
+            "legacySlot": 8,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            }
+          },
+          {
+            "id": "rook.blue@3",
+            "family": "rook",
+            "level": 1,
+            "revision": 3,
+            "movement": "RceF",
+            "legacyType": "e",
+            "legacySlot": 4,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": true,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "rook.orange@2",
+            "family": "rook",
+            "level": 2,
+            "revision": 2,
+            "movement": "RmFmDmAmHmGmNmCmZ",
+            "legacyType": "c",
+            "legacySlot": 2,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": true,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "rook.purple@10",
+            "family": "rook",
+            "level": 3,
+            "revision": 10,
+            "movement": "RfB",
+            "legacyType": "x",
+            "legacySlot": 18,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": true,
+              "enPassant": false
+            }
+          }
+        ],
+        "allocations": [
+          {
+            "id": "bishop.blue@3",
+            "letter": "e",
+            "slot": 4
+          },
+          {
+            "id": "bishop.orange@2",
+            "letter": "c",
+            "slot": 2
+          },
+          {
+            "id": "bishop.purple@13",
+            "letter": "m",
+            "slot": 22
+          },
+          {
+            "id": "king.grant-six-directional-slider@1",
+            "letter": "o",
+            "slot": 11
+          },
+          {
+            "id": "king.roster-revision-selected-a-l1@1",
+            "letter": "a",
+            "slot": 1
+          },
+          {
+            "id": "king.roster-revision-selected-h-l4@1",
+            "letter": "h",
+            "slot": 7
+          },
+          {
+            "id": "knight.level3-nad@1",
+            "letter": "f",
+            "slot": 5
+          },
+          {
+            "id": "knight.nightrider-level2@1",
+            "letter": "d",
+            "slot": 3
+          },
+          {
+            "id": "knight.wazzap@1",
+            "letter": "g",
+            "slot": 6
+          },
+          {
+            "id": "pawn.blue@5",
+            "letter": "i",
+            "slot": 9
+          },
+          {
+            "id": "pawn.purple@13",
+            "letter": "j",
+            "slot": 10
+          },
+          {
+            "id": "pawn.rank-current@1",
+            "letter": "l",
+            "slot": 12
+          },
+          {
+            "id": "queen.level1-wide-forward-knight@1",
+            "letter": "s",
+            "slot": 13
+          },
+          {
+            "id": "queen.level2-side-knight-side-dabbaba-alfil@1",
+            "letter": "t",
+            "slot": 14
+          },
+          {
+            "id": "queen.purple@1",
+            "letter": "u",
+            "slot": 8
+          },
+          {
+            "id": "rook.blue@3",
+            "letter": "v",
+            "slot": 15
+          },
+          {
+            "id": "rook.orange@2",
+            "letter": "w",
+            "slot": 16
+          },
+          {
+            "id": "rook.purple@10",
+            "letter": "x",
+            "slot": 18
+          }
+        ],
+        "hash": "ad27b20826980d0e847acb24a34b15d5746bf14253bbeade47823f0778ef56ae"
+      },
+      "config": "# Dynamic experiment profile. Meanings belong to the archived registry.\n[levelup-gated-aa42fefbdca54126f693:chess]\ncustomPiece1 = a:FimfnD\ncustomPiece2 = c:BvN\ncustomPiece3 = d:N0\ncustomPiece4 = e:BsW\ncustomPiece5 = f:NAD\ncustomPiece6 = g:NW\ncustomPiece7 = h:bhNfK2\ncustomPiece8 = u:QN\ncustomPiece9 = i:fmW2fceF2\ncustomPiece10 = j:mRcfB\ncustomPiece11 = o:KfBbR\ncustomPiece12 = l:ifmnDmfWfceFsR\ncustomPiece13 = s:QfsN\ncustomPiece14 = t:QsDsNA\ncustomPiece15 = v:RceF\ncustomPiece16 = w:RmFmDmAmHmGmNmCmZ\ncustomPiece18 = x:RfB\ncustomPiece22 = m:BsR2nsN\npieceValueMg = e:1277 c:1506 m:1858 o:1722 a:373 h:717 f:1663 d:1203 g:984 i:189 j:762 l:773 s:2771 t:3738 u:3738 v:1584 w:1904 x:1904\npieceValueEg = e:1252 c:1506 m:1903 o:1816 a:416 h:772 f:1877 d:1352 g:1105 i:206 j:808 l:808 s:2833 t:4155 u:3875 v:1636 w:1959 x:1932\npieceToCharTable = -\ncastlingRookPiece = rvwx\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\npawnTypes = pijl\nenPassantTypes = pijl\npromotionPieceTypes = nbrq\n# Finite nonroyal Seirawan grants: optional same-turn gates; captures disappear.\ntwoBoards = false\npieceDrops = false\ncapturesToHand = false\nmustDrop = false\ndropChecks = false\ndropRegionWhite = *1\ndropRegionBlack = *8\nstartFen = rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1\n\n# Checking gates are legal; dropChecks=false affects standalone drops only.\ngating = true\nseirawanGating = true\n"
+    }
+  },
+  "puzzles": [
+    {
+      "id": "multipv-6fdc991d1c92e5e027ceb47a",
+      "title": "Find the only immediate piece rescue",
+      "variant": "levelup-gated-aa42fefbdca54126f693",
+      "initialFen": "rfbqkbfr/pppppppp/8/8/8/8/PPPPPPPP/RFBQKBFR[] w KQkq - 0 1",
+      "initialMoves": [
+        "e2e4",
+        "e7e5",
+        "d2d3",
+        "d7d6",
+        "b1c3",
+        "g8g6",
+        "g1g3",
+        "h7h5",
+        "h2h4",
+        "b8c6",
+        "f1e2",
+        "c8g4",
+        "c1e3",
+        "c6e6",
+        "f2f3",
+        "f8e7",
+        "g3f1",
+        "f7f5",
+        "f3g4",
+        "f5g4",
+        "d1d2",
+        "e8g8",
+        "e1c1",
+        "c7c6",
+        "c3a5",
+        "f8f1",
+        "h1f1",
+        "e7f6",
+        "a5b7",
+        "d8c7",
+        "b7a5",
+        "c7d7",
+        "a2a3",
+        "d6d5",
+        "f1f5",
+        "a8b8",
+        "d1f1",
+        "a7a6",
+        "g2g3",
+        "b8b5",
+        "f5h5",
+        "d7d8",
+        "a5a7",
+        "d8d7",
+        "a7a5",
+        "g6f8",
+        "d2e1",
+        "d7d8",
+        "e4d5",
+        "c6d5",
+        "a5a7",
+        "d8d7",
+        "h5g5",
+        "d5d4",
+        "a7b5",
+        "a6b5",
+        "e3d2",
+        "f8d6",
+        "f1f6",
+        "d6f6",
+        "e1f2",
+        "d7f7",
+        "g5e5",
+        "e6g6",
+        "f2f5",
+        "f6d7",
+        "f5f7",
+        "d7f7",
+        "e5b5",
+        "g8h8",
+        "b5b6",
+        "g6g8",
+        "a3a4",
+        "f7e5",
+        "b6b8",
+        "h8h7",
+        "b8g8",
+        "e5c6"
+      ],
+      "fen": "6R1/6pk/2f5/8/P2p2pP/3P2P1/1PPBB3/2K5[] w - - 1 40",
+      "solverColor": "w",
+      "goal": {
+        "type": "rescue",
+        "moves": 1,
+        "square": "g8",
+        "scope": "immediate-capture"
+      },
+      "solution": {
+        "move": "g8f8",
+        "replies": []
+      },
+      "provenance": {
+        "kind": "panel",
+        "runId": "fedc5715-07a7-46a8-9c09-2b6c85289cb6",
+        "stageKey": "full-family",
+        "cohort": "equal-12",
+        "gameId": "equal-12_e-d_w",
+        "attempt": 1,
+        "ply": 78,
+        "sourceProfileHash": "b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0",
+        "proof": {
+          "status": "proved",
+          "method": "exhaustive-immediate-piece-rescue-v1",
+          "certificate": {
+            "status": "proved",
+            "method": "exhaustive-immediate-piece-rescue-v1",
+            "goal": {
+              "type": "rescue",
+              "moves": 1,
+              "square": "g8",
+              "scope": "immediate-capture"
+            },
+            "fen": "6R1/6pk/2f5/8/P2p2pP/3P2P1/1PPBB3/2K5[] w - - 1 40",
+            "solverColor": "w",
+            "trackedPiece": "R",
+            "legalSolverMoves": 28,
+            "replyMoves": 501,
+            "safeMoves": [
+              "g8f8"
+            ],
+            "branches": [
+              {
+                "move": "a4a5",
+                "san": "a5",
+                "fenAfterSolverMove": "6R1/6pk/2f5/P7/3p2pP/3P2P1/1PPBB3/2K5[] b - - 0 40",
+                "trackedSquare": "g8",
+                "captures": [
+                  {
+                    "move": "h7g8",
+                    "san": "Kxg8",
+                    "fenAfterCapture": "6k1/6p1/2f5/P7/3p2pP/3P2P1/1PPBB3/2K5[] w - - 0 41",
+                    "attacker": "k"
+                  }
+                ],
+                "safeFromImmediateCapture": false,
+                "outcomeAfterSolverMove": null
+              },
+              {
+                "move": "b2b3",
+                "san": "b3",
+                "fenAfterSolverMove": "6R1/6pk/2f5/8/P2p2pP/1P1P2P1/2PBB3/2K5[] b - - 0 40",
+                "trackedSquare": "g8",
+                "captures": [
+                  {
+                    "move": "h7g8",
+                    "san": "Kxg8",
+                    "fenAfterCapture": "6k1/6p1/2f5/8/P2p2pP/1P1P2P1/2PBB3/2K5[] w - - 0 41",
+                    "attacker": "k"
+                  }
+                ],
+                "safeFromImmediateCapture": false,
+                "outcomeAfterSolverMove": null
+              },
+              {
+                "move": "b2b4",
+                "san": "b4",
+                "fenAfterSolverMove": "6R1/6pk/2f5/8/PP1p2pP/3P2P1/2PBB3/2K5[] b - b3 0 40",
+                "trackedSquare": "g8",
+                "captures": [
+                  {
+                    "move": "h7g8",
+                    "san": "Kxg8",
+                    "fenAfterCapture": "6k1/6p1/2f5/8/PP1p2pP/3P2P1/2PBB3/2K5[] w - - 0 41",
+                    "attacker": "k"
+                  }
+                ],
+                "safeFromImmediateCapture": false,
+                "outcomeAfterSolverMove": null
+              },
+              {
+                "move": "c1b1",
+                "san": "Kb1",
+                "fenAfterSolverMove": "6R1/6pk/2f5/8/P2p2pP/3P2P1/1PPBB3/1K6[] b - - 2 40",
+                "trackedSquare": "g8",
+                "captures": [
+                  {
+                    "move": "h7g8",
+                    "san": "Kxg8",
+                    "fenAfterCapture": "6k1/6p1/2f5/8/P2p2pP/3P2P1/1PPBB3/1K6[] w - - 0 41",
+                    "attacker": "k"
+                  }
+                ],
+                "safeFromImmediateCapture": false,
+                "outcomeAfterSolverMove": null
+              },
+              {
+                "move": "c1d1",
+                "san": "Kd1",
+                "fenAfterSolverMove": "6R1/6pk/2f5/8/P2p2pP/3P2P1/1PPBB3/3K4[] b - - 2 40",
+                "trackedSquare": "g8",
+                "captures": [
+                  {
+                    "move": "h7g8",
+                    "san": "Kxg8",
+                    "fenAfterCapture": "6k1/6p1/2f5/8/P2p2pP/3P2P1/1PPBB3/3K4[] w - - 0 41",
+                    "attacker": "k"
+                  }
+                ],
+                "safeFromImmediateCapture": false,
+                "outcomeAfterSolverMove": null
+              },
+              {
+                "move": "c2c3",
+                "san": "c3",
+                "fenAfterSolverMove": "6R1/6pk/2f5/8/P2p2pP/2PP2P1/1P1BB3/2K5[] b - - 0 40",
+                "trackedSquare": "g8",
+                "captures": [
+                  {
+                    "move": "h7g8",
+                    "san": "Kxg8",
+                    "fenAfterCapture": "6k1/6p1/2f5/8/P2p2pP/2PP2P1/1P1BB3/2K5[] w - - 0 41",
+                    "attacker": "k"
+                  }
+                ],
+                "safeFromImmediateCapture": false,
+                "outcomeAfterSolverMove": null
+              },
+              {
+                "move": "c2c4",
+                "san": "c4",
+                "fenAfterSolverMove": "6R1/6pk/2f5/8/P1Pp2pP/3P2P1/1P1BB3/2K5[] b - c3 0 40",
+                "trackedSquare": "g8",
+                "captures": [
+                  {
+                    "move": "h7g8",
+                    "san": "Kxg8",
+                    "fenAfterCapture": "6k1/6p1/2f5/8/P1Pp2pP/3P2P1/1P1BB3/2K5[] w - - 0 41",
+                    "attacker": "k"
+                  }
+                ],
+                "safeFromImmediateCapture": false,
+                "outcomeAfterSolverMove": null
+              },
+              {
+                "move": "d2a5",
+                "san": "Ba5",
+                "fenAfterSolverMove": "6R1/6pk/2f5/B7/P2p2pP/3P2P1/1PP1B3/2K5[] b - - 2 40",
+                "trackedSquare": "g8",
+                "captures": [
+                  {
+                    "move": "h7g8",
+                    "san": "Kxg8",
+                    "fenAfterCapture": "6k1/6p1/2f5/B7/P2p2pP/3P2P1/1PP1B3/2K5[] w - - 0 41",
+                    "attacker": "k"
+                  }
+                ],
+                "safeFromImmediateCapture": false,
+                "outcomeAfterSolverMove": null
+              },
+              {
+                "move": "d2b4",
+                "san": "Bb4",
+                "fenAfterSolverMove": "6R1/6pk/2f5/8/PB1p2pP/3P2P1/1PP1B3/2K5[] b - - 2 40",
+                "trackedSquare": "g8",
+                "captures": [
+                  {
+                    "move": "h7g8",
+                    "san": "Kxg8",
+                    "fenAfterCapture": "6k1/6p1/2f5/8/PB1p2pP/3P2P1/1PP1B3/2K5[] w - - 0 41",
+                    "attacker": "k"
+                  }
+                ],
+                "safeFromImmediateCapture": false,
+                "outcomeAfterSolverMove": null
+              },
+              {
+                "move": "d2c3",
+                "san": "Bc3",
+                "fenAfterSolverMove": "6R1/6pk/2f5/8/P2p2pP/2BP2P1/1PP1B3/2K5[] b - - 2 40",
+                "trackedSquare": "g8",
+                "captures": [
+                  {
+                    "move": "h7g8",
+                    "san": "Kxg8",
+                    "fenAfterCapture": "6k1/6p1/2f5/8/P2p2pP/2BP2P1/1PP1B3/2K5[] w - - 0 41",
+                    "attacker": "k"
+                  }
+                ],
+                "safeFromImmediateCapture": false,
+                "outcomeAfterSolverMove": null
+              },
+              {
+                "move": "d2e1",
+                "san": "Be1",
+                "fenAfterSolverMove": "6R1/6pk/2f5/8/P2p2pP/3P2P1/1PP1B3/2K1B3[] b - - 2 40",
+                "trackedSquare": "g8",
+                "captures": [
+                  {
+                    "move": "h7g8",
+                    "san": "Kxg8",
+                    "fenAfterCapture": "6k1/6p1/2f5/8/P2p2pP/3P2P1/1PP1B3/2K1B3[] w - - 0 41",
+                    "attacker": "k"
+                  }
+                ],
+                "safeFromImmediateCapture": false,
+                "outcomeAfterSolverMove": null
+              },
+              {
+                "move": "d2e3",
+                "san": "Be3",
+                "fenAfterSolverMove": "6R1/6pk/2f5/8/P2p2pP/3PB1P1/1PP1B3/2K5[] b - - 2 40",
+                "trackedSquare": "g8",
+                "captures": [
+                  {
+                    "move": "h7g8",
+                    "san": "Kxg8",
+                    "fenAfterCapture": "6k1/6p1/2f5/8/P2p2pP/3PB1P1/1PP1B3/2K5[] w - - 0 41",
+                    "attacker": "k"
+                  }
+                ],
+                "safeFromImmediateCapture": false,
+                "outcomeAfterSolverMove": null
+              },
+              {
+                "move": "d2f4",
+                "san": "Bf4",
+                "fenAfterSolverMove": "6R1/6pk/2f5/8/P2p1BpP/3P2P1/1PP1B3/2K5[] b - - 2 40",
+                "trackedSquare": "g8",
+                "captures": [
+                  {
+                    "move": "h7g8",
+                    "san": "Kxg8",
+                    "fenAfterCapture": "6k1/6p1/2f5/8/P2p1BpP/3P2P1/1PP1B3/2K5[] w - - 0 41",
+                    "attacker": "k"
+                  }
+                ],
+                "safeFromImmediateCapture": false,
+                "outcomeAfterSolverMove": null
+              },
+              {
+                "move": "d2g5",
+                "san": "Bg5",
+                "fenAfterSolverMove": "6R1/6pk/2f5/6B1/P2p2pP/3P2P1/1PP1B3/2K5[] b - - 2 40",
+                "trackedSquare": "g8",
+                "captures": [
+                  {
+                    "move": "h7g8",
+                    "san": "Kxg8",
+                    "fenAfterCapture": "6k1/6p1/2f5/6B1/P2p2pP/3P2P1/1PP1B3/2K5[] w - - 0 41",
+                    "attacker": "k"
+                  }
+                ],
+                "safeFromImmediateCapture": false,
+                "outcomeAfterSolverMove": null
+              },
+              {
+                "move": "d2h6",
+                "san": "Bh6",
+                "fenAfterSolverMove": "6R1/6pk/2f4B/8/P2p2pP/3P2P1/1PP1B3/2K5[] b - - 2 40",
+                "trackedSquare": "g8",
+                "captures": [
+                  {
+                    "move": "h7g8",
+                    "san": "Kxg8",
+                    "fenAfterCapture": "6k1/6p1/2f4B/8/P2p2pP/3P2P1/1PP1B3/2K5[] w - - 0 41",
+                    "attacker": "k"
+                  }
+                ],
+                "safeFromImmediateCapture": false,
+                "outcomeAfterSolverMove": null
+              },
+              {
+                "move": "e2d1",
+                "san": "Bd1",
+                "fenAfterSolverMove": "6R1/6pk/2f5/8/P2p2pP/3P2P1/1PPB4/2KB4[] b - - 2 40",
+                "trackedSquare": "g8",
+                "captures": [
+                  {
+                    "move": "h7g8",
+                    "san": "Kxg8",
+                    "fenAfterCapture": "6k1/6p1/2f5/8/P2p2pP/3P2P1/1PPB4/2KB4[] w - - 0 41",
+                    "attacker": "k"
+                  }
+                ],
+                "safeFromImmediateCapture": false,
+                "outcomeAfterSolverMove": null
+              },
+              {
+                "move": "e2f1",
+                "san": "Bf1",
+                "fenAfterSolverMove": "6R1/6pk/2f5/8/P2p2pP/3P2P1/1PPB4/2K2B2[] b - - 2 40",
+                "trackedSquare": "g8",
+                "captures": [
+                  {
+                    "move": "h7g8",
+                    "san": "Kxg8",
+                    "fenAfterCapture": "6k1/6p1/2f5/8/P2p2pP/3P2P1/1PPB4/2K2B2[] w - - 0 41",
+                    "attacker": "k"
+                  }
+                ],
+                "safeFromImmediateCapture": false,
+                "outcomeAfterSolverMove": null
+              },
+              {
+                "move": "e2f3",
+                "san": "Bf3",
+                "fenAfterSolverMove": "6R1/6pk/2f5/8/P2p2pP/3P1BP1/1PPB4/2K5[] b - - 2 40",
+                "trackedSquare": "g8",
+                "captures": [
+                  {
+                    "move": "h7g8",
+                    "san": "Kxg8",
+                    "fenAfterCapture": "6k1/6p1/2f5/8/P2p2pP/3P1BP1/1PPB4/2K5[] w - - 0 41",
+                    "attacker": "k"
+                  }
+                ],
+                "safeFromImmediateCapture": false,
+                "outcomeAfterSolverMove": null
+              },
+              {
+                "move": "e2g4",
+                "san": "Bxg4",
+                "fenAfterSolverMove": "6R1/6pk/2f5/8/P2p2BP/3P2P1/1PPB4/2K5[] b - - 0 40",
+                "trackedSquare": "g8",
+                "captures": [
+                  {
+                    "move": "h7g8",
+                    "san": "Kxg8",
+                    "fenAfterCapture": "6k1/6p1/2f5/8/P2p2BP/3P2P1/1PPB4/2K5[] w - - 0 41",
+                    "attacker": "k"
+                  }
+                ],
+                "safeFromImmediateCapture": false,
+                "outcomeAfterSolverMove": null
+              },
+              {
+                "move": "g8a8",
+                "san": "Ra8",
+                "fenAfterSolverMove": "R7/6pk/2f5/8/P2p2pP/3P2P1/1PPBB3/2K5[] b - - 2 40",
+                "trackedSquare": "a8",
+                "captures": [
+                  {
+                    "move": "c6a8",
+                    "san": "Fxa8",
+                    "fenAfterCapture": "f7/6pk/8/8/P2p2pP/3P2P1/1PPBB3/2K5[] w - - 0 41",
+                    "attacker": "f"
+                  }
+                ],
+                "safeFromImmediateCapture": false,
+                "outcomeAfterSolverMove": null
+              },
+              {
+                "move": "g8b8",
+                "san": "Rb8",
+                "fenAfterSolverMove": "1R6/6pk/2f5/8/P2p2pP/3P2P1/1PPBB3/2K5[] b - - 2 40",
+                "trackedSquare": "b8",
+                "captures": [
+                  {
+                    "move": "c6b8",
+                    "san": "Fxb8",
+                    "fenAfterCapture": "1f6/6pk/8/8/P2p2pP/3P2P1/1PPBB3/2K5[] w - - 0 41",
+                    "attacker": "f"
+                  }
+                ],
+                "safeFromImmediateCapture": false,
+                "outcomeAfterSolverMove": null
+              },
+              {
+                "move": "g8c8",
+                "san": "Rc8",
+                "fenAfterSolverMove": "2R5/6pk/2f5/8/P2p2pP/3P2P1/1PPBB3/2K5[] b - - 2 40",
+                "trackedSquare": "c8",
+                "captures": [
+                  {
+                    "move": "c6c8",
+                    "san": "Fxc8",
+                    "fenAfterCapture": "2f5/6pk/8/8/P2p2pP/3P2P1/1PPBB3/2K5[] w - - 0 41",
+                    "attacker": "f"
+                  }
+                ],
+                "safeFromImmediateCapture": false,
+                "outcomeAfterSolverMove": null
+              },
+              {
+                "move": "g8d8",
+                "san": "Rd8",
+                "fenAfterSolverMove": "3R4/6pk/2f5/8/P2p2pP/3P2P1/1PPBB3/2K5[] b - - 2 40",
+                "trackedSquare": "d8",
+                "captures": [
+                  {
+                    "move": "c6d8",
+                    "san": "Fxd8",
+                    "fenAfterCapture": "3f4/6pk/8/8/P2p2pP/3P2P1/1PPBB3/2K5[] w - - 0 41",
+                    "attacker": "f"
+                  }
+                ],
+                "safeFromImmediateCapture": false,
+                "outcomeAfterSolverMove": null
+              },
+              {
+                "move": "g8e8",
+                "san": "Re8",
+                "fenAfterSolverMove": "4R3/6pk/2f5/8/P2p2pP/3P2P1/1PPBB3/2K5[] b - - 2 40",
+                "trackedSquare": "e8",
+                "captures": [
+                  {
+                    "move": "c6e8",
+                    "san": "Fxe8",
+                    "fenAfterCapture": "4f3/6pk/8/8/P2p2pP/3P2P1/1PPBB3/2K5[] w - - 0 41",
+                    "attacker": "f"
+                  }
+                ],
+                "safeFromImmediateCapture": false,
+                "outcomeAfterSolverMove": null
+              },
+              {
+                "move": "g8f8",
+                "san": "Rf8",
+                "fenAfterSolverMove": "5R2/6pk/2f5/8/P2p2pP/3P2P1/1PPBB3/2K5[] b - - 2 40",
+                "trackedSquare": "f8",
+                "captures": [],
+                "safeFromImmediateCapture": true,
+                "outcomeAfterSolverMove": null
+              },
+              {
+                "move": "g8g7",
+                "san": "Rxg7+",
+                "fenAfterSolverMove": "8/6Rk/2f5/8/P2p2pP/3P2P1/1PPBB3/2K5[] b - - 0 40",
+                "trackedSquare": "g7",
+                "captures": [
+                  {
+                    "move": "h7g7",
+                    "san": "Kxg7",
+                    "fenAfterCapture": "8/6k1/2f5/8/P2p2pP/3P2P1/1PPBB3/2K5[] w - - 0 41",
+                    "attacker": "k"
+                  }
+                ],
+                "safeFromImmediateCapture": false,
+                "outcomeAfterSolverMove": null
+              },
+              {
+                "move": "g8h8",
+                "san": "Rh8+",
+                "fenAfterSolverMove": "7R/6pk/2f5/8/P2p2pP/3P2P1/1PPBB3/2K5[] b - - 2 40",
+                "trackedSquare": "h8",
+                "captures": [
+                  {
+                    "move": "h7h8",
+                    "san": "Kxh8",
+                    "fenAfterCapture": "7k/6p1/2f5/8/P2p2pP/3P2P1/1PPBB3/2K5[] w - - 0 41",
+                    "attacker": "k"
+                  }
+                ],
+                "safeFromImmediateCapture": false,
+                "outcomeAfterSolverMove": null
+              },
+              {
+                "move": "h4h5",
+                "san": "h5",
+                "fenAfterSolverMove": "6R1/6pk/2f5/7P/P2p2p1/3P2P1/1PPBB3/2K5[] b - - 0 40",
+                "trackedSquare": "g8",
+                "captures": [
+                  {
+                    "move": "h7g8",
+                    "san": "Kxg8",
+                    "fenAfterCapture": "6k1/6p1/2f5/7P/P2p2p1/3P2P1/1PPBB3/2K5[] w - - 0 41",
+                    "attacker": "k"
+                  }
+                ],
+                "safeFromImmediateCapture": false,
+                "outcomeAfterSolverMove": null
+              }
+            ],
+            "nodes": 93,
+            "scope": "One solver move, then every immediate legal opponent capture. No deeper survival, net-material, or best-play claim.",
+            "solution": {
+              "move": "g8f8",
+              "replies": []
+            }
+          }
+        },
+        "continuation": {
+          "kind": "multipv-ranked-alternative",
+          "parentCandidateId": "a58fd4f5401067cd91b7e19617dba2f08ba6a3dce85951a8f4e431f3ecfc6cd3",
+          "sourcePly": 77,
+          "move": "e5c6",
+          "sourceResultHash": "d275a20b29378e48dd5d20391b0d3b97466f6d3c7de30055f83b0b6a2cc01edd",
+          "rank": 2,
+          "notice": "This plausible imperfect move was generated by screening; it need not have occurred in the game."
+        }
+      },
+      "pieces": {
+        "present": [
+          "bishop",
+          "king",
+          "knight.level3-nad@1",
+          "pawn",
+          "rook"
+        ],
+        "moved": [
+          "rook"
+        ],
+        "involved": [
+          "king",
+          "knight.level3-nad@1",
+          "rook"
+        ],
+        "stationary": [
+          "king",
+          "knight.level3-nad@1"
+        ],
+        "method": "rescue-tree-effects",
+        "effects": [
+          {
+            "id": "king",
+            "square": "h7",
+            "reason": "This piece has an immediate legal capture after an unsuccessful rescue move."
+          },
+          {
+            "id": "knight.level3-nad@1",
+            "square": "c6",
+            "reason": "This piece has an immediate legal capture after an unsuccessful rescue move."
+          }
+        ]
+      },
+      "relevance": {
+        "method": "immediate-rescue-movement-comparison-v1",
+        "classification": "ordinary",
+        "uniquenessDependsOnVariant": true,
+        "originalSafeMoves": [
+          "g8f8"
+        ],
+        "ordinarySafeMoves": [
+          "g8a8",
+          "g8c8",
+          "g8e8",
+          "g8f8"
+        ],
+        "scope": "Movement counterfactual at the same root. Goal dependency and uniqueness dependency are separate; no per-side causal claim.",
+        "counterfactual": {
+          "status": "ambiguous",
+          "method": "exhaustive-immediate-piece-rescue-v1",
+          "goal": {
+            "type": "rescue",
+            "moves": 1,
+            "square": "g8",
+            "scope": "immediate-capture"
+          },
+          "fen": "6R1/6pk/2f5/8/P2p2pP/3P2P1/1PPBB3/2K5[] w - - 1 40",
+          "solverColor": "w",
+          "trackedPiece": "R",
+          "reason": "multiple-immediate-saves",
+          "legalSolverMoves": 28,
+          "replyMoves": 293,
+          "safeMoves": [
+            "g8a8",
+            "g8c8",
+            "g8e8",
+            "g8f8"
+          ],
+          "branches": [
+            {
+              "move": "a4a5",
+              "san": "a5",
+              "fenAfterSolverMove": "6R1/6pk/2f5/P7/3p2pP/3P2P1/1PPBB3/2K5[] b - - 0 40",
+              "trackedSquare": "g8",
+              "captures": [
+                {
+                  "move": "h7g8",
+                  "san": "Kxg8",
+                  "fenAfterCapture": "6k1/6p1/2f5/P7/3p2pP/3P2P1/1PPBB3/2K5[] w - - 0 41",
+                  "attacker": "k"
+                }
+              ],
+              "safeFromImmediateCapture": false,
+              "outcomeAfterSolverMove": null
+            },
+            {
+              "move": "b2b3",
+              "san": "b3",
+              "fenAfterSolverMove": "6R1/6pk/2f5/8/P2p2pP/1P1P2P1/2PBB3/2K5[] b - - 0 40",
+              "trackedSquare": "g8",
+              "captures": [
+                {
+                  "move": "h7g8",
+                  "san": "Kxg8",
+                  "fenAfterCapture": "6k1/6p1/2f5/8/P2p2pP/1P1P2P1/2PBB3/2K5[] w - - 0 41",
+                  "attacker": "k"
+                }
+              ],
+              "safeFromImmediateCapture": false,
+              "outcomeAfterSolverMove": null
+            },
+            {
+              "move": "b2b4",
+              "san": "b4",
+              "fenAfterSolverMove": "6R1/6pk/2f5/8/PP1p2pP/3P2P1/2PBB3/2K5[] b - b3 0 40",
+              "trackedSquare": "g8",
+              "captures": [
+                {
+                  "move": "h7g8",
+                  "san": "Kxg8",
+                  "fenAfterCapture": "6k1/6p1/2f5/8/PP1p2pP/3P2P1/2PBB3/2K5[] w - - 0 41",
+                  "attacker": "k"
+                }
+              ],
+              "safeFromImmediateCapture": false,
+              "outcomeAfterSolverMove": null
+            },
+            {
+              "move": "c1b1",
+              "san": "Kb1",
+              "fenAfterSolverMove": "6R1/6pk/2f5/8/P2p2pP/3P2P1/1PPBB3/1K6[] b - - 2 40",
+              "trackedSquare": "g8",
+              "captures": [
+                {
+                  "move": "h7g8",
+                  "san": "Kxg8",
+                  "fenAfterCapture": "6k1/6p1/2f5/8/P2p2pP/3P2P1/1PPBB3/1K6[] w - - 0 41",
+                  "attacker": "k"
+                }
+              ],
+              "safeFromImmediateCapture": false,
+              "outcomeAfterSolverMove": null
+            },
+            {
+              "move": "c1d1",
+              "san": "Kd1",
+              "fenAfterSolverMove": "6R1/6pk/2f5/8/P2p2pP/3P2P1/1PPBB3/3K4[] b - - 2 40",
+              "trackedSquare": "g8",
+              "captures": [
+                {
+                  "move": "h7g8",
+                  "san": "Kxg8",
+                  "fenAfterCapture": "6k1/6p1/2f5/8/P2p2pP/3P2P1/1PPBB3/3K4[] w - - 0 41",
+                  "attacker": "k"
+                }
+              ],
+              "safeFromImmediateCapture": false,
+              "outcomeAfterSolverMove": null
+            },
+            {
+              "move": "c2c3",
+              "san": "c3",
+              "fenAfterSolverMove": "6R1/6pk/2f5/8/P2p2pP/2PP2P1/1P1BB3/2K5[] b - - 0 40",
+              "trackedSquare": "g8",
+              "captures": [
+                {
+                  "move": "h7g8",
+                  "san": "Kxg8",
+                  "fenAfterCapture": "6k1/6p1/2f5/8/P2p2pP/2PP2P1/1P1BB3/2K5[] w - - 0 41",
+                  "attacker": "k"
+                }
+              ],
+              "safeFromImmediateCapture": false,
+              "outcomeAfterSolverMove": null
+            },
+            {
+              "move": "c2c4",
+              "san": "c4",
+              "fenAfterSolverMove": "6R1/6pk/2f5/8/P1Pp2pP/3P2P1/1P1BB3/2K5[] b - c3 0 40",
+              "trackedSquare": "g8",
+              "captures": [
+                {
+                  "move": "h7g8",
+                  "san": "Kxg8",
+                  "fenAfterCapture": "6k1/6p1/2f5/8/P1Pp2pP/3P2P1/1P1BB3/2K5[] w - - 0 41",
+                  "attacker": "k"
+                }
+              ],
+              "safeFromImmediateCapture": false,
+              "outcomeAfterSolverMove": null
+            },
+            {
+              "move": "d2a5",
+              "san": "Ba5",
+              "fenAfterSolverMove": "6R1/6pk/2f5/B7/P2p2pP/3P2P1/1PP1B3/2K5[] b - - 2 40",
+              "trackedSquare": "g8",
+              "captures": [
+                {
+                  "move": "h7g8",
+                  "san": "Kxg8",
+                  "fenAfterCapture": "6k1/6p1/2f5/B7/P2p2pP/3P2P1/1PP1B3/2K5[] w - - 0 41",
+                  "attacker": "k"
+                }
+              ],
+              "safeFromImmediateCapture": false,
+              "outcomeAfterSolverMove": null
+            },
+            {
+              "move": "d2b4",
+              "san": "Bb4",
+              "fenAfterSolverMove": "6R1/6pk/2f5/8/PB1p2pP/3P2P1/1PP1B3/2K5[] b - - 2 40",
+              "trackedSquare": "g8",
+              "captures": [
+                {
+                  "move": "h7g8",
+                  "san": "Kxg8",
+                  "fenAfterCapture": "6k1/6p1/2f5/8/PB1p2pP/3P2P1/1PP1B3/2K5[] w - - 0 41",
+                  "attacker": "k"
+                }
+              ],
+              "safeFromImmediateCapture": false,
+              "outcomeAfterSolverMove": null
+            },
+            {
+              "move": "d2c3",
+              "san": "Bc3",
+              "fenAfterSolverMove": "6R1/6pk/2f5/8/P2p2pP/2BP2P1/1PP1B3/2K5[] b - - 2 40",
+              "trackedSquare": "g8",
+              "captures": [
+                {
+                  "move": "h7g8",
+                  "san": "Kxg8",
+                  "fenAfterCapture": "6k1/6p1/2f5/8/P2p2pP/2BP2P1/1PP1B3/2K5[] w - - 0 41",
+                  "attacker": "k"
+                }
+              ],
+              "safeFromImmediateCapture": false,
+              "outcomeAfterSolverMove": null
+            },
+            {
+              "move": "d2e1",
+              "san": "Be1",
+              "fenAfterSolverMove": "6R1/6pk/2f5/8/P2p2pP/3P2P1/1PP1B3/2K1B3[] b - - 2 40",
+              "trackedSquare": "g8",
+              "captures": [
+                {
+                  "move": "h7g8",
+                  "san": "Kxg8",
+                  "fenAfterCapture": "6k1/6p1/2f5/8/P2p2pP/3P2P1/1PP1B3/2K1B3[] w - - 0 41",
+                  "attacker": "k"
+                }
+              ],
+              "safeFromImmediateCapture": false,
+              "outcomeAfterSolverMove": null
+            },
+            {
+              "move": "d2e3",
+              "san": "Be3",
+              "fenAfterSolverMove": "6R1/6pk/2f5/8/P2p2pP/3PB1P1/1PP1B3/2K5[] b - - 2 40",
+              "trackedSquare": "g8",
+              "captures": [
+                {
+                  "move": "h7g8",
+                  "san": "Kxg8",
+                  "fenAfterCapture": "6k1/6p1/2f5/8/P2p2pP/3PB1P1/1PP1B3/2K5[] w - - 0 41",
+                  "attacker": "k"
+                }
+              ],
+              "safeFromImmediateCapture": false,
+              "outcomeAfterSolverMove": null
+            },
+            {
+              "move": "d2f4",
+              "san": "Bf4",
+              "fenAfterSolverMove": "6R1/6pk/2f5/8/P2p1BpP/3P2P1/1PP1B3/2K5[] b - - 2 40",
+              "trackedSquare": "g8",
+              "captures": [
+                {
+                  "move": "h7g8",
+                  "san": "Kxg8",
+                  "fenAfterCapture": "6k1/6p1/2f5/8/P2p1BpP/3P2P1/1PP1B3/2K5[] w - - 0 41",
+                  "attacker": "k"
+                }
+              ],
+              "safeFromImmediateCapture": false,
+              "outcomeAfterSolverMove": null
+            },
+            {
+              "move": "d2g5",
+              "san": "Bg5",
+              "fenAfterSolverMove": "6R1/6pk/2f5/6B1/P2p2pP/3P2P1/1PP1B3/2K5[] b - - 2 40",
+              "trackedSquare": "g8",
+              "captures": [
+                {
+                  "move": "h7g8",
+                  "san": "Kxg8",
+                  "fenAfterCapture": "6k1/6p1/2f5/6B1/P2p2pP/3P2P1/1PP1B3/2K5[] w - - 0 41",
+                  "attacker": "k"
+                }
+              ],
+              "safeFromImmediateCapture": false,
+              "outcomeAfterSolverMove": null
+            },
+            {
+              "move": "d2h6",
+              "san": "Bh6",
+              "fenAfterSolverMove": "6R1/6pk/2f4B/8/P2p2pP/3P2P1/1PP1B3/2K5[] b - - 2 40",
+              "trackedSquare": "g8",
+              "captures": [
+                {
+                  "move": "h7g8",
+                  "san": "Kxg8",
+                  "fenAfterCapture": "6k1/6p1/2f4B/8/P2p2pP/3P2P1/1PP1B3/2K5[] w - - 0 41",
+                  "attacker": "k"
+                }
+              ],
+              "safeFromImmediateCapture": false,
+              "outcomeAfterSolverMove": null
+            },
+            {
+              "move": "e2d1",
+              "san": "Bd1",
+              "fenAfterSolverMove": "6R1/6pk/2f5/8/P2p2pP/3P2P1/1PPB4/2KB4[] b - - 2 40",
+              "trackedSquare": "g8",
+              "captures": [
+                {
+                  "move": "h7g8",
+                  "san": "Kxg8",
+                  "fenAfterCapture": "6k1/6p1/2f5/8/P2p2pP/3P2P1/1PPB4/2KB4[] w - - 0 41",
+                  "attacker": "k"
+                }
+              ],
+              "safeFromImmediateCapture": false,
+              "outcomeAfterSolverMove": null
+            },
+            {
+              "move": "e2f1",
+              "san": "Bf1",
+              "fenAfterSolverMove": "6R1/6pk/2f5/8/P2p2pP/3P2P1/1PPB4/2K2B2[] b - - 2 40",
+              "trackedSquare": "g8",
+              "captures": [
+                {
+                  "move": "h7g8",
+                  "san": "Kxg8",
+                  "fenAfterCapture": "6k1/6p1/2f5/8/P2p2pP/3P2P1/1PPB4/2K2B2[] w - - 0 41",
+                  "attacker": "k"
+                }
+              ],
+              "safeFromImmediateCapture": false,
+              "outcomeAfterSolverMove": null
+            },
+            {
+              "move": "e2f3",
+              "san": "Bf3",
+              "fenAfterSolverMove": "6R1/6pk/2f5/8/P2p2pP/3P1BP1/1PPB4/2K5[] b - - 2 40",
+              "trackedSquare": "g8",
+              "captures": [
+                {
+                  "move": "h7g8",
+                  "san": "Kxg8",
+                  "fenAfterCapture": "6k1/6p1/2f5/8/P2p2pP/3P1BP1/1PPB4/2K5[] w - - 0 41",
+                  "attacker": "k"
+                }
+              ],
+              "safeFromImmediateCapture": false,
+              "outcomeAfterSolverMove": null
+            },
+            {
+              "move": "e2g4",
+              "san": "Bxg4",
+              "fenAfterSolverMove": "6R1/6pk/2f5/8/P2p2BP/3P2P1/1PPB4/2K5[] b - - 0 40",
+              "trackedSquare": "g8",
+              "captures": [
+                {
+                  "move": "h7g8",
+                  "san": "Kxg8",
+                  "fenAfterCapture": "6k1/6p1/2f5/8/P2p2BP/3P2P1/1PPB4/2K5[] w - - 0 41",
+                  "attacker": "k"
+                }
+              ],
+              "safeFromImmediateCapture": false,
+              "outcomeAfterSolverMove": null
+            },
+            {
+              "move": "g8a8",
+              "san": "Ra8",
+              "fenAfterSolverMove": "R7/6pk/2f5/8/P2p2pP/3P2P1/1PPBB3/2K5[] b - - 2 40",
+              "trackedSquare": "a8",
+              "captures": [],
+              "safeFromImmediateCapture": true,
+              "outcomeAfterSolverMove": null
+            },
+            {
+              "move": "g8b8",
+              "san": "Rb8",
+              "fenAfterSolverMove": "1R6/6pk/2f5/8/P2p2pP/3P2P1/1PPBB3/2K5[] b - - 2 40",
+              "trackedSquare": "b8",
+              "captures": [
+                {
+                  "move": "c6b8",
+                  "san": "Fxb8",
+                  "fenAfterCapture": "1f6/6pk/8/8/P2p2pP/3P2P1/1PPBB3/2K5[] w - - 0 41",
+                  "attacker": "f"
+                }
+              ],
+              "safeFromImmediateCapture": false,
+              "outcomeAfterSolverMove": null
+            },
+            {
+              "move": "g8c8",
+              "san": "Rc8",
+              "fenAfterSolverMove": "2R5/6pk/2f5/8/P2p2pP/3P2P1/1PPBB3/2K5[] b - - 2 40",
+              "trackedSquare": "c8",
+              "captures": [],
+              "safeFromImmediateCapture": true,
+              "outcomeAfterSolverMove": null
+            },
+            {
+              "move": "g8d8",
+              "san": "Rd8",
+              "fenAfterSolverMove": "3R4/6pk/2f5/8/P2p2pP/3P2P1/1PPBB3/2K5[] b - - 2 40",
+              "trackedSquare": "d8",
+              "captures": [
+                {
+                  "move": "c6d8",
+                  "san": "Fxd8",
+                  "fenAfterCapture": "3f4/6pk/8/8/P2p2pP/3P2P1/1PPBB3/2K5[] w - - 0 41",
+                  "attacker": "f"
+                }
+              ],
+              "safeFromImmediateCapture": false,
+              "outcomeAfterSolverMove": null
+            },
+            {
+              "move": "g8e8",
+              "san": "Re8",
+              "fenAfterSolverMove": "4R3/6pk/2f5/8/P2p2pP/3P2P1/1PPBB3/2K5[] b - - 2 40",
+              "trackedSquare": "e8",
+              "captures": [],
+              "safeFromImmediateCapture": true,
+              "outcomeAfterSolverMove": null
+            },
+            {
+              "move": "g8f8",
+              "san": "Rf8",
+              "fenAfterSolverMove": "5R2/6pk/2f5/8/P2p2pP/3P2P1/1PPBB3/2K5[] b - - 2 40",
+              "trackedSquare": "f8",
+              "captures": [],
+              "safeFromImmediateCapture": true,
+              "outcomeAfterSolverMove": null
+            },
+            {
+              "move": "g8g7",
+              "san": "Rxg7+",
+              "fenAfterSolverMove": "8/6Rk/2f5/8/P2p2pP/3P2P1/1PPBB3/2K5[] b - - 0 40",
+              "trackedSquare": "g7",
+              "captures": [
+                {
+                  "move": "h7g7",
+                  "san": "Kxg7",
+                  "fenAfterCapture": "8/6k1/2f5/8/P2p2pP/3P2P1/1PPBB3/2K5[] w - - 0 41",
+                  "attacker": "k"
+                }
+              ],
+              "safeFromImmediateCapture": false,
+              "outcomeAfterSolverMove": null
+            },
+            {
+              "move": "g8h8",
+              "san": "Rh8+",
+              "fenAfterSolverMove": "7R/6pk/2f5/8/P2p2pP/3P2P1/1PPBB3/2K5[] b - - 2 40",
+              "trackedSquare": "h8",
+              "captures": [
+                {
+                  "move": "h7h8",
+                  "san": "Kxh8",
+                  "fenAfterCapture": "7k/6p1/2f5/8/P2p2pP/3P2P1/1PPBB3/2K5[] w - - 0 41",
+                  "attacker": "k"
+                }
+              ],
+              "safeFromImmediateCapture": false,
+              "outcomeAfterSolverMove": null
+            },
+            {
+              "move": "h4h5",
+              "san": "h5",
+              "fenAfterSolverMove": "6R1/6pk/2f5/7P/P2p2p1/3P2P1/1PPBB3/2K5[] b - - 0 40",
+              "trackedSquare": "g8",
+              "captures": [
+                {
+                  "move": "h7g8",
+                  "san": "Kxg8",
+                  "fenAfterCapture": "6k1/6p1/2f5/7P/P2p2p1/3P2P1/1PPBB3/2K5[] w - - 0 41",
+                  "attacker": "k"
+                }
+              ],
+              "safeFromImmediateCapture": false,
+              "outcomeAfterSolverMove": null
+            }
+          ],
+          "nodes": 64,
+          "scope": "One solver move, then every immediate legal opponent capture. No deeper survival, net-material, or best-play claim."
+        },
+        "sourceProfileHash": "b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0"
+      }
+    }
+  ]
+}

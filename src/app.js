@@ -15,12 +15,10 @@ import { isEngineMode, canHumanMove, canRequestEngineMove } from './engine-play'
 import { createPuzzleMenu } from './puzzle-menu';
 import { createPuzzleSession } from './puzzle-session';
 import puzzlePractice from './puzzle-practice';
-import puzzleData from './puzzle-data';
-import playedLineData from './puzzle-played-line';
+import puzzleData from './puzzle-tactics-data';
 import puzzleExamples from './puzzle-examples.json';
 
-const { validatePuzzlePack, MAX_PACK_BYTES } = puzzleData;
-const { validatePlayedLine } = playedLineData;
+const { validatePuzzlePack, MAX_PACK_BYTES, validatePlayedLine } = puzzleData;
 let puzzlePack = validatePuzzlePack(puzzleExamples);
 let puzzleMenu;
 let puzzleSession = null;

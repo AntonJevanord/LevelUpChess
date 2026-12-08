@@ -181,7 +181,8 @@ moves avoids immediate capture, versus four moves with an ordinary knight.
 
 This calls for separate defensive goals and relevance of the unique answer,
 not blanket rejection of every already-losing source. A manual study PGN is
-retained; no new puzzle goal is accepted by the current miner/viewer yet.
+retained. Version 0.20.9 also adds a separate, explicitly bounded rescue goal
+to the viewer; the original miners retain their existing goals.
 The next cheap breadth probe can reuse all 104 source games at 80k:
 
 ```powershell
@@ -206,11 +207,11 @@ the game can never be lost. Material defense needs the corresponding net
 material objective and settling/recapture checks, so compensated sacrifices
 are not rejected merely because a piece disappears.
 
-The current rook-rescue fixture has a narrower, fully enumerated objective:
-save the rook from any immediate legal capture. Its PGN is a manual analysis
-position. Adding production goals needs separate pack validation, certificates,
-participation/relevance tags, viewer instructions and tests; current mate and
-material-gain packs keep their existing semantics and fingerprints.
+The rook-rescue fixture has a narrower, fully enumerated objective: save the
+rook from any immediate legal capture. Its first artifact was a manual PGN;
+the separate 0.20.9 adapter below now exports a scored defensive pack with
+its own validation, certificates and viewer instructions. Existing mate and
+material-gain packs keep their semantics and fingerprints.
 For defensive goals, participation and unique-answer checks must include the
 failed-move witnesses: a stationary enemy can rule out alternatives without
 appearing in the displayed successful line.
@@ -221,10 +222,78 @@ the cost audit has v2/v3 ownership and telemetry fixtures. The cost tool also
 reproduces the exact archived short study's
 1,269 decisions, 46 bank puzzles, 23 exports, 128.592 main-proof seconds
 and 16.936 relevance-proof seconds. The user pilot supplies reported native
-costs, but no verified-puzzle yield has been measured. The uploaded collector copy lacks its owned
+costs; a matched verified-puzzle yield comparison remains pending. The uploaded collector copy lacks its owned
 runtime directory, so it is not a substitute for the user's intact source
 when running the declaration check.
 
 ```sh
 npm run test:puzzle-search
 ```
+
+## Five-line follow-up and playable verification (0.20.9)
+
+The [broader upload](../experiments/puzzles/results/multipv-broad-001.review.md)
+contains 104 matched roots and 208 searches. Both arms took about 35.6 native
+seconds; mean coherent depth was 13.25 for one line and 10.38 for three.
+There were 21 nominations, including eight missed improvements and eight
+already-worse roots. These are screening suggestions, not 21 proved puzzles.
+
+MultiPV saves every requested ranked move, score and continuation. The first
+pilot nominated rank **2**, not rank 3. The next experiment uses five lines
+at **160,000 total nodes**, considering ranks 2–5 independently. Twice the total
+budget does not guarantee deeper lines when the number of lines also grows.
+The engine does not distribute nodes equally between ranks. Compare actual
+coherent depths and verified yield; do not treat screening cp as material fits.
+
+```powershell
+npm.cmd run puzzles:multipv:wide -- --probe puzzle-results/pegasus-multipv-broad-001 --check
+npm.cmd run puzzles:multipv:wide -- --probe puzzle-results/pegasus-multipv-broad-001 --out puzzle-results/pegasus-multipv-five-001
+```
+
+This reuses the exact 104 selected positions, without collecting games or
+repeating the one-line arm. It saves `wide.json`, `positions.jsonl`, `report.json`
+and `report.md`. Native hash is cleared for each root. Exact cp gaps require a
+coherent completed frame and consistent best move; bounds/mates/incomplete
+frames do not become numeric gaps. An alternative must remain legal,
+nonterminal and variant-present. Resume with the same `--probe` and replace
+`--out` with `--resume`; Ctrl+C retains completed roots. Original probes and
+miners keep their runtime files and resume identities.
+
+Then verify the saved nominations, without repeating native searches:
+
+```powershell
+npm.cmd run puzzles:multipv:verify -- --probe puzzle-results/pegasus-multipv-five-001 --check
+npm.cmd run puzzles:multipv:verify -- --probe puzzle-results/pegasus-multipv-five-001 --out puzzle-results/pegasus-multipv-five-verified-001 --max-moves 3 --proof-nodes 25000 --proof-ms 0
+```
+
+The same verifier accepts the original three-line probe directory. Defaults
+are 1–2 solver moves, 25k proof visits per goal, and no time watchdog. Start
+with a small batch using `--stop-after 8` if measuring cost before continuing;
+resume keeps the saved proof settings. A work-limited proof is withheld. Mate
+proofs cover every defense and require unique solver moves on the displayed
+line. Material proofs retain the declared base-plus-level counting policy and
+bounded tactical settling; scores from screening do not substitute for proof.
+
+Outputs include durable `attempts.jsonl`, `verification-report.md/json`, and
+two importable packs. `puzzles.json` contains attacking puzzles plus at most
+20% defensive ones. `defensive-puzzles.json` contains the separate defensive
+review bank, including when no attacking puzzle has yet passed. Neither
+quota manufactures extra puzzles. Duplicate same-root/same-answer rescues
+are collapsed. Completed nominations resume without repeating their proofs;
+changed inputs, proof code or rules binaries require a separate output.
+
+The first defensive goal is deliberately narrow: **save the specified piece
+from an immediate capture**. It enumerates all legal solver choices and all
+immediate legal captures, retaining the full original history. There must be
+exactly one saving move. Promotions/castling that make tracking ambiguous,
+terminal alternatives and a save allowing immediate opponent checkmate are
+withheld. This is not permanent safety, avoidance of mate at greater depth,
+or net-material preservation: a correct move can sacrifice a different piece.
+Those broader defensive goals remain separate TODO items.
+
+The viewer accepts these explicitly labelled schema-v2 packs, rechecks their
+certificate before play, and supports hints, retry, next-puzzle navigation and
+practice exports. Wrong-move capture witnesses supply participation tags, so
+stationary enemy controls can matter. The ordinary-movement comparison keeps
+goal exclusivity separate from variant-dependent answer uniqueness. Existing
+schema-v1 mate/material packs and miner fingerprints are preserved.

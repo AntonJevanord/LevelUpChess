@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-multipv-rescue-pilot-001",
+  "scope": "Two of 21 nominations processed; rescue goal only. One certified immediate rook save exported for human testing. No attacking yield estimate.",
+  "sources": [
+    {
+      "role": "verification.json",
+      "file": "multipv-rescue-001.owner.json",
+      "rawSha256": "c8cc0fc3700479136e62e5eb0078d36585bd05286a6617abf4c67dfed8458890",
+      "rawBytes": 6092,
+      "storedSha256": "c8cc0fc3700479136e62e5eb0078d36585bd05286a6617abf4c67dfed8458890",
+      "compression": "none"
+    },
+    {
+      "role": "attempts.jsonl",
+      "file": "multipv-rescue-001.attempts.jsonl.gz",
+      "rawSha256": "3c7c138ef68a2c90350b17ab699fe713b5e37df5634b3f0855866c3686cc49b4",
+      "rawBytes": 22905,
+      "storedSha256": "a0643f82d836f6c7f083aa3ab504b56292668e1684df1dc87ef1da785e602b94",
+      "compression": "gzip"
+    },
+    {
+      "role": "defensive-puzzles.json",
+      "file": "multipv-rescue-001.puzzles.json",
+      "rawSha256": "e3d789dab7dca2a91b443749875e13b113cf73732e4586f99bbceece2a24be29",
+      "rawBytes": 50450,
+      "storedSha256": "e3d789dab7dca2a91b443749875e13b113cf73732e4586f99bbceece2a24be29",
+      "compression": "none"
+    },
+    {
+      "role": "verification-report.json",
+      "file": "multipv-rescue-001.report.json",
+      "rawSha256": "6399ee54889e8129b2da8f3b860640840f8ce9046108b41690d98be32411ad41",
+      "rawBytes": 4180,
+      "storedSha256": "6399ee54889e8129b2da8f3b860640840f8ce9046108b41690d98be32411ad41",
+      "compression": "none"
+    },
+    {
+      "role": "verification-report.md",
+      "file": "multipv-rescue-001.report.md",
+      "rawSha256": "9f43294195db4a823c9594042a1cbcadbe31bae87286503ca794f71df7783f13",
+      "rawBytes": 1007,
+      "storedSha256": "9f43294195db4a823c9594042a1cbcadbe31bae87286503ca794f71df7783f13",
+      "compression": "none"
+    }
+  ]
+}
