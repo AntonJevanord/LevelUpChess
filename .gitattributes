@@ -191,3 +191,4 @@ experiments/balance/results/v20-six-point-001.*.csv text eol=lf
 experiments/puzzles/results/pegasus-expanded-progress-00?.*.gz -text
 experiments/puzzles/results/pegasus-expanded-progress-00?.*.json text eol=lf
 experiments/puzzles/results/pegasus-expanded-progress-00?.*.md text eol=lf
+experiments/puzzles/results/pegasus-pv-cost-001.*.json text eol=lf

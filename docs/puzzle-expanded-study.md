@@ -127,3 +127,8 @@ Pegasus jump examples are ordinary under the present goal-based relevance
 test: removing an extra defense can leave mate intact. Both colors are
 included, but attribution and observed defensive movement are separate
 questions. Existing studies keep their original classification and code.
+
+The [cost and MultiPV experiment guide](puzzle-search-experiments.md) compares
+the saved studies, provides a no-search journal cost audit and starts a small
+matched MultiPV 1/3 probe. It keeps native screening nodes separate from
+single-threaded proof visits and leaves current study identities intact.

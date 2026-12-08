@@ -1,0 +1,418 @@
+{
+  "format": "levelup-pegasus-pv-yield-comparison-001",
+  "reviewedOn": "2026-12-08",
+  "inputs": [
+    {
+      "file": "experiments/puzzles/results/pegasus-short-pv-001.review.json",
+      "sha256LF": "870a9d27d2ffe280c90db9ca09476ad11e53a1d694f2a61daf749f4b4b527cab"
+    },
+    {
+      "file": "experiments/puzzles/results/pegasus-short-pv-001.puzzles.json",
+      "sha256LF": "435bf96c6bc99bee52fd29ff1d76ff010dba9fcadeb229297c0ccee09b5c422c"
+    },
+    {
+      "file": "experiments/puzzles/results/pegasus-expanded-progress-001.review.json",
+      "sha256LF": "7a5ce3aee4f194d4e3df65e12144d6b1bea084a48348bbe904f65f55b42c46f6"
+    },
+    {
+      "file": "experiments/puzzles/results/pegasus-expanded-progress-002.review.json",
+      "sha256LF": "22bcffa57259f0869301b82e4e255981e1c714f770dd67981951be053b0d54ab"
+    },
+    {
+      "file": "experiments/puzzles/results/pegasus-expanded-progress-002.puzzles.json",
+      "sha256LF": "01af77d2cee2c8458785876445af20348f974e93794642c94237b71247e75081"
+    },
+    {
+      "file": "experiments/puzzles/results/pegasus-short-pv-001.candidates.jsonl.gz",
+      "sha256": "f2e65f30dd0d08515c7660b87b211f90a1934e8a9b9b0297ad804f46e04d2841"
+    }
+  ],
+  "scope": "Archived numerical comparison. No engine searches or source changes.",
+  "shortStudy": {
+    "roots": 1200,
+    "pvCandidates": 69,
+    "bank": 46,
+    "bankGoals": {
+      "1": 30,
+      "2": 16
+    },
+    "recordedBank": 9,
+    "pvBank": 37,
+    "mainProofSeconds": 128.592,
+    "mainProofVisits": 82633,
+    "settings": {
+      "minMoves": 1,
+      "maxMoves": 2,
+      "proofNodes": 500000,
+      "proofMs": 15000,
+      "goals": [
+        "mate"
+      ],
+      "variantShare": 90,
+      "pvPositions": 240,
+      "pvMaxPlies": 12,
+      "pvPerRoot": 2,
+      "pvPerGame": 4
+    },
+    "pack": {
+      "puzzles": 23,
+      "goals": {
+        "2": 11,
+        "1": 12
+      },
+      "exclusive": 21,
+      "recorded": 8,
+      "pv": 15,
+      "sourceGames": 13
+    },
+    "bankByCohort": [
+      {
+        "cohort": "equal-4",
+        "candidates": 101,
+        "bank": 5,
+        "mainProofSeconds": 19.892
+      },
+      {
+        "cohort": "equal-8",
+        "candidates": 101,
+        "bank": 2,
+        "mainProofSeconds": 12.004
+      },
+      {
+        "cohort": "equal-12",
+        "candidates": 93,
+        "bank": 2,
+        "mainProofSeconds": 3.561
+      },
+      {
+        "cohort": "equal-16",
+        "candidates": 92,
+        "bank": 3,
+        "mainProofSeconds": 3.212
+      },
+      {
+        "cohort": "equal-20",
+        "candidates": 93,
+        "bank": 1,
+        "mainProofSeconds": 0.772
+      },
+      {
+        "cohort": "mixed-4-20",
+        "candidates": 199,
+        "bank": 11,
+        "mainProofSeconds": 31.984
+      },
+      {
+        "cohort": "mixed-8-20",
+        "candidates": 194,
+        "bank": 10,
+        "mainProofSeconds": 17.356
+      },
+      {
+        "cohort": "mixed-12-20",
+        "candidates": 201,
+        "bank": 7,
+        "mainProofSeconds": 21.032
+      },
+      {
+        "cohort": "mixed-16-20",
+        "candidates": 195,
+        "bank": 5,
+        "mainProofSeconds": 18.779
+      }
+    ]
+  },
+  "expandedStudy": {
+    "reportedProgress": {
+      "recordedExamined": 4468,
+      "recordedQuota": 4468,
+      "pvExamined": 224,
+      "pvNominations": 224,
+      "bankRecorded": 27,
+      "bankContinuation": 46,
+      "exported": 53,
+      "target": 1000,
+      "mainProofVisits": 120917036,
+      "mainProofSeconds": 218149.52,
+      "goals": {
+        "mate / 2 moves": 43,
+        "mate / 3 moves": 27,
+        "mate / 4 moves": 3
+      },
+      "decisions": {
+        "no-tactical-screen": 4256,
+        "no-unique-full-length-line": 39,
+        "too-short": 39,
+        "proof-node-limit": 96,
+        "verified": 73,
+        "ambiguous-opening": 120,
+        "duplicate-position": 65,
+        "unknown-variant-relevance": 4
+      },
+      "statusLineAtExport": "Completed or in progress; mode: pv.",
+      "scope": "Counters transcribed and internally cross-checked from the supplied Markdown snapshot. Full bank/rejection histories, current running state and elapsed wall time are not independently reproduced."
+    },
+    "pack": {
+      "puzzles": 53,
+      "goals": {
+        "2": 25,
+        "3": 26,
+        "4": 2
+      },
+      "exclusive": 37,
+      "recorded": 27,
+      "pv": 26,
+      "sourceGames": 25
+    },
+    "settingsVerifiedFromReport": {
+      "minMoves": 2,
+      "maxMoves": 5,
+      "proofNodes": 1000000,
+      "proofMs": 0
+    }
+  },
+  "expandedLaterPVIncrement": {
+    "extraPVExamined": 152,
+    "extraVerifiedBank": 35,
+    "extraExports": 20,
+    "extraMainProofSeconds": 58433.59,
+    "extraMainProofVisits": 46947456,
+    "newSourceGamesWithExports": 3,
+    "bankPerMainProofHour": 2.1562940082921487,
+    "exportsPerMainProofHour": 1.2321680047383707
+  },
+  "cohorts": [
+    {
+      "cohort": "equal-4",
+      "sourceGamesAvailable": 8,
+      "oldExports": 4,
+      "newExports": 4,
+      "oldGamesWithExports": 2,
+      "newGamesWithExports": 3,
+      "newExportsPerSourceGame": 0.5,
+      "newExclusive": 2,
+      "newGoals": {
+        "3": 4
+      },
+      "newRecorded": 1,
+      "newPV": 3
+    },
+    {
+      "cohort": "equal-8",
+      "sourceGamesAvailable": 8,
+      "oldExports": 2,
+      "newExports": 3,
+      "oldGamesWithExports": 1,
+      "newGamesWithExports": 2,
+      "newExportsPerSourceGame": 0.375,
+      "newExclusive": 3,
+      "newGoals": {
+        "3": 1,
+        "2": 2
+      },
+      "newRecorded": 1,
+      "newPV": 2
+    },
+    {
+      "cohort": "equal-12",
+      "sourceGamesAvailable": 8,
+      "oldExports": 0,
+      "newExports": 3,
+      "oldGamesWithExports": 0,
+      "newGamesWithExports": 2,
+      "newExportsPerSourceGame": 0.375,
+      "newExclusive": 3,
+      "newGoals": {
+        "3": 1,
+        "4": 1,
+        "2": 1
+      },
+      "newRecorded": 1,
+      "newPV": 2
+    },
+    {
+      "cohort": "equal-16",
+      "sourceGamesAvailable": 8,
+      "oldExports": 1,
+      "newExports": 3,
+      "oldGamesWithExports": 1,
+      "newGamesWithExports": 1,
+      "newExportsPerSourceGame": 0.375,
+      "newExclusive": 2,
+      "newGoals": {
+        "3": 2,
+        "2": 1
+      },
+      "newRecorded": 2,
+      "newPV": 1
+    },
+    {
+      "cohort": "equal-20",
+      "sourceGamesAvailable": 8,
+      "oldExports": 0,
+      "newExports": 2,
+      "oldGamesWithExports": 0,
+      "newGamesWithExports": 1,
+      "newExportsPerSourceGame": 0.25,
+      "newExclusive": 2,
+      "newGoals": {
+        "4": 1,
+        "2": 1
+      },
+      "newRecorded": 0,
+      "newPV": 2
+    },
+    {
+      "cohort": "mixed-4-20",
+      "sourceGamesAvailable": 16,
+      "oldExports": 6,
+      "newExports": 12,
+      "oldGamesWithExports": 4,
+      "newGamesWithExports": 7,
+      "newExportsPerSourceGame": 0.75,
+      "newExclusive": 8,
+      "newGoals": {
+        "2": 7,
+        "3": 5
+      },
+      "newRecorded": 9,
+      "newPV": 3
+    },
+    {
+      "cohort": "mixed-8-20",
+      "sourceGamesAvailable": 16,
+      "oldExports": 5,
+      "newExports": 12,
+      "oldGamesWithExports": 2,
+      "newGamesWithExports": 3,
+      "newExportsPerSourceGame": 0.75,
+      "newExclusive": 10,
+      "newGoals": {
+        "2": 7,
+        "3": 5
+      },
+      "newRecorded": 4,
+      "newPV": 8
+    },
+    {
+      "cohort": "mixed-12-20",
+      "sourceGamesAvailable": 16,
+      "oldExports": 4,
+      "newExports": 7,
+      "oldGamesWithExports": 2,
+      "newGamesWithExports": 4,
+      "newExportsPerSourceGame": 0.4375,
+      "newExclusive": 5,
+      "newGoals": {
+        "3": 4,
+        "2": 3
+      },
+      "newRecorded": 5,
+      "newPV": 2
+    },
+    {
+      "cohort": "mixed-16-20",
+      "sourceGamesAvailable": 16,
+      "oldExports": 1,
+      "newExports": 7,
+      "oldGamesWithExports": 1,
+      "newGamesWithExports": 2,
+      "newExportsPerSourceGame": 0.4375,
+      "newExclusive": 2,
+      "newGoals": {
+        "3": 4,
+        "2": 3
+      },
+      "newRecorded": 4,
+      "newPV": 3
+    }
+  ],
+  "oldToNewRatios": {
+    "bank": 73,
+    "bankFactor": 1.5869565217391304,
+    "exportFactor": 2.3043478260869565,
+    "mainProofSecondsFactor": 1696.4470573597112
+  },
+  "oldToNewOverlap": {
+    "exactIDs": 5,
+    "exactFullHistoryRoots": 7
+  },
+  "acceptedPackNodeFits": [
+    {
+      "visits": 10000,
+      "mainProofsFit": 26,
+      "mainAndRelevanceProofsFit": 26,
+      "exclusiveFit": 19
+    },
+    {
+      "visits": 50000,
+      "mainProofsFit": 33,
+      "mainAndRelevanceProofsFit": 33,
+      "exclusiveFit": 22
+    },
+    {
+      "visits": 100000,
+      "mainProofsFit": 46,
+      "mainAndRelevanceProofsFit": 46,
+      "exclusiveFit": 30
+    },
+    {
+      "visits": 250000,
+      "mainProofsFit": 50,
+      "mainAndRelevanceProofsFit": 50,
+      "exclusiveFit": 34
+    },
+    {
+      "visits": 500000,
+      "mainProofsFit": 52,
+      "mainAndRelevanceProofsFit": 52,
+      "exclusiveFit": 36
+    },
+    {
+      "visits": 1000000,
+      "mainProofsFit": 53,
+      "mainAndRelevanceProofsFit": 53,
+      "exclusiveFit": 37
+    }
+  ],
+  "largestAcceptedMainProof": 762770,
+  "medianAcceptedMainProof": 14259,
+  "acceptedProofByGoal": {
+    "2": {
+      "count": 25,
+      "min": 472,
+      "median": 2360,
+      "max": 4396,
+      "total": 55166
+    },
+    "3": {
+      "count": 26,
+      "min": 5845,
+      "median": 57309.0,
+      "max": 284597,
+      "total": 1943876
+    },
+    "4": {
+      "count": 2,
+      "min": 389406,
+      "median": 576088.0,
+      "max": 762770,
+      "total": 1152176
+    }
+  },
+  "limits": [
+    "Old versus new also changes root sampling, goal lengths, verifier policy, proof visit/time limits and export mixture; it does not isolate PV settings.",
+    "Latest owner/candidate journal and nonexported bank are absent, preventing full per-cohort bank, rejection, proof-time or marginal-family audits.",
+    "Time means recorded main-proof wall durations summed, excluding screening, relevance and overhead; concurrent laptop balance work is not controlled.",
+    "Cohort export counts are affected by parent/mixture selection and clustered source games, not independent puzzle quality or calibrated success rates.",
+    "Node-fit counts are retrospective accepted proof receipts, not a replay of lower caps or prediction of recomputed bank/export size."
+  ],
+  "mainLimitVisitLowerBound": {
+    "limitDecisions": 96,
+    "reportedCap": 1000000,
+    "minimumVisits": 96000000,
+    "fractionOfMainVisits": 0.7939327920674469,
+    "scope": "Lower bound from reported limit counts; not a wall-time fraction."
+  },
+  "implementationSha256LF": "569b8387a8a51a4dc3f59f7a1df1c3fe4b6e722816a33897fbd1dee7a7a05a21"
+}
