@@ -118,3 +118,12 @@ while preserving stable game/puzzle labels; Next and timed practice use that
 same selected order. A PV nomination alone does not establish that a puzzle
 continues another exported puzzle. Human playtests still determine whether
 the additional puzzles are interesting and readable.
+
+The [33-puzzle practice snapshot](../experiments/puzzles/results/pegasus-expanded-progress-001.review.md)
+has 18 clean solves and complete offline certificate/event checks. The
+[latest 53-puzzle snapshot](../experiments/puzzles/results/pegasus-expanded-progress-002.review.md)
+reports all recorded and PV quotas examined. Its three displayed enemy
+Pegasus jump examples are ordinary under the present goal-based relevance
+test: removing an extra defense can leave mate intact. Both colors are
+included, but attribution and observed defensive movement are separate
+questions. Existing studies keep their original classification and code.

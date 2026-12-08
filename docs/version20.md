@@ -110,11 +110,13 @@ Piece rows overlap, so their average need not be 50%.
 
 The [initial-case review](../experiments/balance/results/v20-six-point-001.review.md)
 archives 36,560 scored games across all 192 armies, with reproducible full
-standings, piece summaries and common-partner contrasts. Duchess and Harrier
-are the clearest weak candidates; Ranger leads level three. These are
-composition/placement results from one case. Confirm useful signals on a
-smaller declared basket before extending the whole matrix: moving from one
-to eight cases adds 256,704 games. The uploaded JSON matches declared plan,
+standings, piece summaries and common-partner contrasts. The first pass is
+accepted with every piece-in-team score inside 40–60%. Keep Duchess and
+Ranger unchanged; monitor Harrier and assess Matriarch/Nemesis through
+puzzles and human play before changing designs. These are composition and
+placement results from one case. If confirmation becomes useful, use a
+smaller declared basket: moving the whole matrix from one to eight cases
+adds 256,704 games. The uploaded JSON matches declared plan,
 engine and settings identities and resolves 56 truncated games, each with an
 excluded completed partner. Game histories and per-game reasons remain absent.
 

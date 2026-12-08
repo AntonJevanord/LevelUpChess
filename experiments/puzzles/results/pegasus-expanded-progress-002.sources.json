@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-pegasus-expanded-progress-sources-001",
+  "receivedOn": "2026-12-08",
+  "scope": "Latest supplied pack and report; all frozen recorded/PV quotas are examined according to the report. Owner and candidate journal are absent, so terminal process state and full bank are not independently reproduced. Earlier practice belongs to the 33-puzzle snapshot.",
+  "sources": [
+    {
+      "role": "puzzles.json",
+      "file": "pegasus-expanded-progress-002.puzzles.json",
+      "compression": "none",
+      "rawBytes": 576341,
+      "rawSha256": "01af77d2cee2c8458785876445af20348f974e93794642c94237b71247e75081",
+      "archiveBytes": 576341,
+      "archiveSha256": "01af77d2cee2c8458785876445af20348f974e93794642c94237b71247e75081",
+      "pointer": "sediment://file_000000001bc481f9892b3f2717372912"
+    },
+    {
+      "role": "mining-report.md",
+      "file": "pegasus-expanded-progress-002.mining-report.md",
+      "compression": "none",
+      "rawBytes": 1641,
+      "rawSha256": "a84a31a3a4d01a4e3248f08935c7f954900e25bef4199aa7b21e960340870355",
+      "archiveBytes": 1641,
+      "archiveSha256": "a84a31a3a4d01a4e3248f08935c7f954900e25bef4199aa7b21e960340870355",
+      "pointer": "sediment://file_00000000c4a881f99eb905251eb63aa9"
+    },
+    {
+      "role": "previous-puzzles.json",
+      "file": "pegasus-expanded-progress-001.puzzles.json",
+      "compression": "none",
+      "rawBytes": 347427,
+      "rawSha256": "5f506a574c952a952baf335a1b54e0ead8198c79739221f46d8fc42b48bfa208",
+      "archiveBytes": 347427,
+      "archiveSha256": "5f506a574c952a952baf335a1b54e0ead8198c79739221f46d8fc42b48bfa208",
+      "reference": "Exact earlier pack reused without duplicating source bytes."
+    }
+  ],
+  "limitations": [
+    "Certificate replay does not rerun exhaustive uniqueness or counterfactual searches.",
+    "Both colors are demoted together in the recorded relevance comparison; no side-specific causal label exists."
+  ]
+}

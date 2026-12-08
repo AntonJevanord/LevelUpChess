@@ -106,12 +106,19 @@ family homes and single shared starting case remain limitations.
 
 ## Next step
 
-Keep this first pass and the playable roster intact while confirming the
-largest signals. Prefer a declared, smaller basket with matched partners,
-strong/weak combinations and higher-grant recipes on shared fresh cases.
-A 16–24-army panel on eight cases needs 1,920–4,416 games; extending all 192
-armies from one to eight cases adds **256,704 games**. No follow-up games have
-been scheduled by this review, and the current command has no subset flag.
+The user's decision after review on 7 December is to accept this first pass:
+all piece-in-team scores are within 40–60%. Duchess and Ranger are close
+enough to the narrower 45–55% range to leave unchanged without another
+automatic investigation. Keep Harrier under observation. Evaluate Matriarch
+and Nemesis through puzzles and human games for threat readability and
+counterplay before deciding whether their designs need changes. These
+numerical scores do not measure that play experience.
+
+If later evidence warrants confirmation, prefer a declared smaller basket
+with matched partners and shared fresh cases. A 16–24-army panel on eight
+cases needs 1,920–4,416 games; extending all 192 armies from one to eight
+cases adds **256,704 games**. No follow-up games have been scheduled by this
+review, and the current command has no subset flag.
 
 The JSON report resolves the missing-score accounting and declared settings.
 Keep the owned `army-panel.json` and all game journals for deeper checks:

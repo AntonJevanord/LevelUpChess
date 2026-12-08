@@ -79,9 +79,18 @@ uploads, the corrected coverage policy and a small follow-up command.
 `--variant-share 90` targets **90% tactics requiring upgraded movement and 10%
 ordinary tactics**. The test replaces upgraded pieces with ordinary movement
 from the same family at the puzzle's starting position, then checks the same
-goal and move bound. An upgraded rook making an ordinary ladder mate belongs
+goal and move bound. This changes the custom movement for **both colors**,
+including the opponent's pieces, while keeping their positions and colors.
+An upgraded rook making an ordinary ladder mate belongs
 in the ordinary group. Stationary upgraded support can make a tactic exclusive
 even when that piece never moves.
+
+“Exclusive” means the bounded goal disappears under that combined comparison.
+It does not separately identify which color's upgrade mattered. A defender's
+extra moves can change the required solution or uniqueness while the same
+goal remains achievable after demotion; that still counts as ordinary.
+Separate solver-only and defender-only comparisons would be an additional
+diagnostic, not a label supplied by the current miner.
 
 This check is separate from the involved/moved/present tags. Work-limited
 checks, repeated pre-puzzle positions and positions containing reserve grants

@@ -1,0 +1,3067 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-pegasus-expanded-progress-review-001",
+  "sourceManifestSha256LF": "28fad3fab0600a3999b2ef2879f0c221e2b04ff4d71fd1f6b68540ffc08d9be6",
+  "sourceReceipts": [
+    {
+      "role": "practice.json",
+      "file": "pegasus-expanded-progress-001.practice.json.gz",
+      "pointer": "sediment://file_000000009538820aab3d1cba10333f1c",
+      "compression": "gzip",
+      "rawBytes": 171490,
+      "rawSha256": "289bc04d8b5e861d483169799fd9d67c759e33ed001888e4cc3afae74160a674",
+      "archiveBytes": 12990,
+      "archiveSha256": "d9f7c28ed32a3d8fce70a0013f985d65b6206eadcfec71dc06913a6f812e8ef6"
+    },
+    {
+      "role": "puzzles.json",
+      "file": "pegasus-expanded-progress-001.puzzles.json",
+      "pointer": "sediment://file_000000006c60820aa3c89ddd9bdb1bbb",
+      "compression": "none",
+      "rawBytes": 347427,
+      "rawSha256": "5f506a574c952a952baf335a1b54e0ead8198c79739221f46d8fc42b48bfa208",
+      "archiveBytes": 347427,
+      "archiveSha256": "5f506a574c952a952baf335a1b54e0ead8198c79739221f46d8fc42b48bfa208"
+    },
+    {
+      "role": "mining-report.md",
+      "file": "pegasus-expanded-progress-001.mining-report.md",
+      "pointer": "sediment://file_00000000cc20820aafe556c81b183ebd",
+      "compression": "none",
+      "rawBytes": 1620,
+      "rawSha256": "5d863966d302a7107ce7167abc14638d10018941344806d3fea69fe29cdb395d",
+      "archiveBytes": 1620,
+      "archiveSha256": "5d863966d302a7107ce7167abc14638d10018941344806d3fea69fe29cdb395d"
+    }
+  ],
+  "implementationSha256LF": "e7da3aa10757da23eb4a5c3c450ebab325dda912ca3ea347015070da3d0ab338",
+  "scope": "Point-in-time exported pack, with practice log when supplied; active miner/source journals remain untouched.",
+  "practice": {
+    "summary": {
+      "attempts": 33,
+      "solved": 33,
+      "cleanSolved": 18,
+      "hints": 12,
+      "hintedPuzzles": 9,
+      "wrongMoves": 41,
+      "puzzlesWithWrongMoves": 15,
+      "skipped": 0,
+      "revealed": 0,
+      "movesAttempted": 126,
+      "time": {
+        "count": 33,
+        "totalMs": 1502881,
+        "meanMs": 45541.84848484849,
+        "medianMs": 26319,
+        "minMs": 4948,
+        "p25Ms": 10214,
+        "p75Ms": 62188,
+        "maxMs": 162714
+      }
+    },
+    "byMoves": {
+      "2": {
+        "attempts": 15,
+        "solved": 15,
+        "cleanSolved": 10,
+        "hints": 2,
+        "hintedPuzzles": 2,
+        "wrongMoves": 10,
+        "puzzlesWithWrongMoves": 5,
+        "skipped": 0,
+        "revealed": 0,
+        "movesAttempted": 40,
+        "time": {
+          "count": 15,
+          "totalMs": 304918,
+          "meanMs": 20327.866666666665,
+          "medianMs": 11660,
+          "minMs": 4948,
+          "p25Ms": 6613,
+          "p75Ms": 26179,
+          "maxMs": 62188
+        }
+      },
+      "3": {
+        "attempts": 17,
+        "solved": 17,
+        "cleanSolved": 8,
+        "hints": 9,
+        "hintedPuzzles": 6,
+        "wrongMoves": 26,
+        "puzzlesWithWrongMoves": 9,
+        "skipped": 0,
+        "revealed": 0,
+        "movesAttempted": 77,
+        "time": {
+          "count": 17,
+          "totalMs": 1088766,
+          "meanMs": 64045.05882352941,
+          "medianMs": 52418,
+          "minMs": 8424,
+          "p25Ms": 22974,
+          "p75Ms": 95403,
+          "maxMs": 162714
+        }
+      },
+      "4": {
+        "attempts": 1,
+        "solved": 1,
+        "cleanSolved": 0,
+        "hints": 1,
+        "hintedPuzzles": 1,
+        "wrongMoves": 5,
+        "puzzlesWithWrongMoves": 1,
+        "skipped": 0,
+        "revealed": 0,
+        "movesAttempted": 9,
+        "time": {
+          "count": 1,
+          "totalMs": 109197,
+          "meanMs": 109197,
+          "medianMs": 109197,
+          "minMs": 109197,
+          "p25Ms": 109197,
+          "p75Ms": 109197,
+          "maxMs": 109197
+        }
+      }
+    },
+    "byOrigin": {
+      "pv": {
+        "attempts": 6,
+        "solved": 6,
+        "cleanSolved": 3,
+        "hints": 1,
+        "hintedPuzzles": 1,
+        "wrongMoves": 8,
+        "puzzlesWithWrongMoves": 3,
+        "skipped": 0,
+        "revealed": 0,
+        "movesAttempted": 25,
+        "time": {
+          "count": 6,
+          "totalMs": 293114,
+          "meanMs": 48852.333333333336,
+          "medianMs": 51956,
+          "minMs": 5833,
+          "p25Ms": 17755,
+          "p75Ms": 63852,
+          "maxMs": 109197
+        }
+      },
+      "recorded": {
+        "attempts": 27,
+        "solved": 27,
+        "cleanSolved": 15,
+        "hints": 11,
+        "hintedPuzzles": 8,
+        "wrongMoves": 33,
+        "puzzlesWithWrongMoves": 12,
+        "skipped": 0,
+        "revealed": 0,
+        "movesAttempted": 101,
+        "time": {
+          "count": 27,
+          "totalMs": 1209767,
+          "meanMs": 44806.18518518518,
+          "medianMs": 24461,
+          "minMs": 4948,
+          "p25Ms": 10937,
+          "p75Ms": 61383.5,
+          "maxMs": 162714
+        }
+      }
+    },
+    "byRelevance": {
+      "exclusive": {
+        "attempts": 23,
+        "solved": 23,
+        "cleanSolved": 13,
+        "hints": 9,
+        "hintedPuzzles": 7,
+        "wrongMoves": 28,
+        "puzzlesWithWrongMoves": 10,
+        "skipped": 0,
+        "revealed": 0,
+        "movesAttempted": 89,
+        "time": {
+          "count": 23,
+          "totalMs": 1209947,
+          "meanMs": 52606.391304347824,
+          "medianMs": 45748,
+          "minMs": 4948,
+          "p25Ms": 11173,
+          "p75Ms": 72573,
+          "maxMs": 162714
+        }
+      },
+      "ordinary": {
+        "attempts": 10,
+        "solved": 10,
+        "cleanSolved": 5,
+        "hints": 3,
+        "hintedPuzzles": 2,
+        "wrongMoves": 13,
+        "puzzlesWithWrongMoves": 5,
+        "skipped": 0,
+        "revealed": 0,
+        "movesAttempted": 37,
+        "time": {
+          "count": 10,
+          "totalMs": 292934,
+          "meanMs": 29293.4,
+          "medianMs": 21681.5,
+          "minMs": 5220,
+          "p25Ms": 8599.25,
+          "p75Ms": 32317.5,
+          "maxMs": 95403
+        }
+      }
+    },
+    "byRecordedFamiliarity": {
+      "first-recorded-in-game": {
+        "attempts": 22,
+        "solved": 22,
+        "cleanSolved": 9,
+        "hints": 12,
+        "hintedPuzzles": 9,
+        "wrongMoves": 39,
+        "puzzlesWithWrongMoves": 13,
+        "skipped": 0,
+        "revealed": 0,
+        "movesAttempted": 99,
+        "time": {
+          "count": 22,
+          "totalMs": 1318846,
+          "meanMs": 59947.545454545456,
+          "medianMs": 50891.5,
+          "minMs": 5220,
+          "p25Ms": 18912.5,
+          "p75Ms": 91401.75,
+          "maxMs": 162714
+        }
+      },
+      "same-game-later": {
+        "attempts": 11,
+        "solved": 11,
+        "cleanSolved": 9,
+        "hints": 0,
+        "hintedPuzzles": 0,
+        "wrongMoves": 2,
+        "puzzlesWithWrongMoves": 2,
+        "skipped": 0,
+        "revealed": 0,
+        "movesAttempted": 27,
+        "time": {
+          "count": 11,
+          "totalMs": 184035,
+          "meanMs": 16730.454545454544,
+          "medianMs": 10214,
+          "minMs": 4948,
+          "p25Ms": 7102.5,
+          "p75Ms": 17553,
+          "maxMs": 65748
+        }
+      }
+    },
+    "sourceGames": 22,
+    "sourceGameGroupSizes": {
+      "1": 12,
+      "2": 9,
+      "3": 1
+    },
+    "wallMs": 1634764,
+    "eventKinds": {
+      "move": 126,
+      "hint": 12
+    },
+    "acceptedMoveEvents": 85,
+    "rejectedMoveReasons": {
+      "Try another move in the mating line.": 41
+    },
+    "details": [
+      {
+        "order": 1,
+        "packNumber": 1,
+        "label": "1a",
+        "id": "mined-3c43c2512699a99cb7a5de46",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"mixed-4-20_d-e_b\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "mixed-4-20_d-e_b",
+        "sourcePly": 58,
+        "origin": "recorded",
+        "relevance": "exclusive",
+        "elapsedMs": 13233,
+        "cleanSolved": true,
+        "hints": 0,
+        "wrongMoves": 0,
+        "sameGameEarlier": false,
+        "relatedEarlier": 0
+      },
+      {
+        "order": 2,
+        "packNumber": 2,
+        "label": "2a",
+        "id": "mined-2325f2f5698e61f80205a1b6",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"mixed-8-20_open-c_b\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "mixed-8-20_open-c_b",
+        "sourcePly": 66,
+        "origin": "recorded",
+        "relevance": "ordinary",
+        "elapsedMs": 5220,
+        "cleanSolved": true,
+        "hints": 0,
+        "wrongMoves": 0,
+        "sameGameEarlier": false,
+        "relatedEarlier": 0
+      },
+      {
+        "order": 3,
+        "packNumber": 30,
+        "label": "2b",
+        "id": "mined-f41b56c4e995df36d28c77a8",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"mixed-8-20_open-c_b\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "mixed-8-20_open-c_b",
+        "sourcePly": 72,
+        "origin": "pv",
+        "relevance": "exclusive",
+        "elapsedMs": 65748,
+        "cleanSolved": true,
+        "hints": 0,
+        "wrongMoves": 0,
+        "sameGameEarlier": true,
+        "relatedEarlier": 1
+      },
+      {
+        "order": 4,
+        "packNumber": 3,
+        "label": "3a",
+        "id": "mined-e9e809c03f4948c97d31f902",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"mixed-8-20_fianchetto_w\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "mixed-8-20_fianchetto_w",
+        "sourcePly": 59,
+        "origin": "recorded",
+        "relevance": "exclusive",
+        "elapsedMs": 24461,
+        "cleanSolved": true,
+        "hints": 0,
+        "wrongMoves": 0,
+        "sameGameEarlier": false,
+        "relatedEarlier": 0
+      },
+      {
+        "order": 5,
+        "packNumber": 27,
+        "label": "3b",
+        "id": "mined-86c4465bcafcffec199ca73c",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"mixed-8-20_fianchetto_w\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "mixed-8-20_fianchetto_w",
+        "sourcePly": 59,
+        "origin": "pv",
+        "relevance": "exclusive",
+        "elapsedMs": 8424,
+        "cleanSolved": true,
+        "hints": 0,
+        "wrongMoves": 0,
+        "sameGameEarlier": true,
+        "relatedEarlier": 1
+      },
+      {
+        "order": 6,
+        "packNumber": 4,
+        "label": "4a",
+        "id": "mined-011114d20d989d4e90dd468f",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"mixed-4-20_start_w\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "mixed-4-20_start_w",
+        "sourcePly": 33,
+        "origin": "recorded",
+        "relevance": "exclusive",
+        "elapsedMs": 6600,
+        "cleanSolved": true,
+        "hints": 0,
+        "wrongMoves": 0,
+        "sameGameEarlier": false,
+        "relatedEarlier": 0
+      },
+      {
+        "order": 7,
+        "packNumber": 5,
+        "label": "5a",
+        "id": "mined-d1048238acafad2804561984",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"equal-4_quiet-e_w\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "equal-4_quiet-e_w",
+        "sourcePly": 65,
+        "origin": "recorded",
+        "relevance": "ordinary",
+        "elapsedMs": 17044,
+        "cleanSolved": true,
+        "hints": 0,
+        "wrongMoves": 0,
+        "sameGameEarlier": false,
+        "relatedEarlier": 0
+      },
+      {
+        "order": 8,
+        "packNumber": 6,
+        "label": "6a",
+        "id": "mined-c07e71a47f27059e3164e2b8",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"equal-8_start_w\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "equal-8_start_w",
+        "sourcePly": 89,
+        "origin": "recorded",
+        "relevance": "exclusive",
+        "elapsedMs": 112890,
+        "cleanSolved": false,
+        "hints": 1,
+        "wrongMoves": 2,
+        "sameGameEarlier": false,
+        "relatedEarlier": 0
+      },
+      {
+        "order": 9,
+        "packNumber": 7,
+        "label": "7a",
+        "id": "mined-0d180840a3a05138f2a45af0",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"mixed-12-20_e-d_b\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "mixed-12-20_e-d_b",
+        "sourcePly": 84,
+        "origin": "recorded",
+        "relevance": "exclusive",
+        "elapsedMs": 79398,
+        "cleanSolved": true,
+        "hints": 0,
+        "wrongMoves": 0,
+        "sameGameEarlier": false,
+        "relatedEarlier": 0
+      },
+      {
+        "order": 10,
+        "packNumber": 8,
+        "label": "8a",
+        "id": "mined-75d9a453d0aa198c8346ee32",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"mixed-12-20_e-d_w\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "mixed-12-20_e-d_w",
+        "sourcePly": 95,
+        "origin": "recorded",
+        "relevance": "exclusive",
+        "elapsedMs": 17063,
+        "cleanSolved": true,
+        "hints": 0,
+        "wrongMoves": 0,
+        "sameGameEarlier": false,
+        "relatedEarlier": 0
+      },
+      {
+        "order": 11,
+        "packNumber": 10,
+        "label": "8b",
+        "id": "mined-bdb09ee239b4a6ff5209d9f7",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"mixed-12-20_e-d_w\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "mixed-12-20_e-d_w",
+        "sourcePly": 97,
+        "origin": "recorded",
+        "relevance": "exclusive",
+        "elapsedMs": 4948,
+        "cleanSolved": true,
+        "hints": 0,
+        "wrongMoves": 0,
+        "sameGameEarlier": true,
+        "relatedEarlier": 1
+      },
+      {
+        "order": 12,
+        "packNumber": 9,
+        "label": "9a",
+        "id": "mined-24cc2aca7d5eabf51e4b5a7e",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"mixed-16-20_open-c_b\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "mixed-16-20_open-c_b",
+        "sourcePly": 68,
+        "origin": "recorded",
+        "relevance": "ordinary",
+        "elapsedMs": 26319,
+        "cleanSolved": false,
+        "hints": 0,
+        "wrongMoves": 2,
+        "sameGameEarlier": false,
+        "relatedEarlier": 0
+      },
+      {
+        "order": 13,
+        "packNumber": 12,
+        "label": "9b",
+        "id": "mined-e81d924ced8eff1c5d2608bc",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"mixed-16-20_open-c_b\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "mixed-16-20_open-c_b",
+        "sourcePly": 70,
+        "origin": "recorded",
+        "relevance": "ordinary",
+        "elapsedMs": 11660,
+        "cleanSolved": false,
+        "hints": 0,
+        "wrongMoves": 1,
+        "sameGameEarlier": true,
+        "relatedEarlier": 1
+      },
+      {
+        "order": 14,
+        "packNumber": 11,
+        "label": "10a",
+        "id": "mined-b4d024c6a28f77d8776b49d9",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"mixed-4-20_e-d_w\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "mixed-4-20_e-d_w",
+        "sourcePly": 59,
+        "origin": "recorded",
+        "relevance": "exclusive",
+        "elapsedMs": 118455,
+        "cleanSolved": false,
+        "hints": 2,
+        "wrongMoves": 5,
+        "sameGameEarlier": false,
+        "relatedEarlier": 0
+      },
+      {
+        "order": 15,
+        "packNumber": 13,
+        "label": "10b",
+        "id": "mined-0fa161caa5fad27c5f779dc1",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"mixed-4-20_e-d_w\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "mixed-4-20_e-d_w",
+        "sourcePly": 61,
+        "origin": "recorded",
+        "relevance": "exclusive",
+        "elapsedMs": 10214,
+        "cleanSolved": true,
+        "hints": 0,
+        "wrongMoves": 0,
+        "sameGameEarlier": true,
+        "relatedEarlier": 1
+      },
+      {
+        "order": 16,
+        "packNumber": 14,
+        "label": "11a",
+        "id": "mined-3d2a1aa458d89577b6bef5de",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"mixed-16-20_open-d_w\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "mixed-16-20_open-d_w",
+        "sourcePly": 93,
+        "origin": "recorded",
+        "relevance": "exclusive",
+        "elapsedMs": 9221,
+        "cleanSolved": true,
+        "hints": 0,
+        "wrongMoves": 0,
+        "sameGameEarlier": false,
+        "relatedEarlier": 0
+      },
+      {
+        "order": 17,
+        "packNumber": 16,
+        "label": "11b",
+        "id": "mined-fddda05733efdbc267f81e1d",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"mixed-16-20_open-d_w\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "mixed-16-20_open-d_w",
+        "sourcePly": 95,
+        "origin": "recorded",
+        "relevance": "exclusive",
+        "elapsedMs": 6626,
+        "cleanSolved": true,
+        "hints": 0,
+        "wrongMoves": 0,
+        "sameGameEarlier": true,
+        "relatedEarlier": 1
+      },
+      {
+        "order": 18,
+        "packNumber": 15,
+        "label": "12a",
+        "id": "mined-0b7d96c3841dea9c3c04c1f9",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"mixed-12-20_fianchetto_b\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "mixed-12-20_fianchetto_b",
+        "sourcePly": 102,
+        "origin": "recorded",
+        "relevance": "ordinary",
+        "elapsedMs": 95403,
+        "cleanSolved": false,
+        "hints": 2,
+        "wrongMoves": 5,
+        "sameGameEarlier": false,
+        "relatedEarlier": 0
+      },
+      {
+        "order": 19,
+        "packNumber": 19,
+        "label": "12b",
+        "id": "mined-9aa6834df6bcc1da17287d43",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"mixed-12-20_fianchetto_b\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "mixed-12-20_fianchetto_b",
+        "sourcePly": 104,
+        "origin": "recorded",
+        "relevance": "ordinary",
+        "elapsedMs": 27897,
+        "cleanSolved": false,
+        "hints": 0,
+        "wrongMoves": 1,
+        "sameGameEarlier": true,
+        "relatedEarlier": 1
+      },
+      {
+        "order": 20,
+        "packNumber": 17,
+        "label": "13a",
+        "id": "mined-1799d25461f926ebea7b6940",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"equal-12_fianchetto_w\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "equal-12_fianchetto_w",
+        "sourcePly": 67,
+        "origin": "recorded",
+        "relevance": "exclusive",
+        "elapsedMs": 162714,
+        "cleanSolved": false,
+        "hints": 1,
+        "wrongMoves": 3,
+        "sameGameEarlier": false,
+        "relatedEarlier": 0
+      },
+      {
+        "order": 21,
+        "packNumber": 18,
+        "label": "14a",
+        "id": "mined-497ee8de9a49bf05531b27d9",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"mixed-4-20_fianchetto_b\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "mixed-4-20_fianchetto_b",
+        "sourcePly": 44,
+        "origin": "recorded",
+        "relevance": "exclusive",
+        "elapsedMs": 60579,
+        "cleanSolved": false,
+        "hints": 1,
+        "wrongMoves": 3,
+        "sameGameEarlier": false,
+        "relatedEarlier": 0
+      },
+      {
+        "order": 22,
+        "packNumber": 20,
+        "label": "15a",
+        "id": "mined-6853cdc5ff6c10f2d98ab426",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"mixed-8-20_start_w\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "mixed-8-20_start_w",
+        "sourcePly": 65,
+        "origin": "recorded",
+        "relevance": "exclusive",
+        "elapsedMs": 52418,
+        "cleanSolved": false,
+        "hints": 0,
+        "wrongMoves": 1,
+        "sameGameEarlier": false,
+        "relatedEarlier": 0
+      },
+      {
+        "order": 23,
+        "packNumber": 21,
+        "label": "15b",
+        "id": "mined-ddd39778cdc19ad403e34396",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"mixed-8-20_start_w\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "mixed-8-20_start_w",
+        "sourcePly": 71,
+        "origin": "recorded",
+        "relevance": "exclusive",
+        "elapsedMs": 12132,
+        "cleanSolved": true,
+        "hints": 0,
+        "wrongMoves": 0,
+        "sameGameEarlier": true,
+        "relatedEarlier": 1
+      },
+      {
+        "order": 24,
+        "packNumber": 22,
+        "label": "16a",
+        "id": "mined-f76e64f522f23ddd05589a83",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"mixed-4-20_open-e_b\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "mixed-4-20_open-e_b",
+        "sourcePly": 64,
+        "origin": "recorded",
+        "relevance": "ordinary",
+        "elapsedMs": 33791,
+        "cleanSolved": true,
+        "hints": 0,
+        "wrongMoves": 0,
+        "sameGameEarlier": false,
+        "relatedEarlier": 0
+      },
+      {
+        "order": 25,
+        "packNumber": 25,
+        "label": "16b",
+        "id": "mined-10b0505f3d01bc2a90ce6e08",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"mixed-4-20_open-e_b\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "mixed-4-20_open-e_b",
+        "sourcePly": 66,
+        "origin": "recorded",
+        "relevance": "ordinary",
+        "elapsedMs": 7579,
+        "cleanSolved": true,
+        "hints": 0,
+        "wrongMoves": 0,
+        "sameGameEarlier": true,
+        "relatedEarlier": 1
+      },
+      {
+        "order": 26,
+        "packNumber": 23,
+        "label": "17a",
+        "id": "mined-c9fcb2090fb18c5518ad2ab8",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"mixed-4-20_fianchetto_w\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "mixed-4-20_fianchetto_w",
+        "sourcePly": 57,
+        "origin": "recorded",
+        "relevance": "exclusive",
+        "elapsedMs": 159375,
+        "cleanSolved": false,
+        "hints": 2,
+        "wrongMoves": 4,
+        "sameGameEarlier": false,
+        "relatedEarlier": 0
+      },
+      {
+        "order": 27,
+        "packNumber": 24,
+        "label": "18a",
+        "id": "mined-2e8073e44442e0bc1ccd43a3",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"equal-16_e-d_w\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "equal-16_e-d_w",
+        "sourcePly": 61,
+        "origin": "recorded",
+        "relevance": "exclusive",
+        "elapsedMs": 49365,
+        "cleanSolved": false,
+        "hints": 1,
+        "wrongMoves": 2,
+        "sameGameEarlier": false,
+        "relatedEarlier": 0
+      },
+      {
+        "order": 28,
+        "packNumber": 26,
+        "label": "18b",
+        "id": "mined-cacd5fefdda01fb3d5bb82c3",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"equal-16_e-d_w\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "equal-16_e-d_w",
+        "sourcePly": 65,
+        "origin": "recorded",
+        "relevance": "exclusive",
+        "elapsedMs": 22974,
+        "cleanSolved": true,
+        "hints": 0,
+        "wrongMoves": 0,
+        "sameGameEarlier": true,
+        "relatedEarlier": 1
+      },
+      {
+        "order": 29,
+        "packNumber": 32,
+        "label": "18c",
+        "id": "mined-4af4e0c18769aa0a98b8949d",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"equal-16_e-d_w\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "equal-16_e-d_w",
+        "sourcePly": 67,
+        "origin": "pv",
+        "relevance": "ordinary",
+        "elapsedMs": 5833,
+        "cleanSolved": true,
+        "hints": 0,
+        "wrongMoves": 0,
+        "sameGameEarlier": true,
+        "relatedEarlier": 2
+      },
+      {
+        "order": 30,
+        "packNumber": 28,
+        "label": "19a",
+        "id": "mined-9bac046a4fc6b0f2f9f41193",
+        "goal": {
+          "type": "mate",
+          "moves": 4
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"equal-12_d-e_w\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "equal-12_d-e_w",
+        "sourcePly": 93,
+        "origin": "pv",
+        "relevance": "exclusive",
+        "elapsedMs": 109197,
+        "cleanSolved": false,
+        "hints": 1,
+        "wrongMoves": 5,
+        "sameGameEarlier": false,
+        "relatedEarlier": 0
+      },
+      {
+        "order": 31,
+        "packNumber": 29,
+        "label": "20a",
+        "id": "mined-e3043fcc1787f4e6dd7e0fbe",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"mixed-4-20_d-e_w\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "mixed-4-20_d-e_w",
+        "sourcePly": 73,
+        "origin": "recorded",
+        "relevance": "ordinary",
+        "elapsedMs": 62188,
+        "cleanSolved": false,
+        "hints": 1,
+        "wrongMoves": 4,
+        "sameGameEarlier": false,
+        "relatedEarlier": 0
+      },
+      {
+        "order": 32,
+        "packNumber": 31,
+        "label": "21a",
+        "id": "mined-ba90708b7b83ae838dde9d18",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"equal-4_open-e_w\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "equal-4_open-e_w",
+        "sourcePly": 51,
+        "origin": "pv",
+        "relevance": "exclusive",
+        "elapsedMs": 58164,
+        "cleanSolved": false,
+        "hints": 0,
+        "wrongMoves": 2,
+        "sameGameEarlier": false,
+        "relatedEarlier": 0
+      },
+      {
+        "order": 33,
+        "packNumber": 33,
+        "label": "22a",
+        "id": "mined-d99c370091f6cdd5442be2f0",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameKey": "[\"levelup-gated-aa42fefbdca54126f693\",\"fedc5715-07a7-46a8-9c09-2b6c85289cb6\",\"full-family\",\"equal-8_open-c_w\",1,\"b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0\"]",
+        "gameId": "equal-8_open-c_w",
+        "sourcePly": 78,
+        "origin": "pv",
+        "relevance": "exclusive",
+        "elapsedMs": 45748,
+        "cleanSolved": false,
+        "hints": 0,
+        "wrongMoves": 1,
+        "sameGameEarlier": false,
+        "relatedEarlier": 0
+      }
+    ],
+    "checks": {
+      "exactSequencePositions": 33,
+      "matchedProfileDigests": 1,
+      "displayedLinesFollowCertificates": 33,
+      "acceptedPlayMatchesDisplayedLines": 33,
+      "eventCountersReconciled": 33
+    },
+    "interpretation": [
+      "Clean means no recorded wrong answers/hints/earlier same-ID attempt, not proven unfamiliar tactics.",
+      "First recorded in a source game does not rule out earlier exposure outside this browser page.",
+      "Same-game comparisons mix move lengths and tactical content; their time difference is not a causal learning estimate.",
+      "No human difficulty rating is fitted from this single-solver practice snapshot."
+    ]
+  },
+  "replay": {
+    "scope": "Offline full-history/certificate/displayed-line/participation-tag replay. No fresh uniqueness or relevance searches.",
+    "profiles": [
+      {
+        "variant": "levelup-gated-aa42fefbdca54126f693",
+        "hash": "b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0",
+        "registeredDesigns": 18
+      }
+    ],
+    "summary": {
+      "puzzles": 33,
+      "goals": {
+        "mate/2": 15,
+        "mate/3": 17,
+        "mate/4": 1
+      },
+      "origins": {
+        "recorded": 27,
+        "pv": 6
+      },
+      "relevance": {
+        "exclusive": 23,
+        "ordinary": 10
+      },
+      "sourceGames": 22,
+      "rootDesigns": [
+        "knight.level3-nad@1"
+      ],
+      "variantMoved": 20,
+      "variantInvolved": 27,
+      "variantStationary": 6,
+      "certificateSolverPositions": 400,
+      "certificateMatingLeaves": 314,
+      "pegasusUse": {
+        "defenderPresent": {
+          "ordinary": 7,
+          "exclusive": 9
+        },
+        "defenderOnlyPresent": {
+          "ordinary": 6
+        },
+        "defenderExtraMoveInCertificate": {
+          "ordinary": 3,
+          "exclusive": 2
+        },
+        "defenderExtraMoveDisplayed": {
+          "ordinary": 3
+        },
+        "scope": "Observed NAD move geometry in legal certificates; not a proof of which side caused exclusivity. Stationary defensive controls are not measured."
+      }
+    },
+    "puzzles": [
+      {
+        "id": "mined-3c43c2512699a99cb7a5de46",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameId": "mixed-4-20_d-e_b",
+        "ply": 58,
+        "origin": "recorded",
+        "continuation": null,
+        "relevance": "exclusive",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [
+          "knight.level3-nad@1"
+        ],
+        "variantInvolved": [
+          "knight.level3-nad@1"
+        ],
+        "variantStationary": [],
+        "certificateReplay": {
+          "moves": 2,
+          "leaves": 2,
+          "nodes": 3
+        },
+        "displayLine": [
+          "c1c8",
+          "b8c8",
+          "b5d6"
+        ],
+        "pegasusUse": {
+          "solverSquares": [
+            "b5"
+          ],
+          "defenderSquares": [],
+          "certificateMoves": [
+            {
+              "side": "solver",
+              "uci": "b5d6",
+              "extra": false
+            }
+          ],
+          "displayMoves": [
+            {
+              "side": "solver",
+              "uci": "b5d6",
+              "extra": false
+            }
+          ]
+        },
+        "proofNodes": 3202,
+        "proofMs": 6409
+      },
+      {
+        "id": "mined-2325f2f5698e61f80205a1b6",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameId": "mixed-8-20_open-c_b",
+        "ply": 66,
+        "origin": "recorded",
+        "continuation": null,
+        "relevance": "ordinary",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [
+          "knight.level3-nad@1"
+        ],
+        "variantInvolved": [
+          "knight.level3-nad@1"
+        ],
+        "variantStationary": [],
+        "certificateReplay": {
+          "moves": 2,
+          "leaves": 1,
+          "nodes": 2
+        },
+        "displayLine": [
+          "f4g4",
+          "e8g6",
+          "g4g6"
+        ],
+        "pegasusUse": {
+          "solverSquares": [
+            "e4"
+          ],
+          "defenderSquares": [
+            "e8"
+          ],
+          "certificateMoves": [
+            {
+              "side": "defender",
+              "uci": "e8g6",
+              "extra": true
+            }
+          ],
+          "displayMoves": [
+            {
+              "side": "defender",
+              "uci": "e8g6",
+              "extra": true
+            }
+          ]
+        },
+        "proofNodes": 2360,
+        "proofMs": 4194
+      },
+      {
+        "id": "mined-e9e809c03f4948c97d31f902",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameId": "mixed-8-20_fianchetto_w",
+        "ply": 59,
+        "origin": "recorded",
+        "continuation": null,
+        "relevance": "exclusive",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [
+          "knight.level3-nad@1"
+        ],
+        "variantInvolved": [
+          "knight.level3-nad@1"
+        ],
+        "variantStationary": [],
+        "certificateReplay": {
+          "moves": 2,
+          "leaves": 19,
+          "nodes": 20
+        },
+        "displayLine": [
+          "f7g7",
+          "h3h1",
+          "h7h6"
+        ],
+        "pegasusUse": {
+          "solverSquares": [
+            "f2"
+          ],
+          "defenderSquares": [
+            "b3"
+          ],
+          "certificateMoves": [
+            {
+              "side": "defender",
+              "uci": "b3d5",
+              "extra": true
+            },
+            {
+              "side": "solver",
+              "uci": "f2h3",
+              "extra": false
+            },
+            {
+              "side": "defender",
+              "uci": "b3d1",
+              "extra": true
+            },
+            {
+              "side": "defender",
+              "uci": "b3a1",
+              "extra": false
+            },
+            {
+              "side": "defender",
+              "uci": "b3a5",
+              "extra": false
+            },
+            {
+              "side": "defender",
+              "uci": "b3b1",
+              "extra": true
+            },
+            {
+              "side": "defender",
+              "uci": "b3b5",
+              "extra": true
+            },
+            {
+              "side": "defender",
+              "uci": "b3c1",
+              "extra": false
+            },
+            {
+              "side": "defender",
+              "uci": "b3c5",
+              "extra": false
+            },
+            {
+              "side": "defender",
+              "uci": "b3d2",
+              "extra": false
+            },
+            {
+              "side": "defender",
+              "uci": "b3d3",
+              "extra": true
+            },
+            {
+              "side": "defender",
+              "uci": "b3d4",
+              "extra": false
+            }
+          ],
+          "displayMoves": []
+        },
+        "proofNodes": 1898,
+        "proofMs": 6744
+      },
+      {
+        "id": "mined-011114d20d989d4e90dd468f",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameId": "mixed-4-20_start_w",
+        "ply": 33,
+        "origin": "recorded",
+        "continuation": null,
+        "relevance": "exclusive",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [
+          "knight.level3-nad@1"
+        ],
+        "variantInvolved": [
+          "knight.level3-nad@1"
+        ],
+        "variantStationary": [],
+        "certificateReplay": {
+          "moves": 2,
+          "leaves": 1,
+          "nodes": 2
+        },
+        "displayLine": [
+          "e4g3",
+          "f2g3",
+          "c3g3"
+        ],
+        "pegasusUse": {
+          "solverSquares": [
+            "d6",
+            "e4"
+          ],
+          "defenderSquares": [
+            "c1"
+          ],
+          "certificateMoves": [
+            {
+              "side": "solver",
+              "uci": "e4g3",
+              "extra": false
+            }
+          ],
+          "displayMoves": [
+            {
+              "side": "solver",
+              "uci": "e4g3",
+              "extra": false
+            }
+          ]
+        },
+        "proofNodes": 4396,
+        "proofMs": 6549
+      },
+      {
+        "id": "mined-d1048238acafad2804561984",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameId": "equal-4_quiet-e_w",
+        "ply": 65,
+        "origin": "recorded",
+        "continuation": null,
+        "relevance": "ordinary",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [],
+        "variantInvolved": [
+          "knight.level3-nad@1"
+        ],
+        "variantStationary": [],
+        "certificateReplay": {
+          "moves": 3,
+          "leaves": 2,
+          "nodes": 4
+        },
+        "displayLine": [
+          "b3f3",
+          "f1f3",
+          "e8e1",
+          "f3f1",
+          "e1f1"
+        ],
+        "pegasusUse": {
+          "solverSquares": [],
+          "defenderSquares": [
+            "f3"
+          ],
+          "certificateMoves": [],
+          "displayMoves": []
+        },
+        "proofNodes": 52297,
+        "proofMs": 116991
+      },
+      {
+        "id": "mined-c07e71a47f27059e3164e2b8",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameId": "equal-8_start_w",
+        "ply": 89,
+        "origin": "recorded",
+        "continuation": null,
+        "relevance": "exclusive",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [],
+        "variantInvolved": [
+          "knight.level3-nad@1"
+        ],
+        "variantStationary": [
+          "knight.level3-nad@1"
+        ],
+        "certificateReplay": {
+          "moves": 3,
+          "leaves": 14,
+          "nodes": 20
+        },
+        "displayLine": [
+          "d7d5",
+          "h7e4",
+          "g1d1",
+          "d3e3",
+          "d1d2"
+        ],
+        "pegasusUse": {
+          "solverSquares": [
+            "d4"
+          ],
+          "defenderSquares": [],
+          "certificateMoves": [],
+          "displayMoves": []
+        },
+        "proofNodes": 53840,
+        "proofMs": 111300
+      },
+      {
+        "id": "mined-0d180840a3a05138f2a45af0",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameId": "mixed-12-20_e-d_b",
+        "ply": 84,
+        "origin": "recorded",
+        "continuation": null,
+        "relevance": "exclusive",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [
+          "knight.level3-nad@1"
+        ],
+        "variantInvolved": [
+          "knight.level3-nad@1"
+        ],
+        "variantStationary": [],
+        "certificateReplay": {
+          "moves": 3,
+          "leaves": 84,
+          "nodes": 98
+        },
+        "displayLine": [
+          "g1f2",
+          "d8c8",
+          "f5d4",
+          "d2d1",
+          "d4b3"
+        ],
+        "pegasusUse": {
+          "solverSquares": [
+            "f5"
+          ],
+          "defenderSquares": [],
+          "certificateMoves": [
+            {
+              "side": "solver",
+              "uci": "f5e3",
+              "extra": false
+            },
+            {
+              "side": "solver",
+              "uci": "e3f1",
+              "extra": false
+            },
+            {
+              "side": "solver",
+              "uci": "f5f3",
+              "extra": true
+            },
+            {
+              "side": "solver",
+              "uci": "f5d4",
+              "extra": false
+            },
+            {
+              "side": "solver",
+              "uci": "d4b3",
+              "extra": false
+            },
+            {
+              "side": "solver",
+              "uci": "f5d5",
+              "extra": true
+            },
+            {
+              "side": "solver",
+              "uci": "d5b3",
+              "extra": true
+            }
+          ],
+          "displayMoves": [
+            {
+              "side": "solver",
+              "uci": "f5d4",
+              "extra": false
+            },
+            {
+              "side": "solver",
+              "uci": "d4b3",
+              "extra": false
+            }
+          ]
+        },
+        "proofNodes": 65938,
+        "proofMs": 153333
+      },
+      {
+        "id": "mined-75d9a453d0aa198c8346ee32",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameId": "mixed-12-20_e-d_w",
+        "ply": 95,
+        "origin": "recorded",
+        "continuation": null,
+        "relevance": "exclusive",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [],
+        "variantInvolved": [
+          "knight.level3-nad@1"
+        ],
+        "variantStationary": [
+          "knight.level3-nad@1"
+        ],
+        "certificateReplay": {
+          "moves": 3,
+          "leaves": 3,
+          "nodes": 5
+        },
+        "displayLine": [
+          "e2d2",
+          "h3h4",
+          "d2f2",
+          "h2h3",
+          "e4f5"
+        ],
+        "pegasusUse": {
+          "solverSquares": [
+            "e1"
+          ],
+          "defenderSquares": [
+            "d2"
+          ],
+          "certificateMoves": [],
+          "displayMoves": []
+        },
+        "proofNodes": 14259,
+        "proofMs": 39244
+      },
+      {
+        "id": "mined-24cc2aca7d5eabf51e4b5a7e",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameId": "mixed-16-20_open-c_b",
+        "ply": 68,
+        "origin": "recorded",
+        "continuation": null,
+        "relevance": "ordinary",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [],
+        "variantInvolved": [],
+        "variantStationary": [],
+        "certificateReplay": {
+          "moves": 3,
+          "leaves": 3,
+          "nodes": 5
+        },
+        "displayLine": [
+          "e5g5",
+          "g7h8",
+          "g5h6",
+          "h8g8",
+          "f6f8"
+        ],
+        "pegasusUse": {
+          "solverSquares": [],
+          "defenderSquares": [
+            "b8"
+          ],
+          "certificateMoves": [],
+          "displayMoves": []
+        },
+        "proofNodes": 51996,
+        "proofMs": 107683
+      },
+      {
+        "id": "mined-bdb09ee239b4a6ff5209d9f7",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameId": "mixed-12-20_e-d_w",
+        "ply": 97,
+        "origin": "recorded",
+        "continuation": null,
+        "relevance": "exclusive",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [],
+        "variantInvolved": [
+          "knight.level3-nad@1"
+        ],
+        "variantStationary": [
+          "knight.level3-nad@1"
+        ],
+        "certificateReplay": {
+          "moves": 2,
+          "leaves": 1,
+          "nodes": 2
+        },
+        "displayLine": [
+          "d2f2",
+          "h2h3",
+          "e4f5"
+        ],
+        "pegasusUse": {
+          "solverSquares": [
+            "e1"
+          ],
+          "defenderSquares": [],
+          "certificateMoves": [],
+          "displayMoves": []
+        },
+        "proofNodes": 1170,
+        "proofMs": 2789
+      },
+      {
+        "id": "mined-b4d024c6a28f77d8776b49d9",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameId": "mixed-4-20_e-d_w",
+        "ply": 59,
+        "origin": "recorded",
+        "continuation": null,
+        "relevance": "exclusive",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [
+          "knight.level3-nad@1"
+        ],
+        "variantInvolved": [
+          "knight.level3-nad@1"
+        ],
+        "variantStationary": [],
+        "certificateReplay": {
+          "moves": 3,
+          "leaves": 27,
+          "nodes": 33
+        },
+        "displayLine": [
+          "d8d3",
+          "c2d3",
+          "e8e2",
+          "a2a3",
+          "a4c3"
+        ],
+        "pegasusUse": {
+          "solverSquares": [
+            "a4"
+          ],
+          "defenderSquares": [],
+          "certificateMoves": [
+            {
+              "side": "solver",
+              "uci": "a4c3",
+              "extra": false
+            },
+            {
+              "side": "solver",
+              "uci": "a4c4",
+              "extra": true
+            }
+          ],
+          "displayMoves": [
+            {
+              "side": "solver",
+              "uci": "a4c3",
+              "extra": false
+            }
+          ]
+        },
+        "proofNodes": 71103,
+        "proofMs": 143752
+      },
+      {
+        "id": "mined-e81d924ced8eff1c5d2608bc",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameId": "mixed-16-20_open-c_b",
+        "ply": 70,
+        "origin": "recorded",
+        "continuation": null,
+        "relevance": "ordinary",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [],
+        "variantInvolved": [],
+        "variantStationary": [],
+        "certificateReplay": {
+          "moves": 2,
+          "leaves": 2,
+          "nodes": 3
+        },
+        "displayLine": [
+          "g5h6",
+          "h8g8",
+          "f6f8"
+        ],
+        "pegasusUse": {
+          "solverSquares": [],
+          "defenderSquares": [
+            "b8"
+          ],
+          "certificateMoves": [],
+          "displayMoves": []
+        },
+        "proofNodes": 1780,
+        "proofMs": 3526
+      },
+      {
+        "id": "mined-0fa161caa5fad27c5f779dc1",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameId": "mixed-4-20_e-d_w",
+        "ply": 61,
+        "origin": "recorded",
+        "continuation": null,
+        "relevance": "exclusive",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [
+          "knight.level3-nad@1"
+        ],
+        "variantInvolved": [
+          "knight.level3-nad@1"
+        ],
+        "variantStationary": [],
+        "certificateReplay": {
+          "moves": 2,
+          "leaves": 6,
+          "nodes": 7
+        },
+        "displayLine": [
+          "e8e2",
+          "a2a3",
+          "a4c3"
+        ],
+        "pegasusUse": {
+          "solverSquares": [
+            "a4"
+          ],
+          "defenderSquares": [],
+          "certificateMoves": [
+            {
+              "side": "solver",
+              "uci": "a4c3",
+              "extra": false
+            }
+          ],
+          "displayMoves": [
+            {
+              "side": "solver",
+              "uci": "a4c3",
+              "extra": false
+            }
+          ]
+        },
+        "proofNodes": 1266,
+        "proofMs": 3369
+      },
+      {
+        "id": "mined-3d2a1aa458d89577b6bef5de",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameId": "mixed-16-20_open-d_w",
+        "ply": 93,
+        "origin": "recorded",
+        "continuation": null,
+        "relevance": "exclusive",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [
+          "knight.level3-nad@1"
+        ],
+        "variantInvolved": [
+          "knight.level3-nad@1"
+        ],
+        "variantStationary": [],
+        "certificateReplay": {
+          "moves": 3,
+          "leaves": 1,
+          "nodes": 3
+        },
+        "displayLine": [
+          "e2e1",
+          "g1h2",
+          "d2f1",
+          "h2g1",
+          "f1f3"
+        ],
+        "pegasusUse": {
+          "solverSquares": [
+            "d2"
+          ],
+          "defenderSquares": [
+            "h4"
+          ],
+          "certificateMoves": [
+            {
+              "side": "solver",
+              "uci": "d2f1",
+              "extra": false
+            },
+            {
+              "side": "solver",
+              "uci": "f1f3",
+              "extra": true
+            }
+          ],
+          "displayMoves": [
+            {
+              "side": "solver",
+              "uci": "d2f1",
+              "extra": false
+            },
+            {
+              "side": "solver",
+              "uci": "f1f3",
+              "extra": true
+            }
+          ]
+        },
+        "proofNodes": 5845,
+        "proofMs": 21790
+      },
+      {
+        "id": "mined-0b7d96c3841dea9c3c04c1f9",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameId": "mixed-12-20_fianchetto_b",
+        "ply": 102,
+        "origin": "recorded",
+        "continuation": null,
+        "relevance": "ordinary",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [],
+        "variantInvolved": [],
+        "variantStationary": [],
+        "certificateReplay": {
+          "moves": 3,
+          "leaves": 14,
+          "nodes": 19
+        },
+        "displayLine": [
+          "b8f8",
+          "h6g6",
+          "c7c8q",
+          "f5f4",
+          "c8f5"
+        ],
+        "pegasusUse": {
+          "solverSquares": [
+            "a6"
+          ],
+          "defenderSquares": [],
+          "certificateMoves": [],
+          "displayMoves": []
+        },
+        "proofNodes": 70377,
+        "proofMs": 114708
+      },
+      {
+        "id": "mined-fddda05733efdbc267f81e1d",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameId": "mixed-16-20_open-d_w",
+        "ply": 95,
+        "origin": "recorded",
+        "continuation": null,
+        "relevance": "exclusive",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [
+          "knight.level3-nad@1"
+        ],
+        "variantInvolved": [
+          "knight.level3-nad@1"
+        ],
+        "variantStationary": [],
+        "certificateReplay": {
+          "moves": 2,
+          "leaves": 1,
+          "nodes": 2
+        },
+        "displayLine": [
+          "d2f1",
+          "h2g1",
+          "f1f3"
+        ],
+        "pegasusUse": {
+          "solverSquares": [
+            "d2"
+          ],
+          "defenderSquares": [
+            "h4"
+          ],
+          "certificateMoves": [
+            {
+              "side": "solver",
+              "uci": "d2f1",
+              "extra": false
+            },
+            {
+              "side": "solver",
+              "uci": "f1f3",
+              "extra": true
+            }
+          ],
+          "displayMoves": [
+            {
+              "side": "solver",
+              "uci": "d2f1",
+              "extra": false
+            },
+            {
+              "side": "solver",
+              "uci": "f1f3",
+              "extra": true
+            }
+          ]
+        },
+        "proofNodes": 472,
+        "proofMs": 2445
+      },
+      {
+        "id": "mined-1799d25461f926ebea7b6940",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameId": "equal-12_fianchetto_w",
+        "ply": 67,
+        "origin": "recorded",
+        "continuation": null,
+        "relevance": "exclusive",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [
+          "knight.level3-nad@1"
+        ],
+        "variantInvolved": [
+          "knight.level3-nad@1"
+        ],
+        "variantStationary": [],
+        "certificateReplay": {
+          "moves": 3,
+          "leaves": 27,
+          "nodes": 30
+        },
+        "displayLine": [
+          "f3h4",
+          "g2h3",
+          "e4f3",
+          "h3h4",
+          "f3h5"
+        ],
+        "pegasusUse": {
+          "solverSquares": [
+            "f3"
+          ],
+          "defenderSquares": [],
+          "certificateMoves": [
+            {
+              "side": "solver",
+              "uci": "f3h4",
+              "extra": false
+            },
+            {
+              "side": "solver",
+              "uci": "h4f4",
+              "extra": true
+            },
+            {
+              "side": "solver",
+              "uci": "h4f2",
+              "extra": true
+            }
+          ],
+          "displayMoves": [
+            {
+              "side": "solver",
+              "uci": "f3h4",
+              "extra": false
+            }
+          ]
+        },
+        "proofNodes": 89292,
+        "proofMs": 159711
+      },
+      {
+        "id": "mined-497ee8de9a49bf05531b27d9",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameId": "mixed-4-20_fianchetto_b",
+        "ply": 44,
+        "origin": "recorded",
+        "continuation": null,
+        "relevance": "exclusive",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [
+          "knight.level3-nad@1"
+        ],
+        "variantInvolved": [
+          "knight.level3-nad@1"
+        ],
+        "variantStationary": [],
+        "certificateReplay": {
+          "moves": 2,
+          "leaves": 21,
+          "nodes": 22
+        },
+        "displayLine": [
+          "d2h6",
+          "g7h6",
+          "f5h6"
+        ],
+        "pegasusUse": {
+          "solverSquares": [
+            "f5"
+          ],
+          "defenderSquares": [],
+          "certificateMoves": [
+            {
+              "side": "solver",
+              "uci": "f5h6",
+              "extra": false
+            }
+          ],
+          "displayMoves": [
+            {
+              "side": "solver",
+              "uci": "f5h6",
+              "extra": false
+            }
+          ]
+        },
+        "proofNodes": 2568,
+        "proofMs": 6063
+      },
+      {
+        "id": "mined-9aa6834df6bcc1da17287d43",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameId": "mixed-12-20_fianchetto_b",
+        "ply": 104,
+        "origin": "recorded",
+        "continuation": null,
+        "relevance": "ordinary",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [],
+        "variantInvolved": [],
+        "variantStationary": [],
+        "certificateReplay": {
+          "moves": 2,
+          "leaves": 4,
+          "nodes": 5
+        },
+        "displayLine": [
+          "c7c8q",
+          "g5h5",
+          "c8f5"
+        ],
+        "pegasusUse": {
+          "solverSquares": [
+            "a6"
+          ],
+          "defenderSquares": [],
+          "certificateMoves": [],
+          "displayMoves": []
+        },
+        "proofNodes": 1937,
+        "proofMs": 3553
+      },
+      {
+        "id": "mined-6853cdc5ff6c10f2d98ab426",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameId": "mixed-8-20_start_w",
+        "ply": 65,
+        "origin": "recorded",
+        "continuation": null,
+        "relevance": "exclusive",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [],
+        "variantInvolved": [
+          "knight.level3-nad@1"
+        ],
+        "variantStationary": [
+          "knight.level3-nad@1"
+        ],
+        "certificateReplay": {
+          "moves": 3,
+          "leaves": 8,
+          "nodes": 12
+        },
+        "displayLine": [
+          "a8e8",
+          "g3g4",
+          "d6g3",
+          "g4g5",
+          "e8e1"
+        ],
+        "pegasusUse": {
+          "solverSquares": [
+            "b4"
+          ],
+          "defenderSquares": [],
+          "certificateMoves": [],
+          "displayMoves": []
+        },
+        "proofNodes": 51616,
+        "proofMs": 110783
+      },
+      {
+        "id": "mined-ddd39778cdc19ad403e34396",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameId": "mixed-8-20_start_w",
+        "ply": 71,
+        "origin": "recorded",
+        "continuation": null,
+        "relevance": "exclusive",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [
+          "knight.level3-nad@1"
+        ],
+        "variantInvolved": [
+          "knight.level3-nad@1"
+        ],
+        "variantStationary": [],
+        "certificateReplay": {
+          "moves": 2,
+          "leaves": 2,
+          "nodes": 3
+        },
+        "displayLine": [
+          "e8e2",
+          "g2g1",
+          "d3f3"
+        ],
+        "pegasusUse": {
+          "solverSquares": [
+            "d3"
+          ],
+          "defenderSquares": [],
+          "certificateMoves": [
+            {
+              "side": "solver",
+              "uci": "d3f3",
+              "extra": true
+            }
+          ],
+          "displayMoves": [
+            {
+              "side": "solver",
+              "uci": "d3f3",
+              "extra": true
+            }
+          ]
+        },
+        "proofNodes": 2378,
+        "proofMs": 3717
+      },
+      {
+        "id": "mined-f76e64f522f23ddd05589a83",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameId": "mixed-4-20_open-e_b",
+        "ply": 64,
+        "origin": "recorded",
+        "continuation": null,
+        "relevance": "ordinary",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [
+          "knight.level3-nad@1"
+        ],
+        "variantInvolved": [
+          "knight.level3-nad@1"
+        ],
+        "variantStationary": [],
+        "certificateReplay": {
+          "moves": 3,
+          "leaves": 2,
+          "nodes": 4
+        },
+        "displayLine": [
+          "e1e8",
+          "d6e8",
+          "f1f8",
+          "e8g8",
+          "c7e5"
+        ],
+        "pegasusUse": {
+          "solverSquares": [],
+          "defenderSquares": [
+            "d6"
+          ],
+          "certificateMoves": [
+            {
+              "side": "defender",
+              "uci": "d6e8",
+              "extra": false
+            },
+            {
+              "side": "defender",
+              "uci": "e8g8",
+              "extra": true
+            },
+            {
+              "side": "defender",
+              "uci": "d6f8",
+              "extra": true
+            }
+          ],
+          "displayMoves": [
+            {
+              "side": "defender",
+              "uci": "d6e8",
+              "extra": false
+            },
+            {
+              "side": "defender",
+              "uci": "e8g8",
+              "extra": true
+            }
+          ]
+        },
+        "proofNodes": 69212,
+        "proofMs": 148927
+      },
+      {
+        "id": "mined-c9fcb2090fb18c5518ad2ab8",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameId": "mixed-4-20_fianchetto_w",
+        "ply": 57,
+        "origin": "recorded",
+        "continuation": null,
+        "relevance": "exclusive",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [
+          "knight.level3-nad@1"
+        ],
+        "variantInvolved": [
+          "knight.level3-nad@1"
+        ],
+        "variantStationary": [],
+        "certificateReplay": {
+          "moves": 3,
+          "leaves": 22,
+          "nodes": 24
+        },
+        "displayLine": [
+          "h7h6",
+          "g3g4",
+          "g6g5",
+          "f4f5",
+          "d2f2"
+        ],
+        "pegasusUse": {
+          "solverSquares": [
+            "c3"
+          ],
+          "defenderSquares": [],
+          "certificateMoves": [
+            {
+              "side": "solver",
+              "uci": "c3e5",
+              "extra": true
+            },
+            {
+              "side": "solver",
+              "uci": "c3d5",
+              "extra": false
+            }
+          ],
+          "displayMoves": []
+        },
+        "proofNodes": 139768,
+        "proofMs": 226146
+      },
+      {
+        "id": "mined-2e8073e44442e0bc1ccd43a3",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameId": "equal-16_e-d_w",
+        "ply": 61,
+        "origin": "recorded",
+        "continuation": null,
+        "relevance": "exclusive",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [
+          "knight.level3-nad@1"
+        ],
+        "variantInvolved": [
+          "knight.level3-nad@1"
+        ],
+        "variantStationary": [],
+        "certificateReplay": {
+          "moves": 3,
+          "leaves": 1,
+          "nodes": 3
+        },
+        "displayLine": [
+          "g5g3",
+          "f2g3",
+          "e6g4",
+          "h2g1",
+          "f5g3"
+        ],
+        "pegasusUse": {
+          "solverSquares": [
+            "e6",
+            "f5"
+          ],
+          "defenderSquares": [
+            "a5",
+            "h3"
+          ],
+          "certificateMoves": [
+            {
+              "side": "solver",
+              "uci": "e6g4",
+              "extra": true
+            },
+            {
+              "side": "solver",
+              "uci": "f5g3",
+              "extra": false
+            }
+          ],
+          "displayMoves": [
+            {
+              "side": "solver",
+              "uci": "e6g4",
+              "extra": true
+            },
+            {
+              "side": "solver",
+              "uci": "f5g3",
+              "extra": false
+            }
+          ]
+        },
+        "proofNodes": 284597,
+        "proofMs": 345906
+      },
+      {
+        "id": "mined-10b0505f3d01bc2a90ce6e08",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameId": "mixed-4-20_open-e_b",
+        "ply": 66,
+        "origin": "recorded",
+        "continuation": null,
+        "relevance": "ordinary",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [
+          "knight.level3-nad@1"
+        ],
+        "variantInvolved": [
+          "knight.level3-nad@1"
+        ],
+        "variantStationary": [],
+        "certificateReplay": {
+          "moves": 2,
+          "leaves": 1,
+          "nodes": 2
+        },
+        "displayLine": [
+          "f1f8",
+          "e8g8",
+          "c7e5"
+        ],
+        "pegasusUse": {
+          "solverSquares": [],
+          "defenderSquares": [
+            "e8"
+          ],
+          "certificateMoves": [
+            {
+              "side": "defender",
+              "uci": "e8g8",
+              "extra": true
+            }
+          ],
+          "displayMoves": [
+            {
+              "side": "defender",
+              "uci": "e8g8",
+              "extra": true
+            }
+          ]
+        },
+        "proofNodes": 2099,
+        "proofMs": 4013
+      },
+      {
+        "id": "mined-cacd5fefdda01fb3d5bb82c3",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameId": "equal-16_e-d_w",
+        "ply": 65,
+        "origin": "recorded",
+        "continuation": null,
+        "relevance": "exclusive",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [
+          "knight.level3-nad@1"
+        ],
+        "variantInvolved": [
+          "knight.level3-nad@1"
+        ],
+        "variantStationary": [],
+        "certificateReplay": {
+          "moves": 3,
+          "leaves": 5,
+          "nodes": 8
+        },
+        "displayLine": [
+          "g4e3",
+          "d2e3",
+          "g5g3",
+          "f1g2",
+          "g3g2"
+        ],
+        "pegasusUse": {
+          "solverSquares": [
+            "g4"
+          ],
+          "defenderSquares": [
+            "a5",
+            "h3"
+          ],
+          "certificateMoves": [
+            {
+              "side": "solver",
+              "uci": "g4e3",
+              "extra": false
+            },
+            {
+              "side": "defender",
+              "uci": "h3f3",
+              "extra": true
+            },
+            {
+              "side": "defender",
+              "uci": "h3f4",
+              "extra": false
+            },
+            {
+              "side": "defender",
+              "uci": "h3f5",
+              "extra": true
+            }
+          ],
+          "displayMoves": [
+            {
+              "side": "solver",
+              "uci": "g4e3",
+              "extra": false
+            }
+          ]
+        },
+        "proofNodes": 160880,
+        "proofMs": 221236
+      },
+      {
+        "id": "mined-86c4465bcafcffec199ca73c",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameId": "mixed-8-20_fianchetto_w",
+        "ply": 59,
+        "origin": "pv",
+        "continuation": {
+          "kind": "engine-principal-variation",
+          "parentCandidateId": "20959b82ec58f9913fea1717659f659a55fc6b0498a97c43f5157223a8967b41",
+          "sourcePly": 57,
+          "pvPrefix": [
+            "g4f2",
+            "f4e3"
+          ]
+        },
+        "relevance": "exclusive",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [
+          "knight.level3-nad@1"
+        ],
+        "variantInvolved": [
+          "knight.level3-nad@1"
+        ],
+        "variantStationary": [],
+        "certificateReplay": {
+          "moves": 3,
+          "leaves": 1,
+          "nodes": 3
+        },
+        "displayLine": [
+          "f2g4",
+          "e3f4",
+          "d1f1",
+          "f4g5",
+          "h7h6"
+        ],
+        "pegasusUse": {
+          "solverSquares": [
+            "f2"
+          ],
+          "defenderSquares": [
+            "b3"
+          ],
+          "certificateMoves": [
+            {
+              "side": "solver",
+              "uci": "f2g4",
+              "extra": false
+            }
+          ],
+          "displayMoves": [
+            {
+              "side": "solver",
+              "uci": "f2g4",
+              "extra": false
+            }
+          ]
+        },
+        "proofNodes": 18545,
+        "proofMs": 61558
+      },
+      {
+        "id": "mined-9bac046a4fc6b0f2f9f41193",
+        "goal": {
+          "type": "mate",
+          "moves": 4
+        },
+        "gameId": "equal-12_d-e_w",
+        "ply": 93,
+        "origin": "pv",
+        "continuation": {
+          "kind": "engine-principal-variation",
+          "parentCandidateId": "f8bf28dca2b4410fba29d88eb38593dbcfce79e8813d12eba1c612f4e876cd7f",
+          "sourcePly": 92,
+          "pvPrefix": [
+            "g1h1"
+          ]
+        },
+        "relevance": "exclusive",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [
+          "knight.level3-nad@1"
+        ],
+        "variantInvolved": [
+          "knight.level3-nad@1"
+        ],
+        "variantStationary": [],
+        "certificateReplay": {
+          "moves": 4,
+          "leaves": 3,
+          "nodes": 7
+        },
+        "displayLine": [
+          "e4g4",
+          "h1g1",
+          "c4c3",
+          "g1f1",
+          "c3c2",
+          "f1e1",
+          "c2c1q"
+        ],
+        "pegasusUse": {
+          "solverSquares": [
+            "e4"
+          ],
+          "defenderSquares": [],
+          "certificateMoves": [
+            {
+              "side": "solver",
+              "uci": "e4g4",
+              "extra": true
+            }
+          ],
+          "displayMoves": [
+            {
+              "side": "solver",
+              "uci": "e4g4",
+              "extra": true
+            }
+          ]
+        },
+        "proofNodes": 762770,
+        "proofMs": 1739104
+      },
+      {
+        "id": "mined-e3043fcc1787f4e6dd7e0fbe",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameId": "mixed-4-20_d-e_w",
+        "ply": 73,
+        "origin": "recorded",
+        "continuation": null,
+        "relevance": "ordinary",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [],
+        "variantInvolved": [],
+        "variantStationary": [],
+        "certificateReplay": {
+          "moves": 2,
+          "leaves": 2,
+          "nodes": 3
+        },
+        "displayLine": [
+          "e2b2",
+          "b1a1",
+          "e8e1"
+        ],
+        "pegasusUse": {
+          "solverSquares": [
+            "f5"
+          ],
+          "defenderSquares": [],
+          "certificateMoves": [],
+          "displayMoves": []
+        },
+        "proofNodes": 2394,
+        "proofMs": 4562
+      },
+      {
+        "id": "mined-f41b56c4e995df36d28c77a8",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameId": "mixed-8-20_open-c_b",
+        "ply": 72,
+        "origin": "pv",
+        "continuation": {
+          "kind": "engine-principal-variation",
+          "parentCandidateId": "13d12c1b51c3cd77f4b16860b177a344e4016541bfb7500425c84ca766b96ffb",
+          "sourcePly": 64,
+          "pvPrefix": [
+            "f1f4",
+            "c7d5",
+            "e4e6",
+            "g7f7",
+            "c4d5",
+            "f8h8",
+            "f4g4",
+            "b8g8"
+          ]
+        },
+        "relevance": "exclusive",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [],
+        "variantInvolved": [
+          "knight.level3-nad@1"
+        ],
+        "variantStationary": [
+          "knight.level3-nad@1"
+        ],
+        "certificateReplay": {
+          "moves": 3,
+          "leaves": 28,
+          "nodes": 35
+        },
+        "displayLine": [
+          "g4g8",
+          "h8g8",
+          "h5h7",
+          "g8g7",
+          "h7g7"
+        ],
+        "pegasusUse": {
+          "solverSquares": [
+            "e6"
+          ],
+          "defenderSquares": [],
+          "certificateMoves": [],
+          "displayMoves": []
+        },
+        "proofNodes": 60778,
+        "proofMs": 145794
+      },
+      {
+        "id": "mined-ba90708b7b83ae838dde9d18",
+        "goal": {
+          "type": "mate",
+          "moves": 3
+        },
+        "gameId": "equal-4_open-e_w",
+        "ply": 51,
+        "origin": "pv",
+        "continuation": {
+          "kind": "engine-principal-variation",
+          "parentCandidateId": "4773fa1e3fbe96b464bc7dac858b50658f7bc7a3be274afec41a4540321bc1dc",
+          "sourcePly": 45,
+          "pvPrefix": [
+            "g4e2",
+            "g1h2",
+            "f8f6",
+            "b6e3",
+            "h4g3",
+            "f2g3"
+          ]
+        },
+        "relevance": "exclusive",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [
+          "knight.level3-nad@1"
+        ],
+        "variantInvolved": [
+          "knight.level3-nad@1"
+        ],
+        "variantStationary": [],
+        "certificateReplay": {
+          "moves": 3,
+          "leaves": 4,
+          "nodes": 7
+        },
+        "displayLine": [
+          "e2g4",
+          "h2h3",
+          "g4e3",
+          "g3g4",
+          "f6h6"
+        ],
+        "pegasusUse": {
+          "solverSquares": [
+            "e2"
+          ],
+          "defenderSquares": [
+            "d2"
+          ],
+          "certificateMoves": [
+            {
+              "side": "solver",
+              "uci": "e2g4",
+              "extra": true
+            },
+            {
+              "side": "solver",
+              "uci": "g4e3",
+              "extra": false
+            }
+          ],
+          "displayMoves": [
+            {
+              "side": "solver",
+              "uci": "e2g4",
+              "extra": true
+            },
+            {
+              "side": "solver",
+              "uci": "g4e3",
+              "extra": false
+            }
+          ]
+        },
+        "proofNodes": 108949,
+        "proofMs": 177987
+      },
+      {
+        "id": "mined-4af4e0c18769aa0a98b8949d",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameId": "equal-16_e-d_w",
+        "ply": 67,
+        "origin": "pv",
+        "continuation": {
+          "kind": "engine-principal-variation",
+          "parentCandidateId": "171e7b3ec3646b96aa4c74df7f14588e4bec49ad001bd859b001429ecb1eded9",
+          "sourcePly": 66,
+          "pvPrefix": [
+            "d2e3"
+          ]
+        },
+        "relevance": "ordinary",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [],
+        "variantInvolved": [],
+        "variantStationary": [],
+        "certificateReplay": {
+          "moves": 2,
+          "leaves": 1,
+          "nodes": 2
+        },
+        "displayLine": [
+          "g5g3",
+          "f1g2",
+          "g3g2"
+        ],
+        "pegasusUse": {
+          "solverSquares": [],
+          "defenderSquares": [
+            "a5",
+            "h3"
+          ],
+          "certificateMoves": [],
+          "displayMoves": []
+        },
+        "proofNodes": 2376,
+        "proofMs": 3459
+      },
+      {
+        "id": "mined-d99c370091f6cdd5442be2f0",
+        "goal": {
+          "type": "mate",
+          "moves": 2
+        },
+        "gameId": "equal-8_open-c_w",
+        "ply": 78,
+        "origin": "pv",
+        "continuation": {
+          "kind": "engine-principal-variation",
+          "parentCandidateId": "f8edf80bce8a66e8194544a62f8d5cf6112356c3e5fff0e0be4bac069385b417",
+          "sourcePly": 77,
+          "pvPrefix": [
+            "f8f7"
+          ]
+        },
+        "relevance": "exclusive",
+        "rootDesigns": [
+          "knight.level3-nad@1"
+        ],
+        "variantMoved": [],
+        "variantInvolved": [
+          "knight.level3-nad@1"
+        ],
+        "variantStationary": [
+          "knight.level3-nad@1"
+        ],
+        "certificateReplay": {
+          "moves": 2,
+          "leaves": 1,
+          "nodes": 2
+        },
+        "displayLine": [
+          "c3a5",
+          "c7b7",
+          "g7f7"
+        ],
+        "pegasusUse": {
+          "solverSquares": [
+            "e4"
+          ],
+          "defenderSquares": [],
+          "certificateMoves": [],
+          "displayMoves": []
+        },
+        "proofNodes": 2328,
+        "proofMs": 3962
+      }
+    ]
+  },
+  "overlap": {
+    "archives": [
+      {
+        "archive": "experiments/puzzles/results/pegasus-mining-001.puzzles.json",
+        "sha256LF": "6aed315951c557b19479c27e67a23c127121447cfbd621e815dd525d5c8b576a",
+        "oldCount": 3,
+        "exactIds": [
+          "mined-011114d20d989d4e90dd468f",
+          "mined-bdb09ee239b4a6ff5209d9f7"
+        ],
+        "exactHistoryRoots": [
+          "mined-3c43c2512699a99cb7a5de46",
+          "mined-011114d20d989d4e90dd468f",
+          "mined-bdb09ee239b4a6ff5209d9f7"
+        ]
+      },
+      {
+        "archive": "experiments/puzzles/results/pegasus-node-only-001.puzzles.json",
+        "sha256LF": "3c89660b1fa37e72f71c6cbee32332c88f9d987a18a1ff0101c01fc5e5c2990e",
+        "oldCount": 0,
+        "exactIds": [],
+        "exactHistoryRoots": []
+      },
+      {
+        "archive": "experiments/puzzles/results/pegasus-short-pv-001.puzzles.json",
+        "sha256LF": "435bf96c6bc99bee52fd29ff1d76ff010dba9fcadeb229297c0ccee09b5c422c",
+        "oldCount": 23,
+        "exactIds": [
+          "mined-2325f2f5698e61f80205a1b6",
+          "mined-011114d20d989d4e90dd468f",
+          "mined-bdb09ee239b4a6ff5209d9f7",
+          "mined-fddda05733efdbc267f81e1d",
+          "mined-ddd39778cdc19ad403e34396"
+        ],
+        "exactHistoryRoots": [
+          "mined-3c43c2512699a99cb7a5de46",
+          "mined-2325f2f5698e61f80205a1b6",
+          "mined-011114d20d989d4e90dd468f",
+          "mined-bdb09ee239b4a6ff5209d9f7",
+          "mined-fddda05733efdbc267f81e1d",
+          "mined-ddd39778cdc19ad403e34396"
+        ]
+      },
+      {
+        "archive": "experiments/puzzles/results/pegasus-mate-three-node-only-001.puzzles.json",
+        "sha256LF": "b5dddbb5f8a310575c6da5a632ecefeddea39582941b164e17ccbab8dbdd21b4",
+        "oldCount": 4,
+        "exactIds": [
+          "mined-3d2a1aa458d89577b6bef5de",
+          "mined-86c4465bcafcffec199ca73c"
+        ],
+        "exactHistoryRoots": [
+          "mined-3d2a1aa458d89577b6bef5de",
+          "mined-86c4465bcafcffec199ca73c"
+        ]
+      },
+      {
+        "archive": "experiments/puzzles/results/pegasus-mate-three-001.puzzles.json",
+        "sha256LF": "3b2b305fdee652a848cf6835f7d4d4ae7e4fbda74d604ef4a37351f348bd9505",
+        "oldCount": 2,
+        "exactIds": [
+          "mined-3d2a1aa458d89577b6bef5de",
+          "mined-86c4465bcafcffec199ca73c"
+        ],
+        "exactHistoryRoots": [
+          "mined-3d2a1aa458d89577b6bef5de",
+          "mined-86c4465bcafcffec199ca73c"
+        ]
+      }
+    ],
+    "unionExactIds": [
+      "mined-2325f2f5698e61f80205a1b6",
+      "mined-011114d20d989d4e90dd468f",
+      "mined-bdb09ee239b4a6ff5209d9f7",
+      "mined-3d2a1aa458d89577b6bef5de",
+      "mined-fddda05733efdbc267f81e1d",
+      "mined-ddd39778cdc19ad403e34396",
+      "mined-86c4465bcafcffec199ca73c"
+    ],
+    "unionExactHistoryRoots": [
+      "mined-3c43c2512699a99cb7a5de46",
+      "mined-2325f2f5698e61f80205a1b6",
+      "mined-011114d20d989d4e90dd468f",
+      "mined-bdb09ee239b4a6ff5209d9f7",
+      "mined-3d2a1aa458d89577b6bef5de",
+      "mined-fddda05733efdbc267f81e1d",
+      "mined-ddd39778cdc19ad403e34396",
+      "mined-86c4465bcafcffec199ca73c"
+    ],
+    "interpretation": "An exported root may recur with a different ID after a verifier-policy change. Pack overlap does not prove the human personally attempted that root."
+  },
+  "reportedProgress": {
+    "recordedExamined": 4468,
+    "recordedQuota": 4468,
+    "pvExamined": 72,
+    "pvNominations": 224,
+    "bankRecorded": 27,
+    "bankContinuation": 11,
+    "exported": 33,
+    "target": 1000,
+    "mainProofVisits": 73969580,
+    "mainProofSeconds": 159715.93,
+    "goals": {
+      "mate / 2 moves": 19,
+      "mate / 3 moves": 18,
+      "mate / 4 moves": 1
+    },
+    "decisions": {
+      "no-tactical-screen": 4251,
+      "no-unique-full-length-line": 27,
+      "too-short": 39,
+      "proof-node-limit": 60,
+      "verified": 38,
+      "ambiguous-opening": 56,
+      "duplicate-position": 65,
+      "unknown-variant-relevance": 4
+    },
+    "statusLineAtExport": "Paused; mode: pv.",
+    "scope": "Counters transcribed and internally cross-checked from the supplied Markdown snapshot. Full bank/rejection histories, current running state and elapsed wall time are not independently reproduced."
+  },
+  "packSelection": {
+    "requestedVariantShare": 70,
+    "actualVariantShare": 69.6969696969697,
+    "selected": {
+      "exclusive": 23,
+      "ordinary": 10
+    },
+    "available": {
+      "exclusive": 23,
+      "ordinary": 11
+    },
+    "target": 1000,
+    "experiment": "frozen-roots-and-bounded-pv",
+    "familyCap": 1
+  }
+}

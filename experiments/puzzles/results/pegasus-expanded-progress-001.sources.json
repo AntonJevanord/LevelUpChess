@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-pegasus-expanded-progress-sources-001",
+  "receivedOn": "2026-12-07",
+  "scope": "Point-in-time exports from a still-running user study, plus a completed practice log for the exported pack. Exact source bytes retained. Mining owner, nominations and candidate journal were not supplied for this snapshot.",
+  "sources": [
+    {
+      "role": "practice.json",
+      "file": "pegasus-expanded-progress-001.practice.json.gz",
+      "pointer": "sediment://file_000000009538820aab3d1cba10333f1c",
+      "compression": "gzip",
+      "rawBytes": 171490,
+      "rawSha256": "289bc04d8b5e861d483169799fd9d67c759e33ed001888e4cc3afae74160a674",
+      "archiveBytes": 12990,
+      "archiveSha256": "d9f7c28ed32a3d8fce70a0013f985d65b6206eadcfec71dc06913a6f812e8ef6"
+    },
+    {
+      "role": "puzzles.json",
+      "file": "pegasus-expanded-progress-001.puzzles.json",
+      "pointer": "sediment://file_000000006c60820aa3c89ddd9bdb1bbb",
+      "compression": "none",
+      "rawBytes": 347427,
+      "rawSha256": "5f506a574c952a952baf335a1b54e0ead8198c79739221f46d8fc42b48bfa208",
+      "archiveBytes": 347427,
+      "archiveSha256": "5f506a574c952a952baf335a1b54e0ead8198c79739221f46d8fc42b48bfa208"
+    },
+    {
+      "role": "mining-report.md",
+      "file": "pegasus-expanded-progress-001.mining-report.md",
+      "pointer": "sediment://file_00000000cc20820aafe556c81b183ebd",
+      "compression": "none",
+      "rawBytes": 1620,
+      "rawSha256": "5d863966d302a7107ce7167abc14638d10018941344806d3fea69fe29cdb395d",
+      "archiveBytes": 1620,
+      "archiveSha256": "5d863966d302a7107ce7167abc14638d10018941344806d3fea69fe29cdb395d"
+    }
+  ],
+  "limitations": [
+    "Only the 33 exported puzzles can be replayed from these inputs; the 38-bank and rejection totals come from the supplied Markdown.",
+    "No new uniqueness or ordinary-movement relevance searches are run for this review.",
+    "A first recorded attempt is not evidence that the human has never seen the position or a related tactic."
+  ]
+}
