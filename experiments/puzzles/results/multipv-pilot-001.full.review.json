@@ -1,0 +1,1105 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-multipv-full-review-001",
+  "reviewedOn": "2026-12-08",
+  "manifestSha256LF": "fcaa68d3f9db5fe2fbf87013cf0c474b251ef5d37e270ce6b82f256bcfdb6da6",
+  "implementationSha256LF": "c5a4abbcd9517d298147e33e405425e36267f9c2e264f4abec4b9b062b1d62ea",
+  "ownerHash": "ea208d2ea7232549bf9752f05b5fc4075934309fe4e35eeebd1b2d7666698c8f",
+  "runId": "1fb5f124-f51d-4dea-8562-6ce335f3d7b0",
+  "settings": {
+    "maxGames": 24,
+    "maxPositions": 24,
+    "nodes": 80000
+  },
+  "engineOptions": {
+    "skill": 20,
+    "threads": 1,
+    "hashMb": 32,
+    "timeoutMs": 60000
+  },
+  "declaredEngineMatchesBundledExecutable": true,
+  "implementationReceiptsMatch": true,
+  "sourceProfileMatchesTrustedPlayableProfile": true,
+  "positions": [
+    {
+      "id": "4e069ebe8d49efa5c7860470b688b141c164886cae76b4ac596c99d59b608ecc",
+      "gameId": "equal-12_open-e_w",
+      "ply": 101,
+      "rootReplayed": true,
+      "nativeVariationsLegal": true
+    },
+    {
+      "id": "18fbbf1ec1465ae683f8af60575640c5f2efffe42601c0de1e44d70bfce3d236",
+      "gameId": "equal-16_open-e_w",
+      "ply": 18,
+      "rootReplayed": true,
+      "nativeVariationsLegal": true
+    },
+    {
+      "id": "573d723889f668970e2030074138ee645554a0f954692927bffe45880f04cbee",
+      "gameId": "equal-20_fianchetto_w",
+      "ply": 49,
+      "rootReplayed": true,
+      "nativeVariationsLegal": true
+    },
+    {
+      "id": "8355cb937beb6066229a903fbe4b4ca92e35cc3814f7b4ced0cbf4b7aaea3d21",
+      "gameId": "equal-4_d-e_w",
+      "ply": 34,
+      "rootReplayed": true,
+      "nativeVariationsLegal": true
+    },
+    {
+      "id": "e687a8ac1209b0427351e658d1ec483fbab380a875b733f58d874d7041c48c0c",
+      "gameId": "equal-8_open-c_w",
+      "ply": 43,
+      "rootReplayed": true,
+      "nativeVariationsLegal": true
+    },
+    {
+      "id": "dd63aa2bfadea61557b3d540e63123731c8cfc0b9720693e3e430503a5c92640",
+      "gameId": "mixed-12-20_d-e_b",
+      "ply": 14,
+      "rootReplayed": true,
+      "nativeVariationsLegal": true
+    },
+    {
+      "id": "75088e8ff6e1e6aaa02032dfc32d78d3bd6c543d5efd47039dcfb1490b6b957c",
+      "gameId": "mixed-16-20_fianchetto_w",
+      "ply": 19,
+      "rootReplayed": true,
+      "nativeVariationsLegal": true
+    },
+    {
+      "id": "6f1461e23c228bb81f08d41df5146297425a555c6e29d7f3cf4bb4f97853eaaf",
+      "gameId": "mixed-4-20_d-e_b",
+      "ply": 33,
+      "rootReplayed": true,
+      "nativeVariationsLegal": true
+    },
+    {
+      "id": "073e59e533ac5acb480473c558f1d637498fa1cacd3572b55c04216e881e03cf",
+      "gameId": "mixed-8-20_fianchetto_w",
+      "ply": 32,
+      "rootReplayed": true,
+      "nativeVariationsLegal": true
+    },
+    {
+      "id": "2abe9e13b4a2db9259ad307a2b19a93e1d0d28636c83aca316779e9a2d84225b",
+      "gameId": "equal-12_open-d_w",
+      "ply": 57,
+      "rootReplayed": true,
+      "nativeVariationsLegal": true
+    },
+    {
+      "id": "82a33f65553177e4c66200178f2b0310a52aae3a798d59fc202a6f0f529fc9e9",
+      "gameId": "equal-16_open-d_w",
+      "ply": 30,
+      "rootReplayed": true,
+      "nativeVariationsLegal": true
+    },
+    {
+      "id": "212c96c1244a275dd5b94ae587bd69224f21cb16d3fbf7d5aee3660004dd9e9c",
+      "gameId": "equal-20_d-e_w",
+      "ply": 46,
+      "rootReplayed": true,
+      "nativeVariationsLegal": true
+    },
+    {
+      "id": "bf109d122a7fca99446338f4a331a464e66ac2dcc2fea3edaf0bb305917cc1b1",
+      "gameId": "equal-4_open-e_w",
+      "ply": 28,
+      "rootReplayed": true,
+      "nativeVariationsLegal": true
+    },
+    {
+      "id": "fe41c61cdaa7557bfe68c4505568c94750dd9b9a2c0b8afcd67601b68b2712aa",
+      "gameId": "equal-8_e-d_w",
+      "ply": 32,
+      "rootReplayed": true,
+      "nativeVariationsLegal": true
+    },
+    {
+      "id": "0f0b8c3e54ebe519672cdc54e63948322609f8ad5d63ace6767451a50d29053b",
+      "gameId": "mixed-12-20_start_b",
+      "ply": 13,
+      "rootReplayed": true,
+      "nativeVariationsLegal": true
+    },
+    {
+      "id": "aba6dd9bfd160d9ada1ff6f6d64e0d9ae4e691112ce3adfb2779939936f402e2",
+      "gameId": "mixed-16-20_e-d_w",
+      "ply": 45,
+      "rootReplayed": true,
+      "nativeVariationsLegal": true
+    },
+    {
+      "id": "88b6a294f382cb2ccade1a38f784fe3cb39718604b7bc4420f48a208e351d751",
+      "gameId": "mixed-4-20_start_w",
+      "ply": 18,
+      "rootReplayed": true,
+      "nativeVariationsLegal": true
+    },
+    {
+      "id": "3a128ff6d359315fbfd0bc75c8d6b5d948e1d532ba1102cdfed9e5212505c51d",
+      "gameId": "mixed-8-20_d-e_w",
+      "ply": 25,
+      "rootReplayed": true,
+      "nativeVariationsLegal": true
+    },
+    {
+      "id": "a58fd4f5401067cd91b7e19617dba2f08ba6a3dce85951a8f4e431f3ecfc6cd3",
+      "gameId": "equal-12_e-d_w",
+      "ply": 77,
+      "rootReplayed": true,
+      "nativeVariationsLegal": true
+    },
+    {
+      "id": "0a25f093d81f42c84656e5e5d9a74f77fa5464e04d832224b693d21bc55d5af2",
+      "gameId": "equal-16_open-c_w",
+      "ply": 59,
+      "rootReplayed": true,
+      "nativeVariationsLegal": true
+    },
+    {
+      "id": "418d6e6d248612c8f83333500ef78242fff182aedf3d904c245c011e247ebb6c",
+      "gameId": "equal-20_open-c_w",
+      "ply": 14,
+      "rootReplayed": true,
+      "nativeVariationsLegal": true
+    },
+    {
+      "id": "0ca7e764eb1f953a88f2724d8467a5ae83213f0d12d1baaba72c0651ad4f3821",
+      "gameId": "equal-4_quiet-e_w",
+      "ply": 34,
+      "rootReplayed": true,
+      "nativeVariationsLegal": true
+    },
+    {
+      "id": "4ad522dd998fe3655187b9e3d148ead9129e5ed6a65f815fe9807d61b567aca8",
+      "gameId": "equal-8_fianchetto_w",
+      "ply": 37,
+      "rootReplayed": true,
+      "nativeVariationsLegal": true
+    },
+    {
+      "id": "a4a796216dff9b9b0b50a68d23a3f5f5152fcde359e07ebef3a4745b5c20ef46",
+      "gameId": "mixed-12-20_open-d_b",
+      "ply": 48,
+      "rootReplayed": true,
+      "nativeVariationsLegal": true
+    }
+  ],
+  "historyPlies": 906,
+  "legalNativePVPlies": 903,
+  "retainedSourceJournalMatchesDeclaredReceipt": true,
+  "embeddedRecordsValidated": 48,
+  "markdownAndJsonReproduced": true,
+  "nominations": [
+    {
+      "positionId": "18fbbf1ec1465ae683f8af60575640c5f2efffe42601c0de1e44d70bfce3d236",
+      "gameId": "equal-16_open-e_w",
+      "ply": 18,
+      "solverColor": "w",
+      "bestMove": "f5h6",
+      "bestSAN": "Fh6",
+      "bestScore": {
+        "type": "cp",
+        "value": 228
+      },
+      "secondMove": "f5h4",
+      "secondSAN": "Fh4",
+      "secondScore": {
+        "type": "cp",
+        "value": 61
+      },
+      "completedDepthGap": {
+        "status": "exact-cp",
+        "cp": 167
+      },
+      "bestmove": "f5h6",
+      "sourceContext": {
+        "rootInCheck": false,
+        "afterRecordedCapture": false,
+        "previousMove": "g7g6",
+        "previousCaptureSquare": null,
+        "legalRecaptures": [],
+        "legalMoves": 59,
+        "contextOnly": "Check, capture and recapture annotations are not evidence of a tactic or grounds for automatic rejection."
+      },
+      "fenAfterSecondMove": "r1bqk2r/1p1p3p/1fpbfpp1/p7/P2pP2F/1F1B4/1PPB1PPP/R2QK2R[] b KQkq - 1 10",
+      "actualRecordedMove": "f5h6",
+      "actualRecordedSAN": "Fh6",
+      "newerIncompleteDepth": true,
+      "latestDepthLines": [
+        {
+          "raw": "info depth 11 seldepth 18 multipv 1 score cp 130 nodes 80053 nps 326746 tbhits 0 time 245 pv f5h6 h8g8 d1f3 g8f8 e1g1 d6b4 d2b4 a5b4 c2c4 b4c3 b2c3 d4c3 a4a5",
+          "depth": 11,
+          "seldepth": 18,
+          "multipv": 1,
+          "nodes": 80053,
+          "nps": 326746,
+          "time": 245,
+          "score": {
+            "type": "cp",
+            "value": 130
+          },
+          "pv": [
+            "f5h6",
+            "h8g8",
+            "d1f3",
+            "g8f8",
+            "e1g1",
+            "d6b4",
+            "d2b4",
+            "a5b4",
+            "c2c4",
+            "b4c3",
+            "b2c3",
+            "d4c3",
+            "a4a5"
+          ]
+        },
+        {
+          "raw": "info depth 11 seldepth 13 multipv 2 score cp 30 nodes 80053 nps 326746 tbhits 0 time 245 pv f5h4 h8f8",
+          "depth": 11,
+          "seldepth": 13,
+          "multipv": 2,
+          "nodes": 80053,
+          "nps": 326746,
+          "time": 245,
+          "score": {
+            "type": "cp",
+            "value": 30
+          },
+          "pv": [
+            "f5h4",
+            "h8f8"
+          ]
+        }
+      ],
+      "interpretation": "missed-improvement; not a demonstrated opponent advantage"
+    },
+    {
+      "positionId": "a58fd4f5401067cd91b7e19617dba2f08ba6a3dce85951a8f4e431f3ecfc6cd3",
+      "gameId": "equal-12_e-d_w",
+      "ply": 77,
+      "solverColor": "b",
+      "bestMove": "h7g8",
+      "bestSAN": "Kxg8",
+      "bestScore": {
+        "type": "cp",
+        "value": -415
+      },
+      "secondMove": "e5c6",
+      "secondSAN": "Fc6",
+      "secondScore": {
+        "type": "cp",
+        "value": -1261
+      },
+      "completedDepthGap": {
+        "status": "exact-cp",
+        "cp": 846
+      },
+      "bestmove": "h7g8",
+      "sourceContext": {
+        "rootInCheck": false,
+        "afterRecordedCapture": true,
+        "previousMove": "b8g8",
+        "previousCaptureSquare": "g8",
+        "legalRecaptures": [
+          "h7g8"
+        ],
+        "legalMoves": 18,
+        "contextOnly": "Check, capture and recapture annotations are not evidence of a tactic or grounds for automatic rejection."
+      },
+      "fenAfterSecondMove": "6R1/6pk/2f5/8/P2p2pP/3P2P1/1PPBB3/2K5[] w - - 1 40",
+      "actualRecordedMove": "h7g8",
+      "actualRecordedSAN": "Kxg8",
+      "newerIncompleteDepth": true,
+      "latestDepthLines": [
+        {
+          "raw": "info depth 11 seldepth 15 multipv 1 score cp -561 nodes 80089 nps 471111 tbhits 0 time 170 pv h7g8 b2b4 g7g6 a4a5 g8f7 b4b5 e5g3 e2g4 g3e5 g4e2 e5c5",
+          "depth": 11,
+          "seldepth": 15,
+          "multipv": 1,
+          "nodes": 80089,
+          "nps": 471111,
+          "time": 170,
+          "score": {
+            "type": "cp",
+            "value": -561
+          },
+          "pv": [
+            "h7g8",
+            "b2b4",
+            "g7g6",
+            "a4a5",
+            "g8f7",
+            "b4b5",
+            "e5g3",
+            "e2g4",
+            "g3e5",
+            "g4e2",
+            "e5c5"
+          ]
+        },
+        {
+          "raw": "info depth 11 seldepth 15 multipv 2 score cp -1293 nodes 80089 nps 471111 tbhits 0 time 170 pv e5c6 g8f8",
+          "depth": 11,
+          "seldepth": 15,
+          "multipv": 2,
+          "nodes": 80089,
+          "nps": 471111,
+          "time": 170,
+          "score": {
+            "type": "cp",
+            "value": -1293
+          },
+          "pv": [
+            "e5c6",
+            "g8f8"
+          ]
+        }
+      ],
+      "interpretation": "already-worse-root; inspect defensive resources rather than automatically discarding"
+    }
+  ],
+  "defensiveResearch": {
+    "sourcePositionId": "a58fd4f5401067cd91b7e19617dba2f08ba6a3dce85951a8f4e431f3ecfc6cd3",
+    "playedMove": "e5c6",
+    "original": {
+      "goal": "avoid-immediate-capture-of-tracked-rook",
+      "fen": "6R1/6pk/2f5/8/P2p2pP/3P2P1/1PPBB3/2K5[] w - - 1 40",
+      "square": "g8",
+      "legalSolverMoves": 28,
+      "safeMoves": [
+        "g8f8"
+      ],
+      "branches": [
+        {
+          "move": "b2b3",
+          "san": "b3",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "c2c3",
+          "san": "c3",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "a4a5",
+          "san": "a5",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "h4h5",
+          "san": "h5",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "b2b4",
+          "san": "b4",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "c2c4",
+          "san": "c4",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "d2e1",
+          "san": "Be1",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "d2c3",
+          "san": "Bc3",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "d2e3",
+          "san": "Be3",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "d2b4",
+          "san": "Bb4",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "d2f4",
+          "san": "Bf4",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "d2a5",
+          "san": "Ba5",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "d2g5",
+          "san": "Bg5",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "d2h6",
+          "san": "Bh6",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "e2d1",
+          "san": "Bd1",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "e2f1",
+          "san": "Bf1",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "e2f3",
+          "san": "Bf3",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "e2g4",
+          "san": "Bxg4",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "g8g7",
+          "san": "Rxg7+",
+          "trackedSquare": "g7",
+          "captures": [
+            {
+              "move": "h7g7",
+              "san": "Kxg7"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "g8a8",
+          "san": "Ra8",
+          "trackedSquare": "a8",
+          "captures": [
+            {
+              "move": "c6a8",
+              "san": "Fxa8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "g8b8",
+          "san": "Rb8",
+          "trackedSquare": "b8",
+          "captures": [
+            {
+              "move": "c6b8",
+              "san": "Fxb8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "g8c8",
+          "san": "Rc8",
+          "trackedSquare": "c8",
+          "captures": [
+            {
+              "move": "c6c8",
+              "san": "Fxc8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "g8d8",
+          "san": "Rd8",
+          "trackedSquare": "d8",
+          "captures": [
+            {
+              "move": "c6d8",
+              "san": "Fxd8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "g8e8",
+          "san": "Re8",
+          "trackedSquare": "e8",
+          "captures": [
+            {
+              "move": "c6e8",
+              "san": "Fxe8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "g8f8",
+          "san": "Rf8",
+          "trackedSquare": "f8",
+          "captures": [],
+          "safeFromImmediateCapture": true,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "g8h8",
+          "san": "Rh8+",
+          "trackedSquare": "h8",
+          "captures": [
+            {
+              "move": "h7h8",
+              "san": "Kxh8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "c1b1",
+          "san": "Kb1",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "c1d1",
+          "san": "Kd1",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        }
+      ],
+      "scope": "All legal solver moves and immediate legal capture replies enumerated. No deeper survival, optimal evaluation or material-gain theorem."
+    },
+    "ordinary": {
+      "goal": "avoid-immediate-capture-of-tracked-rook",
+      "fen": "6R1/6pk/2f5/8/P2p2pP/3P2P1/1PPBB3/2K5[] w - - 1 40",
+      "square": "g8",
+      "legalSolverMoves": 28,
+      "safeMoves": [
+        "g8a8",
+        "g8c8",
+        "g8e8",
+        "g8f8"
+      ],
+      "branches": [
+        {
+          "move": "b2b3",
+          "san": "b3",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "c2c3",
+          "san": "c3",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "a4a5",
+          "san": "a5",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "h4h5",
+          "san": "h5",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "b2b4",
+          "san": "b4",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "c2c4",
+          "san": "c4",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "d2e1",
+          "san": "Be1",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "d2c3",
+          "san": "Bc3",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "d2e3",
+          "san": "Be3",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "d2b4",
+          "san": "Bb4",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "d2f4",
+          "san": "Bf4",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "d2a5",
+          "san": "Ba5",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "d2g5",
+          "san": "Bg5",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "d2h6",
+          "san": "Bh6",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "e2d1",
+          "san": "Bd1",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "e2f1",
+          "san": "Bf1",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "e2f3",
+          "san": "Bf3",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "e2g4",
+          "san": "Bxg4",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "g8g7",
+          "san": "Rxg7+",
+          "trackedSquare": "g7",
+          "captures": [
+            {
+              "move": "h7g7",
+              "san": "Kxg7"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "g8a8",
+          "san": "Ra8",
+          "trackedSquare": "a8",
+          "captures": [],
+          "safeFromImmediateCapture": true,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "g8b8",
+          "san": "Rb8",
+          "trackedSquare": "b8",
+          "captures": [
+            {
+              "move": "c6b8",
+              "san": "Fxb8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "g8c8",
+          "san": "Rc8",
+          "trackedSquare": "c8",
+          "captures": [],
+          "safeFromImmediateCapture": true,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "g8d8",
+          "san": "Rd8",
+          "trackedSquare": "d8",
+          "captures": [
+            {
+              "move": "c6d8",
+              "san": "Fxd8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "g8e8",
+          "san": "Re8",
+          "trackedSquare": "e8",
+          "captures": [],
+          "safeFromImmediateCapture": true,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "g8f8",
+          "san": "Rf8",
+          "trackedSquare": "f8",
+          "captures": [],
+          "safeFromImmediateCapture": true,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "g8h8",
+          "san": "Rh8+",
+          "trackedSquare": "h8",
+          "captures": [
+            {
+              "move": "h7h8",
+              "san": "Kxh8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "c1b1",
+          "san": "Kb1",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        },
+        {
+          "move": "c1d1",
+          "san": "Kd1",
+          "trackedSquare": "g8",
+          "captures": [
+            {
+              "move": "h7g8",
+              "san": "Kxg8"
+            }
+          ],
+          "safeFromImmediateCapture": false,
+          "outcomeAfterSolverMove": null
+        }
+      ],
+      "scope": "All legal solver moves and immediate legal capture replies enumerated. No deeper survival, optimal evaluation or material-gain theorem."
+    },
+    "conclusion": "Enemy Pegasus controls make the defensive answer unique (one versus four saving moves). The goal itself survives demotion, so goal dependency differs from uniqueness dependency.",
+    "integration": "Research only. The puzzle viewer/miner currently exports mate/material goals; this PGN is an ordinary analysis position, not an accepted puzzle pack."
+  },
+  "scope": "Owned metadata/embedded result hashes and native transcripts validated; trusted source prefixes/PVs legally replayed. No source collector/runtime revalidation, new native searches, or deeper mate/material proofs."
+}

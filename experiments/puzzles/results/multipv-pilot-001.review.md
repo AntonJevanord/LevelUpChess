@@ -2,9 +2,13 @@
 
 Reviewed 8 December 2026. The [exact uploaded report](multipv-pilot-001.report.md)
 and [source receipt](multipv-pilot-001.sources.json) are retained. Only Markdown
-was supplied: the actual node budget, owner/profile identities, absolute
+was supplied at this stage: the actual node budget, owner/profile identities, absolute
 scores, second-ranked moves and raw native lines are not authenticated here.
 Do not infer the default 80k budget solely from the count of positions.
+
+The later [full-record audit](multipv-pilot-001.full.review.md) confirms 80k
+and the saved lines. It also finds a unique defensive rook rescue after the
+846-cp nomination, beyond the initial missed-recapture warning below.
 
 ## Observed costs and depth
 

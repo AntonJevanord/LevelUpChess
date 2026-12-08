@@ -172,10 +172,48 @@ The [first uploaded pilot report](../experiments/puzzles/results/multipv-pilot-0
 contains 24 matched positions and about ten seconds of native search work.
 Mean completed depth is 13.000 for MultiPV 1 and 10.375 for MultiPV 3, with
 two unverified nominations. The 846-cp case has recapture context; the 167-cp
-case needs its absolute scores and second line inspected too. Request the
-owned `probe.json` and `report.json` before making a proof batch. The Markdown
-does not disclose its actual node budget. If 80k is confirmed, a separate
-240k run on the same sample can check score and move stability.
+case needs its absolute scores and second line inspected too. The later
+[full-record audit](../experiments/puzzles/results/multipv-pilot-001.full.review.md)
+confirms the 80k budget and all 48 saved results. The 167-cp example is a
+missed improvement (+228 to +61). The 846-cp example begins with Black already
+worse, but ...Fc6 creates a unique defensive rook save: one of 28 legal White
+moves avoids immediate capture, versus four moves with an ordinary knight.
+
+This calls for separate defensive goals and relevance of the unique answer,
+not blanket rejection of every already-losing source. A manual study PGN is
+retained; no new puzzle goal is accepted by the current miner/viewer yet.
+The next cheap breadth probe can reuse all 104 source games at 80k:
+
+```powershell
+npm.cmd run puzzles:multipv -- --run puzzle-results/pegasus-source --out puzzle-results/pegasus-multipv-broad-001 --max-games 104 --max-positions 104 --nodes 80000
+```
+
+That is at most 208 native analyses and no puzzle proofs. Keep the first
+output unchanged. Confirm selected nominations more deeply once their actual
+objective is clear; a larger best/second gap is not itself a puzzle theorem.
+
+## Defensive puzzles
+
+The user supports “prevent checkmate” and “prevent material loss” as less
+common goals. Start with roughly 10–20% defensive puzzles in a research pack,
+then adjust from human feedback. This goal mixture is separate from the
+percentage requiring variant movement.
+
+Use explicit bounded objectives. “Avoid mate in three” requires one adequate
+solver move, a forced-mate witness after every wrong move, and a conclusive
+check that the correct move avoids that bounded threat. It does not claim
+the game can never be lost. Material defense needs the corresponding net
+material objective and settling/recapture checks, so compensated sacrifices
+are not rejected merely because a piece disappears.
+
+The current rook-rescue fixture has a narrower, fully enumerated objective:
+save the rook from any immediate legal capture. Its PGN is a manual analysis
+position. Adding production goals needs separate pack validation, certificates,
+participation/relevance tags, viewer instructions and tests; current mate and
+material-gain packs keep their existing semantics and fingerprints.
+For defensive goals, participation and unique-answer checks must include the
+failed-move witnesses: a stationary enemy can rule out alternatives without
+appearing in the displayed successful line.
 
 The new parser and probe have protocol/sampling/stop/resume tests using a
 controlled fake engine and an optional native chess protocol smoke check;

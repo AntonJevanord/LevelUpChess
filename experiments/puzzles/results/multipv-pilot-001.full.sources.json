@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-multipv-full-upload-sources-001",
+  "receivedOn": "2026-12-08",
+  "scope": "Uploaded probe owner and aggregate report with embedded native results, previously supplied Markdown, and the earlier uploaded source-game journal whose whole-file digest matches the declared source. Original positions.jsonl and full captured source runtime are absent.",
+  "sources": [
+    {
+      "role": "probe.json",
+      "file": "multipv-pilot-001.full.probe.json.gz",
+      "compression": "gzip",
+      "rawBytes": 432685,
+      "rawSha256": "22c87bb6f8605bc4536188b540a4b8c286b50fc9c497f8ed09334847c8b71960",
+      "archiveBytes": 68642,
+      "archiveSha256": "493818c6fe94bcc83b95d84cc318d754c2657a97bc0bd952c9b67ea47393077c",
+      "pointer": "sediment://file_00000000911482108d539b0000d561c3"
+    },
+    {
+      "role": "report.json",
+      "file": "multipv-pilot-001.full.report.json.gz",
+      "compression": "gzip",
+      "rawBytes": 332175,
+      "rawSha256": "ddad9791073c8a7a1bfe5f2a47041138406d9ebeca4cde0d3805defa74132dfd",
+      "archiveBytes": 37458,
+      "archiveSha256": "096f74eb38c62a71818379bfd2417b1735f7e74287fe1d9f241fb6103404dcb0",
+      "pointer": "sediment://file_0000000037d482109430fc382405b498"
+    },
+    {
+      "role": "report.md",
+      "file": "multipv-pilot-001.report.md",
+      "compression": "none",
+      "rawBytes": 5358,
+      "rawSha256": "837a0bcab2da5f88369d0327b57248bae5c8d8c271093d02afe7421693574d03",
+      "archiveBytes": 5358,
+      "archiveSha256": "837a0bcab2da5f88369d0327b57248bae5c8d8c271093d02afe7421693574d03"
+    },
+    {
+      "role": "source-games.jsonl",
+      "file": "multipv-pilot-001.full.source-games.jsonl.gz",
+      "compression": "gzip",
+      "pointer": "sediment://file_0000000011d0820aab3bf330acda1048",
+      "rawBytes": 278810,
+      "rawSha256": "cb7cbbfc704dc7a133058b6abc2a59338b576321ef62deed6fe1672bf4c2c7dd",
+      "archiveBytes": 60456,
+      "archiveSha256": "1565a097de316ba539eece595c77d9b6902615bd5ab94eed79341facfab00f76",
+      "note": "Earlier user upload retained now because its whole-journal digest exactly matches the probe source receipt."
+    }
+  ]
+}
