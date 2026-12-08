@@ -1,0 +1,525 @@
+{
+  "format": "levelup-multipv-markdown-review-001",
+  "reviewedOn": "2026-12-08",
+  "scope": "Uploaded Markdown arithmetic only; no owner, actual node budget, source-root binding, raw-line or proof validation.",
+  "manifestSha256LF": "41429d997db86fc75f8a9d51867b582c37f7930be89e201aa8e0f5d817e70373",
+  "implementationSha256LF": "203dbd404f9ca72cea37de997d3d63d95f0d2d14fdc98d993a164aedef3fcaa9",
+  "arms": {
+    "1": {
+      "completed": 24,
+      "seconds": 4.998,
+      "coherentDepths": 24,
+      "nominations": 0
+    },
+    "3": {
+      "completed": 24,
+      "seconds": 4.924,
+      "coherentDepths": 24,
+      "nominations": 2
+    }
+  },
+  "totalSearchSeconds": 9.922,
+  "secondsDifference": -0.07399999999999984,
+  "timeRatioThreeToOne": 0.9851940776310525,
+  "depths": {
+    "1": {
+      "mean": 13,
+      "median": 12.0,
+      "minimum": 11,
+      "maximum": 16
+    },
+    "3": {
+      "mean": 10.375,
+      "median": 10.0,
+      "minimum": 8,
+      "maximum": 14
+    }
+  },
+  "depthDrop": {
+    "mean": 2.625,
+    "histogram": {
+      "1": 4,
+      "2": 9,
+      "3": 6,
+      "4": 2,
+      "5": 3
+    }
+  },
+  "sameBestMove": 14,
+  "numericGaps": 20,
+  "medianGap": 25.0,
+  "zeroGaps": 5,
+  "withheldGaps": {
+    "bestmove-differs-from-complete-depth": 4
+  },
+  "gapThresholdCandidates": [
+    {
+      "position": "equal-16_open-e_w / 18",
+      "cohort": "equal-16",
+      "multipv": 3,
+      "depth": 10,
+      "move": "f5h6",
+      "gap": 167,
+      "context": "ordinary root"
+    },
+    {
+      "position": "equal-12_e-d_w / 77",
+      "cohort": "equal-12",
+      "multipv": 3,
+      "depth": 10,
+      "move": "h7g8",
+      "gap": 846,
+      "context": "after capture, recapture available"
+    }
+  ],
+  "cohorts": {
+    "equal-12": 3,
+    "equal-16": 3,
+    "equal-20": 3,
+    "equal-4": 3,
+    "equal-8": 3,
+    "mixed-12-20": 3,
+    "mixed-16-20": 2,
+    "mixed-4-20": 2,
+    "mixed-8-20": 2
+  },
+  "contexts": {
+    "ordinary root": 17,
+    "after capture": 3,
+    "after capture, recapture available": 4
+  },
+  "rows": [
+    {
+      "position": "equal-12_open-e_w / 101",
+      "cohort": "equal-12",
+      "multipv": 1,
+      "depth": 14,
+      "move": "g5h3",
+      "gap": "one-variation",
+      "context": "ordinary root"
+    },
+    {
+      "position": "equal-12_open-e_w / 101",
+      "cohort": "equal-12",
+      "multipv": 3,
+      "depth": 13,
+      "move": "f8e7",
+      "gap": 4,
+      "context": "ordinary root"
+    },
+    {
+      "position": "equal-16_open-e_w / 18",
+      "cohort": "equal-16",
+      "multipv": 1,
+      "depth": 12,
+      "move": "f5h6",
+      "gap": "one-variation",
+      "context": "ordinary root"
+    },
+    {
+      "position": "equal-16_open-e_w / 18",
+      "cohort": "equal-16",
+      "multipv": 3,
+      "depth": 10,
+      "move": "f5h6",
+      "gap": 167,
+      "context": "ordinary root"
+    },
+    {
+      "position": "equal-20_fianchetto_w / 49",
+      "cohort": "equal-20",
+      "multipv": 1,
+      "depth": 11,
+      "move": "a8e8",
+      "gap": "one-variation",
+      "context": "after capture"
+    },
+    {
+      "position": "equal-20_fianchetto_w / 49",
+      "cohort": "equal-20",
+      "multipv": 3,
+      "depth": 9,
+      "move": "a8e8",
+      "gap": 15,
+      "context": "after capture"
+    },
+    {
+      "position": "equal-4_d-e_w / 34",
+      "cohort": "equal-4",
+      "multipv": 1,
+      "depth": 12,
+      "move": "g3e3",
+      "gap": "one-variation",
+      "context": "after capture, recapture available"
+    },
+    {
+      "position": "equal-4_d-e_w / 34",
+      "cohort": "equal-4",
+      "multipv": 3,
+      "depth": 8,
+      "move": "c1b2",
+      "gap": 0,
+      "context": "after capture, recapture available"
+    },
+    {
+      "position": "equal-8_open-c_w / 43",
+      "cohort": "equal-8",
+      "multipv": 1,
+      "depth": 12,
+      "move": "f8f7",
+      "gap": "one-variation",
+      "context": "ordinary root"
+    },
+    {
+      "position": "equal-8_open-c_w / 43",
+      "cohort": "equal-8",
+      "multipv": 3,
+      "depth": 10,
+      "move": "f8f7",
+      "gap": 76,
+      "context": "ordinary root"
+    },
+    {
+      "position": "mixed-12-20_d-e_b / 14",
+      "cohort": "mixed-12-20",
+      "multipv": 1,
+      "depth": 12,
+      "move": "h5d1",
+      "gap": "one-variation",
+      "context": "ordinary root"
+    },
+    {
+      "position": "mixed-12-20_d-e_b / 14",
+      "cohort": "mixed-12-20",
+      "multipv": 3,
+      "depth": 10,
+      "move": "h5h6",
+      "gap": "bestmove-differs-from-complete-depth",
+      "context": "ordinary root"
+    },
+    {
+      "position": "mixed-16-20_fianchetto_w / 19",
+      "cohort": "mixed-16-20",
+      "multipv": 1,
+      "depth": 12,
+      "move": "b8c6",
+      "gap": "one-variation",
+      "context": "ordinary root"
+    },
+    {
+      "position": "mixed-16-20_fianchetto_w / 19",
+      "cohort": "mixed-16-20",
+      "multipv": 3,
+      "depth": 9,
+      "move": "b8c6",
+      "gap": 10,
+      "context": "ordinary root"
+    },
+    {
+      "position": "mixed-4-20_d-e_b / 33",
+      "cohort": "mixed-4-20",
+      "multipv": 1,
+      "depth": 13,
+      "move": "c8b7",
+      "gap": "one-variation",
+      "context": "ordinary root"
+    },
+    {
+      "position": "mixed-4-20_d-e_b / 33",
+      "cohort": "mixed-4-20",
+      "multipv": 3,
+      "depth": 10,
+      "move": "b8a6",
+      "gap": 92,
+      "context": "ordinary root"
+    },
+    {
+      "position": "mixed-8-20_fianchetto_w / 32",
+      "cohort": "mixed-8-20",
+      "multipv": 1,
+      "depth": 12,
+      "move": "a8d5",
+      "gap": "one-variation",
+      "context": "ordinary root"
+    },
+    {
+      "position": "mixed-8-20_fianchetto_w / 32",
+      "cohort": "mixed-8-20",
+      "multipv": 3,
+      "depth": 10,
+      "move": "c3e5",
+      "gap": 22,
+      "context": "ordinary root"
+    },
+    {
+      "position": "equal-12_open-d_w / 57",
+      "cohort": "equal-12",
+      "multipv": 1,
+      "depth": 13,
+      "move": "f4f5",
+      "gap": "one-variation",
+      "context": "after capture, recapture available"
+    },
+    {
+      "position": "equal-12_open-d_w / 57",
+      "cohort": "equal-12",
+      "multipv": 3,
+      "depth": 11,
+      "move": "f4f5",
+      "gap": 97,
+      "context": "after capture, recapture available"
+    },
+    {
+      "position": "equal-16_open-d_w / 30",
+      "cohort": "equal-16",
+      "multipv": 1,
+      "depth": 12,
+      "move": "a4c3",
+      "gap": "one-variation",
+      "context": "ordinary root"
+    },
+    {
+      "position": "equal-16_open-d_w / 30",
+      "cohort": "equal-16",
+      "multipv": 3,
+      "depth": 9,
+      "move": "d3c2",
+      "gap": 29,
+      "context": "ordinary root"
+    },
+    {
+      "position": "equal-20_d-e_w / 46",
+      "cohort": "equal-20",
+      "multipv": 1,
+      "depth": 13,
+      "move": "g3e2",
+      "gap": "one-variation",
+      "context": "ordinary root"
+    },
+    {
+      "position": "equal-20_d-e_w / 46",
+      "cohort": "equal-20",
+      "multipv": 3,
+      "depth": 11,
+      "move": "c1f1",
+      "gap": 0,
+      "context": "ordinary root"
+    },
+    {
+      "position": "equal-4_open-e_w / 28",
+      "cohort": "equal-4",
+      "multipv": 1,
+      "depth": 13,
+      "move": "e4f5",
+      "gap": "one-variation",
+      "context": "ordinary root"
+    },
+    {
+      "position": "equal-4_open-e_w / 28",
+      "cohort": "equal-4",
+      "multipv": 3,
+      "depth": 10,
+      "move": "e4f5",
+      "gap": 85,
+      "context": "ordinary root"
+    },
+    {
+      "position": "equal-8_e-d_w / 32",
+      "cohort": "equal-8",
+      "multipv": 1,
+      "depth": 15,
+      "move": "c2c3",
+      "gap": "one-variation",
+      "context": "ordinary root"
+    },
+    {
+      "position": "equal-8_e-d_w / 32",
+      "cohort": "equal-8",
+      "multipv": 3,
+      "depth": 12,
+      "move": "c2c3",
+      "gap": 0,
+      "context": "ordinary root"
+    },
+    {
+      "position": "mixed-12-20_start_b / 13",
+      "cohort": "mixed-12-20",
+      "multipv": 1,
+      "depth": 15,
+      "move": "d6b5",
+      "gap": "one-variation",
+      "context": "ordinary root"
+    },
+    {
+      "position": "mixed-12-20_start_b / 13",
+      "cohort": "mixed-12-20",
+      "multipv": 3,
+      "depth": 10,
+      "move": "d6b5",
+      "gap": "bestmove-differs-from-complete-depth",
+      "context": "ordinary root"
+    },
+    {
+      "position": "mixed-16-20_e-d_w / 45",
+      "cohort": "mixed-16-20",
+      "multipv": 1,
+      "depth": 16,
+      "move": "f8e8",
+      "gap": "one-variation",
+      "context": "ordinary root"
+    },
+    {
+      "position": "mixed-16-20_e-d_w / 45",
+      "cohort": "mixed-16-20",
+      "multipv": 3,
+      "depth": 14,
+      "move": "f7g8",
+      "gap": 0,
+      "context": "ordinary root"
+    },
+    {
+      "position": "mixed-4-20_start_w / 18",
+      "cohort": "mixed-4-20",
+      "multipv": 1,
+      "depth": 11,
+      "move": "e2e3",
+      "gap": "one-variation",
+      "context": "ordinary root"
+    },
+    {
+      "position": "mixed-4-20_start_w / 18",
+      "cohort": "mixed-4-20",
+      "multipv": 3,
+      "depth": 10,
+      "move": "e2e3",
+      "gap": 15,
+      "context": "ordinary root"
+    },
+    {
+      "position": "mixed-8-20_d-e_w / 25",
+      "cohort": "mixed-8-20",
+      "multipv": 1,
+      "depth": 12,
+      "move": "g5h3",
+      "gap": "one-variation",
+      "context": "ordinary root"
+    },
+    {
+      "position": "mixed-8-20_d-e_w / 25",
+      "cohort": "mixed-8-20",
+      "multipv": 3,
+      "depth": 11,
+      "move": "g5h3",
+      "gap": 28,
+      "context": "ordinary root"
+    },
+    {
+      "position": "equal-12_e-d_w / 77",
+      "cohort": "equal-12",
+      "multipv": 1,
+      "depth": 15,
+      "move": "h7g8",
+      "gap": "one-variation",
+      "context": "after capture, recapture available"
+    },
+    {
+      "position": "equal-12_e-d_w / 77",
+      "cohort": "equal-12",
+      "multipv": 3,
+      "depth": 10,
+      "move": "h7g8",
+      "gap": 846,
+      "context": "after capture, recapture available"
+    },
+    {
+      "position": "equal-16_open-c_w / 59",
+      "cohort": "equal-16",
+      "multipv": 1,
+      "depth": 12,
+      "move": "c5e5",
+      "gap": "one-variation",
+      "context": "ordinary root"
+    },
+    {
+      "position": "equal-16_open-c_w / 59",
+      "cohort": "equal-16",
+      "multipv": 3,
+      "depth": 10,
+      "move": "c5e5",
+      "gap": "bestmove-differs-from-complete-depth",
+      "context": "ordinary root"
+    },
+    {
+      "position": "equal-20_open-c_w / 14",
+      "cohort": "equal-20",
+      "multipv": 1,
+      "depth": 16,
+      "move": "d1c1",
+      "gap": "one-variation",
+      "context": "after capture, recapture available"
+    },
+    {
+      "position": "equal-20_open-c_w / 14",
+      "cohort": "equal-20",
+      "multipv": 3,
+      "depth": 11,
+      "move": "a3c1",
+      "gap": 0,
+      "context": "after capture, recapture available"
+    },
+    {
+      "position": "equal-4_quiet-e_w / 34",
+      "cohort": "equal-4",
+      "multipv": 1,
+      "depth": 12,
+      "move": "e2h5",
+      "gap": "one-variation",
+      "context": "after capture"
+    },
+    {
+      "position": "equal-4_quiet-e_w / 34",
+      "cohort": "equal-4",
+      "multipv": 3,
+      "depth": 9,
+      "move": "a3a2",
+      "gap": "bestmove-differs-from-complete-depth",
+      "context": "after capture"
+    },
+    {
+      "position": "equal-8_fianchetto_w / 37",
+      "cohort": "equal-8",
+      "multipv": 1,
+      "depth": 12,
+      "move": "e5e4",
+      "gap": "one-variation",
+      "context": "after capture"
+    },
+    {
+      "position": "equal-8_fianchetto_w / 37",
+      "cohort": "equal-8",
+      "multipv": 3,
+      "depth": 11,
+      "move": "e5e4",
+      "gap": 61,
+      "context": "after capture"
+    },
+    {
+      "position": "mixed-12-20_open-d_b / 48",
+      "cohort": "mixed-12-20",
+      "multipv": 1,
+      "depth": 15,
+      "move": "d1d6",
+      "gap": "one-variation",
+      "context": "ordinary root"
+    },
+    {
+      "position": "mixed-12-20_open-d_b / 48",
+      "cohort": "mixed-12-20",
+      "multipv": 3,
+      "depth": 11,
+      "move": "d1d6",
+      "gap": 69,
+      "context": "ordinary root"
+    }
+  ]
+}

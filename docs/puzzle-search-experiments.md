@@ -168,13 +168,22 @@ a later matched verifier experiment, not a change to current certificates.
 
 ## Validation scope
 
+The [first uploaded pilot report](../experiments/puzzles/results/multipv-pilot-001.review.md)
+contains 24 matched positions and about ten seconds of native search work.
+Mean completed depth is 13.000 for MultiPV 1 and 10.375 for MultiPV 3, with
+two unverified nominations. The 846-cp case has recapture context; the 167-cp
+case needs its absolute scores and second line inspected too. Request the
+owned `probe.json` and `report.json` before making a proof batch. The Markdown
+does not disclose its actual node budget. If 80k is confirmed, a separate
+240k run on the same sample can check score and move stability.
+
 The new parser and probe have protocol/sampling/stop/resume tests using a
 controlled fake engine and an optional native chess protocol smoke check;
 the cost audit has v2/v3 ownership and telemetry fixtures. The cost tool also
 reproduces the exact archived short study's
 1,269 decisions, 46 bank puzzles, 23 exports, 128.592 main-proof seconds
-and 16.936 relevance-proof seconds. No native MultiPV speed or puzzle-yield
-result has been measured yet. The uploaded collector copy lacks its owned
+and 16.936 relevance-proof seconds. The user pilot supplies reported native
+costs, but no verified-puzzle yield has been measured. The uploaded collector copy lacks its owned
 runtime directory, so it is not a substitute for the user's intact source
 when running the declaration check.
 

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-multipv-pilot-upload-sources-001",
+  "receivedOn": "2026-12-08",
+  "scope": "One uploaded Markdown report only. Actual owner, settings, native transcripts and second-ranked moves were not supplied.",
+  "sources": [
+    {
+      "role": "report.md",
+      "file": "multipv-pilot-001.report.md",
+      "pointer": "sediment://file_0000000055d0820a95eead950e6d8f53",
+      "rawBytes": 5358,
+      "rawSha256": "837a0bcab2da5f88369d0327b57248bae5c8d8c271093d02afe7421693574d03"
+    }
+  ]
+}
