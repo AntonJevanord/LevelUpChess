@@ -4,6 +4,69 @@ The [first routed batch](../experiments/puzzles/results/goal-screen-001.review.m
 validates the routing machinery, but does not justify continuing the remaining
 151 nomination decisions unchanged. Preserve its complete output.
 
+## Run the focused study
+
+Use `puzzles:material:focus` for these two archived positions. Their complete
+histories are already in the repository, so no `--run` path or new games are
+needed. Keep the larger routed run paused.
+
+Check the archived inputs without native analysis, proof work or output:
+
+```powershell
+npm.cmd run puzzles:material:focus -- --check
+```
+
+Run the small study in a new directory:
+
+```powershell
+npm.cmd run puzzles:material:focus -- --out puzzle-results/material-focus-001
+```
+
+If interrupted, retain completed records and resume:
+
+```powershell
+npm.cmd run puzzles:material:focus -- --resume puzzle-results/material-focus-001
+```
+
+The study saves `focus.json`, `screens.jsonl`, `proofs.jsonl` and
+`report.md`/`report.json`. It exports no puzzle pack. Review those reports
+before raising any limits or returning to the larger schedule.
+
+To inspect the new continuations before any proof work, add `--analysis-only`
+to the new-output command, then use the same resume command above. The
+original output settings are retained on resume.
+
+Each position has two candidate first moves: the previously saved best move
+and its alternative. The study plays each fixed first move, then runs fresh
+MultiPV 2 analysis at 320k total native nodes to obtain the defender's replies.
+Those native scores are explicitly from the defender's perspective. Missing
+or truncated continuations remain unknown rather than failed tactics.
+
+Twelve small proof probes compare those four fixed-move questions in three
+modes:
+
+| Mode | Question and purpose |
+| --- | --- |
+| Legacy verifier | Original search up to three solver moves; it may stop on a shorter unresolved bound |
+| Exact bound, lexical ordering | Three solver moves directly, with the experimental cache disabled |
+| Exact bound, PV ordering and cache | The same three-move bound, with deeper continuation hints and bounded state reuse |
+
+The initial ceilings are 1,000 proof visits and a 2,000 ms watchdog **per
+probe**. Setup, replay and native analysis add wall time. Work-limited results
+stay unknown. The two exact-bound modes ask the same bounded question; the
+legacy mode's bound policy differs, so its time is not an equivalent-query
+speed comparison. The PV/cache mode tests both changes together and cannot
+attribute an improvement to either one alone.
+
+For a new output, `--nodes`, `--proof-nodes`, `--proof-ms` and `--moves` adjust
+those limits; omit them on resume. This small diagnostic requires a positive
+proof watchdog, unlike the older verifier's node-only option. `--stop-after N`
+can pause after at most N new completed probes, from 1 to 12.
+
+A successful fixed-first-move certificate is replayed independently, but
+does not establish that other first moves fail. These are strategy and cost
+diagnostics, not evidence of full-root uniqueness or release-ready puzzles.
+
 ## What the batch established
 
 All 163 fresh screens completed in 131.829 reported native seconds. They
@@ -41,19 +104,20 @@ Across the twenty routed material questions, three have a one-ply second PV.
 The next screen should extend uncertain alternatives or defer those questions;
 it must not label them as losing or establish uniqueness from missing moves.
 
-## Contained next experiment
+## What to decide after the study
 
-1. Reuse these two positions and their saved histories. Collect no new games.
-   Obtain complete, separately searched continuations for the best move and
-   uncertain alternative, retaining native scores and material changes.
-2. Record which solver-move bound and settling phase consume proof work. The
+1. Compare the separately searched best-move and alternative continuations.
+   If an alternative is still truncated, retain the uncertainty rather than
+   treating it as a failed tactic. Collect no new games for this comparison.
+2. Inspect which solver-move bound and settling phase consume proof work. The
    current material verifier starts with bound one and returns immediately on
    an unresolved branch; `maxMoves=3` does not guarantee it reaches bound three.
    A shorter unresolved bound must not masquerade as a completed longer query.
-3. Benchmark move ordering beyond the root, state reuse and board-creation
-   costs on identical bounded questions. The current material prover uses the
+3. Compare ordering, state reuse and board-creation metrics on the same exact
+   three-move questions. The current material prover uses the
    fresh root preference, but does not follow the supplied PV deeper in search.
-   It also reconstructs boards and searches many quiet core alternatives.
+   It also reconstructs boards and searches many quiet core alternatives; the
+   experimental modes expose those costs without changing the paused run.
 4. Keep fixed-move strategy checks separate from full-root uniqueness. A proof
    that one selected move works says nothing about other correct moves. Any
    changed proof or displayed-line uniqueness policy needs a separate method
