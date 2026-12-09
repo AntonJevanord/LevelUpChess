@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-goal-screen-upload-001",
+  "sources": [
+    {
+      "role": "route.json",
+      "file": "goal-screen-001.route.json.gz",
+      "compression": "gzip",
+      "rawBytes": 18391,
+      "rawSha256": "2672871bd1b7c9643e8baaa8b817bc2c362db3b8123ec60f846e97ed376e18fb",
+      "archiveBytes": 8869,
+      "archiveSha256": "5def4f856972cc2928fec93930192f53bb6500426d9d47815d18ce750c11c225"
+    },
+    {
+      "role": "puzzles.json",
+      "file": "goal-screen-001.puzzles.json.gz",
+      "compression": "gzip",
+      "rawBytes": 12300,
+      "rawSha256": "6eede29c99d50f3638b6b0348937d7f3a636979f575e6314e1739bab70dee669",
+      "archiveBytes": 1824,
+      "archiveSha256": "811be8c628c54c8f305737ed5ac91f8a4008fc9a498c50d79457154fdc632c49"
+    },
+    {
+      "role": "report.json",
+      "file": "goal-screen-001.report.json.gz",
+      "compression": "gzip",
+      "rawBytes": 997331,
+      "rawSha256": "c311fa7466962044dcafa06c3600fa5ba58a6e3745c67c7542b6a4747ded6e6e",
+      "archiveBytes": 71713,
+      "archiveSha256": "4d8f586dd83c4d59029979276b87c55e16080108685b2019678b9050464613ba"
+    },
+    {
+      "role": "defensive-puzzles.json",
+      "file": "goal-screen-001.defensive-puzzles.json.gz",
+      "compression": "gzip",
+      "rawBytes": 102472,
+      "rawSha256": "41f9793e9b39376e5e2c84c8d1426d8fa03db45e9e03739cbe349d0a921bafbc",
+      "archiveBytes": 7786,
+      "archiveSha256": "b8aef98b3db7a79830d0d08aebc4b796158cac2e84aeab0a17fbc54aab861943"
+    },
+    {
+      "role": "proofs.jsonl",
+      "file": "goal-screen-001.proofs.jsonl.gz",
+      "compression": "gzip",
+      "rawBytes": 3660,
+      "rawSha256": "13b258408900a9e314cd14f003424f7d2214ff4f64dd87d42aa2bc0fff3c7cf1",
+      "archiveBytes": 1043,
+      "archiveSha256": "ea14ad373775afa4655a4e811876a874180c9429db05af35e6eb4b4a1f4b499d"
+    },
+    {
+      "role": "screens.jsonl",
+      "file": "goal-screen-001.screens.jsonl.gz",
+      "compression": "gzip",
+      "rawBytes": 1425661,
+      "rawSha256": "ea29c2e1b3cdc9c6e44b7b49f82de65685427677f2d21bcbfc28da1d7c6ea615",
+      "archiveBytes": 190597,
+      "archiveSha256": "e7898938c06ff305a177c31d0ea857109ba8936007a3f37588d56dec06dceba6"
+    },
+    {
+      "role": "attempts.jsonl",
+      "file": "goal-screen-001.attempts.jsonl.gz",
+      "compression": "gzip",
+      "rawBytes": 21634,
+      "rawSha256": "2294db523bca365659f8f6b4f8021cf1b3fc22dc959871c2cbc38e9a99bb42f9",
+      "archiveBytes": 3615,
+      "archiveSha256": "c797bc0cbb5e58718f4dd8d3eeeab5b4eeb0495835354ee3111b8398af8183c0"
+    }
+  ]
+}

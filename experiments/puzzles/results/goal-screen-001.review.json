@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-goal-screen-review-001",
+  "reviewedOn": "2026-12-09",
+  "manifestSha256LF": "cb6b55cc1a5556fe05163bf816e2adb95eda3a9d104ae5246c8ba4aeeb9bf041",
+  "implementationSha256LF": "05538217bec806fb1274bd7daac0cd38a41a9555facba100188653c1d153da9f",
+  "ownerHash": "6cd594062db72a500348ecbfdaeaa735582cc5518c71c0765181082ebfc46c13",
+  "state": "paused",
+  "scheduled": 163,
+  "screened": 163,
+  "completed": 12,
+  "nativeSearchMs": 131829,
+  "mainProofMs": 11046207,
+  "mainProofNodes": 698401,
+  "materialRoutes": 20,
+  "mateRoutes": 0,
+  "baselineBankEntries": 3,
+  "newBankEntries": 0,
+  "mixedExports": 0,
+  "defensiveExports": [
+    {
+      "id": "multipv-b7df61777cc942d442b5968d",
+      "gameId": "equal-12_open-d_w",
+      "goal": {
+        "type": "rescue",
+        "moves": 1,
+        "square": "b4",
+        "scope": "immediate-capture"
+      },
+      "move": "a2e2",
+      "classification": "ordinary",
+      "uniquenessDependsOnVariant": false
+    },
+    {
+      "id": "multipv-6fdc991d1c92e5e027ceb47a",
+      "gameId": "equal-12_e-d_w",
+      "goal": {
+        "type": "rescue",
+        "moves": 1,
+        "square": "g8",
+        "scope": "immediate-capture"
+      },
+      "move": "g8f8",
+      "classification": "ordinary",
+      "uniquenessDependsOnVariant": true
+    }
+  ],
+  "replay": {
+    "screens": 163,
+    "historyPlies": 6345,
+    "pvPlies": 3538,
+    "profiles": 1,
+    "parentPrefixMatches": 163,
+    "distinctParentRoots": 57,
+    "parentOwnerRawSha256": "5dd67bc98523e2671e81534912ea5ddcc9b4be94d6a7686906414069fbc60ac4",
+    "scope": "Current trusted profiles, full source prefixes, native raw-frame snapshots, legal PVs, parity, routing and audit choices replayed. Original five-line source/baseline journals are absent; source rank selection and all three baseline raw entries cannot be independently reconstructed."
+  },
+  "stages": [
+    {
+      "itemId": "878062ebce3318dfb73a1c2322a32e6fb293fd5c99ca4df02b4c6b94b3dc7711",
+      "goal": "material",
+      "budget": 25000,
+      "status": "unproven",
+      "reason": "proof-node-limit",
+      "nodes": 25001,
+      "elapsedMs": 317968
+    },
+    {
+      "itemId": "878062ebce3318dfb73a1c2322a32e6fb293fd5c99ca4df02b4c6b94b3dc7711",
+      "goal": "material",
+      "budget": 100000,
+      "status": "unproven",
+      "reason": "proof-node-limit",
+      "nodes": 100001,
+      "elapsedMs": 1430395
+    },
+    {
+      "itemId": "878062ebce3318dfb73a1c2322a32e6fb293fd5c99ca4df02b4c6b94b3dc7711",
+      "goal": "material",
+      "budget": 250000,
+      "status": "unproven",
+      "reason": "proof-node-limit",
+      "nodes": 250001,
+      "elapsedMs": 3916632
+    },
+    {
+      "itemId": "8a58b989079c4f9be17bd9b03860c7a1c2c5302920a974b6188aad0275873c3d",
+      "goal": "material",
+      "budget": 25000,
+      "status": "unproven",
+      "reason": "proof-node-limit",
+      "nodes": 25001,
+      "elapsedMs": 357227
+    },
+    {
+      "itemId": "8a58b989079c4f9be17bd9b03860c7a1c2c5302920a974b6188aad0275873c3d",
+      "goal": "material",
+      "budget": 100000,
+      "status": "unproven",
+      "reason": "proof-node-limit",
+      "nodes": 100001,
+      "elapsedMs": 1661210
+    },
+    {
+      "itemId": "8a58b989079c4f9be17bd9b03860c7a1c2c5302920a974b6188aad0275873c3d",
+      "goal": "material",
+      "budget": 250000,
+      "status": "unproven",
+      "reason": "unresolved-settling-or-core-branch",
+      "nodes": 198396,
+      "elapsedMs": 3362775
+    }
+  ],
+  "recommendation": "Preserve this output. Screening reduced requested proof cells; do not scale the material-proof schedule before a bounded cost/counterexample follow-up."
+}

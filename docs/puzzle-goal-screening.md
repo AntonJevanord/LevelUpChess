@@ -99,3 +99,9 @@ Review the first twelve decisions for routed versus skipped goals, audit
 unknowns, proof-stage costs and verified yield. Expand only after that review.
 The implementation reduces unnecessary proof requests; actual laptop speed
 and puzzle yield still need measurement.
+
+The [first returned batch](../experiments/puzzles/results/goal-screen-001.review.md)
+has now been audited. Screening is inexpensive, but the two material proofs
+used over three reported hours without a new certificate. Keep that run paused
+and use the [focused material follow-up](material-proof-followup.md) before
+continuing the schedule above.
