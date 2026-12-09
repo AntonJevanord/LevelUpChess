@@ -4,6 +4,42 @@ The [first routed batch](../experiments/puzzles/results/goal-screen-001.review.m
 validates the routing machinery, but does not justify continuing the remaining
 151 nomination decisions unchanged. Preserve its complete output.
 
+## Positive material controls
+
+The [control report](../experiments/puzzles/results/material-controls-001.report.md)
+starts with a retained, game-derived one-move puzzle: Black's Pegasus jumps
+from d7 to b5, captures the queen and checks. Even after `axb5`, the exchange
+wins three declared material points (queen nine, Pegasus six). Both the
+original and exact-bound material verifiers confirm the unique first move.
+Independent replay covers all four legal defenses and the settling branches;
+ordinary knight movement cannot achieve the same bounded goal.
+
+The same study includes the user's six authored positions: two claimed
+one-move wins and four claimed two-move wins. Saved native MultiPV lines only
+guide move ordering. Each bounded proof ranges over all legal root moves;
+any extra probe restricted to the suggested first move is clearly diagnostic
+and cannot enter the playable pack. Work-limited outcomes remain unknown.
+
+Recheck the saved certificates without new searches:
+
+```powershell
+node scripts/verify-material-controls.js --check
+```
+
+Import `experiments/puzzles/results/material-controls-001.puzzles.json` from
+the puzzle menu to play the fully checked subset. The control's short length
+does not predict the cost of two- or three-move proofs. Use the authored
+questions to expose that difference before expanding material mining.
+
+The returned control run exports three fully checked one-move puzzles: the
+archived queen capture, authored position 1 (exclusive), and authored position
+2 (ordinary movement also works). All four authored two-move questions remain
+unproven under the 15-second cap. Restricting the first move does not resolve
+them either; position 4 also returns a fixed settling/core unknown before its
+watchdog. These results do not refute the author's tactics or establish that
+larger time budgets would suffice. Retain them as hard controls for profiling
+and for locating conservative settling failures.
+
 ## Returned focused study
 
 The [archived review](../experiments/puzzles/results/material-focus-001.review.md)

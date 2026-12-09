@@ -211,3 +211,7 @@ experiments/puzzles/results/goal-screen-001.*.md text eol=lf
 experiments/puzzles/results/material-focus-001.*.gz -text
 experiments/puzzles/results/material-focus-001.*.json text eol=lf
 experiments/puzzles/results/material-focus-001.*.md text eol=lf
+experiments/puzzles/material-controls-001.cases.json text eol=lf
+experiments/puzzles/results/material-controls-001.*.gz -text
+experiments/puzzles/results/material-controls-001.*.json text eol=lf
+experiments/puzzles/results/material-controls-001.*.md text eol=lf

@@ -1,0 +1,2317 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-puzzle-pack",
+  "profiles": {
+    "levelup-gated-aa42fefbdca54126f693": {
+      "schemaVersion": 1,
+      "variant": "levelup-gated-aa42fefbdca54126f693",
+      "hash": "b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0",
+      "registryHash": "ad27b20826980d0e847acb24a34b15d5746bf14253bbeade47823f0778ef56ae",
+      "registry": {
+        "schemaVersion": 1,
+        "definitions": [
+          {
+            "id": "bishop.blue@3",
+            "family": "bishop",
+            "level": 1,
+            "revision": 3,
+            "movement": "BsW",
+            "legacyType": "e",
+            "legacySlot": 4,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "bishop.orange@2",
+            "family": "bishop",
+            "level": 2,
+            "revision": 2,
+            "movement": "BvN",
+            "legacyType": "c",
+            "legacySlot": 2,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "bishop.purple@13",
+            "family": "bishop",
+            "level": 3,
+            "revision": 13,
+            "movement": "BsR2nsN",
+            "legacyType": "m",
+            "legacySlot": 22,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            }
+          },
+          {
+            "id": "king.grant-six-directional-slider@1",
+            "family": "king",
+            "level": 6,
+            "revision": 1,
+            "movement": "KfBbR",
+            "legacyType": "o",
+            "legacySlot": 11,
+            "placement": "reserve",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "king.roster-revision-selected-a-l1@1",
+            "family": "king",
+            "level": 1,
+            "revision": 1,
+            "movement": "FimfnD",
+            "legacyType": "a",
+            "legacySlot": 1,
+            "placement": "reserve",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "king.roster-revision-selected-h-l4@1",
+            "family": "king",
+            "level": 4,
+            "revision": 1,
+            "movement": "bhNfK2",
+            "legacyType": "h",
+            "legacySlot": 7,
+            "placement": "reserve",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "knight.level3-nad@1",
+            "family": "knight",
+            "level": 3,
+            "revision": 1,
+            "movement": "NAD",
+            "legacyType": "f",
+            "legacySlot": 5,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "knight.nightrider-level2@1",
+            "family": "knight",
+            "level": 2,
+            "revision": 1,
+            "movement": "N0",
+            "legacyType": "d",
+            "legacySlot": 3,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "knight.wazzap@1",
+            "family": "knight",
+            "level": 1,
+            "revision": 1,
+            "movement": "NW",
+            "legacyType": "a",
+            "legacySlot": 1,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "pawn.blue@5",
+            "family": "pawn",
+            "level": 1,
+            "revision": 5,
+            "movement": "fmW2fceF2",
+            "legacyType": "e",
+            "legacySlot": 4,
+            "placement": "replace",
+            "roles": {
+              "pawn": true,
+              "castlingRook": false,
+              "enPassant": true
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "pawn.purple@13",
+            "family": "pawn",
+            "level": 3,
+            "revision": 13,
+            "movement": "mRcfB",
+            "legacyType": "d",
+            "legacySlot": 3,
+            "placement": "replace",
+            "roles": {
+              "pawn": true,
+              "castlingRook": false,
+              "enPassant": true
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "pawn.rank-current@1",
+            "family": "pawn",
+            "level": 2,
+            "revision": 1,
+            "movement": "ifmnDmfWfceFsR",
+            "legacyType": "a",
+            "legacySlot": 1,
+            "placement": "replace",
+            "roles": {
+              "pawn": true,
+              "castlingRook": false,
+              "enPassant": true
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "queen.level1-wide-forward-knight@1",
+            "family": "queen",
+            "level": 1,
+            "revision": 1,
+            "movement": "QfsN",
+            "legacyType": "a",
+            "legacySlot": 1,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "queen.level2-side-knight-side-dabbaba-alfil@1",
+            "family": "queen",
+            "level": 2,
+            "revision": 1,
+            "movement": "QsDsNA",
+            "legacyType": "c",
+            "legacySlot": 2,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "queen.purple@1",
+            "family": "queen",
+            "level": 3,
+            "revision": 1,
+            "movement": "QN",
+            "legacyType": "u",
+            "legacySlot": 8,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": false,
+              "enPassant": false
+            }
+          },
+          {
+            "id": "rook.blue@3",
+            "family": "rook",
+            "level": 1,
+            "revision": 3,
+            "movement": "RceF",
+            "legacyType": "e",
+            "legacySlot": 4,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": true,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "rook.orange@2",
+            "family": "rook",
+            "level": 2,
+            "revision": 2,
+            "movement": "RmFmDmAmHmGmNmCmZ",
+            "legacyType": "c",
+            "legacySlot": 2,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": true,
+              "enPassant": false
+            },
+            "inheritLegacyProbes": false
+          },
+          {
+            "id": "rook.purple@10",
+            "family": "rook",
+            "level": 3,
+            "revision": 10,
+            "movement": "RfB",
+            "legacyType": "x",
+            "legacySlot": 18,
+            "placement": "replace",
+            "roles": {
+              "pawn": false,
+              "castlingRook": true,
+              "enPassant": false
+            }
+          }
+        ],
+        "allocations": [
+          {
+            "id": "bishop.blue@3",
+            "letter": "e",
+            "slot": 4
+          },
+          {
+            "id": "bishop.orange@2",
+            "letter": "c",
+            "slot": 2
+          },
+          {
+            "id": "bishop.purple@13",
+            "letter": "m",
+            "slot": 22
+          },
+          {
+            "id": "king.grant-six-directional-slider@1",
+            "letter": "o",
+            "slot": 11
+          },
+          {
+            "id": "king.roster-revision-selected-a-l1@1",
+            "letter": "a",
+            "slot": 1
+          },
+          {
+            "id": "king.roster-revision-selected-h-l4@1",
+            "letter": "h",
+            "slot": 7
+          },
+          {
+            "id": "knight.level3-nad@1",
+            "letter": "f",
+            "slot": 5
+          },
+          {
+            "id": "knight.nightrider-level2@1",
+            "letter": "d",
+            "slot": 3
+          },
+          {
+            "id": "knight.wazzap@1",
+            "letter": "g",
+            "slot": 6
+          },
+          {
+            "id": "pawn.blue@5",
+            "letter": "i",
+            "slot": 9
+          },
+          {
+            "id": "pawn.purple@13",
+            "letter": "j",
+            "slot": 10
+          },
+          {
+            "id": "pawn.rank-current@1",
+            "letter": "l",
+            "slot": 12
+          },
+          {
+            "id": "queen.level1-wide-forward-knight@1",
+            "letter": "s",
+            "slot": 13
+          },
+          {
+            "id": "queen.level2-side-knight-side-dabbaba-alfil@1",
+            "letter": "t",
+            "slot": 14
+          },
+          {
+            "id": "queen.purple@1",
+            "letter": "u",
+            "slot": 8
+          },
+          {
+            "id": "rook.blue@3",
+            "letter": "v",
+            "slot": 15
+          },
+          {
+            "id": "rook.orange@2",
+            "letter": "w",
+            "slot": 16
+          },
+          {
+            "id": "rook.purple@10",
+            "letter": "x",
+            "slot": 18
+          }
+        ],
+        "hash": "ad27b20826980d0e847acb24a34b15d5746bf14253bbeade47823f0778ef56ae"
+      },
+      "config": "# Dynamic experiment profile. Meanings belong to the archived registry.\n[levelup-gated-aa42fefbdca54126f693:chess]\ncustomPiece1 = a:FimfnD\ncustomPiece2 = c:BvN\ncustomPiece3 = d:N0\ncustomPiece4 = e:BsW\ncustomPiece5 = f:NAD\ncustomPiece6 = g:NW\ncustomPiece7 = h:bhNfK2\ncustomPiece8 = u:QN\ncustomPiece9 = i:fmW2fceF2\ncustomPiece10 = j:mRcfB\ncustomPiece11 = o:KfBbR\ncustomPiece12 = l:ifmnDmfWfceFsR\ncustomPiece13 = s:QfsN\ncustomPiece14 = t:QsDsNA\ncustomPiece15 = v:RceF\ncustomPiece16 = w:RmFmDmAmHmGmNmCmZ\ncustomPiece18 = x:RfB\ncustomPiece22 = m:BsR2nsN\npieceValueMg = e:1277 c:1506 m:1858 o:1722 a:373 h:717 f:1663 d:1203 g:984 i:189 j:762 l:773 s:2771 t:3738 u:3738 v:1584 w:1904 x:1904\npieceValueEg = e:1252 c:1506 m:1903 o:1816 a:416 h:772 f:1877 d:1352 g:1105 i:206 j:808 l:808 s:2833 t:4155 u:3875 v:1636 w:1959 x:1932\npieceToCharTable = -\ncastlingRookPiece = rvwx\ndoubleStepRegionWhite = *1 *2\ndoubleStepRegionBlack = *7 *8\npawnTypes = pijl\nenPassantTypes = pijl\npromotionPieceTypes = nbrq\n# Finite nonroyal Seirawan grants: optional same-turn gates; captures disappear.\ntwoBoards = false\npieceDrops = false\ncapturesToHand = false\nmustDrop = false\ndropChecks = false\ndropRegionWhite = *1\ndropRegionBlack = *8\nstartFen = rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1\n\n# Checking gates are legal; dropChecks=false affects standalone drops only.\ngating = true\nseirawanGating = true\n"
+    }
+  },
+  "puzzles": [
+    {
+      "id": "material-control-archived-positive",
+      "title": "Win at least 2 material points",
+      "variant": "levelup-gated-aa42fefbdca54126f693",
+      "initialFen": "rfbqkbfr/pppppppp/8/8/8/8/PPPPPPPP/RFBQKBFR[] w KQkq - 0 1",
+      "initialMoves": [
+        "e2e3",
+        "e7e6",
+        "b1c3",
+        "f8d6",
+        "g1f3",
+        "g8f6",
+        "e3e4",
+        "d6b4",
+        "c3e5",
+        "f6e4",
+        "c2c3",
+        "b4f8",
+        "d2d3",
+        "e4c6",
+        "d3d4",
+        "c6e5",
+        "f3e5",
+        "f7f6",
+        "e5e3",
+        "g7g6",
+        "f1e2",
+        "c7c6",
+        "e1g1",
+        "b8d6",
+        "e3c5",
+        "d6f7",
+        "c5b3",
+        "d7d5",
+        "c3c4",
+        "f8g7",
+        "c4d5",
+        "e6d5",
+        "e2g4",
+        "e8g8",
+        "g4c8",
+        "a8c8",
+        "b3c5",
+        "d8d6",
+        "c1f4",
+        "d6d7",
+        "c5d7",
+        "f7d7",
+        "f1e1",
+        "f8e8",
+        "e1e3",
+        "e8e4",
+        "e3e4",
+        "d5e4",
+        "d1c2",
+        "f6f5",
+        "a1d1",
+        "d7b6",
+        "c2b3",
+        "b6d5",
+        "b3g3",
+        "d5f7",
+        "h2h3",
+        "c8f8",
+        "a2a4",
+        "g7f6",
+        "f4e5",
+        "f7d5",
+        "h3h4",
+        "f8c8",
+        "e5f6",
+        "d5f6",
+        "d4d5",
+        "c6d5",
+        "g3a3",
+        "c8c7",
+        "h4h5",
+        "f5f4",
+        "h5h6",
+        "g6g5",
+        "a3b3",
+        "g8f8",
+        "d1d5",
+        "f6h6",
+        "g1f1",
+        "c7c1",
+        "f1e2",
+        "h6f7",
+        "b3b4",
+        "f8g8",
+        "b4e4",
+        "c1c2",
+        "e2d3",
+        "c2c7",
+        "d5f5",
+        "c7e7",
+        "e4c4",
+        "h7h6",
+        "f5f6",
+        "b7b5",
+        "c4b5",
+        "f7d7",
+        "f6h6"
+      ],
+      "fen": "6k1/p2fr3/7R/1Q4p1/P4p2/3K4/1P3PP1/8[] b - - 0 49",
+      "solverColor": "b",
+      "goal": {
+        "type": "material",
+        "moves": 1,
+        "minimumGain": 200,
+        "valuePolicy": "base-plus-level-v1",
+        "settlePlies": 4
+      },
+      "solution": {
+        "move": "d7b5",
+        "replies": [
+          {
+            "move": "a4b5",
+            "leaf": {
+              "fen": "6k1/p3r3/7R/1P4p1/5p2/3K4/1P3PP1/8[] b - - 0 50",
+              "gain": 300,
+              "settlement": {
+                "fen": "6k1/p3r3/7R/1P4p1/5p2/3K4/1P3PP1/8[] b - - 0 50",
+                "gain": 300,
+                "kind": "probe",
+                "next": {
+                  "fen": "6k1/p3r3/7R/1P4p1/5p2/3K4/1P3PP1/8[] w - - 1 51",
+                  "gain": 300,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "d3c2",
+            "leaf": {
+              "fen": "6k1/p3r3/7R/1f4p1/P4p2/8/1PK2PP1/8[] b - - 1 50",
+              "gain": 900,
+              "settlement": {
+                "fen": "6k1/p3r3/7R/1f4p1/P4p2/8/1PK2PP1/8[] b - - 1 50",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "6k1/p3r3/7R/1f4p1/P4p2/8/1PK2PP1/8[] w - - 2 51",
+                  "gain": 900,
+                  "kind": "defenses",
+                  "replies": [
+                    {
+                      "move": "a4b5",
+                      "next": {
+                        "fen": "6k1/p3r3/7R/1P4p1/5p2/8/1PK2PP1/8[] b - - 0 51",
+                        "gain": 300,
+                        "kind": "probe",
+                        "next": {
+                          "fen": "6k1/p3r3/7R/1P4p1/5p2/8/1PK2PP1/8[] w - - 1 52",
+                          "gain": 300,
+                          "kind": "settled"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "move": "d3c4",
+            "leaf": {
+              "fen": "6k1/p3r3/7R/1f4p1/P1K2p2/8/1P3PP1/8[] b - - 1 50",
+              "gain": 900,
+              "settlement": {
+                "fen": "6k1/p3r3/7R/1f4p1/P1K2p2/8/1P3PP1/8[] b - - 1 50",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "6k1/p3r3/7R/1f4p1/P1K2p2/8/1P3PP1/8[] w - - 2 51",
+                  "gain": 900,
+                  "kind": "defenses",
+                  "replies": [
+                    {
+                      "move": "a4b5",
+                      "next": {
+                        "fen": "6k1/p3r3/7R/1P4p1/2K2p2/8/1P3PP1/8[] b - - 0 51",
+                        "gain": 300,
+                        "kind": "probe",
+                        "next": {
+                          "fen": "6k1/p3r3/7R/1P4p1/2K2p2/8/1P3PP1/8[] w - - 1 52",
+                          "gain": 300,
+                          "kind": "settled"
+                        }
+                      }
+                    },
+                    {
+                      "move": "c4b5",
+                      "next": {
+                        "fen": "6k1/p3r3/7R/1K4p1/P4p2/8/1P3PP1/8[] b - - 0 51",
+                        "gain": 300,
+                        "kind": "probe",
+                        "next": {
+                          "fen": "6k1/p3r3/7R/1K4p1/P4p2/8/1P3PP1/8[] w - - 1 52",
+                          "gain": 300,
+                          "kind": "settled"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "move": "d3d2",
+            "leaf": {
+              "fen": "6k1/p3r3/7R/1f4p1/P4p2/8/1P1K1PP1/8[] b - - 1 50",
+              "gain": 900,
+              "settlement": {
+                "fen": "6k1/p3r3/7R/1f4p1/P4p2/8/1P1K1PP1/8[] b - - 1 50",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "6k1/p3r3/7R/1f4p1/P4p2/8/1P1K1PP1/8[] w - - 2 51",
+                  "gain": 900,
+                  "kind": "defenses",
+                  "replies": [
+                    {
+                      "move": "a4b5",
+                      "next": {
+                        "fen": "6k1/p3r3/7R/1P4p1/5p2/8/1P1K1PP1/8[] b - - 0 51",
+                        "gain": 300,
+                        "kind": "probe",
+                        "next": {
+                          "fen": "6k1/p3r3/7R/1P4p1/5p2/8/1P1K1PP1/8[] w - - 1 52",
+                          "gain": 300,
+                          "kind": "settled"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      },
+      "provenance": {
+        "kind": "panel",
+        "description": "Retained Pegasus source-game material control.",
+        "gameId": "mixed-12-20_quiet-e_b",
+        "ply": 97,
+        "sourceCandidateId": "eac814a90cfcc6d354075bf4120a2466b56823f8305f31e0ec9e93bc114c3993",
+        "sourceProfileHash": "b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0",
+        "verifier": "experimental-exact-bound-material-v1",
+        "fullRootUniquenessAudited": true,
+        "scope": "Unique under the bounded material model; quiet strategic threats outside tactical settling are not certified."
+      },
+      "relevance": {
+        "schemaVersion": 1,
+        "method": "ordinary-movement-counterfactual-v1",
+        "historyPolicy": "Compare movement at the puzzle root with unchanged pieces, colors, pockets, castling/en-passant rights and halfmove clock. The upgraded-only pre-root move sequence is not replayed under ordinary movement; any repeated pre-root position makes the comparison inconclusive.",
+        "sourceProfileHash": "b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0",
+        "alteredIds": [
+          "knight.level3-nad@1"
+        ],
+        "changes": [
+          {
+            "id": "knight.level3-nad@1",
+            "letter": "f",
+            "family": "knight",
+            "from": "NAD",
+            "to": "N"
+          }
+        ],
+        "baselineProfileHash": "0c5972fd2eba477367bf4f707694d8bbd985f4effcd9d7d8a4b5d7925a21d977",
+        "reservePolicy": "Custom king-family grants become nonroyal king-step pieces; the ordinary royal king is unchanged.",
+        "rulesImplementation": {
+          "package": "ffish-es6",
+          "version": "0.7.10",
+          "moduleSha256": "7816fc7f51614cb5b6128dc5173d0343b60dfc4e80583bb761e3a916f53d21ad",
+          "wasmSha256": "260b052e0b63150528c947c666675912be45126e227a07edce34360b39bf6483"
+        },
+        "classification": "exclusive",
+        "reason": "ordinary-goal-exhaustively-refuted",
+        "proof": {
+          "status": "no-material-win",
+          "nodes": 47,
+          "elapsedMs": 588,
+          "scope": "No unique qualifying material strategy within the declared core and tactical-settling model."
+        }
+      },
+      "pieces": {
+        "present": [
+          "king",
+          "knight.level3-nad@1",
+          "pawn",
+          "queen",
+          "rook"
+        ],
+        "moved": [
+          "king",
+          "knight.level3-nad@1",
+          "pawn"
+        ],
+        "involved": [
+          "king",
+          "knight.level3-nad@1",
+          "pawn",
+          "queen",
+          "rook"
+        ],
+        "stationary": [
+          "queen",
+          "rook"
+        ],
+        "method": "material-tree-effects",
+        "effects": [
+          {
+            "id": "rook",
+            "square": "e7",
+            "reason": "Removing this stationary unit changes the bounded material tactic or its legal defenses."
+          },
+          {
+            "id": "queen",
+            "square": "b5",
+            "reason": "Removing this stationary unit changes the bounded material tactic or its legal defenses."
+          }
+        ]
+      }
+    },
+    {
+      "id": "material-control-authored-01",
+      "title": "Win at least 2 material points",
+      "variant": "levelup-gated-aa42fefbdca54126f693",
+      "initialFen": "rfb1kbfr/pppppppp/8/7q/8/5F2/PPPPPPPP/RFBQKB2[] w - - 0 1",
+      "initialMoves": [],
+      "fen": "rfb1kbfr/pppppppp/8/7q/8/5F2/PPPPPPPP/RFBQKB2[] w - - 0 1",
+      "solverColor": "w",
+      "goal": {
+        "type": "material",
+        "moves": 1,
+        "minimumGain": 200,
+        "valuePolicy": "base-plus-level-v1",
+        "settlePlies": 4
+      },
+      "solution": {
+        "move": "f3h5",
+        "replies": [
+          {
+            "move": "g8f6",
+            "leaf": {
+              "fen": "rfb1kb1r/pppppppp/5f2/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kb1r/pppppppp/5f2/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kb1r/pppppppp/5f2/7F/8/8/PPPPPPPP/RFBQKB2[] b - - 2 2",
+                  "gain": 900,
+                  "kind": "defenses",
+                  "replies": [
+                    {
+                      "move": "f6h5",
+                      "next": {
+                        "fen": "rfb1kb1r/pppppppp/8/7f/8/8/PPPPPPPP/RFBQKB2[] w - - 0 3",
+                        "gain": 300,
+                        "kind": "probe",
+                        "next": {
+                          "fen": "rfb1kb1r/pppppppp/8/7f/8/8/PPPPPPPP/RFBQKB2[] b - - 1 3",
+                          "gain": 300,
+                          "kind": "settled"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "move": "a7a5",
+            "leaf": {
+              "fen": "rfb1kbfr/1ppppppp/8/p6F/8/8/PPPPPPPP/RFBQKB2[] w - a6 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/1ppppppp/8/p6F/8/8/PPPPPPPP/RFBQKB2[] w - a6 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/1ppppppp/8/p6F/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "a7a6",
+            "leaf": {
+              "fen": "rfb1kbfr/1ppppppp/p7/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/1ppppppp/p7/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/1ppppppp/p7/7F/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "b7b5",
+            "leaf": {
+              "fen": "rfb1kbfr/p1pppppp/8/1p5F/8/8/PPPPPPPP/RFBQKB2[] w - b6 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/p1pppppp/8/1p5F/8/8/PPPPPPPP/RFBQKB2[] w - b6 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/p1pppppp/8/1p5F/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "b7b6",
+            "leaf": {
+              "fen": "rfb1kbfr/p1pppppp/1p6/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/p1pppppp/1p6/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/p1pppppp/1p6/7F/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "b8a6",
+            "leaf": {
+              "fen": "r1b1kbfr/pppppppp/f7/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "r1b1kbfr/pppppppp/f7/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "r1b1kbfr/pppppppp/f7/7F/8/8/PPPPPPPP/RFBQKB2[] b - - 2 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "b8b6",
+            "leaf": {
+              "fen": "r1b1kbfr/pppppppp/1f6/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "r1b1kbfr/pppppppp/1f6/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "r1b1kbfr/pppppppp/1f6/7F/8/8/PPPPPPPP/RFBQKB2[] b - - 2 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "b8c6",
+            "leaf": {
+              "fen": "r1b1kbfr/pppppppp/2f5/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "r1b1kbfr/pppppppp/2f5/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "r1b1kbfr/pppppppp/2f5/7F/8/8/PPPPPPPP/RFBQKB2[] b - - 2 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "b8d6",
+            "leaf": {
+              "fen": "r1b1kbfr/pppppppp/3f4/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "r1b1kbfr/pppppppp/3f4/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "r1b1kbfr/pppppppp/3f4/7F/8/8/PPPPPPPP/RFBQKB2[] b - - 2 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "b8d8",
+            "leaf": {
+              "fen": "r1bfkbfr/pppppppp/8/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "r1bfkbfr/pppppppp/8/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "r1bfkbfr/pppppppp/8/7F/8/8/PPPPPPPP/RFBQKB2[] b - - 2 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "c7c5",
+            "leaf": {
+              "fen": "rfb1kbfr/pp1ppppp/8/2p4F/8/8/PPPPPPPP/RFBQKB2[] w - c6 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/pp1ppppp/8/2p4F/8/8/PPPPPPPP/RFBQKB2[] w - c6 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/pp1ppppp/8/2p4F/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "c7c6",
+            "leaf": {
+              "fen": "rfb1kbfr/pp1ppppp/2p5/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/pp1ppppp/2p5/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/pp1ppppp/2p5/7F/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "d7d5",
+            "leaf": {
+              "fen": "rfb1kbfr/ppp1pppp/8/3p3F/8/8/PPPPPPPP/RFBQKB2[] w - d6 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/ppp1pppp/8/3p3F/8/8/PPPPPPPP/RFBQKB2[] w - d6 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/ppp1pppp/8/3p3F/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "d7d6",
+            "leaf": {
+              "fen": "rfb1kbfr/ppp1pppp/3p4/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/ppp1pppp/3p4/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/ppp1pppp/3p4/7F/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "e7e5",
+            "leaf": {
+              "fen": "rfb1kbfr/pppp1ppp/8/4p2F/8/8/PPPPPPPP/RFBQKB2[] w - e6 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/pppp1ppp/8/4p2F/8/8/PPPPPPPP/RFBQKB2[] w - e6 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/pppp1ppp/8/4p2F/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "e7e6",
+            "leaf": {
+              "fen": "rfb1kbfr/pppp1ppp/4p3/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/pppp1ppp/4p3/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/pppp1ppp/4p3/7F/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "e8d8",
+            "leaf": {
+              "fen": "rfbk1bfr/pppppppp/8/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfbk1bfr/pppppppp/8/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfbk1bfr/pppppppp/8/7F/8/8/PPPPPPPP/RFBQKB2[] b - - 2 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "f7f5",
+            "leaf": {
+              "fen": "rfb1kbfr/ppppp1pp/8/5p1F/8/8/PPPPPPPP/RFBQKB2[] w - f6 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/ppppp1pp/8/5p1F/8/8/PPPPPPPP/RFBQKB2[] w - f6 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/ppppp1pp/8/5p1F/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "f7f6",
+            "leaf": {
+              "fen": "rfb1kbfr/ppppp1pp/5p2/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/ppppp1pp/5p2/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/ppppp1pp/5p2/7F/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "g7g5",
+            "leaf": {
+              "fen": "rfb1kbfr/pppppp1p/8/6pF/8/8/PPPPPPPP/RFBQKB2[] w - g6 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/pppppp1p/8/6pF/8/8/PPPPPPPP/RFBQKB2[] w - g6 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/pppppp1p/8/6pF/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "g7g6",
+            "leaf": {
+              "fen": "rfb1kbfr/pppppp1p/6p1/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/pppppp1p/6p1/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/pppppp1p/6p1/7F/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "defenses",
+                  "replies": [
+                    {
+                      "move": "g6h5",
+                      "next": {
+                        "fen": "rfb1kbfr/pppppp1p/8/7p/8/8/PPPPPPPP/RFBQKB2[] w - - 0 3",
+                        "gain": 300,
+                        "kind": "probe",
+                        "next": {
+                          "fen": "rfb1kbfr/pppppp1p/8/7p/8/8/PPPPPPPP/RFBQKB2[] b - - 1 3",
+                          "gain": 300,
+                          "kind": "settled"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "move": "g8e6",
+            "leaf": {
+              "fen": "rfb1kb1r/pppppppp/4f3/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kb1r/pppppppp/4f3/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kb1r/pppppppp/4f3/7F/8/8/PPPPPPPP/RFBQKB2[] b - - 2 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "g8g6",
+            "leaf": {
+              "fen": "rfb1kb1r/pppppppp/6f1/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kb1r/pppppppp/6f1/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kb1r/pppppppp/6f1/7F/8/8/PPPPPPPP/RFBQKB2[] b - - 2 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "g8h6",
+            "leaf": {
+              "fen": "rfb1kb1r/pppppppp/7f/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kb1r/pppppppp/7f/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kb1r/pppppppp/7f/7F/8/8/PPPPPPPP/RFBQKB2[] b - - 2 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "h7h6",
+            "leaf": {
+              "fen": "rfb1kbfr/ppppppp1/7p/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/ppppppp1/7p/7F/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/ppppppp1/7p/7F/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "provenance": {
+        "kind": "authored",
+        "description": "User-authored Pegasus material control.",
+        "sourceProfileHash": "b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0",
+        "verifier": "experimental-exact-bound-material-v1",
+        "fullRootUniquenessAudited": true,
+        "scope": "Unique under the bounded material model; quiet strategic threats outside tactical settling are not certified."
+      },
+      "relevance": {
+        "schemaVersion": 1,
+        "method": "ordinary-movement-counterfactual-v1",
+        "historyPolicy": "Compare movement at the puzzle root with unchanged pieces, colors, pockets, castling/en-passant rights and halfmove clock. The upgraded-only pre-root move sequence is not replayed under ordinary movement; any repeated pre-root position makes the comparison inconclusive.",
+        "sourceProfileHash": "b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0",
+        "alteredIds": [
+          "knight.level3-nad@1"
+        ],
+        "changes": [
+          {
+            "id": "knight.level3-nad@1",
+            "letter": "f",
+            "family": "knight",
+            "from": "NAD",
+            "to": "N"
+          }
+        ],
+        "baselineProfileHash": "0c5972fd2eba477367bf4f707694d8bbd985f4effcd9d7d8a4b5d7925a21d977",
+        "reservePolicy": "Custom king-family grants become nonroyal king-step pieces; the ordinary royal king is unchanged.",
+        "rulesImplementation": {
+          "package": "ffish-es6",
+          "version": "0.7.10",
+          "moduleSha256": "7816fc7f51614cb5b6128dc5173d0343b60dfc4e80583bb761e3a916f53d21ad",
+          "wasmSha256": "260b052e0b63150528c947c666675912be45126e227a07edce34360b39bf6483"
+        },
+        "classification": "exclusive",
+        "reason": "ordinary-goal-exhaustively-refuted",
+        "proof": {
+          "status": "no-material-win",
+          "nodes": 43,
+          "elapsedMs": 590,
+          "scope": "No unique qualifying material strategy within the declared core and tactical-settling model."
+        }
+      },
+      "pieces": {
+        "present": [
+          "bishop",
+          "king",
+          "knight.level3-nad@1",
+          "pawn",
+          "queen",
+          "rook"
+        ],
+        "moved": [
+          "king",
+          "knight.level3-nad@1",
+          "pawn"
+        ],
+        "involved": [
+          "bishop",
+          "king",
+          "knight.level3-nad@1",
+          "pawn",
+          "queen"
+        ],
+        "stationary": [
+          "bishop",
+          "queen"
+        ],
+        "method": "material-tree-effects",
+        "effects": [
+          {
+            "id": "bishop",
+            "square": "f8",
+            "reason": "Removing this stationary unit changes the bounded material tactic or its legal defenses."
+          },
+          {
+            "id": "queen",
+            "square": "h5",
+            "reason": "Removing this stationary unit changes the bounded material tactic or its legal defenses."
+          }
+        ]
+      }
+    },
+    {
+      "id": "material-control-authored-02",
+      "title": "Win at least 2 material points",
+      "variant": "levelup-gated-aa42fefbdca54126f693",
+      "initialFen": "rfb1kbfr/pppppppp/8/6q1/8/5F2/PPPPPPPP/RFBQKB2[] w - - 0 1",
+      "initialMoves": [],
+      "fen": "rfb1kbfr/pppppppp/8/6q1/8/5F2/PPPPPPPP/RFBQKB2[] w - - 0 1",
+      "solverColor": "w",
+      "goal": {
+        "type": "material",
+        "moves": 1,
+        "minimumGain": 200,
+        "valuePolicy": "base-plus-level-v1",
+        "settlePlies": 4
+      },
+      "solution": {
+        "move": "f3g5",
+        "replies": [
+          {
+            "move": "e7e6",
+            "leaf": {
+              "fen": "rfb1kbfr/pppp1ppp/4p3/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/pppp1ppp/4p3/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/pppp1ppp/4p3/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "a7a5",
+            "leaf": {
+              "fen": "rfb1kbfr/1ppppppp/8/p5F1/8/8/PPPPPPPP/RFBQKB2[] w - a6 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/1ppppppp/8/p5F1/8/8/PPPPPPPP/RFBQKB2[] w - a6 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/1ppppppp/8/p5F1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "a7a6",
+            "leaf": {
+              "fen": "rfb1kbfr/1ppppppp/p7/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/1ppppppp/p7/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/1ppppppp/p7/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "b7b5",
+            "leaf": {
+              "fen": "rfb1kbfr/p1pppppp/8/1p4F1/8/8/PPPPPPPP/RFBQKB2[] w - b6 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/p1pppppp/8/1p4F1/8/8/PPPPPPPP/RFBQKB2[] w - b6 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/p1pppppp/8/1p4F1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "b7b6",
+            "leaf": {
+              "fen": "rfb1kbfr/p1pppppp/1p6/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/p1pppppp/1p6/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/p1pppppp/1p6/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "b8a6",
+            "leaf": {
+              "fen": "r1b1kbfr/pppppppp/f7/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "r1b1kbfr/pppppppp/f7/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "r1b1kbfr/pppppppp/f7/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 2 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "b8b6",
+            "leaf": {
+              "fen": "r1b1kbfr/pppppppp/1f6/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "r1b1kbfr/pppppppp/1f6/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "r1b1kbfr/pppppppp/1f6/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 2 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "b8c6",
+            "leaf": {
+              "fen": "r1b1kbfr/pppppppp/2f5/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "r1b1kbfr/pppppppp/2f5/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "r1b1kbfr/pppppppp/2f5/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 2 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "b8d6",
+            "leaf": {
+              "fen": "r1b1kbfr/pppppppp/3f4/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "r1b1kbfr/pppppppp/3f4/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "r1b1kbfr/pppppppp/3f4/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 2 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "b8d8",
+            "leaf": {
+              "fen": "r1bfkbfr/pppppppp/8/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "r1bfkbfr/pppppppp/8/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "r1bfkbfr/pppppppp/8/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 2 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "c7c5",
+            "leaf": {
+              "fen": "rfb1kbfr/pp1ppppp/8/2p3F1/8/8/PPPPPPPP/RFBQKB2[] w - c6 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/pp1ppppp/8/2p3F1/8/8/PPPPPPPP/RFBQKB2[] w - c6 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/pp1ppppp/8/2p3F1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "c7c6",
+            "leaf": {
+              "fen": "rfb1kbfr/pp1ppppp/2p5/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/pp1ppppp/2p5/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/pp1ppppp/2p5/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "d7d5",
+            "leaf": {
+              "fen": "rfb1kbfr/ppp1pppp/8/3p2F1/8/8/PPPPPPPP/RFBQKB2[] w - d6 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/ppp1pppp/8/3p2F1/8/8/PPPPPPPP/RFBQKB2[] w - d6 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/ppp1pppp/8/3p2F1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "d7d6",
+            "leaf": {
+              "fen": "rfb1kbfr/ppp1pppp/3p4/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/ppp1pppp/3p4/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/ppp1pppp/3p4/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "e7e5",
+            "leaf": {
+              "fen": "rfb1kbfr/pppp1ppp/8/4p1F1/8/8/PPPPPPPP/RFBQKB2[] w - e6 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/pppp1ppp/8/4p1F1/8/8/PPPPPPPP/RFBQKB2[] w - e6 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/pppp1ppp/8/4p1F1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "e8d8",
+            "leaf": {
+              "fen": "rfbk1bfr/pppppppp/8/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfbk1bfr/pppppppp/8/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfbk1bfr/pppppppp/8/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 2 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "f7f5",
+            "leaf": {
+              "fen": "rfb1kbfr/ppppp1pp/8/5pF1/8/8/PPPPPPPP/RFBQKB2[] w - f6 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/ppppp1pp/8/5pF1/8/8/PPPPPPPP/RFBQKB2[] w - f6 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/ppppp1pp/8/5pF1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "f7f6",
+            "leaf": {
+              "fen": "rfb1kbfr/ppppp1pp/5p2/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/ppppp1pp/5p2/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/ppppp1pp/5p2/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "defenses",
+                  "replies": [
+                    {
+                      "move": "f6g5",
+                      "next": {
+                        "fen": "rfb1kbfr/ppppp1pp/8/6p1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 3",
+                        "gain": 300,
+                        "kind": "probe",
+                        "next": {
+                          "fen": "rfb1kbfr/ppppp1pp/8/6p1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 3",
+                          "gain": 300,
+                          "kind": "settled"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "move": "g7g6",
+            "leaf": {
+              "fen": "rfb1kbfr/pppppp1p/6p1/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/pppppp1p/6p1/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/pppppp1p/6p1/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "g8e6",
+            "leaf": {
+              "fen": "rfb1kb1r/pppppppp/4f3/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kb1r/pppppppp/4f3/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kb1r/pppppppp/4f3/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 2 2",
+                  "gain": 900,
+                  "kind": "defenses",
+                  "replies": [
+                    {
+                      "move": "e6g5",
+                      "next": {
+                        "fen": "rfb1kb1r/pppppppp/8/6f1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 3",
+                        "gain": 300,
+                        "kind": "probe",
+                        "next": {
+                          "fen": "rfb1kb1r/pppppppp/8/6f1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 3",
+                          "gain": 300,
+                          "kind": "settled"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "move": "g8f6",
+            "leaf": {
+              "fen": "rfb1kb1r/pppppppp/5f2/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kb1r/pppppppp/5f2/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kb1r/pppppppp/5f2/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 2 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "g8g6",
+            "leaf": {
+              "fen": "rfb1kb1r/pppppppp/6f1/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kb1r/pppppppp/6f1/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kb1r/pppppppp/6f1/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 2 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "g8h6",
+            "leaf": {
+              "fen": "rfb1kb1r/pppppppp/7f/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kb1r/pppppppp/7f/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kb1r/pppppppp/7f/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 2 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "h7h5",
+            "leaf": {
+              "fen": "rfb1kbfr/ppppppp1/8/6Fp/8/8/PPPPPPPP/RFBQKB2[] w - h6 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/ppppppp1/8/6Fp/8/8/PPPPPPPP/RFBQKB2[] w - h6 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/ppppppp1/8/6Fp/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "settled"
+                }
+              }
+            }
+          },
+          {
+            "move": "h7h6",
+            "leaf": {
+              "fen": "rfb1kbfr/ppppppp1/7p/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+              "gain": 900,
+              "settlement": {
+                "fen": "rfb1kbfr/ppppppp1/7p/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                "gain": 900,
+                "kind": "probe",
+                "next": {
+                  "fen": "rfb1kbfr/ppppppp1/7p/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                  "gain": 900,
+                  "kind": "defenses",
+                  "replies": [
+                    {
+                      "move": "h6g5",
+                      "next": {
+                        "fen": "rfb1kbfr/ppppppp1/8/6p1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 3",
+                        "gain": 300,
+                        "kind": "probe",
+                        "next": {
+                          "fen": "rfb1kbfr/ppppppp1/8/6p1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 3",
+                          "gain": 300,
+                          "kind": "defenses",
+                          "replies": [
+                            {
+                              "move": "h8h2",
+                              "next": {
+                                "fen": "rfb1kbf1/ppppppp1/8/6p1/8/8/PPPPPPPr/RFBQKB2[] w - - 0 4",
+                                "gain": 200,
+                                "kind": "probe",
+                                "next": {
+                                  "fen": "rfb1kbf1/ppppppp1/8/6p1/8/8/PPPPPPPr/RFBQKB2[] b - - 1 4",
+                                  "gain": 200,
+                                  "kind": "defenses",
+                                  "replies": [
+                                    {
+                                      "move": "h2g2",
+                                      "next": {
+                                        "fen": "rfb1kbf1/ppppppp1/8/6p1/8/8/PPPPPPr1/RFBQKB2[] w - - 0 5",
+                                        "gain": 100,
+                                        "kind": "choice",
+                                        "move": "f1g2",
+                                        "next": {
+                                          "fen": "rfb1kbf1/ppppppp1/8/6p1/8/8/PPPPPPB1/RFBQK3[] b - - 0 5",
+                                          "gain": 600,
+                                          "kind": "settled"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      },
+      "provenance": {
+        "kind": "authored",
+        "description": "User-authored Pegasus material control.",
+        "sourceProfileHash": "b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0",
+        "verifier": "experimental-exact-bound-material-v1",
+        "fullRootUniquenessAudited": true,
+        "scope": "Unique under the bounded material model; quiet strategic threats outside tactical settling are not certified."
+      },
+      "relevance": {
+        "schemaVersion": 1,
+        "method": "ordinary-movement-counterfactual-v1",
+        "historyPolicy": "Compare movement at the puzzle root with unchanged pieces, colors, pockets, castling/en-passant rights and halfmove clock. The upgraded-only pre-root move sequence is not replayed under ordinary movement; any repeated pre-root position makes the comparison inconclusive.",
+        "sourceProfileHash": "b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0",
+        "alteredIds": [
+          "knight.level3-nad@1"
+        ],
+        "changes": [
+          {
+            "id": "knight.level3-nad@1",
+            "letter": "f",
+            "family": "knight",
+            "from": "NAD",
+            "to": "N"
+          }
+        ],
+        "baselineProfileHash": "0c5972fd2eba477367bf4f707694d8bbd985f4effcd9d7d8a4b5d7925a21d977",
+        "reservePolicy": "Custom king-family grants become nonroyal king-step pieces; the ordinary royal king is unchanged.",
+        "rulesImplementation": {
+          "package": "ffish-es6",
+          "version": "0.7.10",
+          "moduleSha256": "7816fc7f51614cb5b6128dc5173d0343b60dfc4e80583bb761e3a916f53d21ad",
+          "wasmSha256": "260b052e0b63150528c947c666675912be45126e227a07edce34360b39bf6483"
+        },
+        "classification": "ordinary",
+        "reason": "ordinary-goal-still-achievable",
+        "proof": {
+          "status": "proved",
+          "goal": {
+            "type": "material",
+            "moves": 1,
+            "minimumGain": 200,
+            "valuePolicy": "base-plus-level-v1",
+            "settlePlies": 4
+          },
+          "solution": {
+            "move": "f3g5",
+            "replies": [
+              {
+                "move": "a7a5",
+                "leaf": {
+                  "fen": "rfb1kbfr/1ppppppp/8/p5F1/8/8/PPPPPPPP/RFBQKB2[] w - a6 0 2",
+                  "gain": 900,
+                  "settlement": {
+                    "fen": "rfb1kbfr/1ppppppp/8/p5F1/8/8/PPPPPPPP/RFBQKB2[] w - a6 0 2",
+                    "gain": 900,
+                    "kind": "probe",
+                    "next": {
+                      "fen": "rfb1kbfr/1ppppppp/8/p5F1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                      "gain": 900,
+                      "kind": "settled"
+                    }
+                  }
+                }
+              },
+              {
+                "move": "a7a6",
+                "leaf": {
+                  "fen": "rfb1kbfr/1ppppppp/p7/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                  "gain": 900,
+                  "settlement": {
+                    "fen": "rfb1kbfr/1ppppppp/p7/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                    "gain": 900,
+                    "kind": "probe",
+                    "next": {
+                      "fen": "rfb1kbfr/1ppppppp/p7/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                      "gain": 900,
+                      "kind": "settled"
+                    }
+                  }
+                }
+              },
+              {
+                "move": "b7b5",
+                "leaf": {
+                  "fen": "rfb1kbfr/p1pppppp/8/1p4F1/8/8/PPPPPPPP/RFBQKB2[] w - b6 0 2",
+                  "gain": 900,
+                  "settlement": {
+                    "fen": "rfb1kbfr/p1pppppp/8/1p4F1/8/8/PPPPPPPP/RFBQKB2[] w - b6 0 2",
+                    "gain": 900,
+                    "kind": "probe",
+                    "next": {
+                      "fen": "rfb1kbfr/p1pppppp/8/1p4F1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                      "gain": 900,
+                      "kind": "settled"
+                    }
+                  }
+                }
+              },
+              {
+                "move": "b7b6",
+                "leaf": {
+                  "fen": "rfb1kbfr/p1pppppp/1p6/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                  "gain": 900,
+                  "settlement": {
+                    "fen": "rfb1kbfr/p1pppppp/1p6/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                    "gain": 900,
+                    "kind": "probe",
+                    "next": {
+                      "fen": "rfb1kbfr/p1pppppp/1p6/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                      "gain": 900,
+                      "kind": "settled"
+                    }
+                  }
+                }
+              },
+              {
+                "move": "b8a6",
+                "leaf": {
+                  "fen": "r1b1kbfr/pppppppp/f7/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                  "gain": 900,
+                  "settlement": {
+                    "fen": "r1b1kbfr/pppppppp/f7/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                    "gain": 900,
+                    "kind": "probe",
+                    "next": {
+                      "fen": "r1b1kbfr/pppppppp/f7/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 2 2",
+                      "gain": 900,
+                      "kind": "settled"
+                    }
+                  }
+                }
+              },
+              {
+                "move": "b8c6",
+                "leaf": {
+                  "fen": "r1b1kbfr/pppppppp/2f5/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                  "gain": 900,
+                  "settlement": {
+                    "fen": "r1b1kbfr/pppppppp/2f5/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                    "gain": 900,
+                    "kind": "probe",
+                    "next": {
+                      "fen": "r1b1kbfr/pppppppp/2f5/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 2 2",
+                      "gain": 900,
+                      "kind": "settled"
+                    }
+                  }
+                }
+              },
+              {
+                "move": "c7c5",
+                "leaf": {
+                  "fen": "rfb1kbfr/pp1ppppp/8/2p3F1/8/8/PPPPPPPP/RFBQKB2[] w - c6 0 2",
+                  "gain": 900,
+                  "settlement": {
+                    "fen": "rfb1kbfr/pp1ppppp/8/2p3F1/8/8/PPPPPPPP/RFBQKB2[] w - c6 0 2",
+                    "gain": 900,
+                    "kind": "probe",
+                    "next": {
+                      "fen": "rfb1kbfr/pp1ppppp/8/2p3F1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                      "gain": 900,
+                      "kind": "settled"
+                    }
+                  }
+                }
+              },
+              {
+                "move": "c7c6",
+                "leaf": {
+                  "fen": "rfb1kbfr/pp1ppppp/2p5/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                  "gain": 900,
+                  "settlement": {
+                    "fen": "rfb1kbfr/pp1ppppp/2p5/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                    "gain": 900,
+                    "kind": "probe",
+                    "next": {
+                      "fen": "rfb1kbfr/pp1ppppp/2p5/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                      "gain": 900,
+                      "kind": "settled"
+                    }
+                  }
+                }
+              },
+              {
+                "move": "d7d5",
+                "leaf": {
+                  "fen": "rfb1kbfr/ppp1pppp/8/3p2F1/8/8/PPPPPPPP/RFBQKB2[] w - d6 0 2",
+                  "gain": 900,
+                  "settlement": {
+                    "fen": "rfb1kbfr/ppp1pppp/8/3p2F1/8/8/PPPPPPPP/RFBQKB2[] w - d6 0 2",
+                    "gain": 900,
+                    "kind": "probe",
+                    "next": {
+                      "fen": "rfb1kbfr/ppp1pppp/8/3p2F1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                      "gain": 900,
+                      "kind": "settled"
+                    }
+                  }
+                }
+              },
+              {
+                "move": "d7d6",
+                "leaf": {
+                  "fen": "rfb1kbfr/ppp1pppp/3p4/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                  "gain": 900,
+                  "settlement": {
+                    "fen": "rfb1kbfr/ppp1pppp/3p4/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                    "gain": 900,
+                    "kind": "probe",
+                    "next": {
+                      "fen": "rfb1kbfr/ppp1pppp/3p4/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                      "gain": 900,
+                      "kind": "settled"
+                    }
+                  }
+                }
+              },
+              {
+                "move": "e7e5",
+                "leaf": {
+                  "fen": "rfb1kbfr/pppp1ppp/8/4p1F1/8/8/PPPPPPPP/RFBQKB2[] w - e6 0 2",
+                  "gain": 900,
+                  "settlement": {
+                    "fen": "rfb1kbfr/pppp1ppp/8/4p1F1/8/8/PPPPPPPP/RFBQKB2[] w - e6 0 2",
+                    "gain": 900,
+                    "kind": "probe",
+                    "next": {
+                      "fen": "rfb1kbfr/pppp1ppp/8/4p1F1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                      "gain": 900,
+                      "kind": "settled"
+                    }
+                  }
+                }
+              },
+              {
+                "move": "e7e6",
+                "leaf": {
+                  "fen": "rfb1kbfr/pppp1ppp/4p3/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                  "gain": 900,
+                  "settlement": {
+                    "fen": "rfb1kbfr/pppp1ppp/4p3/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                    "gain": 900,
+                    "kind": "probe",
+                    "next": {
+                      "fen": "rfb1kbfr/pppp1ppp/4p3/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                      "gain": 900,
+                      "kind": "settled"
+                    }
+                  }
+                }
+              },
+              {
+                "move": "e8d8",
+                "leaf": {
+                  "fen": "rfbk1bfr/pppppppp/8/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                  "gain": 900,
+                  "settlement": {
+                    "fen": "rfbk1bfr/pppppppp/8/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                    "gain": 900,
+                    "kind": "probe",
+                    "next": {
+                      "fen": "rfbk1bfr/pppppppp/8/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 2 2",
+                      "gain": 900,
+                      "kind": "settled"
+                    }
+                  }
+                }
+              },
+              {
+                "move": "f7f5",
+                "leaf": {
+                  "fen": "rfb1kbfr/ppppp1pp/8/5pF1/8/8/PPPPPPPP/RFBQKB2[] w - f6 0 2",
+                  "gain": 900,
+                  "settlement": {
+                    "fen": "rfb1kbfr/ppppp1pp/8/5pF1/8/8/PPPPPPPP/RFBQKB2[] w - f6 0 2",
+                    "gain": 900,
+                    "kind": "probe",
+                    "next": {
+                      "fen": "rfb1kbfr/ppppp1pp/8/5pF1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                      "gain": 900,
+                      "kind": "settled"
+                    }
+                  }
+                }
+              },
+              {
+                "move": "f7f6",
+                "leaf": {
+                  "fen": "rfb1kbfr/ppppp1pp/5p2/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                  "gain": 900,
+                  "settlement": {
+                    "fen": "rfb1kbfr/ppppp1pp/5p2/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                    "gain": 900,
+                    "kind": "probe",
+                    "next": {
+                      "fen": "rfb1kbfr/ppppp1pp/5p2/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                      "gain": 900,
+                      "kind": "defenses",
+                      "replies": [
+                        {
+                          "move": "f6g5",
+                          "next": {
+                            "fen": "rfb1kbfr/ppppp1pp/8/6p1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 3",
+                            "gain": 300,
+                            "kind": "probe",
+                            "next": {
+                              "fen": "rfb1kbfr/ppppp1pp/8/6p1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 3",
+                              "gain": 300,
+                              "kind": "settled"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "move": "g7g6",
+                "leaf": {
+                  "fen": "rfb1kbfr/pppppp1p/6p1/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                  "gain": 900,
+                  "settlement": {
+                    "fen": "rfb1kbfr/pppppp1p/6p1/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                    "gain": 900,
+                    "kind": "probe",
+                    "next": {
+                      "fen": "rfb1kbfr/pppppp1p/6p1/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                      "gain": 900,
+                      "kind": "settled"
+                    }
+                  }
+                }
+              },
+              {
+                "move": "g8f6",
+                "leaf": {
+                  "fen": "rfb1kb1r/pppppppp/5f2/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                  "gain": 900,
+                  "settlement": {
+                    "fen": "rfb1kb1r/pppppppp/5f2/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                    "gain": 900,
+                    "kind": "probe",
+                    "next": {
+                      "fen": "rfb1kb1r/pppppppp/5f2/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 2 2",
+                      "gain": 900,
+                      "kind": "settled"
+                    }
+                  }
+                }
+              },
+              {
+                "move": "g8h6",
+                "leaf": {
+                  "fen": "rfb1kb1r/pppppppp/7f/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                  "gain": 900,
+                  "settlement": {
+                    "fen": "rfb1kb1r/pppppppp/7f/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 1 2",
+                    "gain": 900,
+                    "kind": "probe",
+                    "next": {
+                      "fen": "rfb1kb1r/pppppppp/7f/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 2 2",
+                      "gain": 900,
+                      "kind": "settled"
+                    }
+                  }
+                }
+              },
+              {
+                "move": "h7h5",
+                "leaf": {
+                  "fen": "rfb1kbfr/ppppppp1/8/6Fp/8/8/PPPPPPPP/RFBQKB2[] w - h6 0 2",
+                  "gain": 900,
+                  "settlement": {
+                    "fen": "rfb1kbfr/ppppppp1/8/6Fp/8/8/PPPPPPPP/RFBQKB2[] w - h6 0 2",
+                    "gain": 900,
+                    "kind": "probe",
+                    "next": {
+                      "fen": "rfb1kbfr/ppppppp1/8/6Fp/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                      "gain": 900,
+                      "kind": "settled"
+                    }
+                  }
+                }
+              },
+              {
+                "move": "h7h6",
+                "leaf": {
+                  "fen": "rfb1kbfr/ppppppp1/7p/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                  "gain": 900,
+                  "settlement": {
+                    "fen": "rfb1kbfr/ppppppp1/7p/6F1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 2",
+                    "gain": 900,
+                    "kind": "probe",
+                    "next": {
+                      "fen": "rfb1kbfr/ppppppp1/7p/6F1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 2",
+                      "gain": 900,
+                      "kind": "defenses",
+                      "replies": [
+                        {
+                          "move": "h6g5",
+                          "next": {
+                            "fen": "rfb1kbfr/ppppppp1/8/6p1/8/8/PPPPPPPP/RFBQKB2[] w - - 0 3",
+                            "gain": 300,
+                            "kind": "probe",
+                            "next": {
+                              "fen": "rfb1kbfr/ppppppp1/8/6p1/8/8/PPPPPPPP/RFBQKB2[] b - - 1 3",
+                              "gain": 300,
+                              "kind": "defenses",
+                              "replies": [
+                                {
+                                  "move": "h8h2",
+                                  "next": {
+                                    "fen": "rfb1kbf1/ppppppp1/8/6p1/8/8/PPPPPPPr/RFBQKB2[] w - - 0 4",
+                                    "gain": 200,
+                                    "kind": "probe",
+                                    "next": {
+                                      "fen": "rfb1kbf1/ppppppp1/8/6p1/8/8/PPPPPPPr/RFBQKB2[] b - - 1 4",
+                                      "gain": 200,
+                                      "kind": "defenses",
+                                      "replies": [
+                                        {
+                                          "move": "h2g2",
+                                          "next": {
+                                            "fen": "rfb1kbf1/ppppppp1/8/6p1/8/8/PPPPPPr1/RFBQKB2[] w - - 0 5",
+                                            "gain": 100,
+                                            "kind": "choice",
+                                            "move": "f1g2",
+                                            "next": {
+                                              "fen": "rfb1kbf1/ppppppp1/8/6p1/8/8/PPPPPPB1/RFBQK3[] b - - 0 5",
+                                              "gain": 600,
+                                              "kind": "settled"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "moves": 1,
+          "minimumGain": 200,
+          "nodes": 115,
+          "elapsedMs": 1212,
+          "method": "bounded-material-with-tactical-settling",
+          "valuePolicy": "base-plus-level-v1",
+          "baseline": -500,
+          "allLegalCoreDefenses": true,
+          "scope": "All legal core defenses plus bounded capture, promotion and check-evasion settling; quiet strategic threats outside this model are not certified."
+        }
+      },
+      "pieces": {
+        "present": [
+          "bishop",
+          "king",
+          "knight.level3-nad@1",
+          "pawn",
+          "queen",
+          "rook"
+        ],
+        "moved": [
+          "king",
+          "knight.level3-nad@1",
+          "pawn"
+        ],
+        "involved": [
+          "bishop",
+          "king",
+          "knight.level3-nad@1",
+          "pawn",
+          "queen",
+          "rook"
+        ],
+        "stationary": [
+          "bishop",
+          "queen",
+          "rook"
+        ],
+        "method": "material-tree-effects",
+        "effects": [
+          {
+            "id": "bishop",
+            "square": "f8",
+            "reason": "Removing this stationary unit changes the bounded material tactic or its legal defenses."
+          },
+          {
+            "id": "rook",
+            "square": "h8",
+            "reason": "Removing this stationary unit changes the bounded material tactic or its legal defenses."
+          },
+          {
+            "id": "queen",
+            "square": "g5",
+            "reason": "Removing this stationary unit changes the bounded material tactic or its legal defenses."
+          },
+          {
+            "id": "bishop",
+            "square": "f1",
+            "reason": "Removing this stationary unit changes the bounded material tactic or its legal defenses."
+          }
+        ]
+      }
+    }
+  ]
+}

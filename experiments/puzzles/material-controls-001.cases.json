@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-authored-material-cases-v1",
+  "receivedOn": "2026-12-10",
+  "variant": "levelup-gated-aa42fefbdca54126f693",
+  "profileHash": "b3ecd6d1a53f15909219df3929647a46936885925492cd313b56cbd67bf59cf0",
+  "pieceMeaning": "F/f is Pegasus, NAD; ordinary kings remain royal. No castling or reserve rights are added to these positions.",
+  "scope": "Six user-authored positions, not accepted puzzles. Claimed lengths require verification under the stated material goal.",
+  "cases": [
+    { "id": "authored-01", "expectedMoves": 1, "fen": "rfb1kbfr/pppppppp/8/7q/8/5F2/PPPPPPPP/RFBQKB2[] w - - 0 1" },
+    { "id": "authored-02", "expectedMoves": 1, "fen": "rfb1kbfr/pppppppp/8/6q1/8/5F2/PPPPPPPP/RFBQKB2[] w - - 0 1" },
+    { "id": "authored-03", "expectedMoves": 2, "fen": "r2q1r2/7k/3p1p1f/p1p1p2p/RpP1P1P1/1P1PQF2/1P3PPK/R7[] b - - 0 1" },
+    { "id": "authored-04", "expectedMoves": 2, "fen": "8/1Q4p1/f6p/2p5/2k5/7P/r6P/5K2[] w - - 0 1" },
+    { "id": "authored-05", "expectedMoves": 2, "fen": "4R3/5ppp/2p2k2/4p3/4p1fq/BPFb4/3P1P2/4K1F1[] w - - 0 1" },
+    { "id": "authored-06", "expectedMoves": 2, "fen": "rf2k1r1/p1pfq1p1/1p1bpp1p/3p4/3P1F2/3PP3/PP4PP/R1BQ1RK1[] w - - 0 1" }
+  ]
+}
