@@ -1,0 +1,665 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-material-focus-review-001",
+  "reviewedOn": "2026-12-09",
+  "manifestSha256LF": "44fb779060e54dc2752b7ef2b26e935fc0d694642610cb55b1f4ef84fabe4b60",
+  "implementationSha256LF": "a4389cef82934dcfd89019e4832213c7ae621cdfbd0c688e98151c88142fadff",
+  "ownerHash": "f268f471d190373379a71d7a4b268b1f097c1f734f45f4ce686f9adbeed11da6",
+  "state": "complete",
+  "settings": {
+    "nodes": 320000,
+    "proofNodes": 1000,
+    "proofMs": 2000,
+    "moves": 3,
+    "minimumGain": 200,
+    "settlePlies": 4
+  },
+  "nativeQueries": 4,
+  "nativeSearchMs": 3523,
+  "completedProbes": 12,
+  "proved": 0,
+  "refuted": 0,
+  "watchdogUnknowns": 12,
+  "replay": {
+    "screens": 4,
+    "historyPlies": 160,
+    "pvPlies": 114,
+    "rawLines": 112,
+    "scope": "All child histories, raw native snapshots, selected PVs, parity and continuation summaries replayed. No fresh engine or exhaustive proof calls."
+  },
+  "comparisons": [
+    {
+      "caseId": "878062ebce3318dfb73a1c2322a32e6fb293fd5c99ca4df02b4c6b94b3dc7711",
+      "gameId": "equal-8_open-c_w",
+      "comparison": {
+        "status": "no-current-material-signal",
+        "reason": "neither-saved-continuation-predicts-the-goal",
+        "proofRequired": true,
+        "scope": "Heuristic comparison of selected continuations only. No root uniqueness, forcedness or puzzle is certified."
+      }
+    },
+    {
+      "caseId": "8a58b989079c4f9be17bd9b03860c7a1c2c5302920a974b6188aad0275873c3d",
+      "gameId": "mixed-4-20_d-e_b",
+      "comparison": {
+        "status": "likely-ambiguous",
+        "reason": "both-continuations-predict-qualifying-gain",
+        "proofRequired": true,
+        "scope": "Heuristic comparison of selected continuations only. No root uniqueness, forcedness or puzzle is certified."
+      }
+    }
+  ],
+  "continuations": [
+    {
+      "caseId": "878062ebce3318dfb73a1c2322a32e6fb293fd5c99ca4df02b4c6b94b3dc7711",
+      "gameId": "equal-8_open-c_w",
+      "move": "e5f6",
+      "san": "Bxf6",
+      "defenderScore": {
+        "type": "cp",
+        "value": -700
+      },
+      "qualifies": false,
+      "gainAfterThreeMoves": 100,
+      "originalHint": {
+        "rank": 1,
+        "status": "screened",
+        "baseline": -100,
+        "qualifies": true,
+        "corePlies": 6,
+        "settlePlies": 4,
+        "solverTacticalMovesInCore": [
+          "e5f6",
+          "f6d8"
+        ],
+        "materialTrace": [
+          {
+            "ply": 1,
+            "move": "e5f6",
+            "gain": 100
+          },
+          {
+            "ply": 2,
+            "move": "f8f7",
+            "gain": 100
+          },
+          {
+            "ply": 3,
+            "move": "a2a3",
+            "gain": 100
+          },
+          {
+            "ply": 4,
+            "move": "a6b8",
+            "gain": 100
+          },
+          {
+            "ply": 5,
+            "move": "f6d8",
+            "gain": 600
+          },
+          {
+            "ply": 6,
+            "move": "b8d8",
+            "gain": 300
+          },
+          {
+            "ply": 7,
+            "move": "b5c7",
+            "gain": 300
+          },
+          {
+            "ply": 8,
+            "move": "g4g3",
+            "gain": 300
+          },
+          {
+            "ply": 9,
+            "move": "c7a8",
+            "gain": 800
+          },
+          {
+            "ply": 10,
+            "move": "g3f2",
+            "gain": 700
+          },
+          {
+            "ply": 11,
+            "move": "e4f2",
+            "gain": 800
+          }
+        ],
+        "reason": "root-relative-gain-survives-pv-tactical-settling",
+        "screenMoves": 3,
+        "anchorPly": 6,
+        "gainAfterDefense": 300,
+        "settledPvPly": 6,
+        "settledPvGain": 300,
+        "pvEndedDuringSettling": false,
+        "scope": "One native continuation only; alternate replies, quiet threats and a truncated continuation may overturn this gain."
+      },
+      "material": {
+        "status": "screened",
+        "baseline": -100,
+        "qualifies": false,
+        "corePlies": 6,
+        "settlePlies": 4,
+        "solverTacticalMovesInCore": [
+          "e5f6"
+        ],
+        "materialTrace": [
+          {
+            "ply": 1,
+            "move": "e5f6",
+            "gain": 100
+          },
+          {
+            "ply": 2,
+            "move": "f8f7",
+            "gain": 100
+          },
+          {
+            "ply": 3,
+            "move": "a2a3",
+            "gain": 100
+          },
+          {
+            "ply": 4,
+            "move": "h1h5",
+            "gain": 100
+          },
+          {
+            "ply": 5,
+            "move": "d5d6",
+            "gain": 100
+          },
+          {
+            "ply": 6,
+            "move": "a6b8",
+            "gain": 100
+          },
+          {
+            "ply": 7,
+            "move": "f6d8",
+            "gain": 600
+          },
+          {
+            "ply": 8,
+            "move": "b8d8",
+            "gain": 300
+          },
+          {
+            "ply": 9,
+            "move": "b5c7",
+            "gain": 300
+          },
+          {
+            "ply": 10,
+            "move": "a8b8",
+            "gain": 300
+          },
+          {
+            "ply": 11,
+            "move": "c7d5",
+            "gain": 300
+          }
+        ],
+        "reason": "no-net-gain-after-core-defense"
+      }
+    },
+    {
+      "caseId": "878062ebce3318dfb73a1c2322a32e6fb293fd5c99ca4df02b4c6b94b3dc7711",
+      "gameId": "equal-8_open-c_w",
+      "move": "e4f6",
+      "san": "Fxf6+",
+      "defenderScore": {
+        "type": "cp",
+        "value": -624
+      },
+      "qualifies": false,
+      "gainAfterThreeMoves": 100,
+      "originalHint": {
+        "rank": 2,
+        "status": "screened",
+        "baseline": -100,
+        "qualifies": false,
+        "corePlies": 6,
+        "settlePlies": 4,
+        "solverTacticalMovesInCore": [
+          "e4f6"
+        ],
+        "materialTrace": [
+          {
+            "ply": 1,
+            "move": "e4f6",
+            "gain": 100
+          },
+          {
+            "ply": 2,
+            "move": "f8f7",
+            "gain": 100
+          },
+          {
+            "ply": 3,
+            "move": "b5b7",
+            "gain": 100
+          },
+          {
+            "ply": 4,
+            "move": "a6b4",
+            "gain": 100
+          },
+          {
+            "ply": 5,
+            "move": "e1e2",
+            "gain": 100
+          },
+          {
+            "ply": 6,
+            "move": "h1h5",
+            "gain": 100
+          },
+          {
+            "ply": 7,
+            "move": "f6h5",
+            "gain": 1000
+          },
+          {
+            "ply": 8,
+            "move": "g6h5",
+            "gain": 400
+          },
+          {
+            "ply": 9,
+            "move": "b7b5",
+            "gain": 400
+          },
+          {
+            "ply": 10,
+            "move": "b4a2",
+            "gain": 300
+          },
+          {
+            "ply": 11,
+            "move": "b5d3",
+            "gain": 300
+          }
+        ],
+        "reason": "no-net-gain-after-core-defense"
+      },
+      "material": {
+        "status": "screened",
+        "baseline": -100,
+        "qualifies": false,
+        "corePlies": 6,
+        "settlePlies": 4,
+        "solverTacticalMovesInCore": [
+          "e4f6"
+        ],
+        "materialTrace": [
+          {
+            "ply": 1,
+            "move": "e4f6",
+            "gain": 100
+          },
+          {
+            "ply": 2,
+            "move": "f8f7",
+            "gain": 100
+          },
+          {
+            "ply": 3,
+            "move": "d5d6",
+            "gain": 100
+          },
+          {
+            "ply": 4,
+            "move": "a6b4",
+            "gain": 100
+          },
+          {
+            "ply": 5,
+            "move": "e1e2",
+            "gain": 100
+          },
+          {
+            "ply": 6,
+            "move": "a7a6",
+            "gain": 100
+          },
+          {
+            "ply": 7,
+            "move": "b5c7",
+            "gain": 100
+          },
+          {
+            "ply": 8,
+            "move": "d8d6",
+            "gain": 0
+          },
+          {
+            "ply": 9,
+            "move": "f6d6",
+            "gain": 500
+          },
+          {
+            "ply": 10,
+            "move": "b4d6",
+            "gain": -100
+          },
+          {
+            "ply": 11,
+            "move": "e5d6",
+            "gain": 500
+          }
+        ],
+        "reason": "no-net-gain-after-core-defense"
+      }
+    },
+    {
+      "caseId": "8a58b989079c4f9be17bd9b03860c7a1c2c5302920a974b6188aad0275873c3d",
+      "gameId": "mixed-4-20_d-e_b",
+      "move": "b3b5",
+      "san": "Fb5+",
+      "defenderScore": {
+        "type": "cp",
+        "value": -1176
+      },
+      "qualifies": true,
+      "gainAfterThreeMoves": 300,
+      "originalHint": {
+        "rank": 1,
+        "status": "screened",
+        "baseline": -100,
+        "qualifies": true,
+        "corePlies": 6,
+        "settlePlies": 4,
+        "solverTacticalMovesInCore": [
+          "c4d5",
+          "b5d5"
+        ],
+        "materialTrace": [
+          {
+            "ply": 1,
+            "move": "b3b5",
+            "gain": 0
+          },
+          {
+            "ply": 2,
+            "move": "d7c6",
+            "gain": 0
+          },
+          {
+            "ply": 3,
+            "move": "c4d5",
+            "gain": 100
+          },
+          {
+            "ply": 4,
+            "move": "d8d5",
+            "gain": 0
+          },
+          {
+            "ply": 5,
+            "move": "b5d5",
+            "gain": 900
+          },
+          {
+            "ply": 6,
+            "move": "c6d5",
+            "gain": 300
+          },
+          {
+            "ply": 7,
+            "move": "a1c1",
+            "gain": 300
+          },
+          {
+            "ply": 8,
+            "move": "c8a6",
+            "gain": 300
+          },
+          {
+            "ply": 9,
+            "move": "c2b3",
+            "gain": 300
+          },
+          {
+            "ply": 10,
+            "move": "d5c6",
+            "gain": 300
+          }
+        ],
+        "reason": "root-relative-gain-survives-pv-tactical-settling",
+        "screenMoves": 3,
+        "anchorPly": 6,
+        "gainAfterDefense": 300,
+        "settledPvPly": 6,
+        "settledPvGain": 300,
+        "pvEndedDuringSettling": false,
+        "scope": "One native continuation only; alternate replies, quiet threats and a truncated continuation may overturn this gain."
+      },
+      "material": {
+        "status": "screened",
+        "baseline": -100,
+        "qualifies": true,
+        "corePlies": 6,
+        "settlePlies": 4,
+        "solverTacticalMovesInCore": [
+          "c4d5",
+          "b5d5"
+        ],
+        "materialTrace": [
+          {
+            "ply": 1,
+            "move": "b3b5",
+            "gain": 0
+          },
+          {
+            "ply": 2,
+            "move": "d7c6",
+            "gain": 0
+          },
+          {
+            "ply": 3,
+            "move": "c4d5",
+            "gain": 100
+          },
+          {
+            "ply": 4,
+            "move": "d8d5",
+            "gain": 0
+          },
+          {
+            "ply": 5,
+            "move": "b5d5",
+            "gain": 900
+          },
+          {
+            "ply": 6,
+            "move": "c6d5",
+            "gain": 300
+          },
+          {
+            "ply": 7,
+            "move": "c5a3",
+            "gain": 300
+          },
+          {
+            "ply": 8,
+            "move": "g6g2",
+            "gain": 200
+          },
+          {
+            "ply": 9,
+            "move": "c2b3",
+            "gain": 200
+          },
+          {
+            "ply": 10,
+            "move": "d5e4",
+            "gain": 200
+          },
+          {
+            "ply": 11,
+            "move": "b3e3",
+            "gain": 200
+          }
+        ],
+        "reason": "root-relative-gain-survives-pv-tactical-settling",
+        "screenMoves": 3,
+        "anchorPly": 6,
+        "gainAfterDefense": 300,
+        "settledPvPly": 6,
+        "settledPvGain": 300,
+        "pvEndedDuringSettling": false,
+        "scope": "One native continuation only; alternate replies, quiet threats and a truncated continuation may overturn this gain."
+      }
+    },
+    {
+      "caseId": "8a58b989079c4f9be17bd9b03860c7a1c2c5302920a974b6188aad0275873c3d",
+      "gameId": "mixed-4-20_d-e_b",
+      "move": "c2g6",
+      "san": "Qxg6",
+      "defenderScore": {
+        "type": "cp",
+        "value": -1081
+      },
+      "qualifies": true,
+      "gainAfterThreeMoves": 400,
+      "originalHint": {
+        "rank": 2,
+        "status": "screened",
+        "baseline": -100,
+        "qualifies": false,
+        "corePlies": 6,
+        "settlePlies": 4,
+        "solverTacticalMovesInCore": [
+          "c2g6"
+        ],
+        "materialTrace": [
+          {
+            "ply": 1,
+            "move": "c2g6",
+            "gain": 500
+          }
+        ],
+        "reason": "pv-missing-defender-response"
+      },
+      "material": {
+        "status": "screened",
+        "baseline": -100,
+        "qualifies": true,
+        "corePlies": 6,
+        "settlePlies": 4,
+        "solverTacticalMovesInCore": [
+          "c2g6",
+          "b3c5",
+          "c4d5"
+        ],
+        "materialTrace": [
+          {
+            "ply": 1,
+            "move": "c2g6",
+            "gain": 500
+          },
+          {
+            "ply": 2,
+            "move": "b6c5",
+            "gain": 200
+          },
+          {
+            "ply": 3,
+            "move": "b3c5",
+            "gain": 300
+          },
+          {
+            "ply": 4,
+            "move": "d7c6",
+            "gain": 300
+          },
+          {
+            "ply": 5,
+            "move": "c4d5",
+            "gain": 400
+          },
+          {
+            "ply": 6,
+            "move": "c6b6",
+            "gain": 400
+          },
+          {
+            "ply": 7,
+            "move": "h1h3",
+            "gain": 400
+          },
+          {
+            "ply": 8,
+            "move": "d8d5",
+            "gain": 300
+          },
+          {
+            "ply": 9,
+            "move": "a1c1",
+            "gain": 300
+          },
+          {
+            "ply": 10,
+            "move": "b8a6",
+            "gain": 300
+          },
+          {
+            "ply": 11,
+            "move": "h3b3",
+            "gain": 300
+          }
+        ],
+        "reason": "root-relative-gain-survives-pv-tactical-settling",
+        "screenMoves": 1,
+        "anchorPly": 2,
+        "gainAfterDefense": 200,
+        "settledPvPly": 6,
+        "settledPvGain": 400,
+        "pvEndedDuringSettling": false,
+        "scope": "One native continuation only; alternate replies, quiet threats and a truncated continuation may overturn this gain."
+      }
+    }
+  ],
+  "modes": [
+    {
+      "mode": "legacy-up-to-bound",
+      "probes": 4,
+      "visits": 647,
+      "elapsedMs": 8031,
+      "wallElapsedMs": 8138,
+      "apiSanCalls": 8732,
+      "apiBoardCreations": 371,
+      "cacheHits": null,
+      "probesStoppedInSettling": null
+    },
+    {
+      "mode": "exact-lexical",
+      "probes": 4,
+      "visits": 666,
+      "elapsedMs": 8025,
+      "wallElapsedMs": 8124,
+      "apiSanCalls": 8865,
+      "apiBoardCreations": 382,
+      "cacheHits": 0,
+      "probesStoppedInSettling": 4
+    },
+    {
+      "mode": "exact-pv-cache",
+      "probes": 4,
+      "visits": 619,
+      "elapsedMs": 8036,
+      "wallElapsedMs": 8133,
+      "apiSanCalls": 9223,
+      "apiBoardCreations": 386,
+      "cacheHits": 0,
+      "probesStoppedInSettling": 4
+    }
+  ],
+  "scope": "Fixed-first-move strategy diagnostics only. No full-root uniqueness, no puzzle acceptance, no puzzle export. Unknown means unresolved within the diagnostic limits.",
+  "recommendation": "Keep the larger run paused and defer both selected roots. Profile bounded tactical settling with known positive and negative/ambiguous controls before scaling; watchdog outcomes are unknown, not absent tactics."
+}

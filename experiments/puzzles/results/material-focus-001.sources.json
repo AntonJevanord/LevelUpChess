@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-material-focus-upload-001",
+  "sources": [
+    {
+      "role": "focus.json",
+      "file": "material-focus-001.focus.json.gz",
+      "compression": "gzip",
+      "rawBytes": 8914,
+      "rawSha256": "352de303020d59c040852aa1849b6d9724a62c4b60c2ef2188be852db691d712",
+      "archiveBytes": 3101,
+      "archiveSha256": "e6f678ccf11b3890bcdf1c5071f75e58dc53ce81cc40e7d1d6c8703c9bdbe362"
+    },
+    {
+      "role": "proofs.jsonl",
+      "file": "material-focus-001.proofs.jsonl.gz",
+      "compression": "gzip",
+      "rawBytes": 17563,
+      "rawSha256": "202ff2d4d017bb05801e8352efffd5589b3328a501a58a522a30e3f6fc3d23dc",
+      "archiveBytes": 2932,
+      "archiveSha256": "2a3848604299bd61047e31b59f512c2fe0cd1f415722d498a9bb470a51c49d6e"
+    },
+    {
+      "role": "report.json",
+      "file": "material-focus-001.report.json.gz",
+      "compression": "gzip",
+      "rawBytes": 34579,
+      "rawSha256": "9ca3a1742ea5b94a79df1387a9778a8068dd8e8d52dc8a5bd2403575854b221d",
+      "archiveBytes": 5017,
+      "archiveSha256": "402ea5b40189f97695829a9e6178099929dfb0ecbb8f51811c08d354436d025d"
+    },
+    {
+      "role": "screens.jsonl",
+      "file": "material-focus-001.screens.jsonl.gz",
+      "compression": "gzip",
+      "rawBytes": 33654,
+      "rawSha256": "353f2c554a34087bdf95079cfa5ac50b545d8343f6f69f7793afa1dcacc26f99",
+      "archiveBytes": 6479,
+      "archiveSha256": "579f46e507078dbd3f65994fb877f8af6960a0ae2553bf32643dec725b4790cf"
+    }
+  ]
+}

@@ -4,11 +4,58 @@ The [first routed batch](../experiments/puzzles/results/goal-screen-001.review.m
 validates the routing machinery, but does not justify continuing the remaining
 151 nomination decisions unchanged. Preserve its complete output.
 
-## Run the focused study
+## Returned focused study
+
+The [archived review](../experiments/puzzles/results/material-focus-001.review.md)
+replays the four fresh defender searches and checks all twelve proof records.
+Neither selected root currently warrants a larger material-proof budget.
+
+Recheck the saved receipts and replay the continuations without fresh engine
+searches or proof work:
+
+```powershell
+node scripts/review-material-focus-001.js --check
+```
+
+| Source | Fresh continuation evidence for winning at least two points within three solver moves | Decision |
+| --- | --- | --- |
+| `equal-8_open-c_w` | Both `Bxf6` and `Fxf6+` predict only one point inside the horizon; the first line's exchange occurs on solver move four | Defer: no current signal for this bounded goal |
+| `mixed-4-20_d-e_b` | Both `Fb5+` and `Qxg6` predict qualifying gains | Defer: likely ambiguous for this goal |
+
+`F` is the archived Pegasus (`NAD`). These are legal native continuations,
+not exhaustive proofs that an attack fails or that two moves force a win.
+Material gains use the puzzle's declared counting rule, not fitted piece
+values or Stockfish's centipawn evaluation. Native child scores use the
+defender-to-move perspective.
+
+All twelve probes reached their two-second watchdog, using only 125–171 of
+their 1,000 permitted visits. Every exact-bound probe entered the requested
+three-move horizon and stopped during tactical settling. Each performed three
+core queries and 23–89 settling queries. The four PV/cache probes used deeper
+hints, but had zero cache hits. No strategy was certified and no puzzle was
+exported.
+
+The instrumentation records 712–3,262 SAN calls per probe. Capture detection
+currently generates SAN for every legal move, and gated SAN repeats move
+generation and temporary move execution. That identifies redundant work to
+measure; call counts alone do not establish its share of elapsed time. The
+capped runs also do not rank the three methods by speed, especially since the
+legacy bound policy differs and PV ordering/cache changed together.
+
+Keep the large routed run paused. The next small experiment should profile a
+separately versioned verifier against a known positive material control and
+negative/ambiguous controls. Test native capture detection and per-position
+legal-move reuse while preserving source replay, gate validation, en passant,
+promotion, check evasions, clocks and repetition. Extend incomplete native
+alternatives before spending large proof budgets on other candidates. Keep
+these two roots as diagnostic fixtures rather than expected puzzle successes.
+
+## Reproduce the focused study
 
 Use `puzzles:material:focus` for these two archived positions. Their complete
 histories are already in the repository, so no `--run` path or new games are
-needed. Keep the larger routed run paused.
+needed. The returned run above is already complete; these commands document
+its reproduction rather than a request to run it again.
 
 Check the archived inputs without native analysis, proof work or output:
 
@@ -84,40 +131,41 @@ original five-line nomination policy required a numeric cp gap: this sample
 cannot estimate mate yield for moves already reported with mate scores.
 Elapsed figures are wall time, not a controlled CPU throughput comparison.
 
-## Two questions to keep
+## Why these questions were selected
 
-Both legal native lines predict a gain of 300 declared material-count units
-after three solver moves. These are hints, not all-defense proofs.
+The earlier saved lines suggested material gains, but the new independently
+searched child continuations above supersede them for this screening decision.
+Their old proof caps remain historical evidence, not failed tactics.
 
 | Source | Best native continuation | Current verification |
 | --- | --- | --- |
-| `equal-8_open-c_w` | `Bxf6 Kf7 a3 Fb8 Bxd8 Fxd8` | All 25k/100k/250k stages node-limited |
+| `equal-8_open-c_w` | `Bxf6 Kf7 a3 Fb8 Bxd8 Fxd8` | All 25k/100k/250k stages node-limited; fresh child search inserts `...Qh5` before the exchange |
 | `mixed-4-20_d-e_b` | `Fb5+ Kc6 cxd5+ Qxd5 Fxd5 Kxd5` | Two caps, then unresolved settling/core branch |
 
-`F` denotes the archived Pegasus (`NAD`). The second line is a promising
-variant decoy idea. Its alternative, however, is saved only as **Qxg6**: an
-immediate rook capture without a defender continuation. Its eventual gain is
-unknown. Treating that incomplete alternative as nonqualifying is too weak a
-reason to spend a large uniqueness-proof budget on the first move.
+The second line contains a variant decoy idea. Its alternative was originally
+saved only as **Qxg6**, an immediate rook capture with no defender continuation.
+The focused study now supplies that continuation and predicts a qualifying
+gain too. Treating the original incomplete alternative as nonqualifying was
+too weak a reason to spend a large uniqueness-proof budget on the first move.
 
 Across the twenty routed material questions, three have a one-ply second PV.
 The next screen should extend uncertain alternatives or defer those questions;
 it must not label them as losing or establish uniqueness from missing moves.
 
-## What to decide after the study
+## Requirements for follow-up work
 
 1. Compare the separately searched best-move and alternative continuations.
    If an alternative is still truncated, retain the uncertainty rather than
    treating it as a failed tactic. Collect no new games for this comparison.
-2. Inspect which solver-move bound and settling phase consume proof work. The
-   current material verifier starts with bound one and returns immediately on
+2. Preserve explicit bounds and phase metrics. The original material verifier
+   starts with bound one and returns immediately on
    an unresolved branch; `maxMoves=3` does not guarantee it reaches bound three.
    A shorter unresolved bound must not masquerade as a completed longer query.
 3. Compare ordering, state reuse and board-creation metrics on the same exact
-   three-move questions. The current material prover uses the
+   bounded questions, including a known positive control. The original prover uses the
    fresh root preference, but does not follow the supplied PV deeper in search.
    It also reconstructs boards and searches many quiet core alternatives; the
-   experimental modes expose those costs without changing the paused run.
+   experimental modes expose those counts without changing the paused run.
 4. Keep fixed-move strategy checks separate from full-root uniqueness. A proof
    that one selected move works says nothing about other correct moves. Any
    changed proof or displayed-line uniqueness policy needs a separate method
