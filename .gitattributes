@@ -202,3 +202,6 @@ experiments/puzzles/results/multipv-broad-001.*.md text eol=lf
 experiments/puzzles/results/multipv-rescue-001.*.json text eol=lf
 experiments/puzzles/results/multipv-rescue-001.*.md text eol=lf
 experiments/puzzles/results/multipv-rescue-001.*.gz -text
+experiments/puzzles/results/goal-screen-budget-001.*.gz -text
+experiments/puzzles/results/goal-screen-budget-001.*.json text eol=lf
+experiments/puzzles/results/goal-screen-budget-001.*.md text eol=lf

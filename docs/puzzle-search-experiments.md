@@ -297,3 +297,9 @@ practice exports. Wrong-move capture witnesses supply participation tags, so
 stationary enemy controls can matter. The ordinary-movement comparison keeps
 goal exclusivity separate from variant-dependent answer uniqueness. Existing
 schema-v1 mate/material packs and miner fingerprints are preserved.
+
+The [25k progress snapshot](../experiments/puzzles/results/goal-screen-budget-001.review.md)
+subsequently hit the node limit on every attacking proof examined. For the
+next experiment use the separate [goal-specific screening workflow](puzzle-goal-screening.md),
+which analyses each post-mistake position before choosing a proof and can
+import the previous verifier's accepted bank.

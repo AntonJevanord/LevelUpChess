@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-goal-screen-budget-upload-001",
+  "reviewedOn": "2026-12-09",
+  "sources": [
+    {
+      "role": "owner",
+      "originalName": "verification.json",
+      "file": "goal-screen-budget-001.owner.json.gz",
+      "compression": "gzip",
+      "rawBytes": 16795,
+      "rawSha256": "d56cc6f5abf24dead11d7b43bf473c67d0f6810bd5096c84ec214709a92d762f",
+      "archiveBytes": 7688,
+      "archiveSha256": "9269f42651eb3acd285484f3b28a3882b786f81ebead7a4eb59a1017aa66dbde"
+    },
+    {
+      "role": "report",
+      "originalName": "verification-report.json",
+      "file": "goal-screen-budget-001.report.json.gz",
+      "compression": "gzip",
+      "rawBytes": 62393,
+      "rawSha256": "71a1c482c1156c436afe3f567eaf5b77cee6ab43b830995b196beb723766f108",
+      "archiveBytes": 6037,
+      "archiveSha256": "cb829f3048870ca8f5329c088b9550c4918cbf0881aaf791d36a57b559385112"
+    },
+    {
+      "role": "defensive",
+      "originalName": "defensive-puzzles.json",
+      "file": "goal-screen-budget-001.defensive.json.gz",
+      "compression": "gzip",
+      "rawBytes": 64324,
+      "rawSha256": "a34428bb7f52cbda5fbc3c727ee291e80de429e88868746c345c0b9cbb23c083",
+      "archiveBytes": 5189,
+      "archiveSha256": "80d95011e216da082a4b1cf6efeb44b0af21b048a8541b01ad13c0263e8b2721"
+    },
+    {
+      "role": "mixed",
+      "originalName": "puzzles.json",
+      "file": "goal-screen-budget-001.mixed.json.gz",
+      "compression": "gzip",
+      "rawBytes": 12300,
+      "rawSha256": "6eede29c99d50f3638b6b0348937d7f3a636979f575e6314e1739bab70dee669",
+      "archiveBytes": 1918,
+      "archiveSha256": "f36926f8847fbe41d5a7232f10526eb5eef19c8630b58dbc67ab8e00d20aaa2d"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-goal-screen-budget-review-001",
+  "reviewedOn": "2026-12-09",
+  "manifestSha256": "5e3fa757a926e521ebc046d48c47bc296313ddd5aa60f16b64d00ac8a90841d3",
+  "ownerHash": "9ffe8206174c36a4093937b9c9d2e4e03b6a4e9a35d0ca81769394ed56d7947b",
+  "sourceHash": "a7c0f51976a881a862c2b14652a7c5f7a5271a8e321d3ced12640b83e9e6ee7a",
+  "checks": {
+    "ownerChecksum": true,
+    "reportOwnerBinding": true,
+    "settingsMatch": true,
+    "reportedNomineesInOwnedSchedule": true,
+    "allExactInputsRetained": true
+  },
+  "settings": {
+    "goals": [
+      "mate",
+      "material",
+      "rescue"
+    ],
+    "maxMoves": 3,
+    "proofNodes": 25000,
+    "proofMs": 0,
+    "minimumGain": 200,
+    "rescueShare": 20
+  },
+  "progress": {
+    "completedNominations": 24,
+    "scheduledNominations": 163,
+    "stopped": false,
+    "interpretation": "In-progress export; stopped:false does not mean the scheduled experiment finished."
+  },
+  "goals": {
+    "mate": {
+      "attempts": 24,
+      "statusCounts": {
+        "unproven/proof-node-limit": 24
+      },
+      "totalVisits": 600024,
+      "nodeLimits": 24,
+      "elapsedMs": {
+        "count": 24,
+        "total": 623885,
+        "median": 26445,
+        "maximum": 34342
+      }
+    },
+    "material": {
+      "attempts": 24,
+      "statusCounts": {
+        "unproven/proof-node-limit": 24
+      },
+      "totalVisits": 600024,
+      "nodeLimits": 24,
+      "elapsedMs": {
+        "count": 24,
+        "total": 62476596,
+        "median": 365417.5,
+        "maximum": 41204871
+      }
+    },
+    "rescue": {
+      "attempts": 81,
+      "statusCounts": {
+        "refuted/no-immediate-save": 9,
+        "ambiguous/multiple-immediate-saves": 70,
+        "proved": 2
+      },
+      "totalVisits": 19800,
+      "nodeLimits": 0,
+      "elapsedMs": null
+    }
+  },
+  "bankEntries": 2,
+  "uniqueDefensivePuzzles": 1,
+  "mixedPuzzles": 0,
+  "conclusion": "All attacking questions in this snapshot hit their visit limit. Their absence is unproved. Add post-mistake goal-specific screening and selective proof stages before raising every budget.",
+  "limitations": [
+    "No original attempts.jsonl or owned wide-source files were uploaded in this batch; their complete journals/transcripts and receipt references were not independently replayed here.",
+    "This is an accounting audit of uploaded metadata and packs, not a fresh proof or native engine run.",
+    "Elapsed times are wall-time telemetry; large outliers may include suspension or contention and are not measured CPU cost.",
+    "Two verified rescue bank entries collapse into one same-root/same-answer export; the mixed pack remains empty because no attacking puzzles support its 20% defensive ceiling."
+  ]
+}
