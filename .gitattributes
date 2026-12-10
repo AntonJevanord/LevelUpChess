@@ -218,3 +218,8 @@ experiments/puzzles/results/material-controls-001.*.md text eol=lf
 experiments/puzzles/results/material-controls-laptop-001.*.gz -text
 experiments/puzzles/results/material-controls-laptop-001.*.json text eol=lf
 experiments/puzzles/results/material-controls-laptop-001.*.md text eol=lf
+experiments/puzzles/results/material-controls-node-only-001.*.gz -text
+experiments/puzzles/results/material-controls-node-only-001.*.json text eol=lf
+experiments/puzzles/results/material-controls-node-only-001.*.md text eol=lf
+experiments/puzzles/results/material-settling-trace-001.json text eol=lf
+experiments/puzzles/results/material-settling-trace-001.md text eol=lf

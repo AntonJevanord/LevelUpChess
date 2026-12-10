@@ -47,6 +47,25 @@ watchdog; node-only mode must not turn them into failed tactics or accepted
 puzzles. Investigate that model limitation separately. Raise the visit limit
 only after reviewing whether the node-only run actually reaches it.
 
+The [completed node-only comparison](../experiments/puzzles/results/material-controls-node-only-001.review.md)
+reaches the visit ceiling on all five former timeouts, with no new certificate.
+The same three model/core unknowns return at identical visit counts. Matched
+proof work rises from 6.04 to 11.49 reported minutes; native score/PV hints,
+engine and verifier identities are unchanged.
+
+A [restricted-strategy trace](../experiments/puzzles/results/material-settling-trace-001.md)
+isolates one cause: `Qf7+ Kd4 Qxa2 Fb4` leaves White five points ahead, with
+the queen attacked. `Qf2+` is a legal quiet escape; after each legal king reply,
+the gain remains and no immediate opposing capture is available. The current
+settling solver considers captures/promotions when not checked and therefore
+cannot try that escape. It returns unknown without exhausting its four-ply
+horizon. This local witness is not a full-root uniqueness certificate.
+
+An 80k visit ceiling would allow roughly 15–20 minutes per capped question at
+the observed rates; it could help work-limited branches but cannot change this
+quiet-recovery rule. Test a separately versioned settling-policy improvement
+before raising every question's budget again.
+
 Native analysis uses the project's patched Fairy-Stockfish executable and
 honors `FAIRY_STOCKFISH_PATH`. If selecting another copy, point it to the
 patched build, for example:
