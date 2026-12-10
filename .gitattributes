@@ -226,3 +226,6 @@ experiments/puzzles/results/material-settling-trace-001.md text eol=lf
 experiments/puzzles/results/material-recovery-001.*.gz -text
 experiments/puzzles/results/material-recovery-001.*.json text eol=lf
 experiments/puzzles/results/material-recovery-001.*.md text eol=lf
+experiments/puzzles/results/material-recovery-002.*.gz -text
+experiments/puzzles/results/material-recovery-002.*.json text eol=lf
+experiments/puzzles/results/material-recovery-002.*.md text eol=lf

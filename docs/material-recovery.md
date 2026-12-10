@@ -47,7 +47,43 @@ retains the complete campaign and separate strategy witness. Recheck it
 without starting any new proof search using
 `node scripts/review-material-recovery-001.js --check`.
 
-## Run the controlled follow-up
+## Completed 80,000-visit follow-up
+
+The [laptop follow-up](../experiments/puzzles/results/material-recovery-002.review.md)
+finished all fourteen decisions on the five unresolved controls. It reused
+the saved native searches, kept the four-ply settling bound and used no
+proof time limit.
+
+| Question | Result | Visits | Proof time |
+| --- | --- | ---: | ---: |
+| Archived one-move Pegasus capture | Full-root proof; upgrade-exclusive | 41,356 | 8m 06s |
+| `Qf7+` two-move strategy | Restricted first move proved | 6,391 | 1m 30s |
+| Same puzzle, including other first moves | Visit-limited | 80,001 | 15m 33s |
+| Other three two-move questions | Each visit-limited inside its first strategy | 80,001 each | 15–17m each |
+
+Both positive strategies independently replay. The first confirms an
+already known puzzle under the stronger policy. The second confirms that
+quiet recoveries work, but does not establish a unique puzzle answer.
+No new two-move puzzle passed the complete test.
+
+Total reported proof work, including the ordinary-movement comparison,
+was **73m 40.552s**. Recorded stage wall time was **73m 47.347s**, including
+**6.082s** of independent replay. The cost is overwhelmingly in searching,
+rather than replaying successful certificates.
+
+The four capped questions all stopped in settlement or an associated move
+edge. Three had not completed even their first candidate strategy.
+The `Qf7+` full-root check entered 23 of 25 first moves, but entering a move
+does not mean it was refuted: horizon-unknown branches remain unresolved.
+More visits do not change that four-ply horizon.
+
+Every main search filled the 2,048-entry cache and recorded zero hits.
+The next work is to trace unresolved branches and profile move generation,
+board creation and ordering before another budget increase. The saved
+metrics do not identify how much time each API operation took. Keep this
+completed run as the benchmark for those changes.
+
+## Reproduce or resume the controlled experiment
 
 Pull the update, then check the bundled evidence:
 

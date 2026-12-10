@@ -308,3 +308,10 @@ command reuses saved native analyses and supports a focused 80,000-visit,
 node-only follow-up with durable progress and resume. Existing mining
 commands and browser pack validation retain their earlier policy pending
 review of the controlled results.
+
+The [completed 80,000-visit follow-up](../experiments/puzzles/results/material-recovery-002.review.md)
+reproduces all fourteen decisions and independently replays the known
+one-move positive plus the restricted `Qf7+` strategy. All four two-move
+full-root questions remain capped after about 74 minutes of proof work.
+Keep this run as the profiling benchmark before raising limits or starting
+broad material mining.
