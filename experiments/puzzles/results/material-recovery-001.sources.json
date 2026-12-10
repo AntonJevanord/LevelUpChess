@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-material-recovery-local-upload-001",
+  "sources": [
+    {
+      "role": "recovery.json",
+      "file": "material-recovery-001.recovery.json.gz",
+      "compression": "gzip",
+      "rawBytes": 28337,
+      "rawSha256": "4c63f326d67d0e04e0594600eb37b12557482f177ccf947c5bf4fa2d64701cb2",
+      "archiveBytes": 4213,
+      "archiveSha256": "663e4fa33da60fd136c1c9585b2c96015e95c421fa68d486b85ce93e514c342f"
+    },
+    {
+      "role": "inputs.json",
+      "file": "material-recovery-001.inputs.json.gz",
+      "compression": "gzip",
+      "rawBytes": 271684,
+      "rawSha256": "6425f0b2a09a4421c1906528a329110200fefd8e7154e2ba02e57075e2087999",
+      "archiveBytes": 28083,
+      "archiveSha256": "940597daf8489cc88903377ca6b2bfb27ee3ed8a3c8814e475cc6ae1415ad581"
+    },
+    {
+      "role": "proofs.jsonl",
+      "file": "material-recovery-001.proofs.jsonl.gz",
+      "compression": "gzip",
+      "rawBytes": 55538,
+      "rawSha256": "f4f22bd4663aaa6b65b0cc234dbacc7a0702a131ffead02e4933ec751fca3c9f",
+      "archiveBytes": 6038,
+      "archiveSha256": "55cb5a7cfb0378b1c74644e809065345c293980061ccb805829b58236b467450"
+    },
+    {
+      "role": "report.json",
+      "file": "material-recovery-001.report.json.gz",
+      "compression": "gzip",
+      "rawBytes": 45293,
+      "rawSha256": "af7e9a8767e1dce927a326fd3424961fda5897c6fdcf6fa8a46766e50e83559f",
+      "archiveBytes": 5092,
+      "archiveSha256": "f3350e97e76ea1f08b01c62d3cf02689a655d4c4a5c9788ea5b9dddcabd5f6a2"
+    },
+    {
+      "role": "report.md",
+      "file": "material-recovery-001.report.md.gz",
+      "compression": "gzip",
+      "rawBytes": 3940,
+      "rawSha256": "589b1db68f37833230aa1942e9ef2d229bbf4cf3f7a9261efcc395870e82c6b6",
+      "archiveBytes": 1180,
+      "archiveSha256": "9b6f3538e3c78cb7e17a861bc3b1faa364013ea35e72051c2dca19a9f3d348ba"
+    },
+    {
+      "role": "standalone.json",
+      "file": "material-recovery-001.standalone.json.gz",
+      "compression": "gzip",
+      "rawBytes": 97189,
+      "rawSha256": "648a0c7726bf23debe482d6670904f56a2bf9b005d6736501ea01ef82ee0e155",
+      "archiveBytes": 5714,
+      "archiveSha256": "b4412895afbe1f64023a9adeadffa649a5a5a193dcd96e4cc09fe05e984633d2"
+    }
+  ]
+}

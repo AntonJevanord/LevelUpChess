@@ -292,3 +292,19 @@ bounded full-root checks, restricted-first-move diagnostics and movement
 comparisons. Completed stages survive interruption; resume retains the same
 settings and does not retry completed caps. It changes no archived result,
 active miner or owned balance runtime. No build or new source games are needed.
+
+## Non-capturing material continuations
+
+Version **0.20.13** adds a separately versioned [material recovery experiment](material-recovery.md).
+The solver can now retreat, check, block or make another legal quiet move
+while securing a gain. Defensive checks and immediate terminal defenses are
+also audited; positive strategy certificates pass independent replay.
+
+Thirty focused checks pass. The seven-position 2,000-visit integration run
+replayed both simple authored captures; five positions remain visit-limited.
+A restricted two-move `Qf7+` strategy now verifies with quiet recoveries,
+while its full-root uniqueness check still caps at 10,000 visits. The new
+command reuses saved native analyses and supports a focused 80,000-visit,
+node-only follow-up with durable progress and resume. Existing mining
+commands and browser pack validation retain their earlier policy pending
+review of the controlled results.

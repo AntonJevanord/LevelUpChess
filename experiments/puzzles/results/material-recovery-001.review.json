@@ -1,0 +1,589 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-material-recovery-review-001",
+  "reviewedOn": "2026-12-10",
+  "manifestSha256LF": "634b52c1274d170a1d15664312b96e4c98e083f59b0ab14c7d33d7e477188deb",
+  "implementationSha256LF": "d807518b962221a75d1821551104a174e0b57605dfff26e50f7ba19f1aeeb7ea",
+  "ownerHash": "9aa3cd64658b8f2bbeb5397cdaff3b64702256f185dfb2c113e302bd1d36e3b2",
+  "method": "exact-bound-material-recovery-v1",
+  "settlingPolicy": "legal-solver-recovery-check-defenses-v1",
+  "settings": {
+    "proofNodes": 2000,
+    "proofMs": 0,
+    "minimumGain": 200,
+    "settlePlies": 4
+  },
+  "stageDecisions": 18,
+  "fullRootProved": 2,
+  "fullRootVisitLimited": 5,
+  "independentlyReplayedMainCertificates": 2,
+  "newProofCalls": 0,
+  "reusedNativeQueries": 7,
+  "newNativeQueries": 0,
+  "sourceHistoryAndGoalBindingsValidated": true,
+  "reportReconstructed": true,
+  "cases": [
+    {
+      "caseId": "archived-positive",
+      "baseline": {
+        "status": "proved",
+        "nodes": 80,
+        "elapsedMs": 1362
+      },
+      "full": {
+        "status": "unproven",
+        "reason": "proof-node-limit",
+        "nodes": 2001,
+        "elapsedMs": 22448,
+        "replayed": false,
+        "metrics": {
+          "requestedBound": 1,
+          "boundsEntered": [
+            1
+          ],
+          "coreQueries": 1,
+          "settleQueries": 881,
+          "coreVisits": 1,
+          "settleVisits": 881,
+          "edgeVisits": 1119,
+          "otherVisits": 0,
+          "boardCreations": 1188,
+          "cacheHits": 0,
+          "coreCacheHits": 0,
+          "settleCacheHits": 0,
+          "cacheStores": 876,
+          "maxCacheEntries": 2048,
+          "rootMovesConsidered": [
+            "d7b5"
+          ],
+          "hintUses": 3,
+          "deeperHintUses": 2,
+          "ignoredPvTail": 0,
+          "maximumCoreDepth": 0,
+          "maximumSettleDepth": 4,
+          "recoveryMovesTried": 487,
+          "nonCapturingCheckingDefenses": 123,
+          "terminalDefenseAudits": 304,
+          "staticProbes": 68,
+          "ordering": "pv",
+          "coreDefenseOrdering": "pv-captures-promotions-checks-lexical",
+          "cacheEntries": 876,
+          "stoppedPhase": "edge",
+          "remainingInPhase": 1
+        }
+      },
+      "relevance": "skipped"
+    },
+    {
+      "caseId": "authored-01",
+      "baseline": {
+        "status": "proved",
+        "nodes": 139,
+        "elapsedMs": 2116
+      },
+      "full": {
+        "status": "proved",
+        "nodes": 915,
+        "elapsedMs": 16332,
+        "replayed": true,
+        "metrics": {
+          "requestedBound": 1,
+          "boundsEntered": [
+            1
+          ],
+          "coreQueries": 1,
+          "settleQueries": 58,
+          "coreVisits": 1,
+          "settleVisits": 58,
+          "edgeVisits": 856,
+          "otherVisits": 0,
+          "boardCreations": 885,
+          "cacheHits": 0,
+          "coreCacheHits": 0,
+          "settleCacheHits": 0,
+          "cacheStores": 59,
+          "maxCacheEntries": 2048,
+          "rootMovesConsidered": [
+            "f3h5",
+            "a2a3",
+            "a2a4",
+            "b1a3",
+            "b1b3",
+            "b1c3",
+            "b1d3",
+            "b2b3",
+            "b2b4",
+            "c2c3",
+            "c2c4",
+            "d2d3",
+            "d2d4",
+            "e2e3",
+            "e2e4",
+            "f3d3",
+            "f3d4",
+            "f3d5",
+            "f3e5",
+            "f3f5",
+            "f3g1",
+            "f3g5",
+            "f3h1",
+            "f3h3",
+            "f3h4",
+            "g2g3",
+            "g2g4",
+            "h2h3",
+            "h2h4"
+          ],
+          "hintUses": 3,
+          "deeperHintUses": 2,
+          "ignoredPvTail": 0,
+          "maximumCoreDepth": 0,
+          "maximumSettleDepth": 3,
+          "recoveryMovesTried": 0,
+          "nonCapturingCheckingDefenses": 2,
+          "terminalDefenseAudits": 768,
+          "staticProbes": 27,
+          "ordering": "pv",
+          "coreDefenseOrdering": "pv-captures-promotions-checks-lexical",
+          "cacheEntries": 59,
+          "stoppedPhase": "edge",
+          "remainingInPhase": 1
+        }
+      },
+      "relevance": "exclusive"
+    },
+    {
+      "caseId": "authored-02",
+      "baseline": {
+        "status": "proved",
+        "nodes": 149,
+        "elapsedMs": 2238
+      },
+      "full": {
+        "status": "proved",
+        "nodes": 1033,
+        "elapsedMs": 17906,
+        "replayed": true,
+        "metrics": {
+          "requestedBound": 1,
+          "boundsEntered": [
+            1
+          ],
+          "coreQueries": 1,
+          "settleQueries": 66,
+          "coreVisits": 1,
+          "settleVisits": 66,
+          "edgeVisits": 966,
+          "otherVisits": 0,
+          "boardCreations": 997,
+          "cacheHits": 0,
+          "coreCacheHits": 0,
+          "settleCacheHits": 0,
+          "cacheStores": 67,
+          "maxCacheEntries": 2048,
+          "rootMovesConsidered": [
+            "f3g5",
+            "a2a3",
+            "a2a4",
+            "b1a3",
+            "b1b3",
+            "b1c3",
+            "b1d3",
+            "b2b3",
+            "b2b4",
+            "c2c3",
+            "c2c4",
+            "d2d3",
+            "d2d4",
+            "e2e3",
+            "e2e4",
+            "f3d3",
+            "f3d4",
+            "f3d5",
+            "f3e5",
+            "f3f5",
+            "f3g1",
+            "f3h1",
+            "f3h3",
+            "f3h4",
+            "f3h5",
+            "g2g3",
+            "g2g4",
+            "h2h3",
+            "h2h4"
+          ],
+          "hintUses": 3,
+          "deeperHintUses": 2,
+          "ignoredPvTail": 0,
+          "maximumCoreDepth": 0,
+          "maximumSettleDepth": 4,
+          "recoveryMovesTried": 0,
+          "nonCapturingCheckingDefenses": 3,
+          "terminalDefenseAudits": 872,
+          "staticProbes": 29,
+          "ordering": "pv",
+          "coreDefenseOrdering": "pv-captures-promotions-checks-lexical",
+          "cacheEntries": 67,
+          "stoppedPhase": "edge",
+          "remainingInPhase": 1
+        }
+      },
+      "relevance": "ordinary"
+    },
+    {
+      "caseId": "authored-03",
+      "baseline": {
+        "status": "unproven",
+        "reason": "proof-node-limit",
+        "nodes": 10001,
+        "elapsedMs": 115401
+      },
+      "full": {
+        "status": "unproven",
+        "reason": "proof-node-limit",
+        "nodes": 2001,
+        "elapsedMs": 20445,
+        "replayed": false,
+        "metrics": {
+          "requestedBound": 2,
+          "boundsEntered": [
+            2
+          ],
+          "coreQueries": 2,
+          "settleQueries": 1027,
+          "coreVisits": 2,
+          "settleVisits": 1027,
+          "edgeVisits": 972,
+          "otherVisits": 0,
+          "boardCreations": 1032,
+          "cacheHits": 0,
+          "coreCacheHits": 0,
+          "settleCacheHits": 0,
+          "cacheStores": 1021,
+          "maxCacheEntries": 2048,
+          "rootMovesConsidered": [
+            "h6g4"
+          ],
+          "hintUses": 5,
+          "deeperHintUses": 4,
+          "ignoredPvTail": 0,
+          "maximumCoreDepth": 1,
+          "maximumSettleDepth": 4,
+          "recoveryMovesTried": 343,
+          "nonCapturingCheckingDefenses": 205,
+          "terminalDefenseAudits": 0,
+          "staticProbes": 58,
+          "ordering": "pv",
+          "coreDefenseOrdering": "pv-captures-promotions-checks-lexical",
+          "cacheEntries": 1021,
+          "stoppedPhase": "settle",
+          "remainingInPhase": 0
+        }
+      },
+      "restricted": {
+        "id": "9ff97039954a87ee8f2bce8c284e300e7ef508994bf590ad151d2329682f8b19",
+        "caseId": "authored-03",
+        "mode": "restricted",
+        "requestedMoves": 2,
+        "goal": {
+          "type": "material",
+          "moves": 2,
+          "minimumGain": 200,
+          "valuePolicy": "base-plus-level-v1",
+          "settlePlies": 4,
+          "settlingPolicy": "legal-solver-recovery-check-defenses-v1"
+        },
+        "sourceOwnerHash": "a39cef9a8cb713971d477bd75175a247029c3d504bc693e204eb45149ddeaeba",
+        "screenHash": "ab3d245123c8f63c3dfbd3def48be12a1ee5f2470a5a9e3f10a292bd0799aadc",
+        "rootMove": "h6g4",
+        "strategyCertificateReplayed": false,
+        "fullRootUniquenessAudited": false,
+        "certificateReplayMs": 0,
+        "wallElapsedMs": 0,
+        "ownerHash": "9aa3cd64658b8f2bbeb5397cdaff3b64702256f185dfb2c113e302bd1d36e3b2",
+        "hash": "76d8a2caf1395eed900644ba32818e5f641ea60f205095069d0be662bae3fb85",
+        "status": "skipped",
+        "reason": "full-cap-before-first-strategy-completed"
+      },
+      "relevance": "skipped"
+    },
+    {
+      "caseId": "authored-04",
+      "baseline": {
+        "status": "unproven",
+        "reason": "unresolved-settling-or-core-branch",
+        "nodes": 1912,
+        "elapsedMs": 29021
+      },
+      "full": {
+        "status": "unproven",
+        "reason": "proof-node-limit",
+        "nodes": 2001,
+        "elapsedMs": 23824,
+        "replayed": false,
+        "metrics": {
+          "requestedBound": 2,
+          "boundsEntered": [
+            2
+          ],
+          "coreQueries": 2,
+          "settleQueries": 969,
+          "coreVisits": 2,
+          "settleVisits": 969,
+          "edgeVisits": 1030,
+          "otherVisits": 0,
+          "boardCreations": 1270,
+          "cacheHits": 0,
+          "coreCacheHits": 0,
+          "settleCacheHits": 0,
+          "cacheStores": 964,
+          "maxCacheEntries": 2048,
+          "rootMovesConsidered": [
+            "b7f7"
+          ],
+          "hintUses": 9,
+          "deeperHintUses": 8,
+          "ignoredPvTail": 0,
+          "maximumCoreDepth": 1,
+          "maximumSettleDepth": 4,
+          "recoveryMovesTried": 162,
+          "nonCapturingCheckingDefenses": 184,
+          "terminalDefenseAudits": 296,
+          "staticProbes": 238,
+          "ordering": "pv",
+          "coreDefenseOrdering": "pv-captures-promotions-checks-lexical",
+          "cacheEntries": 964,
+          "stoppedPhase": "settle",
+          "remainingInPhase": 0
+        }
+      },
+      "restricted": {
+        "id": "5d605f64993d2e8b53419fa14d3f559d776e0195881c9f8737643daf41b7293d",
+        "caseId": "authored-04",
+        "mode": "restricted",
+        "requestedMoves": 2,
+        "goal": {
+          "type": "material",
+          "moves": 2,
+          "minimumGain": 200,
+          "valuePolicy": "base-plus-level-v1",
+          "settlePlies": 4,
+          "settlingPolicy": "legal-solver-recovery-check-defenses-v1"
+        },
+        "sourceOwnerHash": "a39cef9a8cb713971d477bd75175a247029c3d504bc693e204eb45149ddeaeba",
+        "screenHash": "9208e7759a312c697ebf4f018025024ae63bd2258b200fca98456bdfdb7085ce",
+        "rootMove": "b7f7",
+        "strategyCertificateReplayed": false,
+        "fullRootUniquenessAudited": false,
+        "certificateReplayMs": 0,
+        "wallElapsedMs": 0,
+        "ownerHash": "9aa3cd64658b8f2bbeb5397cdaff3b64702256f185dfb2c113e302bd1d36e3b2",
+        "hash": "ec982fee6f202295a7fb53b9bef212e02b0a8702b24cdd9e3158ffc4bc1b3df4",
+        "status": "skipped",
+        "reason": "full-cap-before-first-strategy-completed"
+      },
+      "relevance": "skipped"
+    },
+    {
+      "caseId": "authored-05",
+      "baseline": {
+        "status": "unproven",
+        "reason": "proof-node-limit",
+        "nodes": 10001,
+        "elapsedMs": 128218
+      },
+      "full": {
+        "status": "unproven",
+        "reason": "proof-node-limit",
+        "nodes": 2001,
+        "elapsedMs": 23493,
+        "replayed": false,
+        "metrics": {
+          "requestedBound": 2,
+          "boundsEntered": [
+            2
+          ],
+          "coreQueries": 2,
+          "settleQueries": 952,
+          "coreVisits": 2,
+          "settleVisits": 952,
+          "edgeVisits": 1047,
+          "otherVisits": 0,
+          "boardCreations": 1233,
+          "cacheHits": 0,
+          "coreCacheHits": 0,
+          "settleCacheHits": 0,
+          "cacheStores": 947,
+          "maxCacheEntries": 2048,
+          "rootMovesConsidered": [
+            "a3e7"
+          ],
+          "hintUses": 5,
+          "deeperHintUses": 4,
+          "ignoredPvTail": 0,
+          "maximumCoreDepth": 1,
+          "maximumSettleDepth": 4,
+          "recoveryMovesTried": 224,
+          "nonCapturingCheckingDefenses": 233,
+          "terminalDefenseAudits": 276,
+          "staticProbes": 184,
+          "ordering": "pv",
+          "coreDefenseOrdering": "pv-captures-promotions-checks-lexical",
+          "cacheEntries": 947,
+          "stoppedPhase": "settle",
+          "remainingInPhase": 0
+        }
+      },
+      "restricted": {
+        "id": "0ddc50aa147231a5496f80b5b25dd05091be19421fdb48a9b59509b70586a51a",
+        "caseId": "authored-05",
+        "mode": "restricted",
+        "requestedMoves": 2,
+        "goal": {
+          "type": "material",
+          "moves": 2,
+          "minimumGain": 200,
+          "valuePolicy": "base-plus-level-v1",
+          "settlePlies": 4,
+          "settlingPolicy": "legal-solver-recovery-check-defenses-v1"
+        },
+        "sourceOwnerHash": "a39cef9a8cb713971d477bd75175a247029c3d504bc693e204eb45149ddeaeba",
+        "screenHash": "f80b6e73f462396e862d66c0cdce96a93e913e523b06f6b14f5744d5d0108512",
+        "rootMove": "a3e7",
+        "strategyCertificateReplayed": false,
+        "fullRootUniquenessAudited": false,
+        "certificateReplayMs": 0,
+        "wallElapsedMs": 1,
+        "ownerHash": "9aa3cd64658b8f2bbeb5397cdaff3b64702256f185dfb2c113e302bd1d36e3b2",
+        "hash": "63ac699d54fce020e7f982f838c445bfeee7b6301aa8230d3352fc4263f36211",
+        "status": "skipped",
+        "reason": "full-cap-before-first-strategy-completed"
+      },
+      "relevance": "skipped"
+    },
+    {
+      "caseId": "authored-06",
+      "baseline": {
+        "status": "unproven",
+        "reason": "proof-node-limit",
+        "nodes": 10001,
+        "elapsedMs": 146965
+      },
+      "full": {
+        "status": "unproven",
+        "reason": "proof-node-limit",
+        "nodes": 2001,
+        "elapsedMs": 30565,
+        "replayed": false,
+        "metrics": {
+          "requestedBound": 2,
+          "boundsEntered": [
+            2
+          ],
+          "coreQueries": 2,
+          "settleQueries": 484,
+          "coreVisits": 2,
+          "settleVisits": 484,
+          "edgeVisits": 1515,
+          "otherVisits": 0,
+          "boardCreations": 1602,
+          "cacheHits": 0,
+          "coreCacheHits": 0,
+          "settleCacheHits": 0,
+          "cacheStores": 474,
+          "maxCacheEntries": 2048,
+          "rootMovesConsidered": [
+            "f4g6"
+          ],
+          "hintUses": 5,
+          "deeperHintUses": 4,
+          "ignoredPvTail": 0,
+          "maximumCoreDepth": 1,
+          "maximumSettleDepth": 4,
+          "recoveryMovesTried": 117,
+          "nonCapturingCheckingDefenses": 13,
+          "terminalDefenseAudits": 1113,
+          "staticProbes": 85,
+          "ordering": "pv",
+          "coreDefenseOrdering": "pv-captures-promotions-checks-lexical",
+          "cacheEntries": 474,
+          "stoppedPhase": "settle",
+          "remainingInPhase": 0
+        }
+      },
+      "restricted": {
+        "id": "493865e290fc0096c2680475ccbe53149ce9b17a86c5d9f2140554434e1fe2f5",
+        "caseId": "authored-06",
+        "mode": "restricted",
+        "requestedMoves": 2,
+        "goal": {
+          "type": "material",
+          "moves": 2,
+          "minimumGain": 200,
+          "valuePolicy": "base-plus-level-v1",
+          "settlePlies": 4,
+          "settlingPolicy": "legal-solver-recovery-check-defenses-v1"
+        },
+        "sourceOwnerHash": "a39cef9a8cb713971d477bd75175a247029c3d504bc693e204eb45149ddeaeba",
+        "screenHash": "213595ddd54bbda75c1333d6bf05a7fdc4d905b548d2a4d6199f4479d7c29b31",
+        "rootMove": "f4g6",
+        "strategyCertificateReplayed": false,
+        "fullRootUniquenessAudited": false,
+        "certificateReplayMs": 0,
+        "wallElapsedMs": 0,
+        "ownerHash": "9aa3cd64658b8f2bbeb5397cdaff3b64702256f185dfb2c113e302bd1d36e3b2",
+        "hash": "a4669807b30d302d57849e927228723f79ea71bb1ac0c44a2d5dc62130d66422",
+        "status": "skipped",
+        "reason": "full-cap-before-first-strategy-completed"
+      },
+      "relevance": "skipped"
+    }
+  ],
+  "separateWitnesses": [
+    {
+      "caseId": "authored-04",
+      "restricted": true,
+      "status": "proved",
+      "visits": 6391,
+      "reportedMs": 89908,
+      "certificateReplayed": true,
+      "fullRootUniquenessAudited": false,
+      "replay": {
+        "moves": 2,
+        "leaves": 76,
+        "nodes": 270,
+        "baseline": -300,
+        "minimumGain": 200,
+        "settlingPolicy": "legal-solver-recovery-check-defenses-v1",
+        "recoveries": 20,
+        "checkingDefenses": 7,
+        "terminalDefenseAudits": 1565,
+        "scope": "Legal strategy certificate only; uniqueness over other solver moves requires the independently completed proof search."
+      },
+      "scope": "Separate local search receipt without its own execution-code owner. Its supplied source/goal and any successful strategy are independently replayed here; its timing is not a matched campaign benchmark."
+    },
+    {
+      "caseId": "authored-04",
+      "restricted": false,
+      "status": "unproven",
+      "reason": "proof-node-limit",
+      "visits": 10001,
+      "reportedMs": 138035,
+      "certificateReplayed": false,
+      "fullRootUniquenessAudited": false,
+      "scope": "Separate local search receipt without its own execution-code owner. Its supplied source/goal and any successful strategy are independently replayed here; its timing is not a matched campaign benchmark."
+    },
+    {
+      "caseId": "archived-positive",
+      "restricted": false,
+      "status": "unproven",
+      "reason": "proof-node-limit",
+      "visits": 10001,
+      "reportedMs": 112590,
+      "certificateReplayed": false,
+      "fullRootUniquenessAudited": false,
+      "scope": "Separate local search receipt without its own execution-code owner. Its supplied source/goal and any successful strategy are independently replayed here; its timing is not a matched campaign benchmark."
+    }
+  ],
+  "recommendation": "The non-capturing recovery policy supports a replayed Qf7+ restricted strategy, but full-root uniqueness is still unresolved. Review controls and costs before a larger run; do not export through the old browser validator."
+}
