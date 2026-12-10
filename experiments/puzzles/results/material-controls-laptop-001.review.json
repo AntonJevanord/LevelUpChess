@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-material-controls-laptop-review-001",
+  "reviewedOn": "2026-12-10",
+  "manifestSha256LF": "2dc851b11d090428642065a892edff68157c0bf2016a9f1c38f3aebd850bb42d",
+  "implementationSha256LF": "8f2834518eefee67995ff3be884322810c988298ba4581cb42823a2f9eba9dc1",
+  "ownerHash": "dfb249a96fd9154f9fd2279b264320ae9085e1b637a015d589f0a690b0a65034",
+  "engineSha256": "848ad74c3fbc2684e57b42c581ee94e93e5ed832fb536846a37f9dddebbb8b16",
+  "settings": {
+    "nodes": 1000000,
+    "proofNodes": 10000,
+    "proofMs": 60000,
+    "threads": 1,
+    "minimumGain": 200,
+    "settlePlies": 4
+  },
+  "nativeQueries": 7,
+  "completedStageDecisions": 19,
+  "nativeSearchMs": 17252,
+  "reportedProofAndRelevanceMs": 366099,
+  "reportedProofAndRelevanceVisits": 30170,
+  "unknowns": {
+    "exact": 8,
+    "timeLimited": 5,
+    "nodeLimited": 0,
+    "modelOrHorizonLimited": 3
+  },
+  "replay": {
+    "ownerSourceCodeRulesAndEngineReceipts": true,
+    "journalChecksums": 26,
+    "nativeRawLines": 319,
+    "sourceHistoryPlies": 97,
+    "selectedPvPlies": 338,
+    "mainStrategyCertificates": 4,
+    "reportReconstructed": true,
+    "newSearchOrProofCalls": 0,
+    "scope": "Four original-rule full/legacy strategy certificates replayed. Ordinary-comparison scope and result bindings validated; no fresh negative search or ordinary-certificate replay."
+  },
+  "cases": [
+    {
+      "id": "archived-positive",
+      "requestedMoves": 1,
+      "nativeFirstMove": "d7b5",
+      "san": "Fxb5+",
+      "full": {
+        "mode": "full",
+        "status": "proved",
+        "visits": 80,
+        "elapsedMs": 1351,
+        "requestedBound": 1,
+        "boundsEntered": [
+          1
+        ],
+        "coreQueries": 1,
+        "settlingQueries": 16,
+        "stoppedPhase": "edge",
+        "remainingInPhase": 1,
+        "cacheHits": 0,
+        "cacheEntries": 17,
+        "certificateReplayed": true,
+        "fullRootUniquenessAudited": true
+      },
+      "restricted": null,
+      "relevance": "exclusive"
+    },
+    {
+      "id": "authored-01",
+      "requestedMoves": 1,
+      "nativeFirstMove": "f3h5",
+      "san": "Fxh5",
+      "full": {
+        "mode": "full",
+        "status": "proved",
+        "visits": 139,
+        "elapsedMs": 2124,
+        "requestedBound": 1,
+        "boundsEntered": [
+          1
+        ],
+        "coreQueries": 1,
+        "settlingQueries": 54,
+        "stoppedPhase": "edge",
+        "remainingInPhase": 1,
+        "cacheHits": 0,
+        "cacheEntries": 55,
+        "certificateReplayed": true,
+        "fullRootUniquenessAudited": true
+      },
+      "restricted": null,
+      "relevance": "exclusive"
+    },
+    {
+      "id": "authored-02",
+      "requestedMoves": 1,
+      "nativeFirstMove": "f3g5",
+      "san": "Fxg5",
+      "full": {
+        "mode": "full",
+        "status": "proved",
+        "visits": 149,
+        "elapsedMs": 2212,
+        "requestedBound": 1,
+        "boundsEntered": [
+          1
+        ],
+        "coreQueries": 1,
+        "settlingQueries": 60,
+        "stoppedPhase": "edge",
+        "remainingInPhase": 1,
+        "cacheHits": 0,
+        "cacheEntries": 61,
+        "certificateReplayed": true,
+        "fullRootUniquenessAudited": true
+      },
+      "restricted": null,
+      "relevance": "ordinary"
+    },
+    {
+      "id": "authored-03",
+      "requestedMoves": 2,
+      "nativeFirstMove": "h6g4",
+      "san": "Fxg4+",
+      "full": {
+        "mode": "full",
+        "status": "unproven",
+        "reason": "proof-time-limit",
+        "visits": 5241,
+        "elapsedMs": 60005,
+        "requestedBound": 2,
+        "boundsEntered": [
+          2
+        ],
+        "coreQueries": 2,
+        "settlingQueries": 3062,
+        "stoppedPhase": "settle",
+        "remainingInPhase": 0,
+        "cacheHits": 0,
+        "cacheEntries": 2048,
+        "certificateReplayed": false,
+        "fullRootUniquenessAudited": false
+      },
+      "restricted": {
+        "mode": "restricted",
+        "status": "unproven",
+        "reason": "proof-time-limit",
+        "visits": 5243,
+        "elapsedMs": 60015,
+        "requestedBound": 2,
+        "boundsEntered": [
+          2
+        ],
+        "coreQueries": 2,
+        "settlingQueries": 3063,
+        "stoppedPhase": "settle",
+        "remainingInPhase": 1,
+        "cacheHits": 0,
+        "cacheEntries": 2048,
+        "certificateReplayed": false,
+        "fullRootUniquenessAudited": false
+      },
+      "relevance": null
+    },
+    {
+      "id": "authored-04",
+      "requestedMoves": 2,
+      "nativeFirstMove": "b7f7",
+      "san": "Qf7+",
+      "full": {
+        "mode": "full",
+        "status": "unproven",
+        "reason": "unresolved-settling-or-core-branch",
+        "visits": 1912,
+        "elapsedMs": 28032,
+        "requestedBound": 2,
+        "boundsEntered": [
+          2
+        ],
+        "coreQueries": 37,
+        "settlingQueries": 625,
+        "stoppedPhase": "edge",
+        "remainingInPhase": 1,
+        "cacheHits": 0,
+        "cacheEntries": 662,
+        "certificateReplayed": false,
+        "fullRootUniquenessAudited": false
+      },
+      "restricted": {
+        "mode": "restricted",
+        "status": "unproven",
+        "reason": "unresolved-settling-or-core-branch",
+        "visits": 601,
+        "elapsedMs": 8620,
+        "requestedBound": 2,
+        "boundsEntered": [
+          2
+        ],
+        "coreQueries": 6,
+        "settlingQueries": 228,
+        "stoppedPhase": "edge",
+        "remainingInPhase": 1,
+        "cacheHits": 0,
+        "cacheEntries": 234,
+        "certificateReplayed": false,
+        "fullRootUniquenessAudited": false
+      },
+      "relevance": null
+    },
+    {
+      "id": "authored-05",
+      "requestedMoves": 2,
+      "nativeFirstMove": "a3e7",
+      "san": "Be7+",
+      "full": {
+        "mode": "full",
+        "status": "unproven",
+        "reason": "proof-time-limit",
+        "visits": 4570,
+        "elapsedMs": 60004,
+        "requestedBound": 2,
+        "boundsEntered": [
+          2
+        ],
+        "coreQueries": 22,
+        "settlingQueries": 1849,
+        "stoppedPhase": "settle",
+        "remainingInPhase": 0,
+        "cacheHits": 0,
+        "cacheEntries": 1861,
+        "certificateReplayed": false,
+        "fullRootUniquenessAudited": false
+      },
+      "restricted": {
+        "mode": "restricted",
+        "status": "unproven",
+        "reason": "unresolved-settling-or-core-branch",
+        "visits": 1512,
+        "elapsedMs": 20313,
+        "requestedBound": 2,
+        "boundsEntered": [
+          2
+        ],
+        "coreQueries": 4,
+        "settlingQueries": 812,
+        "stoppedPhase": "edge",
+        "remainingInPhase": 1,
+        "cacheHits": 0,
+        "cacheEntries": 816,
+        "certificateReplayed": false,
+        "fullRootUniquenessAudited": false
+      },
+      "relevance": null
+    },
+    {
+      "id": "authored-06",
+      "requestedMoves": 2,
+      "nativeFirstMove": "f4g6",
+      "san": "Fg6+",
+      "full": {
+        "mode": "full",
+        "status": "unproven",
+        "reason": "proof-time-limit",
+        "visits": 5186,
+        "elapsedMs": 60000,
+        "requestedBound": 2,
+        "boundsEntered": [
+          2
+        ],
+        "coreQueries": 2,
+        "settlingQueries": 2982,
+        "stoppedPhase": "settle",
+        "remainingInPhase": 0,
+        "cacheHits": 0,
+        "cacheEntries": 2048,
+        "certificateReplayed": false,
+        "fullRootUniquenessAudited": false
+      },
+      "restricted": {
+        "mode": "restricted",
+        "status": "unproven",
+        "reason": "proof-time-limit",
+        "visits": 5252,
+        "elapsedMs": 60008,
+        "requestedBound": 2,
+        "boundsEntered": [
+          2
+        ],
+        "coreQueries": 2,
+        "settlingQueries": 3017,
+        "stoppedPhase": "settle",
+        "remainingInPhase": 1,
+        "cacheHits": 0,
+        "cacheEntries": 2048,
+        "certificateReplayed": false,
+        "fullRootUniquenessAudited": false
+      },
+      "relevance": null
+    }
+  ],
+  "recommendation": "Use a fresh node-only output with the same 10,000-visit limit first. Removing the watchdog may help capped questions, but does not resolve a deterministic settling/core unknown. Preserve the original run and frozen verifier."
+}

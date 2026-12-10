@@ -22,6 +22,31 @@ The check command validates the saved inputs without starting searches. Use a
 new output directory for the first run. Existing project dependencies are
 enough; no build is needed for this test.
 
+## Node-only follow-up
+
+The [first laptop result](../experiments/puzzles/results/material-controls-laptop-001.review.md)
+keeps all three one-move positives. Five two-move attempts hit the 60-second
+watchdog at 4,570–5,252 visits, below their 10,000-visit ceiling. Run the next
+comparison without a proof clock, keeping the visit and native budgets fixed:
+
+```powershell
+npm.cmd run puzzles:material:controls -- --out puzzle-results/material-controls-node-only --proof-ms 0
+```
+
+This uses the existing command; no code update is required. It keeps the
+original output and results. Resume the new run with:
+
+```powershell
+npm.cmd run puzzles:material:controls -- --resume puzzle-results/material-controls-node-only
+```
+
+The `Qf7+` case already returned a settling/core unknown at 28.032 seconds
+(restricted strategy: 8.620 seconds). The restricted `Be7+` strategy did the
+same at 20.313 seconds. Their unresolved branches are independent of the
+watchdog; node-only mode must not turn them into failed tactics or accepted
+puzzles. Investigate that model limitation separately. Raise the visit limit
+only after reviewing whether the node-only run actually reaches it.
+
 Native analysis uses the project's patched Fairy-Stockfish executable and
 honors `FAIRY_STOCKFISH_PATH`. If selecting another copy, point it to the
 patched build, for example:

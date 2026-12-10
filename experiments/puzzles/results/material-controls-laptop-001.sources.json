@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-material-controls-laptop-upload-001",
+  "sources": [
+    {
+      "role": "controls.json",
+      "file": "material-controls-laptop-001.controls.json.gz",
+      "compression": "gzip",
+      "rawBytes": 27335,
+      "rawSha256": "3096692155b343be3520761535b3bd1caf25dd1803d4f9b916030e62fa914a93",
+      "archiveBytes": 3857,
+      "archiveSha256": "df9a8cf7583604b4f6dfb8a3e97b87a0fc857225cb0b142ca22c35a100624ac6"
+    },
+    {
+      "role": "report.json",
+      "file": "material-controls-laptop-001.report.json.gz",
+      "compression": "gzip",
+      "rawBytes": 31442,
+      "rawSha256": "9c1f2be6089019b7736f4511c69bae57a3f55ba623c60cc91fe45afb28527888",
+      "archiveBytes": 4402,
+      "archiveSha256": "46734aa4726b5450f084b05c660de1aceb2c17b59e4222c049c6a99b249ed4ef"
+    },
+    {
+      "role": "proofs.jsonl",
+      "file": "material-controls-laptop-001.proofs.jsonl.gz",
+      "compression": "gzip",
+      "rawBytes": 57131,
+      "rawSha256": "6e175bb319ea93b75e8ca3948a7cd162804838f8df7374809823dd665857fb69",
+      "archiveBytes": 6490,
+      "archiveSha256": "4eabe36d55cac0b11881f44ae1f75b6d3a1097d19fcae9eede732168f1daeeef"
+    },
+    {
+      "role": "screens.jsonl",
+      "file": "material-controls-laptop-001.screens.jsonl.gz",
+      "compression": "gzip",
+      "rawBytes": 68646,
+      "rawSha256": "da9b3c03deb1016f81d341c1cef4aa3f21d27d61b39a2e99e06069e6a2bcc44a",
+      "archiveBytes": 11398,
+      "archiveSha256": "74177563c044b6b5d4b639d530b813d16d5a2150a9e4b134908a4c9d0d3e69bd"
+    }
+  ]
+}
