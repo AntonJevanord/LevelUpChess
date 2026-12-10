@@ -282,3 +282,13 @@ All 17 targeted proof/command checks pass. The five-case diagnostic returned
 two matching conclusive answers and three pairs of time-limited unknowns;
 one ambiguity rejection improved from 7.14 to 2.59 seconds, while the proved
 mate remained essentially tied. Existing miners have not been switched.
+
+## Seven-position material test
+
+Version **0.20.12** adds the separate [laptop material test](material-controls-laptop.md)
+for the archived Pegasus queen capture and the six authored positions.
+`puzzles:material:controls` records seven fresh MultiPV 3 searches before
+bounded full-root checks, restricted-first-move diagnostics and movement
+comparisons. Completed stages survive interruption; resume retains the same
+settings and does not retry completed caps. It changes no archived result,
+active miner or owned balance runtime. No build or new source games are needed.
