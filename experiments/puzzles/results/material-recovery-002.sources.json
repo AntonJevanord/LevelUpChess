@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-material-recovery-upload-002",
+  "sources": [
+    {
+      "role": "report.md",
+      "file": "material-recovery-002.report.md.gz",
+      "compression": "gzip",
+      "rawBytes": 3371,
+      "rawSha256": "5af1c84ac35d4496100f4795329878973348ede02797821538aed15c009ee80e",
+      "archiveBytes": 1111,
+      "archiveSha256": "a93ee5b21e55ec685e428b149b62a17c1761ae3d72a6ea2434cf65c9d577d18e"
+    },
+    {
+      "role": "report.json",
+      "file": "material-recovery-002.report.json.gz",
+      "compression": "gzip",
+      "rawBytes": 35105,
+      "rawSha256": "456fdbc545caa67d96b1b4b57c46f2188618aaa86b2140a98cc4d21b3b9d6473",
+      "archiveBytes": 4300,
+      "archiveSha256": "1ffe30d83502281e805a6efad58545748f60e2a8146069bd03b398ab4d137ae7"
+    },
+    {
+      "role": "proofs.jsonl",
+      "file": "material-recovery-002.proofs.jsonl.gz",
+      "compression": "gzip",
+      "rawBytes": 59180,
+      "rawSha256": "e326e9146f3d743361bb2d3ae364f6673c0b00f9f248037566defdd6d312e845",
+      "archiveBytes": 7706,
+      "archiveSha256": "edd6122a3b013adf575e897808cda0ffe32660b0e3b0003aff032f3cc177fc74"
+    },
+    {
+      "role": "recovery.json",
+      "file": "material-recovery-002.recovery.json.gz",
+      "compression": "gzip",
+      "rawBytes": 27722,
+      "rawSha256": "00d064fad8154e230b522cb55a516af6acd50181deae52492dbddfc98e719fbc",
+      "archiveBytes": 4021,
+      "archiveSha256": "5cdb8c100e6f8e9cbebad7c2d2b24bf820fd49891975b894d3595589e55c82d2"
+    },
+    {
+      "role": "inputs.json",
+      "file": "material-recovery-002.inputs.json.gz",
+      "compression": "gzip",
+      "rawBytes": 271684,
+      "rawSha256": "6425f0b2a09a4421c1906528a329110200fefd8e7154e2ba02e57075e2087999",
+      "archiveBytes": 27620,
+      "archiveSha256": "9285e86de91f5f45ce043cccb41d0eccbac54fd86ab35587164b8f9cfc64b912"
+    }
+  ]
+}
