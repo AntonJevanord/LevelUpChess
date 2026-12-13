@@ -1,0 +1,29 @@
+{
+  "format": "levelup-material-recovery-profile-archive-v1",
+  "sources": [
+    {
+      "role": "profile.json",
+      "file": "material-recovery-profile-001.profile.json.gz",
+      "rawBytes": 60094,
+      "rawSha256": "741a44a043195e96e0b57be14a2778bd47dc8b0a98cc2e3785f175e898a0e90c",
+      "archiveBytes": 8222,
+      "archiveSha256": "cb7b5a5d9fa2449b08c750b0a4abb6205e583ab8dab29ed0f1ce78d99217a06b"
+    },
+    {
+      "role": "report.json",
+      "file": "material-recovery-profile-001.report.json.gz",
+      "rawBytes": 215256,
+      "rawSha256": "62c2abceb0348621e27aa88006bc979a4b78ce4bb83342d61fe2962111428742",
+      "archiveBytes": 10072,
+      "archiveSha256": "ef0662ffd137fbb5a919c15676d62a6a675cf08c2176bd5e7c05663828e47a22"
+    },
+    {
+      "role": "report.md",
+      "file": "material-recovery-profile-001.report.md.gz",
+      "rawBytes": 1415,
+      "rawSha256": "fde9f077aec693c487576d45a0d2c6b59cb5033280a1a8fdda03d52e43b81c79",
+      "archiveBytes": 797,
+      "archiveSha256": "676bd4a6d9e2ca7550c4c49be5e02c3e5c33b912a580c8c4d660d3aa01bff7c5"
+    }
+  ]
+}

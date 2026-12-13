@@ -83,6 +83,26 @@ board creation and ordering before another budget increase. The saved
 metrics do not identify how much time each API operation took. Keep this
 completed run as the benchmark for those changes.
 
+## Overnight 320,000-visit run
+
+The [overnight result](../experiments/puzzles/results/material-recovery-003.review.md)
+adds a complete proof for the `Qf7+` puzzle at **137,516 visits / 24m 50s**,
+covering every legal first move. Its ordinary-movement comparison also
+proves the goal, so this is an ordinary tactic with variant pieces present,
+rather than an upgrade-exclusive win. It remains a research certificate
+until the viewer supports the new recovery nodes.
+
+The other three two-move questions each exhaust **320,000 visits** while
+still examining their first strategy. All proof stages together report
+**3h 52m 06.775s**. The known one-move positive is retained, but increasing
+the cap again is a poor next experiment for those three positions.
+
+The next step is [bounded profiling](material-recovery-profile.md): trace
+settling branches and measure rule/API costs before changing search order
+or replacing the verifier. Keep the saved runs and their code identities
+intact. The original Markdown report was not supplied for this batch;
+the archive distinguishes a reconstructed report from the four raw uploads.
+
 ## Reproduce or resume the controlled experiment
 
 Pull the update, then check the bundled evidence:

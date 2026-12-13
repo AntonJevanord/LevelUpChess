@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-practical-screens-uploads-001",
+  "sources": [
+    {
+      "role": "material-deep-results-summary.json",
+      "file": "practical-screens-001.material-deep-results-summary.json.gz",
+      "compression": "gzip",
+      "rawBytes": 1904,
+      "rawSha256": "7cf0d389b4aa8493efcd119628df6f5b9d5db1f750980b9079196f8badfd6bb1",
+      "archiveBytes": 606,
+      "archiveSha256": "299db666094059568b8fb1bf79e3a0a1976355e748105c877ea5d4062f401b78"
+    },
+    {
+      "role": "mate-follow-results-summary.json",
+      "file": "practical-screens-001.mate-follow-results-summary.json.gz",
+      "compression": "gzip",
+      "rawBytes": 1268,
+      "rawSha256": "f1de74acb45044f27a932fbf3546984bebb92d231f3001c7945c04b335208b7d",
+      "archiveBytes": 457,
+      "archiveSha256": "9548e2cf6ea4354b64eb26be572c1f5b13367a7673b386ac4c2e20497cfb9335"
+    },
+    {
+      "role": "material-follow-results.jsonl",
+      "file": "practical-screens-001.material-follow-results.jsonl.gz",
+      "compression": "gzip",
+      "rawBytes": 369219,
+      "rawSha256": "27c7121253beb97b4e1065ef26b03010cfcc6a6982e686a9725fa1aac0346cdd",
+      "archiveBytes": 42102,
+      "archiveSha256": "cd08366a88a85789dc93053710f37381043a756481148ac663607248c1b47e08"
+    },
+    {
+      "role": "material-deep-results.jsonl",
+      "file": "practical-screens-001.material-deep-results.jsonl.gz",
+      "compression": "gzip",
+      "rawBytes": 376220,
+      "rawSha256": "8f1761d4a4d11ad76eb407c57d200df3cbea53e693ce060d7dfd7c87e5533363",
+      "archiveBytes": 42982,
+      "archiveSha256": "3eb9a8c5983eb4e62adc8fb7e565685357ccace7ab0d479e48abca60a10859a7"
+    },
+    {
+      "role": "material-follow-results-summary.json",
+      "file": "practical-screens-001.material-follow-results-summary.json.gz",
+      "compression": "gzip",
+      "rawBytes": 1906,
+      "rawSha256": "e3a558f43ee5530d0887247a904d9b05ef3fa3bd3ada2aa298e3460a2a0317f9",
+      "archiveBytes": 611,
+      "archiveSha256": "9bcc05e3156e01d59d38853157c7ea083beb4fd76c3898558c70c8425faadc3f"
+    },
+    {
+      "role": "lichess-600.csv",
+      "file": "practical-screens-001.lichess-600.csv.gz",
+      "compression": "gzip",
+      "rawBytes": 171868,
+      "rawSha256": "58ae4879fb7810f4f0a16a82baf34a1a38321dbf75fef96608e36ac7bc7d44e8",
+      "archiveBytes": 52329,
+      "archiveSha256": "9f258af4d7607594f4c96eab8023b3354148ca5e5197b2ef8896fe65a45d983d"
+    },
+    {
+      "role": "lichess-600.json",
+      "file": "practical-screens-001.lichess-600.json.gz",
+      "compression": "gzip",
+      "rawBytes": 464343,
+      "rawSha256": "990e1f768066facab724016c2be94fa90ff8d0d242cd3c4ad85a2ddbb47b0470",
+      "archiveBytes": 65938,
+      "archiveSha256": "ca4515d28a4a7f388f9d0f5ecbdfb571bb30b6c2dc75f46e50c4b5721bf58b7e"
+    },
+    {
+      "role": "mate-all-results.jsonl",
+      "file": "practical-screens-001.mate-all-results.jsonl.gz",
+      "compression": "gzip",
+      "rawBytes": 802010,
+      "rawSha256": "cfad3e91ea021d957f847c926a7283588df9bce55f111032026371afcbcb8a05",
+      "archiveBytes": 72292,
+      "archiveSha256": "f21e117cbe402bb75072e03315bbf69ac71a5d16a056329c65a1f3a74fd10733"
+    },
+    {
+      "role": "mate-all-results-summary.json",
+      "file": "practical-screens-001.mate-all-results-summary.json.gz",
+      "compression": "gzip",
+      "rawBytes": 1994,
+      "rawSha256": "6176eedbf4d8d92bfed1e9b6613055aa5c6f6e31e7f7eb40e863b9e0b76797a2",
+      "archiveBytes": 500,
+      "archiveSha256": "94ecf00ec207093a0ac4f2160c9a9a0fc926741f59f6b7244a6f86a6015490f5"
+    },
+    {
+      "role": "mate-follow-results.jsonl",
+      "file": "practical-screens-001.mate-follow-results.jsonl.gz",
+      "compression": "gzip",
+      "rawBytes": 458212,
+      "rawSha256": "4c90ced3428d99161dfca6b937d568b7ba3c6f09bcf3b08631e12bdc591c84b4",
+      "archiveBytes": 42452,
+      "archiveSha256": "26a1c18942f6da0b57a87a46406198778b2d7432c49d906f272f8bec75b3a549"
+    },
+    {
+      "role": "null-deep-results-summary.json",
+      "file": "practical-screens-001.null-deep-results-summary.json.gz",
+      "compression": "gzip",
+      "rawBytes": 10847,
+      "rawSha256": "7b8257398a5fe26e9a6b98446741eb5fe91fdf964da202132a215c6dbf3e3b02",
+      "archiveBytes": 2817,
+      "archiveSha256": "3576ecea1031e7ab329f38d2361ed077886027608ea4b3fabcbb249017017d1a"
+    },
+    {
+      "role": "null-deep-results.jsonl",
+      "file": "practical-screens-001.null-deep-results.jsonl.gz",
+      "compression": "gzip",
+      "rawBytes": 202047,
+      "rawSha256": "a8e1091756bb2e4ededbf63786b2fd745f07a52e4615cf737ee1d5efc6111928",
+      "archiveBytes": 19213,
+      "archiveSha256": "df8c475f0e48c24904af382f865b6fcdffc6baac341fb9ebf7b3b774439f737d"
+    },
+    {
+      "role": "positions.jsonl",
+      "file": "practical-screens-001.positions.jsonl.gz",
+      "compression": "gzip",
+      "rawBytes": 1058382,
+      "rawSha256": "52be19ea3bc5fca2bf78e194c6413d152b8640e8e8bb95cf2516c0533f75e84a",
+      "archiveBytes": 150722,
+      "archiveSha256": "106058310784199b6c7072f29f47e9392237635f81c561c905e2c9734a656aea"
+    },
+    {
+      "role": "practical-null-results-summary.json",
+      "file": "practical-screens-001.practical-null-results-summary.json.gz",
+      "compression": "gzip",
+      "rawBytes": 10758,
+      "rawSha256": "7c3b46d39e68112f59f683bd2d268e97f606fa53ec2ac15dc19373cc2a5496f1",
+      "archiveBytes": 2798,
+      "archiveSha256": "c2d0373ecf2f0d599f6579c5ac3a4ddbb93bfd11763d0d7900895cadf7705e79"
+    },
+    {
+      "role": "practical-null-results.jsonl",
+      "file": "practical-screens-001.practical-null-results.jsonl.gz",
+      "compression": "gzip",
+      "rawBytes": 200835,
+      "rawSha256": "1329e8319580246c540a9b3fccc1aad2d1849233f32aa1856ce03d301b4bd2dd",
+      "archiveBytes": 18961,
+      "archiveSha256": "ce76e0a42fb6287ec72fe256f7aa42109bc157ab1abc2f13fac52a6e2d90ede3"
+    },
+    {
+      "role": "practical-results.jsonl",
+      "file": "practical-screens-001.practical-results.jsonl.gz",
+      "compression": "gzip",
+      "rawBytes": 79834,
+      "rawSha256": "9f3f28c48a513dd1a98e3c599d869418af99d192191bdb2cf33d496166b752f2",
+      "archiveBytes": 12305,
+      "archiveSha256": "0bed9611ac5f40145c2aefb5bd7d9914b3ec737beb08bf7468199cbf8a4674d5"
+    },
+    {
+      "role": "practical-results-summary.json",
+      "file": "practical-screens-001.practical-results-summary.json.gz",
+      "compression": "gzip",
+      "rawBytes": 3761,
+      "rawSha256": "ef1d4b4c4347ad4964dbc43b9278499093a5e09b906c97200f299c6cc22c5c51",
+      "archiveBytes": 1359,
+      "archiveSha256": "0edcc2e0707bc0fa987b575860efa3beec1682c31b0ac5d5446b68c93d50641f"
+    },
+    {
+      "role": "code-snapshot.json",
+      "file": "practical-screens-001.code-snapshot.json.gz",
+      "compression": "gzip",
+      "rawBytes": 83523,
+      "rawSha256": "8afb87b3ce05315ed22f79731e369a26dbeae09b7a51ef28fd9df5ea33244356",
+      "archiveBytes": 22518,
+      "archiveSha256": "a7fb9e309824a66fb43a7f6c629ce24574a90da71c66d97fa095c7ea055720b2"
+    }
+  ]
+}

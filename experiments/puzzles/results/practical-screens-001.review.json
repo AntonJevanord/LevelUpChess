@@ -1,0 +1,532 @@
+{
+  "format": "levelup-practical-screens-review-001",
+  "reviewedOn": "2026-12-13",
+  "manifestSha256LF": "195efc46e57e901639615b111ec41372952cbffadb09ff662e51a69e3bcc730a",
+  "reviewerSha256LF": "c183f2292ccd583a5683888d819dbdaf01d9158f49d33bd75d29290dc205d085",
+  "dataset": {
+    "puzzles": 600,
+    "solutionPlies": 1800,
+    "csvAllFieldsMatch": true,
+    "legalSetupAndSolutionReplay": true,
+    "categories": {
+      "material_1": {
+        "n": 100,
+        "ratingBands": [
+          24,
+          24,
+          24,
+          23,
+          5
+        ]
+      },
+      "mate_2": {
+        "n": 100,
+        "ratingBands": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      },
+      "mate_1": {
+        "n": 100,
+        "ratingBands": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      },
+      "material_3": {
+        "n": 100,
+        "ratingBands": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      },
+      "mate_3": {
+        "n": 100,
+        "ratingBands": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      },
+      "material_2": {
+        "n": 100,
+        "ratingBands": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      }
+    },
+    "scope": "Known positive tactics with selected ratings and listed-line gains; not a general random-position or certified negative dataset."
+  },
+  "summariesReconstructed": true,
+  "keyIdentity": {
+    "sourceSha256": "990e1f768066facab724016c2be94fa90ff8d0d242cd3c4ad85a2ddbb47b0470",
+    "codeCommit": "225ebcc0c49e51360560c41d458b9c77bbf1838c",
+    "recovered": {
+      "material-follow": {
+        "settings": {
+          "searchNodes": 250000,
+          "searchDepth": 14,
+          "minGapCp": 200,
+          "minimumGain": 200,
+          "maxSolverMoves": 3,
+          "capturePlies": 2,
+          "captureNodeLimit": 3000
+        },
+        "verifier": {
+          "lineEndings": "CRLF",
+          "sha256": "05984665d9a17eaa6e7a218f39039ea8aedec5f10729bba3180f9e170abd3e0d"
+        },
+        "runner": {
+          "lineEndings": "CRLF",
+          "sha256": "7555fbe3ad7ec6e42f9d838872de1c61e928227ec24e276f9299f13bb8a5b86a"
+        },
+        "engine": "default"
+      },
+      "material-deep": {
+        "settings": {
+          "searchNodes": 3000000,
+          "searchDepth": 20,
+          "minGapCp": 200,
+          "minimumGain": 200,
+          "maxSolverMoves": 3,
+          "capturePlies": 2,
+          "captureNodeLimit": 3000
+        },
+        "verifier": {
+          "lineEndings": "CRLF",
+          "sha256": "05984665d9a17eaa6e7a218f39039ea8aedec5f10729bba3180f9e170abd3e0d"
+        },
+        "runner": {
+          "lineEndings": "CRLF",
+          "sha256": "7555fbe3ad7ec6e42f9d838872de1c61e928227ec24e276f9299f13bb8a5b86a"
+        },
+        "engine": "default"
+      },
+      "mate-follow": {
+        "nodes": 250000,
+        "depth": 14,
+        "onlyMate": true,
+        "followLine": true,
+        "engine": "default",
+        "screen": {
+          "lineEndings": "CRLF",
+          "sha256": "a5068f54f44b49f21e95fba264e38a7b9e1814fb1613aeda6bb4b9b4b26ef2da"
+        }
+      },
+      "mate-all": {
+        "nodes": 3000000,
+        "depth": 20,
+        "onlyMate": false,
+        "followLine": true,
+        "engine": "default",
+        "screen": {
+          "lineEndings": "CRLF",
+          "sha256": "a5068f54f44b49f21e95fba264e38a7b9e1814fb1613aeda6bb4b9b4b26ef2da"
+        }
+      }
+    },
+    "engineBinaryIdentity": "Not recorded by these run keys; default is a path-selection label, not an executable hash.",
+    "pegasusInputIdentity": "The original wide.json was not supplied; position IDs/FENs and saved 104 position receipt checksums can be compared, but the original full source run key cannot be reconstructed."
+  },
+  "statistics": {
+    "material-follow": {
+      "rows": 300,
+      "counts": {
+        "unverified": 79,
+        "capture-supported": 28,
+        "engine-supported": 150,
+        "rejected": 43
+      },
+      "totalMs": 269076,
+      "medianMs": 669,
+      "p95Ms": 2380,
+      "engineSearches": 586,
+      "errors": 0,
+      "finalScreenReasons": {
+        "incomplete-or-non-cp-multipv": 52,
+        "low-gap-immediate-material-capture": 28,
+        "multipv-gap-and-bounded-capture-audit": 150,
+        "material-target-not-stably-met-within-bound": 24,
+        "no-clear-move-or-material-capture": 43,
+        "defender-search-incomplete": 3
+      }
+    },
+    "material-deep": {
+      "rows": 300,
+      "counts": {
+        "engine-supported": 165,
+        "rejected": 36,
+        "unverified": 73,
+        "capture-supported": 26
+      },
+      "totalMs": 1883827,
+      "medianMs": 5844,
+      "p95Ms": 11758,
+      "engineSearches": 599,
+      "errors": 0,
+      "finalScreenReasons": {
+        "multipv-gap-and-bounded-capture-audit": 165,
+        "no-clear-move-or-material-capture": 36,
+        "incomplete-or-non-cp-multipv": 44,
+        "material-target-not-stably-met-within-bound": 27,
+        "defender-search-incomplete": 2,
+        "low-gap-immediate-material-capture": 26
+      }
+    },
+    "mate-follow": {
+      "rows": 300,
+      "counts": {
+        "unique-mate-line-candidate": 247,
+        "inconclusive": 37,
+        "nonunique-continuation": 12,
+        "ambiguous-first-move": 4
+      },
+      "totalMs": 102843,
+      "medianMs": 312,
+      "p95Ms": 667,
+      "engineSearches": 576,
+      "errors": 0,
+      "finalScreenReasons": {
+        "unique-fastest-mate-at-search-budget": 248,
+        "incomplete-multipv": 37,
+        "alternative-mates-within-limit": 15
+      }
+    },
+    "mate-all": {
+      "rows": 600,
+      "counts": {
+        "inconclusive": 345,
+        "unique-mate-line-candidate": 240,
+        "nonunique-continuation": 11,
+        "ambiguous-first-move": 4
+      },
+      "totalMs": 2247350,
+      "medianMs": 3591,
+      "p95Ms": 8096,
+      "engineSearches": 875,
+      "errors": 0,
+      "finalScreenReasons": {
+        "best-line-not-positive-mate": 277,
+        "incomplete-multipv": 68,
+        "unique-fastest-mate-at-search-budget": 241,
+        "alternative-mates-within-limit": 14
+      }
+    },
+    "practical": {
+      "rows": 104,
+      "counts": {
+        "rejected": 79,
+        "capture-supported": 3,
+        "unverified": 16,
+        "engine-supported": 6
+      },
+      "totalMs": 46802,
+      "medianMs": 429,
+      "p95Ms": 812,
+      "engineSearches": 115,
+      "errors": 0,
+      "finalScreenReasons": {
+        "no-clear-move-or-material-capture": 79,
+        "low-gap-immediate-material-capture": 3,
+        "incomplete-or-non-cp-multipv": 16,
+        "multipv-gap-and-bounded-capture-audit": 6
+      }
+    },
+    "practical-null": {
+      "rows": 208,
+      "counts": {
+        "rejected": 145,
+        "engine-supported": 16,
+        "unverified": 36,
+        "capture-supported": 8,
+        "skipped": 3
+      },
+      "totalMs": 96753,
+      "medianMs": 431,
+      "p95Ms": 915,
+      "engineSearches": 236,
+      "errors": 0,
+      "finalScreenReasons": {
+        "no-clear-move-or-material-capture": 145,
+        "multipv-gap-and-bounded-capture-audit": 16,
+        "material-target-not-stably-met-within-bound": 1,
+        "incomplete-or-non-cp-multipv": 35,
+        "low-gap-immediate-material-capture": 8,
+        "pass-in-check": 3
+      }
+    },
+    "null-deep": {
+      "rows": 208,
+      "counts": {
+        "rejected": 141,
+        "engine-supported": 16,
+        "unverified": 40,
+        "capture-supported": 8,
+        "skipped": 3
+      },
+      "totalMs": 195247,
+      "medianMs": 830,
+      "p95Ms": 1780,
+      "engineSearches": 245,
+      "errors": 0,
+      "finalScreenReasons": {
+        "no-clear-move-or-material-capture": 141,
+        "multipv-gap-and-bounded-capture-audit": 16,
+        "incomplete-or-non-cp-multipv": 39,
+        "defender-search-incomplete": 1,
+        "low-gap-immediate-material-capture": 8,
+        "pass-in-check": 3
+      }
+    },
+    "mate-all-mate-subset": {
+      "rows": 300,
+      "counts": {
+        "inconclusive": 45,
+        "unique-mate-line-candidate": 240,
+        "nonunique-continuation": 11,
+        "ambiguous-first-move": 4
+      },
+      "totalMs": 1250554,
+      "medianMs": 3818,
+      "p95Ms": 8689,
+      "engineSearches": 575,
+      "errors": 0,
+      "finalScreenReasons": {
+        "incomplete-multipv": 45,
+        "unique-fastest-mate-at-search-budget": 241,
+        "alternative-mates-within-limit": 14
+      }
+    }
+  },
+  "mateIncomplete": {
+    "mate-follow": {
+      "inconclusive": 37,
+      "endingReason": {
+        "incomplete-multipv": 37
+      },
+      "bySolverStep": {
+        "1": 19,
+        "2": 10,
+        "3": 8
+      },
+      "scope": "incomplete-multipv can mean missing or rejected pairs (bounds, depth, duplicate-PV guards). These rows do not retain the invalid raw pair or failing guard, so they do not show that no mate exists."
+    },
+    "mate-all-mate-subset": {
+      "inconclusive": 45,
+      "endingReason": {
+        "incomplete-multipv": 45
+      },
+      "bySolverStep": {
+        "1": 20,
+        "2": 14,
+        "3": 11
+      },
+      "scope": "incomplete-multipv can mean missing or rejected pairs (bounds, depth, duplicate-PV guards). These rows do not retain the invalid raw pair or failing guard, so they do not show that no mate exists."
+    }
+  },
+  "mateOneAmbiguityWitnesses": [
+    {
+      "id": "3XeWL",
+      "fen": "r7/1p1n1kpp/3BNp2/3B4/1p6/8/5PPP/r3R1K1 w - - 0 25",
+      "expectedSolution": [
+        "e6f8"
+      ],
+      "independentlyMatingMoves": [
+        "e6f4",
+        "e6f8"
+      ]
+    },
+    {
+      "id": "hT6RC",
+      "fen": "2r4r/1pk2ppq/1p6/nP3P2/4Q3/P5PP/5P2/3RK2R w K - 0 29",
+      "expectedSolution": [
+        "e4f4"
+      ],
+      "independentlyMatingMoves": [
+        "e4f4",
+        "e4e5"
+      ]
+    },
+    {
+      "id": "VHKwX",
+      "fen": "6k1/1R2P3/p4np1/5pN1/2p2K2/5PP1/P7/4r3 b - - 0 44",
+      "expectedSolution": [
+        "f6d5"
+      ],
+      "independentlyMatingMoves": [
+        "f6d5",
+        "f6h5"
+      ]
+    },
+    {
+      "id": "lxM1A",
+      "fen": "2r2R2/3b2Pp/p2pk3/bp1Nr1P1/7P/1P6/KPq5/7R w - - 0 31",
+      "expectedSolution": [
+        "g7g8q"
+      ],
+      "independentlyMatingMoves": [
+        "g7g8b",
+        "g7g8q"
+      ]
+    }
+  ],
+  "materialComparison": {
+    "matched": 300,
+    "both": 155,
+    "gained": 36,
+    "lost": 23,
+    "neither": 86,
+    "union": 214,
+    "transitions": {
+      "unverified -> engine-supported": 23,
+      "capture-supported -> rejected": 4,
+      "engine-supported -> unverified": 16,
+      "unverified -> unverified": 47,
+      "engine-supported -> engine-supported": 132,
+      "rejected -> rejected": 25,
+      "rejected -> engine-supported": 6,
+      "capture-supported -> unverified": 2,
+      "rejected -> unverified": 8,
+      "unverified -> rejected": 6,
+      "capture-supported -> capture-supported": 18,
+      "rejected -> capture-supported": 4,
+      "capture-supported -> engine-supported": 4,
+      "engine-supported -> rejected": 1,
+      "engine-supported -> capture-supported": 1,
+      "unverified -> capture-supported": 3
+    }
+  },
+  "mateComparison": {
+    "matched": 300,
+    "both": 214,
+    "gained": 26,
+    "lost": 33,
+    "neither": 27,
+    "union": 273,
+    "transitions": {
+      "unique-mate-line-candidate -> inconclusive": 33,
+      "unique-mate-line-candidate -> unique-mate-line-candidate": 214,
+      "inconclusive -> unique-mate-line-candidate": 26,
+      "nonunique-continuation -> nonunique-continuation": 10,
+      "inconclusive -> inconclusive": 10,
+      "ambiguous-first-move -> ambiguous-first-move": 4,
+      "nonunique-continuation -> inconclusive": 2,
+      "inconclusive -> nonunique-continuation": 1
+    }
+  },
+  "nullPairs": {
+    "practical-null": {
+      "matched": 104,
+      "both": 2,
+      "gained": 13,
+      "lost": 7,
+      "neither": 82,
+      "union": 22,
+      "transitions": {
+        "rejected -> rejected": 50,
+        "rejected -> engine-supported": 7,
+        "rejected -> unverified": 16,
+        "rejected -> capture-supported": 3,
+        "capture-supported -> rejected": 1,
+        "unverified -> rejected": 11,
+        "unverified -> engine-supported": 2,
+        "rejected -> skipped": 3,
+        "engine-supported -> unverified": 2,
+        "capture-supported -> capture-supported": 1,
+        "unverified -> capture-supported": 1,
+        "capture-supported -> engine-supported": 1,
+        "engine-supported -> rejected": 4,
+        "unverified -> unverified": 2
+      }
+    },
+    "null-deep": {
+      "matched": 104,
+      "both": 2,
+      "gained": 12,
+      "lost": 8,
+      "neither": 82,
+      "union": 22,
+      "transitions": {
+        "rejected -> rejected": 45,
+        "rejected -> engine-supported": 8,
+        "rejected -> unverified": 21,
+        "unverified -> rejected": 12,
+        "rejected -> capture-supported": 3,
+        "capture-supported -> rejected": 1,
+        "unverified -> engine-supported": 1,
+        "unverified -> skipped": 2,
+        "engine-supported -> unverified": 1,
+        "rejected -> skipped": 1,
+        "unverified -> unverified": 1,
+        "capture-supported -> capture-supported": 1,
+        "capture-supported -> unverified": 1,
+        "capture-supported -> engine-supported": 1,
+        "engine-supported -> rejected": 5
+      }
+    }
+  },
+  "nullBudgetComparison": {
+    "matched": 208,
+    "both": 22,
+    "gained": 2,
+    "lost": 2,
+    "neither": 182,
+    "union": 26,
+    "transitions": {
+      "rejected -> rejected": 114,
+      "engine-supported -> engine-supported": 15,
+      "rejected -> unverified": 29,
+      "unverified -> unverified": 10,
+      "capture-supported -> capture-supported": 7,
+      "unverified -> rejected": 26,
+      "rejected -> engine-supported": 1,
+      "capture-supported -> unverified": 1,
+      "skipped -> skipped": 3,
+      "rejected -> capture-supported": 1,
+      "engine-supported -> rejected": 1
+    }
+  },
+  "nullSourceBudgetComparison": {
+    "matched": 104,
+    "both": 20,
+    "gained": 2,
+    "lost": 2,
+    "neither": 80,
+    "union": 24,
+    "transitions": {
+      "unverified -> unverified": 80,
+      "engine-supported -> engine-supported": 20,
+      "unverified -> engine-supported": 2,
+      "engine-supported -> unverified": 2
+    }
+  },
+  "pegasusRootReceipts": {
+    "rows": 104,
+    "checksumsValid": true,
+    "distinctSourceGames": 104,
+    "positionIdsMatch": true,
+    "historyAndVariantReplay": "Not independently replayed: original wide source/profile/game histories were not supplied."
+  },
+  "newEngineQueries": 0,
+  "limitations": [
+    "Engine/PV support and bounded captures are useful screens, not all-defense proofs.",
+    "The 600 puzzles are selected positive examples; they do not measure false positives on general candidate positions.",
+    "The null arm changes the position and side to move, so extra supported roots measure nomination breadth rather than stronger verification.",
+    "Native engine binary/build and historical run timing environment are not fingerprinted by these pilots."
+  ]
+}

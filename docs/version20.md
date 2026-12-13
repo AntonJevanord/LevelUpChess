@@ -315,3 +315,22 @@ one-move positive plus the restricted `Qf7+` strategy. All four two-move
 full-root questions remain capped after about 74 minutes of proof work.
 Keep this run as the profiling benchmark before raising limits or starting
 broad material mining.
+
+## Practical screens and bounded profiling
+
+Version **0.20.14** preserves and reviews the user's [simplified screens](practical-verifier-review.md)
+at `225ebcc`, including all 600 Lichess examples and the original/null
+Pegasus comparisons. The normal-budget screens are the preferred first
+pass: deeper work gives little additional material yield and fewer complete
+mate candidates. Support labels remain distinct from exhaustive proofs.
+An optional exact mate-in-one helper resolves all 96 unique roots and
+identifies four ambiguous roots in the sampled mate-one group. Existing
+experimental screeners and their recorded run keys are unchanged.
+
+The separate [bounded profiler](material-recovery-profile.md) observes the
+frozen recovery verifier without changing its decisions. Its first local
+2,000-visit sample attributes about 92% of observed time to board creation;
+retained paths and capped work counters replay. The [320k overnight review](../experiments/puzzles/results/material-recovery-003.review.md)
+now establishes a complete ordinary-compatible two-move `Qf7+` puzzle,
+while three other questions remain capped. Keep these results as fixed
+evidence when improving the mining funnel and board adapter.
