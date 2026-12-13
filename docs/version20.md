@@ -334,3 +334,19 @@ retained paths and capped work counters replay. The [320k overnight review](../e
 now establishes a complete ordinary-compatible two-move `Qf7+` puzzle,
 while three other questions remain capped. Keep these results as fixed
 evidence when improving the mining funnel and board adapter.
+
+## Tactical preflights
+
+Version **0.20.15** adds [one-ply tactical checks](practical-tactical-preflight.md)
+before every engine request in the revised practical screens. Immediate
+mates finish exactly at the root or later solver turns; a mate-in-two
+continuation skips its final engine request. Captures, promotions and
+checks are retained, bounded capture finishes remain candidate evidence,
+and immediate mating/drawing defenses stop unsupported lines.
+
+Reusable code lives in `scripts/puzzles/practical/`; `puzzles:screen`
+provides separate resumable mate/material benchmarks with raw engine
+transcripts and complete input/code/binary identity. Earlier experimental
+files and active miner formats retain their original bytes. The 100
+mate-one sample resolves as 96 unique and four ambiguous positions with
+no engine process. Native Pegasus and gate-notation fixtures also pass.
