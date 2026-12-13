@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-practical-preflight-uploads-001",
+  "implementationCommit": "16b6bac",
+  "sources": [
+    {
+      "role": "mate-report.json",
+      "file": "practical-preflight-001.mate-report.json.gz",
+      "compression": "gzip",
+      "rawBytes": 6128,
+      "rawSha256": "3f5e7c8c38eb58885e2075b9fe5b170bd88df1ad1fdb562aeef1e21d715b1271",
+      "archiveBytes": 1578,
+      "archiveSha256": "94fcdc976219068f1241e410f418e9532fa5b2a69ea3fdfa7c9bcad264be985e"
+    },
+    {
+      "role": "mate-inputs.json",
+      "file": "practical-preflight-001.mate-inputs.json.gz",
+      "compression": "gzip",
+      "rawBytes": 464343,
+      "rawSha256": "990e1f768066facab724016c2be94fa90ff8d0d242cd3c4ad85a2ddbb47b0470",
+      "archiveBytes": 63395,
+      "archiveSha256": "f6bcb22b73c21f6ec8540c6cb90fd16f1a5c13015059af1937bed62fec79bc23"
+    },
+    {
+      "role": "mate-owner.json",
+      "file": "practical-preflight-001.mate-owner.json.gz",
+      "compression": "gzip",
+      "rawBytes": 6834,
+      "rawSha256": "1e974406ccd03038801faa874de9ff7379a9cae0b9f8a1abd1ddaa9c6c94a57d",
+      "archiveBytes": 2894,
+      "archiveSha256": "041633332ca27ecee97d9ad8245ed91b326a2ed37b5f0d22880464945b418459"
+    },
+    {
+      "role": "mate-results.jsonl",
+      "file": "practical-preflight-001.mate-results.jsonl.gz",
+      "compression": "gzip",
+      "rawBytes": 3917582,
+      "rawSha256": "de670f3d1c5dd2a9a569b7736bf370179eac5f633c88c78a85750c25ca009dcc",
+      "archiveBytes": 323097,
+      "archiveSha256": "936689f272673aa5afa84da9c173a6877467a1d158b80beb241f935fdfb4f867"
+    },
+    {
+      "role": "material-report.json",
+      "file": "practical-preflight-001.material-report.json.gz",
+      "compression": "gzip",
+      "rawBytes": 6251,
+      "rawSha256": "5870f342fa8720f8f45937129151db60090bf891773919ff633727eed700432d",
+      "archiveBytes": 1600,
+      "archiveSha256": "44a7db34d1d3091584e6619bfc4657e02cc457f55912d609acee84c2266b87a3"
+    },
+    {
+      "role": "material-inputs.json",
+      "file": "practical-preflight-001.material-inputs.json.gz",
+      "compression": "gzip",
+      "rawBytes": 464343,
+      "rawSha256": "990e1f768066facab724016c2be94fa90ff8d0d242cd3c4ad85a2ddbb47b0470",
+      "archiveBytes": 63395,
+      "archiveSha256": "f6bcb22b73c21f6ec8540c6cb90fd16f1a5c13015059af1937bed62fec79bc23"
+    },
+    {
+      "role": "material-owner.json",
+      "file": "practical-preflight-001.material-owner.json.gz",
+      "compression": "gzip",
+      "rawBytes": 6838,
+      "rawSha256": "9a4a562cec3b36ac16cec8b6c3b778cf97e2b5c38a342a78d0c051ca7b476cda",
+      "archiveBytes": 2895,
+      "archiveSha256": "347911e4984933c69b8bd6b05775bdd1cef558753647a059f262355ae17ced9b"
+    },
+    {
+      "role": "material-results.jsonl",
+      "file": "practical-preflight-001.material-results.jsonl.gz",
+      "compression": "gzip",
+      "rawBytes": 8394237,
+      "rawSha256": "94a36a7c3c8c500dfbcb22581ed44885bd36fe8601e6f383ff6a42d66a76626c",
+      "archiveBytes": 768907,
+      "archiveSha256": "d5a350b9864e61845458fea664f5b28303df426cb3f2a0cedd9c81a3273cfbee"
+    }
+  ]
+}

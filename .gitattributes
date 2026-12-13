@@ -1,4 +1,8 @@
 # Keep archived experiment data identical to its recorded upload checksum.
+experiments/puzzles/results/practical-preflight-001.*.gz -text
+experiments/puzzles/results/practical-preflight-001.*.json text eol=lf
+experiments/puzzles/results/practical-preflight-001.*.md text eol=lf
+experiments/puzzles/results/practical-preflight-001.*.csv text eol=lf
 experiments/balance/results/release-roster-001.*.json text eol=lf
 experiments/balance/results/release-roster-001.*.md text eol=lf
 experiments/balance/results/release-roster-001.*.csv text eol=lf

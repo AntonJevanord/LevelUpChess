@@ -95,3 +95,21 @@ The 100 sampled mate-in-one positions finish as 96 unique mates and four
 ambiguous roots, with zero native searches. This is a correctness and
 engine-avoidance check, not a cross-machine speed comparison with the
 earlier laptop runs.
+
+## Completed batch review
+
+The [returned 600-position benchmark](../experiments/puzzles/results/practical-preflight-001.review.md)
+is archived with its owners, inputs and native transcripts. Reproduce its
+rejection, quiet-move and rating tables without new engine searches:
+
+```powershell
+node scripts/review-practical-preflight-001.js --check
+```
+
+Mate screening accepts 283/300; the other seventeen reach mate but fail the
+unique-answer policy. Material screening supports 135/300. Its short audit
+often ends while checked and can propagate a solver-winning terminal as
+unknown, then continue beyond the tactic and demand a further move gap.
+These are settling-policy limitations to address in a new flow; the old
+receipts and their implementations remain fixed. Neither the support rate
+nor a rejected known-positive puzzle establishes general verifier accuracy.
