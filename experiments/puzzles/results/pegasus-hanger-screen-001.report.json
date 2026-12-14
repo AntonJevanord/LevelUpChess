@@ -1,0 +1,17 @@
+{
+  "format": "levelup-mate-hanger-screen-run-001",
+  "ownerHash": "3f1826e1ab0a5359d032d301a96ebfb9013b52699019d1a15eb7632484a96600",
+  "state": "complete",
+  "total": 6672,
+  "completed": 6672,
+  "remaining": 0,
+  "counts": {
+    "unique-mate-line-candidate": 4844,
+    "inconclusive": 54,
+    "mate-line-candidate": 915,
+    "ambiguous-first-move": 636,
+    "nonunique-continuation": 223
+  },
+  "supported": 5759,
+  "scope": "Variant-aware practical mate screening of Lichess-style defender setup moves; not an all-defense puzzle proof."
+}

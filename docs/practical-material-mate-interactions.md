@@ -35,6 +35,13 @@ mate-in-one horizon scan causes one former support, `brNEy`, to reach the
 3,000-visit cap; a later version should shorten that scan without rewriting
 the completed v4 run.
 
+A [report-only follow-up](../experiments/puzzles/results/practical-material-v4-3m-001.review.md)
+raised the search ceiling from 250,000 to 3,000,000 nodes while retaining
+depth 14. It reports 280/300 supports instead of 278/300. Without its journal,
+the changed positions and actual nodes searched cannot be checked. Raising
+the node ceiling alone does not ensure deeper searches when the depth limit
+stays fixed.
+
 Run the focused pilot on Windows after pulling `version_20`:
 
 ```powershell

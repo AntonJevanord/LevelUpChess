@@ -1,0 +1,282 @@
+{
+  "format": "levelup-practical-preflight-benchmark-v1",
+  "ownerHash": "df50c6ecefa6cc3b913d8225e55051c97005341dfc5c614fee6f0712e072e14f",
+  "state": "complete",
+  "goal": "material",
+  "settings": {
+    "nodes": 3000000,
+    "depth": 14,
+    "maxSolverMoves": 3,
+    "minGapCp": 200,
+    "minimumGain": 200,
+    "capturePlies": 2,
+    "captureNodeLimit": 3000
+  },
+  "total": 300,
+  "completed": 300,
+  "remaining": 0,
+  "categories": {
+    "material_1": {
+      "completed": 100,
+      "counts": {
+        "engine-supported": 96,
+        "capture-supported": 2,
+        "rejected": 2
+      },
+      "engineSearches": 102,
+      "exactMateFinishes": 0,
+      "captureFinishes": 2,
+      "preflightVisits": 6593,
+      "elapsedMs": 79499,
+      "rootMatches": 99,
+      "lineMatches": 96
+    },
+    "material_3": {
+      "completed": 100,
+      "counts": {
+        "engine-supported": 29,
+        "capture-supported": 59,
+        "rejected": 9,
+        "unverified": 3
+      },
+      "engineSearches": 157,
+      "exactMateFinishes": 0,
+      "captureFinishes": 59,
+      "preflightVisits": 11746,
+      "elapsedMs": 106967,
+      "rootMatches": 95,
+      "lineMatches": 32
+    },
+    "material_2": {
+      "completed": 100,
+      "counts": {
+        "capture-supported": 59,
+        "engine-supported": 35,
+        "rejected": 6
+      },
+      "engineSearches": 114,
+      "exactMateFinishes": 0,
+      "captureFinishes": 59,
+      "preflightVisits": 10643,
+      "elapsedMs": 100648,
+      "rootMatches": 99,
+      "lineMatches": 55
+    }
+  },
+  "engineStarted": true,
+  "engineMetadata": {
+    "idname": "Fairy-Stockfish 230826",
+    "idauthor": "Fabian Fichter",
+    "options": {
+      "Debug Log File": {
+        "type": "string",
+        "default": ""
+      },
+      "Threads": {
+        "type": "spin",
+        "default": 1,
+        "min": 1,
+        "max": 512
+      },
+      "Hash": {
+        "type": "spin",
+        "default": 16,
+        "min": 1,
+        "max": 33554432
+      },
+      "Clear Hash": {
+        "type": "button"
+      },
+      "Ponder": {
+        "type": "check",
+        "default": false
+      },
+      "MultiPV": {
+        "type": "spin",
+        "default": 1,
+        "min": 1,
+        "max": 500
+      },
+      "Skill Level": {
+        "type": "spin",
+        "default": 20,
+        "min": -20,
+        "max": 20
+      },
+      "Move Overhead": {
+        "type": "spin",
+        "default": 10,
+        "min": 0,
+        "max": 5000
+      },
+      "Slow Mover": {
+        "type": "spin",
+        "default": 100,
+        "min": 10,
+        "max": 1000
+      },
+      "nodestime": {
+        "type": "spin",
+        "default": 0,
+        "min": 0,
+        "max": 10000
+      },
+      "UCI_Chess960": {
+        "type": "check",
+        "default": false
+      },
+      "UCI_Variant": {
+        "type": "combo",
+        "default": "chess",
+        "vars": [
+          "3check",
+          "5check",
+          "ai-wok",
+          "almost",
+          "amazon",
+          "antichess",
+          "armageddon",
+          "asean",
+          "ataxx",
+          "atomar",
+          "atomic",
+          "berolina",
+          "breakthrough",
+          "bughouse",
+          "cambodian",
+          "chaturanga",
+          "chess",
+          "chessgi",
+          "chigorin",
+          "clobber",
+          "codrus",
+          "coregal",
+          "crazyhouse",
+          "dobutsu",
+          "dragon",
+          "euroshogi",
+          "extinction",
+          "fairy",
+          "fischerandom",
+          "flipello",
+          "flipersi",
+          "fox-and-hounds",
+          "gardner",
+          "georgian",
+          "giveaway",
+          "gorogoro",
+          "grasshopper",
+          "hoppelpoppel",
+          "horde",
+          "isolation",
+          "isolation7x7",
+          "joust",
+          "judkins",
+          "karouk",
+          "kinglet",
+          "kingofthehill",
+          "knightmate",
+          "koedem",
+          "kyotoshogi",
+          "legan",
+          "loop",
+          "losalamos",
+          "losers",
+          "makpong",
+          "makruk",
+          "micro",
+          "mini",
+          "minishogi",
+          "minixiangqi",
+          "misere",
+          "newzealand",
+          "nightrider",
+          "nocastle",
+          "nocheckatomic",
+          "normal",
+          "paradigm",
+          "pawnback",
+          "pawnsideways",
+          "perfect",
+          "petrified",
+          "placement",
+          "pocketknight",
+          "raazuvaa",
+          "racingkings",
+          "seirawan",
+          "shatar",
+          "shatranj",
+          "shouse",
+          "sittuyin",
+          "snailtrail",
+          "sortofalmost",
+          "spartan",
+          "suicide",
+          "threekings",
+          "torishogi",
+          "torpedo"
+        ]
+      },
+      "UCI_AnalyseMode": {
+        "type": "check",
+        "default": false
+      },
+      "UCI_LimitStrength": {
+        "type": "check",
+        "default": false
+      },
+      "UCI_Elo": {
+        "type": "spin",
+        "default": 1350,
+        "min": 500,
+        "max": 2850
+      },
+      "UCI_ShowWDL": {
+        "type": "check",
+        "default": false
+      },
+      "SyzygyPath": {
+        "type": "string",
+        "default": "<empty>"
+      },
+      "SyzygyProbeDepth": {
+        "type": "spin",
+        "default": 1,
+        "min": 1,
+        "max": 100
+      },
+      "Syzygy50MoveRule": {
+        "type": "check",
+        "default": true
+      },
+      "SyzygyProbeLimit": {
+        "type": "spin",
+        "default": 7,
+        "min": 0,
+        "max": 7
+      },
+      "Use NNUE": {
+        "type": "check",
+        "default": true
+      },
+      "EvalFile": {
+        "type": "string",
+        "default": "<empty>"
+      },
+      "TsumeMode": {
+        "type": "check",
+        "default": false
+      },
+      "VariantPath": {
+        "type": "string",
+        "default": "<empty>"
+      },
+      "usemillisec": {
+        "type": "check",
+        "default": true
+      }
+    },
+    "variant": "chess"
+  },
+  "scope": "Practical candidate benchmark with tactical preflights. Exact immediate mate checks are separate from sampled longer-mate/material support. No puzzle pack."
+}

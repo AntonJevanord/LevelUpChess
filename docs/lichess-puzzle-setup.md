@@ -38,6 +38,14 @@ npm.cmd run puzzles:screen:hanger -- --source puzzle-results/pegasus-source --in
 npm.cmd run puzzles:screen:hanger -- --resume puzzle-results/pegasus-hanger-screen
 ```
 
+This command **already runs the v3 practical mate screen** for each nomination
+using its captured Pegasus variant rules. `puzzles:screen:v3` is a separate
+standard-chess Lichess benchmark command: its `--input` must be a benchmark
+JSON file, and it cannot read `pegasus-hanger-screen` as input. The hanger
+screen's `report.json` and `results.jsonl` are the results of this stage.
+The completed [report-only review](../experiments/puzzles/results/pegasus-hanger-screen-001.review.md)
+records 5,759 supported practical candidates from 6,672 nominations.
+
 Use a separate output folder. The input, source, engine and screening policy
 are pinned for resume. The screen reports practical **mate candidates** with
 the setup move and both FENs; it does not turn a sampled engine line into an
