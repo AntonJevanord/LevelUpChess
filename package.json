@@ -1,6 +1,6 @@
 {
   "name": "levelupchess",
-  "version": "0.20.15",
+  "version": "0.20.16",
   "private": true,
   "description": "Local chess and a foundation for upgradeable pieces.",
   "scripts": {
@@ -132,7 +132,10 @@
     "test:material-profile": "node --test --test-concurrency=2 tests-unit/puzzle-material-recovery-profile.test.js tests-research/material-recovery-profile.test.cjs",
     "test:practical-puzzles": "node --test --test-concurrency=2 scripts/puzzles/practical-material-verifier.test.js scripts/puzzles/practical-mate-screen.test.js tests-unit/practical-mate-one.test.js",
     "puzzles:screen": "node scripts/screen-puzzles.js",
-    "test:practical-preflight": "node --test --test-concurrency=2 tests-unit/practical-tactical-scan.test.js tests-unit/practical-tactical-mate.test.js tests-unit/practical-tactical-material.test.js tests-unit/practical-screen-command.test.js tests-research/practical-preflight-dataset.test.cjs"
+    "test:practical-preflight": "node --test --test-concurrency=2 tests-unit/practical-tactical-scan.test.js tests-unit/practical-tactical-mate.test.js tests-unit/practical-tactical-material.test.js tests-unit/practical-screen-command.test.js tests-research/practical-preflight-dataset.test.cjs",
+    "build:browser": "node scripts/build-browser.js",
+    "puzzles:screen:v2": "node scripts/screen-puzzles-v2.js",
+    "test:practical-revised": "node --test --test-concurrency=2 tests-unit/practical-mate-finishers.test.js tests-unit/practical-material-v3.test.js tests-unit/practical-screen-v2-command.test.js"
   },
   "dependencies": {
     "chess.js": "^1.4.0",

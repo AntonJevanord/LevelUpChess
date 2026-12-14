@@ -1,8 +1,10 @@
 import { Chess } from 'chess.js';
 import { VariantGame, initVariantRules } from './variant-game';
 import puzzleData from './puzzle-tactics-data';
+import puzzleFinishers from './puzzle-finishers';
 
 const { validatePuzzlePack, derivePuzzlePieces, createPuzzleGame, playUci, uciOf, validatePlayedLine, goalLabel } = puzzleData;
+const { tryMatingFinisher } = puzzleFinishers;
 
 export async function puzzleGameFactory(fen, variant) {
   if (variant === 'chess') return new Chess(fen);
@@ -61,8 +63,14 @@ export async function createPuzzleSession(pack, puzzleId, { createGame = puzzleG
         : (request?.drop ? row.drop === request.drop.toLowerCase() : row.from === request?.from)
           && row.to === request?.to && row.promotion === request?.promotion);
       if (!legal) return { accepted: false, reason: 'That move is not legal.', moves: [], state: state() };
-      if (uciOf(legal) !== node.move) return { accepted: false, reason: puzzle.goal.type === 'mate' ? 'Try another move in the mating line.'
-        : puzzle.goal.type === 'rescue' ? 'Try another move that prevents the immediate capture.' : 'Try another move that wins the required material.', moves: [], state: state() };
+      if (uciOf(legal) !== node.move) {
+        const finish = tryMatingFinisher({ game, node, goal: puzzle.goal, solverColor: puzzle.solverColor,
+          uci: uciOf(legal), play: playUci });
+        if (!finish) return { accepted: false, reason: puzzle.goal.type === 'mate' ? 'Try another move in the mating line.'
+          : puzzle.goal.type === 'rescue' ? 'Try another move that prevents the immediate capture.' : 'Try another move that wins the required material.', moves: [], state: state() };
+        played.push(finish.san); playedPlies++; solverMovesPlayed++; shownHint = ''; status = 'solved';
+        return { accepted: true, moves: [finish], state: state() };
+      }
       const moves = advance();
       return { accepted: true, moves, state: state() };
     },

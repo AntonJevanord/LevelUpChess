@@ -1,5 +1,8 @@
 # Tactical checks before engine analysis
 
+For new tests, use the [revised finisher and settling policy](practical-finishers-and-settling.md).
+This page documents the original `puzzles:screen` command retained for its saved runs.
+
 Version **0.20.15** adds a revised practical screening flow. Before every
 engine request it checks every legal move for immediate mate, captures,
 promotions and checks. The same check runs at later solver turns: a

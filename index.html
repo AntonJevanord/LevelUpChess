@@ -59035,6 +59035,30 @@ body[data-piece-style] #promotion-options .piece.promotion-icon{display:inline-g
     }
   });
 
+  // src/puzzle-finishers.js
+  var require_puzzle_finishers = __commonJS({
+    "src/puzzle-finishers.js"(exports, module) {
+      "use strict";
+      function tryMatingFinisher2({ game: game2, node: node2, goal, solverColor, uci, play }) {
+        if (goal?.type !== "mate" || !Array.isArray(node2?.replies) || node2.replies.length || game2.turn() !== solverColor || game2.isGameOver()) return null;
+        const before = game2.fen();
+        let made, accepted = false;
+        try {
+          made = play(game2, uci);
+          if (!made) return null;
+          accepted = game2.turn() !== solverColor && game2.isCheckmate();
+          return accepted ? made : null;
+        } finally {
+          if (!accepted && made) {
+            game2.undo();
+            if (game2.fen() !== before) throw new Error("The mating-finisher check could not restore the puzzle.");
+          }
+        }
+      }
+      module.exports = { tryMatingFinisher: tryMatingFinisher2 };
+    }
+  });
+
   // src/puzzle-practice.js
   var require_puzzle_practice = __commonJS({
     "src/puzzle-practice.js"(exports, module) {
@@ -68457,7 +68481,9 @@ pieceDrops = false
 
   // src/puzzle-session.js
   var import_puzzle_tactics_data2 = __toESM(require_puzzle_tactics_data());
+  var import_puzzle_finishers = __toESM(require_puzzle_finishers());
   var { validatePuzzlePack, derivePuzzlePieces, createPuzzleGame, playUci, uciOf, validatePlayedLine, goalLabel: goalLabel2 } = import_puzzle_tactics_data2.default;
+  var { tryMatingFinisher } = import_puzzle_finishers.default;
   async function puzzleGameFactory(fen, variant) {
     if (variant === "chess") return new Chess(fen);
     await initVariantRules(variant);
@@ -68536,7 +68562,23 @@ pieceDrops = false
         if (retrying || status !== "playing" || game2.turn() !== puzzle.solverColor) return { accepted: false, reason: retrying ? "The puzzle is restarting." : "This puzzle is finished.", moves: [], state: state() };
         const legal = game2.moves({ verbose: true }).find((row) => typeof request === "string" ? uciOf(row) === request || row.san === request : (request?.drop ? row.drop === request.drop.toLowerCase() : row.from === request?.from) && row.to === request?.to && row.promotion === request?.promotion);
         if (!legal) return { accepted: false, reason: "That move is not legal.", moves: [], state: state() };
-        if (uciOf(legal) !== node2.move) return { accepted: false, reason: puzzle.goal.type === "mate" ? "Try another move in the mating line." : puzzle.goal.type === "rescue" ? "Try another move that prevents the immediate capture." : "Try another move that wins the required material.", moves: [], state: state() };
+        if (uciOf(legal) !== node2.move) {
+          const finish = tryMatingFinisher({
+            game: game2,
+            node: node2,
+            goal: puzzle.goal,
+            solverColor: puzzle.solverColor,
+            uci: uciOf(legal),
+            play: playUci
+          });
+          if (!finish) return { accepted: false, reason: puzzle.goal.type === "mate" ? "Try another move in the mating line." : puzzle.goal.type === "rescue" ? "Try another move that prevents the immediate capture." : "Try another move that wins the required material.", moves: [], state: state() };
+          played.push(finish.san);
+          playedPlies++;
+          solverMovesPlayed++;
+          shownHint = "";
+          status = "solved";
+          return { accepted: true, moves: [finish], state: state() };
+        }
         const moves = advance();
         return { accepted: true, moves, state: state() };
       },

@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-puzzle-pack",
+  "profiles": {},
+  "puzzles": [
+    {
+      "id": "3XeWL",
+      "title": "Mating finishers 3XeWL",
+      "variant": "chess",
+      "initialFen": "r7/1p1n1kpp/3BNp2/3B4/1p6/8/5PPP/r3R1K1 w - - 0 25",
+      "initialMoves": [],
+      "fen": "r7/1p1n1kpp/3BNp2/3B4/1p6/8/5PPP/r3R1K1 w - - 0 25",
+      "solverColor": "w",
+      "goal": {
+        "type": "mate",
+        "moves": 1
+      },
+      "solution": {
+        "move": "e6f8",
+        "replies": []
+      },
+      "provenance": {
+        "kind": "authored",
+        "sourceUrl": "https://lichess.org/training/3XeWL"
+      },
+      "pieces": {
+        "present": [
+          "bishop",
+          "king",
+          "knight",
+          "pawn",
+          "rook"
+        ],
+        "moved": [
+          "knight"
+        ],
+        "involved": [
+          "bishop",
+          "king",
+          "knight",
+          "pawn",
+          "rook"
+        ],
+        "stationary": [
+          "bishop",
+          "pawn",
+          "rook"
+        ],
+        "method": "mate-tree-effects",
+        "effects": [
+          {
+            "id": "pawn",
+            "square": "g7",
+            "reason": "Removing this stationary unit changes the mating tree or its legal defenses."
+          },
+          {
+            "id": "bishop",
+            "square": "d6",
+            "reason": "Removing this stationary unit changes the mating tree or its legal defenses."
+          },
+          {
+            "id": "pawn",
+            "square": "f6",
+            "reason": "Removing this stationary unit changes the mating tree or its legal defenses."
+          },
+          {
+            "id": "bishop",
+            "square": "d5",
+            "reason": "Removing this stationary unit changes the mating tree or its legal defenses."
+          },
+          {
+            "id": "rook",
+            "square": "e1",
+            "reason": "Removing this stationary unit changes the mating tree or its legal defenses."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hT6RC",
+      "title": "Mating finishers hT6RC",
+      "variant": "chess",
+      "initialFen": "2r4r/1pk2ppq/1p6/nP3P2/4Q3/P5PP/5P2/3RK2R w K - 0 29",
+      "initialMoves": [],
+      "fen": "2r4r/1pk2ppq/1p6/nP3P2/4Q3/P5PP/5P2/3RK2R w K - 0 29",
+      "solverColor": "w",
+      "goal": {
+        "type": "mate",
+        "moves": 1
+      },
+      "solution": {
+        "move": "e4f4",
+        "replies": []
+      },
+      "provenance": {
+        "kind": "authored",
+        "sourceUrl": "https://lichess.org/training/hT6RC"
+      },
+      "pieces": {
+        "present": [
+          "king",
+          "knight",
+          "pawn",
+          "queen",
+          "rook"
+        ],
+        "moved": [
+          "queen"
+        ],
+        "involved": [
+          "king",
+          "pawn",
+          "queen",
+          "rook"
+        ],
+        "stationary": [
+          "pawn",
+          "rook"
+        ],
+        "method": "mate-tree-effects",
+        "effects": [
+          {
+            "id": "rook",
+            "square": "c8",
+            "reason": "Removing this stationary unit changes the mating tree or its legal defenses."
+          },
+          {
+            "id": "pawn",
+            "square": "b7",
+            "reason": "Removing this stationary unit changes the mating tree or its legal defenses."
+          },
+          {
+            "id": "pawn",
+            "square": "b6",
+            "reason": "Removing this stationary unit changes the mating tree or its legal defenses."
+          },
+          {
+            "id": "pawn",
+            "square": "b5",
+            "reason": "Removing this stationary unit changes the mating tree or its legal defenses."
+          },
+          {
+            "id": "rook",
+            "square": "d1",
+            "reason": "Removing this stationary unit changes the mating tree or its legal defenses."
+          }
+        ]
+      }
+    },
+    {
+      "id": "lxM1A",
+      "title": "Mating finishers lxM1A",
+      "variant": "chess",
+      "initialFen": "2r2R2/3b2Pp/p2pk3/bp1Nr1P1/7P/1P6/KPq5/7R w - - 0 31",
+      "initialMoves": [],
+      "fen": "2r2R2/3b2Pp/p2pk3/bp1Nr1P1/7P/1P6/KPq5/7R w - - 0 31",
+      "solverColor": "w",
+      "goal": {
+        "type": "mate",
+        "moves": 1
+      },
+      "solution": {
+        "move": "g7g8q",
+        "replies": []
+      },
+      "provenance": {
+        "kind": "authored",
+        "sourceUrl": "https://lichess.org/training/lxM1A"
+      },
+      "pieces": {
+        "present": [
+          "bishop",
+          "king",
+          "knight",
+          "pawn",
+          "queen",
+          "rook"
+        ],
+        "moved": [
+          "pawn"
+        ],
+        "involved": [
+          "bishop",
+          "king",
+          "knight",
+          "pawn",
+          "queen",
+          "rook"
+        ],
+        "stationary": [
+          "bishop",
+          "knight",
+          "rook"
+        ],
+        "method": "mate-tree-effects",
+        "effects": [
+          {
+            "id": "rook",
+            "square": "f8",
+            "reason": "Removing this stationary unit changes the mating tree or its legal defenses."
+          },
+          {
+            "id": "bishop",
+            "square": "d7",
+            "reason": "Removing this stationary unit changes the mating tree or its legal defenses."
+          },
+          {
+            "id": "knight",
+            "square": "d5",
+            "reason": "Removing this stationary unit changes the mating tree or its legal defenses."
+          },
+          {
+            "id": "rook",
+            "square": "e5",
+            "reason": "Removing this stationary unit changes the mating tree or its legal defenses."
+          }
+        ]
+      }
+    },
+    {
+      "id": "x1P5P",
+      "title": "Mating finishers x1P5P",
+      "variant": "chess",
+      "initialFen": "2r4r/p3qp2/1p4p1/3pPpk1/3B4/2P3PQ/PP5P/R3K3 w Q - 1 31",
+      "initialMoves": [],
+      "fen": "2r4r/p3qp2/1p4p1/3pPpk1/3B4/2P3PQ/PP5P/R3K3 w Q - 1 31",
+      "solverColor": "w",
+      "goal": {
+        "type": "mate",
+        "moves": 2
+      },
+      "solution": {
+        "move": "d4e3",
+        "replies": [
+          {
+            "move": "f5f4",
+            "next": {
+              "move": "e3f4",
+              "replies": []
+            }
+          }
+        ]
+      },
+      "provenance": {
+        "kind": "authored",
+        "sourceUrl": "https://lichess.org/training/x1P5P"
+      },
+      "pieces": {
+        "present": [
+          "bishop",
+          "king",
+          "pawn",
+          "queen",
+          "rook"
+        ],
+        "moved": [
+          "bishop",
+          "pawn"
+        ],
+        "involved": [
+          "bishop",
+          "king",
+          "pawn",
+          "queen"
+        ],
+        "stationary": [
+          "queen"
+        ],
+        "method": "mate-tree-effects",
+        "effects": [
+          {
+            "id": "queen",
+            "square": "h3",
+            "reason": "Removing this stationary unit changes the mating tree or its legal defenses."
+          }
+        ]
+      }
+    },
+    {
+      "id": "Yj6XS",
+      "title": "Mating finishers Yj6XS",
+      "variant": "chess",
+      "initialFen": "3r2k1/p4pp1/2pr1q2/4p3/N3P2p/1P5Q/P4RPP/2R3K1 b - - 0 25",
+      "initialMoves": [],
+      "fen": "3r2k1/p4pp1/2pr1q2/4p3/N3P2p/1P5Q/P4RPP/2R3K1 b - - 0 25",
+      "solverColor": "b",
+      "goal": {
+        "type": "mate",
+        "moves": 3
+      },
+      "solution": {
+        "move": "d6d1",
+        "replies": [
+          {
+            "move": "f2f1",
+            "next": {
+              "move": "f6f1",
+              "replies": []
+            }
+          },
+          {
+            "move": "c1d1",
+            "next": {
+              "move": "d8d1",
+              "replies": [
+                {
+                  "move": "f2f1",
+                  "next": {
+                    "move": "f6f1",
+                    "replies": []
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "provenance": {
+        "kind": "authored",
+        "sourceUrl": "https://lichess.org/training/Yj6XS"
+      },
+      "pieces": {
+        "present": [
+          "king",
+          "knight",
+          "pawn",
+          "queen",
+          "rook"
+        ],
+        "moved": [
+          "queen",
+          "rook"
+        ],
+        "involved": [
+          "king",
+          "pawn",
+          "queen",
+          "rook"
+        ],
+        "stationary": [
+          "pawn"
+        ],
+        "method": "mate-tree-effects",
+        "effects": [
+          {
+            "id": "pawn",
+            "square": "g2",
+            "reason": "Removing this stationary unit changes the mating tree or its legal defenses."
+          },
+          {
+            "id": "pawn",
+            "square": "h2",
+            "reason": "Removing this stationary unit changes the mating tree or its legal defenses."
+          }
+        ]
+      }
+    }
+  ]
+}
