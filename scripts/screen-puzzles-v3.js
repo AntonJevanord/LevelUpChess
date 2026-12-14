@@ -19,7 +19,8 @@ replacement must retain the same mate distance and have a valid displayed
 continuation. This is a sampled training line, not an all-defense mate
 certificate.
 
-Use a NEW output folder. Resume older runs with their original command.
+Use a NEW output folder. Older runs need their original command and pinned
+source bytes to resume.
 The source, engine binary, input and budgets remain pinned to the run.
 The original --nodes, --depth, --limit, --engine and --check options apply.
 `;

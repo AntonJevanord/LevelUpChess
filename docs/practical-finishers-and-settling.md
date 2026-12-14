@@ -89,7 +89,8 @@ changes can be built with `npm.cmd run build:browser`, which updates the
 page without rebuilding the Node rules bundles used by ongoing experiments.
 
 The later [displayed-defense fallback pilot](practical-defender-fallback.md)
-has its own pinned command and leaves these v2 runs resumable.
+has its own pinned command and does not rewrite v2 result files. Resuming an
+older run still requires its originally fingerprinted source bytes.
 
 Validation passed 57 unit checks and 13 browser checks. Both existing Node
 rules bundles retain their exact bytes, and the old benchmark implementation
