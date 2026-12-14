@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-lichess-long-source-001",
+  "source": "User-uploaded puzzles.csv; the companion JSON was not supplied",
+  "files": [
+    {
+      "role": "puzzles.csv",
+      "file": "lichess-long-2400-001.csv.gz",
+      "compression": "gzip",
+      "rawBytes": 514858,
+      "rawSha256": "696c52c260e4ab95897db9c8f38255ea97d8f026cadebe8ba5c52a991ac81137",
+      "archiveBytes": 177321,
+      "archiveSha256": "4908a58aec0cd129e53c20078c9ff56d58175b33049516dcec29ca62bec8c0e7"
+    }
+  ]
+}

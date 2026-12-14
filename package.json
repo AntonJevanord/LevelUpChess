@@ -1,6 +1,6 @@
 {
   "name": "levelupchess",
-  "version": "0.20.19",
+  "version": "0.20.20",
   "private": true,
   "description": "Local chess and a foundation for upgradeable pieces.",
   "scripts": {
@@ -141,7 +141,9 @@
     "puzzles:screen:hanger": "node scripts/screen-hanger-mates.js",
     "test:puzzle-hanger": "node --test --test-concurrency=2 tests-unit/puzzle-mate-hanger-options.test.js tests-unit/puzzle-hanger-screen.test.js",
     "puzzles:screen:v4": "node scripts/screen-puzzles-v4.js",
-    "test:practical-v4": "node --test --test-concurrency=2 tests-unit/practical-material-v4.test.js tests-unit/practical-screen-v4-command.test.js"
+    "test:practical-v4": "node --test --test-concurrency=2 tests-unit/practical-material-v4.test.js tests-unit/practical-screen-v4-command.test.js",
+    "puzzles:screen:long": "node scripts/screen-puzzles-long.js",
+    "test:practical-long": "node --test --test-concurrency=2 tests-unit/practical-screen-long-command.test.js"
   },
   "dependencies": {
     "chess.js": "^1.4.0",

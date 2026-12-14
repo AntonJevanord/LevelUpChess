@@ -30,6 +30,9 @@ At the final mating step, every legal checkmate is accepted, including multiple 
 
 The [material and mate interaction pilot](docs/practical-material-mate-interactions.md) uses a separate versioned policy. Its [completed 300-position review](experiments/puzzles/results/practical-material-v4-001.review.md) records 278 supported candidates versus 274 under v3; support is not a completed puzzle proof.
 
+The [long Lichess benchmark guide](docs/long-lichess-screen.md) covers the
+separate 1–9-move practical screen and its bounded pilot commands.
+
 The setup budget is 1–9 points per side. Choose **Level 1/2/3 roster · expanded** for 12, 15 and 13 designs, including five new alternatives with the colors of their original counterparts. The original **current** rosters and every earlier library retain their rules. The [version-19 guide](docs/version19.md) gives the roster, Windows branch-switch instructions and panel commands. Historical family workshops remain selectable for earlier mixed-tier setups.
 
 The **Seirawan launch roster** contains fifteen board upgrades plus three
