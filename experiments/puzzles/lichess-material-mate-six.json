@@ -1,0 +1,182 @@
+{
+  "format": "levelup-lichess-benchmark-001",
+  "source": "https://database.lichess.org/lichess_db_puzzle.csv.zst",
+  "license": "CC0 (Lichess open database)",
+  "puzzleFenConvention": "After CSV setupMove; solution starts with solver move",
+  "focus": "Mate-score and delayed-material edge cases from the archived 600-puzzle Lichess benchmark; answers are for post-screen comparison only.",
+  "sourceArchiveSha256": "ca4515d28a4a7f388f9d0f5ecbdfb571bb30b6c2dc75f46e50c4b5721bf58b7e",
+  "puzzles": [
+    {
+      "category": "material_3",
+      "id": "8wfch",
+      "fen": "5rk1/2p5/4K1pp/5q2/3P4/3Q4/8/6R1 w - - 1 45",
+      "sourceFenBeforeBlunder": "5rk1/2p5/4K1pp/q7/3P4/3Q4/8/6R1 b - - 0 44",
+      "setupMove": "a5f5",
+      "solution": [
+        "d3f5",
+        "f8f5",
+        "g1g6",
+        "g8f8",
+        "e6f5"
+      ],
+      "solverMoves": 3,
+      "solverColor": "w",
+      "materialGainCpAlongSolution": 600,
+      "rating": 1100,
+      "ratingDeviation": 88,
+      "popularity": 94,
+      "plays": 2878,
+      "themes": [
+        "crushing",
+        "endgame",
+        "exposedKing",
+        "long",
+        "pin"
+      ],
+      "url": "https://lichess.org/training/8wfch",
+      "gameUrl": "https://lichess.org/game/QCIYK9sg/black#88"
+    },
+    {
+      "category": "material_3",
+      "id": "Q1VGC",
+      "fen": "5Q2/8/1p1p2B1/p2P4/4n1p1/6k1/5p2/5K2 b - - 3 59",
+      "sourceFenBeforeBlunder": "4BQ2/8/1p1p4/p2P4/4n1p1/6k1/5p2/5K2 w - - 2 59",
+      "setupMove": "e8g6",
+      "solution": [
+        "e4d2",
+        "f1e2",
+        "f2f1q",
+        "f8f1",
+        "d2f1"
+      ],
+      "solverMoves": 3,
+      "solverColor": "b",
+      "materialGainCpAlongSolution": 800,
+      "rating": 1007,
+      "ratingDeviation": 77,
+      "popularity": 95,
+      "plays": 434,
+      "themes": [
+        "advancedPawn",
+        "crushing",
+        "endgame",
+        "exposedKing",
+        "long",
+        "promotion"
+      ],
+      "url": "https://lichess.org/training/Q1VGC",
+      "gameUrl": "https://lichess.org/game/oPjIQXVo#117"
+    },
+    {
+      "category": "material_3",
+      "id": "Vb695",
+      "fen": "6r1/1p3pk1/2p4p/2Pp1Q2/3P3P/4P3/r2q3P/2R4K w - - 7 38",
+      "sourceFenBeforeBlunder": "6r1/1p3p1k/2p4p/2Pp1Q2/3P3P/4P3/r2q3P/2R4K b - - 6 37",
+      "setupMove": "h7g7",
+      "solution": [
+        "c1g1",
+        "d2g2",
+        "g1g2",
+        "a2g2",
+        "h1g2"
+      ],
+      "solverMoves": 3,
+      "solverColor": "w",
+      "materialGainCpAlongSolution": 900,
+      "rating": 1049,
+      "ratingDeviation": 76,
+      "popularity": 83,
+      "plays": 209,
+      "themes": [
+        "crushing",
+        "endgame",
+        "long"
+      ],
+      "url": "https://lichess.org/training/Vb695",
+      "gameUrl": "https://lichess.org/game/2BOmHEra/black#74"
+    },
+    {
+      "category": "material_3",
+      "id": "37WF7",
+      "fen": "r3kb1r/pppq4/2np1p1p/4p1N1/4P3/3PB3/PPP3PP/RN1Q2K1 w kq - 0 12",
+      "sourceFenBeforeBlunder": "r3kb1r/pppq2p1/2np1R1p/4p1N1/4P3/3PB3/PPP3PP/RN1Q2K1 b kq - 0 11",
+      "setupMove": "g7f6",
+      "solution": [
+        "d1h5",
+        "e8d8",
+        "g5f7",
+        "d8c8",
+        "f7h8"
+      ],
+      "solverMoves": 3,
+      "solverColor": "w",
+      "materialGainCpAlongSolution": 500,
+      "rating": 968,
+      "ratingDeviation": 80,
+      "popularity": 96,
+      "plays": 1929,
+      "themes": [
+        "crushing",
+        "exposedKing",
+        "fork",
+        "long",
+        "middlegame"
+      ],
+      "url": "https://lichess.org/training/37WF7",
+      "gameUrl": "https://lichess.org/game/aguE8TEb/black#22"
+    },
+    {
+      "category": "material_3",
+      "id": "NRp9g",
+      "fen": "3r1r2/p2nNpbk/b1pP2pp/1q2p3/4P3/1Q3N2/PP4PP/R1B1R2K w - - 10 20",
+      "sourceFenBeforeBlunder": "3r1r2/p2nNpbk/bqpP2pp/4p3/4P3/1Q3N2/PP4PP/R1B1R2K b - - 9 19",
+      "setupMove": "b6b5",
+      "solution": [
+        "f3g5",
+        "h7h8",
+        "g5f7",
+        "f8f7",
+        "b3f7"
+      ],
+      "solverMoves": 3,
+      "solverColor": "w",
+      "materialGainCpAlongSolution": 300,
+      "rating": 1686,
+      "ratingDeviation": 78,
+      "popularity": 94,
+      "plays": 324,
+      "themes": [
+        "crushing",
+        "fork",
+        "long",
+        "middlegame"
+      ],
+      "url": "https://lichess.org/training/NRp9g",
+      "gameUrl": "https://lichess.org/game/3SmCk3jT/black#38"
+    },
+    {
+      "category": "material_1",
+      "id": "Poc3m",
+      "fen": "2r5/2qR2pk/p6p/8/8/1P6/P2Q1PPP/6K1 b - - 1 32",
+      "sourceFenBeforeBlunder": "2r5/2q3pk/p6p/8/8/1P1R4/P2Q1PPP/6K1 w - - 0 32",
+      "setupMove": "d3d7",
+      "solution": [
+        "c7d7"
+      ],
+      "solverMoves": 1,
+      "solverColor": "b",
+      "materialGainCpAlongSolution": 500,
+      "rating": 2063,
+      "ratingDeviation": 84,
+      "popularity": 87,
+      "plays": 663,
+      "themes": [
+        "crushing",
+        "endgame",
+        "oneMove"
+      ],
+      "url": "https://lichess.org/training/Poc3m",
+      "gameUrl": "https://lichess.org/game/M71cpHGr#63"
+    }
+  ]
+}

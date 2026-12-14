@@ -1,0 +1,48 @@
+# Material puzzles with mating lines
+
+The six-position [Lichess pilot](../experiments/puzzles/lichess-material-mate-six.json)
+is copied from the archived CC0 600-puzzle sample. Its solutions are kept for
+comparison after screening; they never choose the verifier's moves.
+
+| Position | Archived v3 result | What happened |
+| --- | --- | --- |
+| `8wfch`, `Q1VGC`, `Vb695` | Unverified: mate-valued engine lines | The best move has a centipawn score; the second-ranked move loses by mate. V3 refuses to compare the different score types. |
+| `37WF7` | Unverified: gain outside bound | Black's stronger `...Ke7` delays the rook gain past the third solver move. |
+| `NRp9g` | Unverified: gain outside bound | Black's `...Kh7` similarly delays the material gain. The selected searches here have centipawn scores, not mate scores. |
+| `Poc3m` | Rejected: no clear later move | The root `...Qxd7` is clear, but the capture audit stops before seeing that `Qxd7 Rc1+ Qd1 Rxd1#` punishes White's recapture. It then demands another 200-centipawn gap on a later move. |
+
+Version 4 keeps the older policies and saved runs unchanged. When a centipawn
+best move is paired with a **negative mate** score for the second move, it
+records a categorical score separation and continues the ordinary material
+audit. It never converts mate distance into centipawns. The bounded capture
+audit also checks exact immediate mate at its horizon before accepting a
+material stand-pat, so the `Poc3m` recapture is no longer treated as a safe
+material defense. Other mixed-score arrangements remain unresolved.
+
+Replaying the archived engine receipts gives `Poc3m` **engine-supported** with
+the expected `...Qxd7` and a bounded 500-centipawn material gain. The three
+mixed-score roots now select the recorded first moves, but the old runs stopped
+after the first search, so the replay has no continuation receipt to finish
+screening them. `37WF7` and `NRp9g` remain unverified within three solver moves
+using their complete saved receipts. A fresh engine run is needed to decide
+whether any of the mixed-score positions passes the material audit.
+
+Run the focused pilot on Windows after pulling `version_20`:
+
+```powershell
+git pull
+npm.cmd run puzzles:screen:v4 -- --input experiments/puzzles/lichess-material-mate-six.json --goal material --out puzzle-results/material-mate-v4-six
+```
+
+For the full saved benchmark, use a **new** output directory:
+
+```powershell
+npm.cmd run puzzles:screen:v4 -- --input puzzle-results/lichess-600/lichess-600.json --goal material --out puzzle-results/material-v4-full
+```
+
+An `engine-supported` result means the sampled first move has a clear engine
+preference and its stated material gain survives a bounded tactical audit.
+It is not an all-defense proof or a playable puzzle. The two delayed-gain
+cases should stay unverified under the three-move material goal unless a
+separate goal or longer bound is explicitly tested. V3 results resume only
+with `puzzles:screen:v3`.
