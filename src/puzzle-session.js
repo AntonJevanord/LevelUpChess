@@ -2,6 +2,7 @@ import { Chess } from 'chess.js';
 import { VariantGame, initVariantRules } from './variant-game';
 import puzzleData from './puzzle-tactics-data';
 import puzzleFinishers from './puzzle-finishers';
+import { validatePuzzleSetup } from './puzzle-setup';
 
 const { validatePuzzlePack, derivePuzzlePieces, createPuzzleGame, playUci, uciOf, validatePlayedLine, goalLabel } = puzzleData;
 const { tryMatingFinisher } = puzzleFinishers;
@@ -17,7 +18,7 @@ function depth(node) { return node ? 1 + Math.max(0, ...node.replies.map(reply =
 /** A puzzle has its own game. Keeping the live game outside this session lets
  * the application leave puzzles without replacing or saving over that game. */
 export async function createPuzzleSession(pack, puzzleId, { createGame = puzzleGameFactory } = {}) {
-  validatePuzzlePack(pack);
+  validatePuzzleSetup(validatePuzzlePack(pack));
   const puzzle = pack.puzzles.find(row => row.id === puzzleId);
   if (!puzzle) throw new Error('That puzzle is not in this library.');
   // Validate the response selection before allocating a game, so a malformed
@@ -27,12 +28,22 @@ export async function createPuzzleSession(pack, puzzleId, { createGame = puzzleG
   for (const key of ['present', 'moved', 'involved', 'stationary']) {
     if (JSON.stringify([...derived[key]].sort()) !== JSON.stringify([...puzzle.pieces[key]].sort())) throw new Error('This puzzle has inconsistent piece participation tags.');
   }
-  let game = await createPuzzleGame(puzzle, createGame), node = puzzle.solution;
-  let status = 'playing', solverMovesPlayed = 0, shownHint = '', played = [], playedPlies = 0, disposed = false, revision = 0, retrying = false;
+  function beforeSetup(root) {
+    if (!puzzle.setupMove) return root;
+    const move = root.undo();
+    if (!move || uciOf(move) !== puzzle.setupMove) {
+      root.dispose?.();
+      throw new Error('Puzzle pack: setup move does not match the replayed history.');
+    }
+    return root;
+  }
+  let game = beforeSetup(await createPuzzleGame(puzzle, createGame)), node = puzzle.solution;
+  let status = puzzle.setupMove ? 'intro' : 'playing', solverMovesPlayed = 0, shownHint = '', played = [], playedPlies = 0, disposed = false, revision = 0, retrying = false;
   const ensure = () => { if (disposed) throw new Error('The puzzle session is closed.'); };
   const state = () => ({ id: puzzle.id, title: puzzle.title, variant: puzzle.variant,
     solverColor: puzzle.solverColor, goal: { ...puzzle.goal }, goalLabel: goalLabel(puzzle), status,
     solverMovesPlayed, solverMovesTotal: puzzle.goal.moves, hint: shownHint,
+    setupPending: status === 'intro',
     solution: [...played], pieces: puzzle.pieces, provenance: puzzle.provenance,
     canMove: !disposed && !retrying && status === 'playing' && game.turn() === puzzle.solverColor });
   function advance() {
@@ -55,9 +66,19 @@ export async function createPuzzleSession(pack, puzzleId, { createGame = puzzleG
     get game() { ensure(); return game; },
     get puzzle() { return puzzle; },
     state,
+    playSetupMove() {
+      ensure();
+      if (retrying || status !== 'intro') throw new Error('The setup move is not pending.');
+      const move = playUci(game, puzzle.setupMove);
+      if (!move || game.fen() !== puzzle.fen || game.turn() !== puzzle.solverColor) {
+        throw new Error('Puzzle pack: setup move does not reach the puzzle position.');
+      }
+      status = 'playing';
+      return { move, state: state() };
+    },
     tryMove(request) {
       ensure();
-      if (retrying || status !== 'playing' || game.turn() !== puzzle.solverColor) return { accepted: false, reason: retrying ? 'The puzzle is restarting.' : 'This puzzle is finished.', moves: [], state: state() };
+      if (retrying || status !== 'playing' || game.turn() !== puzzle.solverColor) return { accepted: false, reason: retrying ? 'The puzzle is restarting.' : status === 'intro' ? 'Watch the opponent move first.' : 'This puzzle is finished.', moves: [], state: state() };
       const legal = game.moves({ verbose: true }).find(row => typeof request === 'string'
         ? uciOf(row) === request || row.san === request
         : (request?.drop ? row.drop === request.drop.toLowerCase() : row.from === request?.from)
@@ -77,10 +98,10 @@ export async function createPuzzleSession(pack, puzzleId, { createGame = puzzleG
     async retry() {
       ensure(); const operation = ++revision; retrying = true;
       try {
-        const replacement = await createPuzzleGame(puzzle, createGame);
+        const replacement = beforeSetup(await createPuzzleGame(puzzle, createGame));
         if (disposed || operation !== revision) { replacement.dispose?.(); throw new Error('The puzzle restart was cancelled.'); }
         game.dispose?.(); game = replacement; node = puzzle.solution;
-        status = 'playing'; solverMovesPlayed = 0; shownHint = ''; played = []; playedPlies = 0;
+        status = puzzle.setupMove ? 'intro' : 'playing'; solverMovesPlayed = 0; shownHint = ''; played = []; playedPlies = 0;
       } finally { if (operation === revision) retrying = false; }
       return state();
     },

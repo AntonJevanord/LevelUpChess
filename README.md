@@ -24,6 +24,8 @@ Puzzles are grouped by source game with labels such as **1a, 1b, 2a**. **Start t
 
 For candidate experiments, [replay one saved Pegasus game](docs/puzzle-candidate-workbench.md) from its starting FEN and move sequence with a small read-only JavaScript example.
 
+Packs can optionally [show the opponent's setup move](docs/lichess-puzzle-setup.md) before the solver starts. The Pegasus mate-hanger screen uses the same pre-move FEN and UCI move convention for new candidate trials.
+
 At the final mating step, every legal checkmate is accepted, including multiple mate-in-one answers. Earlier moves and canonical hints stay fixed. The [revised screening tests](docs/practical-finishers-and-settling.md) also address material settling after a tactic has finished.
 
 The setup budget is 1–9 points per side. Choose **Level 1/2/3 roster · expanded** for 12, 15 and 13 designs, including five new alternatives with the colors of their original counterparts. The original **current** rosters and every earlier library retain their rules. The [version-19 guide](docs/version19.md) gives the roster, Windows branch-switch instructions and panel commands. Historical family workshops remain selectable for earlier mixed-tier setups.

@@ -14,18 +14,20 @@ import { getPieceGuide } from './piece-guide';
 import { isEngineMode, canHumanMove, canRequestEngineMove } from './engine-play';
 import { createPuzzleMenu } from './puzzle-menu';
 import { createPuzzleSession } from './puzzle-session';
+import { validatePuzzleSetup } from './puzzle-setup';
 import puzzlePractice from './puzzle-practice';
 import puzzleData from './puzzle-tactics-data';
 import puzzleExamples from './puzzle-examples.json';
 
 const { validatePuzzlePack, MAX_PACK_BYTES, validatePlayedLine } = puzzleData;
-let puzzlePack = validatePuzzlePack(puzzleExamples);
+let puzzlePack = validatePuzzleSetup(validatePuzzlePack(puzzleExamples));
 let puzzleMenu;
 let puzzleSession = null;
 let parkedGame = null;
 let navigationPaused = false;
 let puzzleFeedback = '';
 let puzzleRequest = 0;
+let puzzleSetupTimer = null;
 const practice = puzzlePractice.createPuzzlePractice();
 
 let game = new Chess();
@@ -644,14 +646,46 @@ function pauseForMenu() {
   render();
 }
 
+function cancelPuzzleSetupPlayback() {
+  clearTimeout(puzzleSetupTimer);
+  puzzleSetupTimer = null;
+  practice.resume('setup-move');
+}
+
+function schedulePuzzleSetupPlayback(session, request) {
+  if (!session.state().setupPending) return;
+  practice.pause('setup-move');
+  puzzleSetupTimer = setTimeout(() => {
+    puzzleSetupTimer = null;
+    if (request !== puzzleRequest || session !== puzzleSession) return;
+    try {
+      session.playSetupMove();
+      practice.resume('setup-move');
+      render();
+    } catch (error) {
+      practice.resume('setup-move');
+      puzzleFeedback = error.message;
+      render();
+    }
+  }, 650);
+}
+
 async function startPuzzle(puzzle) {
   if (buildingGame || pending) throw new Error('Finish the current board action before opening a puzzle.');
   const request = ++puzzleRequest;
   practice.pause('loading');
   let next;
   try { next = await createPuzzleSession(puzzlePack, puzzle.id); }
+  catch (error) {
+    if (request === puzzleRequest && puzzleSession?.state().setupPending) {
+      clearTimeout(puzzleSetupTimer);
+      schedulePuzzleSetupPlayback(puzzleSession, request);
+    }
+    throw error;
+  }
   finally { practice.resume('loading'); }
   if (request !== puzzleRequest) { next.dispose(); return; }
+  cancelPuzzleSetupPlayback();
   cancelEngine();
   if (!parkedGame) parkedGame = { game, clock: clock.snapshot(), flipped, editingSetup,
     tab: workspaceTabs.active, clockNotice, inspectMode };
@@ -673,10 +707,12 @@ async function startPuzzle(puzzle) {
   handledFlag = null;
   puzzleFeedback = '';
   navigationPaused = false;
+  if (next.state().setupPending) practice.pause('setup-move');
   practice.begin(puzzle);
   practice.resume('menu');
   workspaceTabs.show('game');
   render();
+  schedulePuzzleSetupPlayback(next, request);
   document.querySelector('#board').scrollIntoView({ block: 'nearest' });
 }
 
@@ -684,6 +720,7 @@ function leavePuzzle() {
   if (!puzzleSession || !parkedGame) return;
   practice.end('return-to-game');
   puzzleRequest++;
+  cancelPuzzleSetupPlayback();
   puzzleSession.dispose();
   puzzleSession = null;
   const previous = parkedGame;
@@ -708,11 +745,13 @@ function leavePuzzle() {
 async function retryPuzzle() {
   const current = puzzleSession, request = ++puzzleRequest;
   if (!current) return;
+  cancelPuzzleSetupPlayback();
   practice.event('retry');
   practice.finish('retry');
   try {
     await current.retry();
     if (request !== puzzleRequest || current !== puzzleSession) return;
+    if (current.state().setupPending) practice.pause('setup-move');
     practice.begin(current.puzzle);
     game = current.game;
     selected = null;
@@ -721,6 +760,7 @@ async function retryPuzzle() {
     boardAnnotations?.clear();
     puzzleFeedback = '';
     render();
+    schedulePuzzleSetupPlayback(current, request);
   } catch (error) {
     if (current === puzzleSession) { puzzleFeedback = error.message; render(); }
   }
@@ -728,6 +768,7 @@ async function retryPuzzle() {
 
 function selectPuzzlePack(incoming) {
   // A rejected policy or line must leave both the current pack and game intact.
+  validatePuzzleSetup(incoming);
   for (const puzzle of incoming.puzzles) validatePlayedLine(puzzle);
   practice.end('pack-changed');
   const paused = navigationPaused;
@@ -900,8 +941,9 @@ function render(focusSquare) {
   const captureGuide = new Set(inspectMode ? pieceGuide?.capture || [] : legal.filter(move => move.captured).map(move => move.to));
   const jumpQuiet = new Set((inspectMode ? pieceGuide?.jumpQuiet : pieceGuide?.legalJumpQuiet) || []);
   const jumpCapture = new Set((inspectMode ? pieceGuide?.jumpCapture : pieceGuide?.legalJumpCapture) || []);
-  const history = game.history({ verbose: true }).slice(puzzleSession ? puzzleSession.puzzle.initialMoves.length : 0);
-  const last = history.at(-1);
+  const fullHistory = game.history({ verbose: true });
+  const history = fullHistory.slice(puzzleSession ? puzzleSession.puzzle.initialMoves.length : 0);
+  const last = history.at(-1) || (puzzleSession?.puzzle.setupMove && !puzzleSession.state().setupPending ? fullHistory.at(-1) : null);
   const displayProfile = editingSetup ? setupProfile() : game.profile;
   const displayInfo = type => displayProfile ? pieceInfoForProfile(displayProfile, type) : pieceInfo(type);
   board.classList.toggle('experimental-board', Boolean(displayProfile));
@@ -996,13 +1038,14 @@ function render(focusSquare) {
   if (clock.expired) status = timeoutResult().status;
   if (editingSetup) status = 'Build your army';
   document.querySelector('#status').textContent = status;
-  if (puzzleSession) document.querySelector('#status').textContent = puzzleSession.state().status === 'solved' ? 'Puzzle solved' : puzzleSession.state().status === 'revealed' ? 'Solution revealed' : `${side(game.turn())} to move · Puzzle`;
+  if (puzzleSession) document.querySelector('#status').textContent = puzzleSession.state().status === 'solved' ? 'Puzzle solved' : puzzleSession.state().status === 'revealed' ? 'Solution revealed' : puzzleSession.state().setupPending ? 'Watch the opponent move' : `${side(game.turn())} to move · Puzzle`;
   const selectedPiece = guideSquare ? game.get(guideSquare) : null;
   const selectedDesign = selectedPiece ? designFor(selectedPiece.type) : null;
   const description = selectedDesign ? ` ${currentDesignOption(selectedDesign.id)?.description || ''}` : '';
   document.querySelector('#hint').textContent = editingSetup ? 'Click a starting piece to choose an upgrade. Start game when both armies are ready.'
     : selectedPiece ? `${side(selectedPiece.color)} ${infoFor(selectedPiece.type).name} on ${guideSquare}.${description}`
-      : puzzleSession && puzzleSession.state().status !== 'playing' ? 'Retry this puzzle or return to the puzzle library.'
+      : puzzleSession && puzzleSession.state().setupPending ? 'The opponent moves first. Your puzzle starts after that move.'
+        : puzzleSession && puzzleSession.state().status !== 'playing' ? 'Retry this puzzle or return to the puzzle library.'
         : isFinished() ? 'Start a new game or undo a move to keep playing.' : !canPlay() ? 'Start or resume the clock to continue playing.'
         : choosingGateSource ? eligibleGateSources.size
           ? `Select a highlighted original piece, then choose a destination and whether to deploy ${infoFor(selectedDrop).name}.`

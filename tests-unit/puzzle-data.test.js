@@ -87,6 +87,40 @@ test('session rejects wrong and illegal moves transactionally, supports hints, s
   assert.throws(() => session.tryMove('g6g7'), /closed/);
 });
 
+test('optional opponent setup move is shown before solving and preserves en passant on retry', async () => {
+  const initialFen = '7k/3p4/5KQ1/4P3/8/8/8/8 b - - 0 1';
+  const root = new Chess(initialFen);
+  root.move({ from: 'd7', to: 'd5' });
+  const puzzle = { ...clone(examples.puzzles[0]), id: 'opponent-setup-fixture',
+    initialFen, initialMoves: ['d7d5'], setupMove: 'd7d5', fen: root.fen() };
+  puzzle.pieces = await data.derivePuzzlePieces(puzzle, { createGame: api.puzzleGameFactory });
+  const pack = { schemaVersion: 1, format: data.FORMAT, profiles: {}, puzzles: [puzzle] };
+  const mismatch = clone(pack); mismatch.puzzles[0].setupMove = 'd7d6';
+  await assert.rejects(api.createPuzzleSession(mismatch, puzzle.id), /setup move/);
+  const malformed = clone(pack); malformed.puzzles[0].setupMove = 'd7d9';
+  await assert.rejects(api.createPuzzleSession(malformed, puzzle.id), /setup move/);
+  const session = await api.createPuzzleSession(pack, puzzle.id);
+  try {
+    assert.equal(session.game.fen(), initialFen);
+    assert.equal(session.state().status, 'intro');
+    assert.equal(session.state().canMove, false);
+    assert.equal(session.tryMove('g6g7').accepted, false);
+    assert.equal(session.hint().hint, '');
+    assert.equal(session.reveal().state.status, 'intro');
+    session.playSetupMove();
+    assert.equal(session.game.fen(), puzzle.fen);
+    assert.equal(session.state().canMove, true);
+    assert.ok(session.game.moves({ verbose: true }).some(move => data.uciOf(move) === 'e5d6' && move.flags.includes('e')));
+    assert.equal(session.tryMove('g6g7').state.status, 'solved');
+    await session.retry();
+    assert.equal(session.state().status, 'intro');
+    assert.equal(session.game.fen(), initialFen);
+    session.playSetupMove();
+    assert.equal(session.game.fen(), puzzle.fen);
+    assert.ok(session.game.moves({ verbose: true }).some(move => data.uciOf(move) === 'e5d6'));
+  } finally { session.dispose(); }
+});
+
 test('all defender branches and full pre-root history are checked before a session can open', async () => {
   const root = 'k7/8/2K5/3Q4/8/8/8/8 w - - 0 1';
   const puzzle = { ...clone(examples.puzzles[0]), id: 'two-move-fixture', initialFen: root, fen: root,

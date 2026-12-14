@@ -76,7 +76,7 @@ function readArgs(argv) {
     throw Error('--mode must be all or played');
   }
 
-  for (const key of ['multipv', 'nodes', 'maxMate']) {
+  for (const key of ['multipv', 'nodes', 'depth', 'maxMate']) {
     if (!Number.isSafeInteger(opt[key]) || opt[key] < 1) {
       throw Error(`Invalid ${key}`);
     }
@@ -97,11 +97,15 @@ function readArgs(argv) {
 
   opt.source = path.resolve(opt.source);
   opt.engine = path.resolve(opt.engine);
-  opt.out = path.resolve(
-    opt.out || path.join(
-      opt.source, 'mate-hanger-candidates.jsonl'
-    )
-  );
+  // A collection is an owned directory with a closed file list. Candidate
+  // output inside it would make the source fail validation on the next read.
+  opt.out = path.resolve(opt.out || path.join(
+    path.dirname(opt.source), `${path.basename(opt.source)}-mate-hanger`, 'candidates.jsonl'
+  ));
+  const relative = path.relative(opt.source, opt.out);
+  if (!relative || relative !== '..' && !relative.startsWith(`..${path.sep}`) && !path.isAbsolute(relative)) {
+    throw Error('Keep mate-hanger output outside the owned source directory.');
+  }
 
   return opt;
 }
@@ -347,6 +351,7 @@ async function scanGame(game, {
           fen: after,
           moves: [],
           nodes: options.nodes,
+          depth: options.depth,
           multipv: count,
           legalMoveCount: replies.length
         });
@@ -426,11 +431,12 @@ Mate hanger
 --mode all|played
 --multipv 32
 --nodes 500000
+--depth 7
 --max-mate 3
 --games 2
 --source DIRECTORY
 --engine EXECUTABLE
---out FILE
+--out FILE (default: a sibling folder outside the source)
 --include-opening
 `);
     return;
@@ -592,6 +598,7 @@ if (require.main === module) {
 }
 
 module.exports = {
+  readArgs,
   readGames,
   losingMate,
   winningMate,

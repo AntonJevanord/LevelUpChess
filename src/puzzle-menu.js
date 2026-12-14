@@ -203,16 +203,18 @@ export function createPuzzleMenu({ root = document, onPause = () => {}, onResume
     if (!value) return;
     toolbar.dataset.status = value.status;
     find('#puzzle-title').textContent = value.title || 'Find the winning move';
-    find('#puzzle-goal').textContent = `${side(value.solverColor)} to move · ${value.goal.type === 'material' ? `Win at least ${value.goal.minimumGain / 100} material points` : value.goalLabel || goalLabel(value.goal)} · ${value.solverMovesPlayed || 0}/${value.solverMovesTotal || value.goal.moves} moves`;
+    find('#puzzle-goal').textContent = `${value.setupPending ? 'Opponent to move' : `${side(value.solverColor)} to move`} · ${value.goal.type === 'material' ? `Win at least ${value.goal.minimumGain / 100} material points` : value.goalLabel || goalLabel(value.goal)} · ${value.solverMovesPlayed || 0}/${value.solverMovesTotal || value.goal.moves} moves`;
     const base = value.status === 'solved' ? 'Puzzle solved. Nicely found.'
-      : value.status === 'revealed' ? 'Solution revealed. Retry to solve it yourself.' : value.goal.type === 'material' ? 'Find the line that wins material and survives the tactical replies.'
+      : value.status === 'revealed' ? 'Solution revealed. Retry to solve it yourself.'
+        : value.setupPending ? 'Watch the opponent’s move, then find your response.'
+          : value.goal.type === 'material' ? 'Find the line that wins material and survives the tactical replies.'
         : value.goal.type === 'rescue' ? 'Prevent the immediate capture of the named piece. This goal does not promise long-term safety.' : 'Find the move that keeps the forced mate.';
     const hint = typeof value.hint === 'string' && value.hint ? `Hint: ${value.hint}` : '';
     const solution = value.status === 'revealed' && Array.isArray(value.solution) ? `Solution: ${value.solution.join(' ')}` : '';
     find('#puzzle-feedback').textContent = navigationError || value.message || value.feedback || [base, hint, solution].filter(Boolean).join(' ');
     const paused = getPracticeState().paused;
     find('#puzzle-hint').disabled = value.status !== 'playing' || paused;
-    find('#puzzle-reveal').disabled = value.status === 'revealed' || paused;
+    find('#puzzle-reveal').disabled = value.status === 'revealed' || value.setupPending || paused;
     find('#puzzle-retry').disabled = Boolean(paused);
     const notes = find('#puzzle-piece-notes'); notes.replaceChildren();
     const moved = new Set(value.pieces?.moved || []), stationary = new Set(value.pieces?.stationary || []);

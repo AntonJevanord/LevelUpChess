@@ -58461,7 +58461,7 @@ body[data-piece-style] #promotion-options .piece.promotion-icon{display:inline-g
       "use strict";
       var METHOD = "bounded-mate-unique-played-line-v1";
       var POLICY = "unique-played-line-v1";
-      var UCI = /^(?:[a-h][1-8][a-h][1-8][a-z]?|[A-Z]@[a-h][1-8])$/;
+      var UCI2 = /^(?:[a-h][1-8][a-h][1-8][a-z]?|[A-Z]@[a-h][1-8])$/;
       function validatePlayedLine3(puzzle) {
         const proof = puzzle?.provenance?.proof;
         if (!proof || typeof proof !== "object") return null;
@@ -58470,7 +58470,7 @@ body[data-piece-style] #promotion-options .piece.promotion-icon{display:inline-g
         const fail = () => {
           throw new Error("This puzzle has invalid or unsupported displayed-line proof metadata.");
         };
-        if (proof.method !== METHOD || proof.uniquenessPolicy !== POLICY || proof.status !== "proved" || proof.allLegalDefenses !== true || puzzle.goal?.type !== "mate" || !Number.isSafeInteger(puzzle.goal.moves) || puzzle.goal.moves < 1 || puzzle.goal.moves > 50 || proof.moves !== puzzle.goal.moves || !Array.isArray(proof.displayLine) || proof.displayLine.length !== puzzle.goal.moves * 2 - 1 || proof.displayLine.some((move) => typeof move !== "string" || !UCI.test(move))) fail();
+        if (proof.method !== METHOD || proof.uniquenessPolicy !== POLICY || proof.status !== "proved" || proof.allLegalDefenses !== true || puzzle.goal?.type !== "mate" || !Number.isSafeInteger(puzzle.goal.moves) || puzzle.goal.moves < 1 || puzzle.goal.moves > 50 || proof.moves !== puzzle.goal.moves || !Array.isArray(proof.displayLine) || proof.displayLine.length !== puzzle.goal.moves * 2 - 1 || proof.displayLine.some((move) => typeof move !== "string" || !UCI2.test(move))) fail();
         let node2 = puzzle.solution;
         for (let index = 0; index < proof.displayLine.length; index += 2) {
           if (!node2 || node2.move !== proof.displayLine[index] || !Array.isArray(node2.replies)) fail();
@@ -68350,14 +68350,14 @@ pieceDrops = false
       if (!value) return;
       toolbar.dataset.status = value.status;
       find("#puzzle-title").textContent = value.title || "Find the winning move";
-      find("#puzzle-goal").textContent = `${side(value.solverColor)} to move \xB7 ${value.goal.type === "material" ? `Win at least ${value.goal.minimumGain / 100} material points` : value.goalLabel || goalLabel(value.goal)} \xB7 ${value.solverMovesPlayed || 0}/${value.solverMovesTotal || value.goal.moves} moves`;
-      const base = value.status === "solved" ? "Puzzle solved. Nicely found." : value.status === "revealed" ? "Solution revealed. Retry to solve it yourself." : value.goal.type === "material" ? "Find the line that wins material and survives the tactical replies." : value.goal.type === "rescue" ? "Prevent the immediate capture of the named piece. This goal does not promise long-term safety." : "Find the move that keeps the forced mate.";
+      find("#puzzle-goal").textContent = `${value.setupPending ? "Opponent to move" : `${side(value.solverColor)} to move`} \xB7 ${value.goal.type === "material" ? `Win at least ${value.goal.minimumGain / 100} material points` : value.goalLabel || goalLabel(value.goal)} \xB7 ${value.solverMovesPlayed || 0}/${value.solverMovesTotal || value.goal.moves} moves`;
+      const base = value.status === "solved" ? "Puzzle solved. Nicely found." : value.status === "revealed" ? "Solution revealed. Retry to solve it yourself." : value.setupPending ? "Watch the opponent\u2019s move, then find your response." : value.goal.type === "material" ? "Find the line that wins material and survives the tactical replies." : value.goal.type === "rescue" ? "Prevent the immediate capture of the named piece. This goal does not promise long-term safety." : "Find the move that keeps the forced mate.";
       const hint = typeof value.hint === "string" && value.hint ? `Hint: ${value.hint}` : "";
       const solution = value.status === "revealed" && Array.isArray(value.solution) ? `Solution: ${value.solution.join(" ")}` : "";
       find("#puzzle-feedback").textContent = navigationError || value.message || value.feedback || [base, hint, solution].filter(Boolean).join(" ");
       const paused = getPracticeState().paused;
       find("#puzzle-hint").disabled = value.status !== "playing" || paused;
-      find("#puzzle-reveal").disabled = value.status === "revealed" || paused;
+      find("#puzzle-reveal").disabled = value.status === "revealed" || value.setupPending || paused;
       find("#puzzle-retry").disabled = Boolean(paused);
       const notes = find("#puzzle-piece-notes");
       notes.replaceChildren();
@@ -68482,6 +68482,20 @@ pieceDrops = false
   // src/puzzle-session.js
   var import_puzzle_tactics_data2 = __toESM(require_puzzle_tactics_data());
   var import_puzzle_finishers = __toESM(require_puzzle_finishers());
+
+  // src/puzzle-setup.js
+  var UCI = /^(?:[a-h][1-8][a-h][1-8][a-z]?|[A-Z]@[a-h][1-8])$/;
+  function validatePuzzleSetup(pack) {
+    for (const puzzle of pack.puzzles) {
+      if (!Object.hasOwn(puzzle, "setupMove")) continue;
+      if (typeof puzzle.setupMove !== "string" || !UCI.test(puzzle.setupMove) || puzzle.initialMoves.at(-1) !== puzzle.setupMove) {
+        throw new Error("Puzzle pack: setup move must be the last source-history move.");
+      }
+    }
+    return pack;
+  }
+
+  // src/puzzle-session.js
   var { validatePuzzlePack, derivePuzzlePieces, createPuzzleGame, playUci, uciOf, validatePlayedLine, goalLabel: goalLabel2 } = import_puzzle_tactics_data2.default;
   var { tryMatingFinisher } = import_puzzle_finishers.default;
   async function puzzleGameFactory(fen, variant) {
@@ -68493,7 +68507,7 @@ pieceDrops = false
     return node2 ? 1 + Math.max(0, ...node2.replies.map((reply) => reply.next ? depth(reply.next) : 0)) : 0;
   }
   async function createPuzzleSession(pack, puzzleId, { createGame = puzzleGameFactory } = {}) {
-    validatePuzzlePack(pack);
+    validatePuzzleSetup(validatePuzzlePack(pack));
     const puzzle = pack.puzzles.find((row) => row.id === puzzleId);
     if (!puzzle) throw new Error("That puzzle is not in this library.");
     const displayLine = validatePlayedLine(puzzle);
@@ -68501,8 +68515,17 @@ pieceDrops = false
     for (const key of ["present", "moved", "involved", "stationary"]) {
       if (JSON.stringify([...derived[key]].sort()) !== JSON.stringify([...puzzle.pieces[key]].sort())) throw new Error("This puzzle has inconsistent piece participation tags.");
     }
-    let game2 = await createPuzzleGame(puzzle, createGame), node2 = puzzle.solution;
-    let status = "playing", solverMovesPlayed = 0, shownHint = "", played = [], playedPlies = 0, disposed = false, revision = 0, retrying = false;
+    function beforeSetup(root) {
+      if (!puzzle.setupMove) return root;
+      const move = root.undo();
+      if (!move || uciOf(move) !== puzzle.setupMove) {
+        root.dispose?.();
+        throw new Error("Puzzle pack: setup move does not match the replayed history.");
+      }
+      return root;
+    }
+    let game2 = beforeSetup(await createPuzzleGame(puzzle, createGame)), node2 = puzzle.solution;
+    let status = puzzle.setupMove ? "intro" : "playing", solverMovesPlayed = 0, shownHint = "", played = [], playedPlies = 0, disposed = false, revision = 0, retrying = false;
     const ensure = () => {
       if (disposed) throw new Error("The puzzle session is closed.");
     };
@@ -68517,6 +68540,7 @@ pieceDrops = false
       solverMovesPlayed,
       solverMovesTotal: puzzle.goal.moves,
       hint: shownHint,
+      setupPending: status === "intro",
       solution: [...played],
       pieces: puzzle.pieces,
       provenance: puzzle.provenance,
@@ -68557,9 +68581,19 @@ pieceDrops = false
         return puzzle;
       },
       state,
+      playSetupMove() {
+        ensure();
+        if (retrying || status !== "intro") throw new Error("The setup move is not pending.");
+        const move = playUci(game2, puzzle.setupMove);
+        if (!move || game2.fen() !== puzzle.fen || game2.turn() !== puzzle.solverColor) {
+          throw new Error("Puzzle pack: setup move does not reach the puzzle position.");
+        }
+        status = "playing";
+        return { move, state: state() };
+      },
       tryMove(request) {
         ensure();
-        if (retrying || status !== "playing" || game2.turn() !== puzzle.solverColor) return { accepted: false, reason: retrying ? "The puzzle is restarting." : "This puzzle is finished.", moves: [], state: state() };
+        if (retrying || status !== "playing" || game2.turn() !== puzzle.solverColor) return { accepted: false, reason: retrying ? "The puzzle is restarting." : status === "intro" ? "Watch the opponent move first." : "This puzzle is finished.", moves: [], state: state() };
         const legal = game2.moves({ verbose: true }).find((row) => typeof request === "string" ? uciOf(row) === request || row.san === request : (request?.drop ? row.drop === request.drop.toLowerCase() : row.from === request?.from) && row.to === request?.to && row.promotion === request?.promotion);
         if (!legal) return { accepted: false, reason: "That move is not legal.", moves: [], state: state() };
         if (uciOf(legal) !== node2.move) {
@@ -68587,7 +68621,7 @@ pieceDrops = false
         const operation = ++revision;
         retrying = true;
         try {
-          const replacement2 = await createPuzzleGame(puzzle, createGame);
+          const replacement2 = beforeSetup(await createPuzzleGame(puzzle, createGame));
           if (disposed || operation !== revision) {
             replacement2.dispose?.();
             throw new Error("The puzzle restart was cancelled.");
@@ -68595,7 +68629,7 @@ pieceDrops = false
           game2.dispose?.();
           game2 = replacement2;
           node2 = puzzle.solution;
-          status = "playing";
+          status = puzzle.setupMove ? "intro" : "playing";
           solverMovesPlayed = 0;
           shownHint = "";
           played = [];
@@ -69058,13 +69092,14 @@ pieceDrops = false
 
   // src/app.js
   var { validatePuzzlePack: validatePuzzlePack2, MAX_PACK_BYTES: MAX_PACK_BYTES2, validatePlayedLine: validatePlayedLine2 } = import_puzzle_tactics_data3.default;
-  var puzzlePack = validatePuzzlePack2(puzzle_examples_default);
+  var puzzlePack = validatePuzzleSetup(validatePuzzlePack2(puzzle_examples_default));
   var puzzleMenu;
   var puzzleSession = null;
   var parkedGame = null;
   var navigationPaused = false;
   var puzzleFeedback = "";
   var puzzleRequest = 0;
+  var puzzleSetupTimer = null;
   var practice = import_puzzle_practice.default.createPuzzlePractice();
   var game = new Chess();
   var board = document.querySelector("#board");
@@ -69654,6 +69689,28 @@ pieceDrops = false
     clearInspection();
     render();
   }
+  function cancelPuzzleSetupPlayback() {
+    clearTimeout(puzzleSetupTimer);
+    puzzleSetupTimer = null;
+    practice.resume("setup-move");
+  }
+  function schedulePuzzleSetupPlayback(session, request) {
+    if (!session.state().setupPending) return;
+    practice.pause("setup-move");
+    puzzleSetupTimer = setTimeout(() => {
+      puzzleSetupTimer = null;
+      if (request !== puzzleRequest || session !== puzzleSession) return;
+      try {
+        session.playSetupMove();
+        practice.resume("setup-move");
+        render();
+      } catch (error) {
+        practice.resume("setup-move");
+        puzzleFeedback = error.message;
+        render();
+      }
+    }, 650);
+  }
   async function startPuzzle(puzzle) {
     if (buildingGame || pending) throw new Error("Finish the current board action before opening a puzzle.");
     const request = ++puzzleRequest;
@@ -69661,6 +69718,12 @@ pieceDrops = false
     let next;
     try {
       next = await createPuzzleSession(puzzlePack, puzzle.id);
+    } catch (error) {
+      if (request === puzzleRequest && puzzleSession?.state().setupPending) {
+        clearTimeout(puzzleSetupTimer);
+        schedulePuzzleSetupPlayback(puzzleSession, request);
+      }
+      throw error;
     } finally {
       practice.resume("loading");
     }
@@ -69668,6 +69731,7 @@ pieceDrops = false
       next.dispose();
       return;
     }
+    cancelPuzzleSetupPlayback();
     cancelEngine();
     if (!parkedGame) parkedGame = {
       game,
@@ -69696,16 +69760,19 @@ pieceDrops = false
     handledFlag = null;
     puzzleFeedback = "";
     navigationPaused = false;
+    if (next.state().setupPending) practice.pause("setup-move");
     practice.begin(puzzle);
     practice.resume("menu");
     workspaceTabs.show("game");
     render();
+    schedulePuzzleSetupPlayback(next, request);
     document.querySelector("#board").scrollIntoView({ block: "nearest" });
   }
   function leavePuzzle() {
     if (!puzzleSession || !parkedGame) return;
     practice.end("return-to-game");
     puzzleRequest++;
+    cancelPuzzleSetupPlayback();
     puzzleSession.dispose();
     puzzleSession = null;
     const previous = parkedGame;
@@ -69729,11 +69796,13 @@ pieceDrops = false
   async function retryPuzzle() {
     const current = puzzleSession, request = ++puzzleRequest;
     if (!current) return;
+    cancelPuzzleSetupPlayback();
     practice.event("retry");
     practice.finish("retry");
     try {
       await current.retry();
       if (request !== puzzleRequest || current !== puzzleSession) return;
+      if (current.state().setupPending) practice.pause("setup-move");
       practice.begin(current.puzzle);
       game = current.game;
       selected = null;
@@ -69742,6 +69811,7 @@ pieceDrops = false
       boardAnnotations?.clear();
       puzzleFeedback = "";
       render();
+      schedulePuzzleSetupPlayback(current, request);
     } catch (error) {
       if (current === puzzleSession) {
         puzzleFeedback = error.message;
@@ -69750,6 +69820,7 @@ pieceDrops = false
     }
   }
   function selectPuzzlePack(incoming) {
+    validatePuzzleSetup(incoming);
     for (const puzzle of incoming.puzzles) validatePlayedLine2(puzzle);
     practice.end("pack-changed");
     const paused = navigationPaused;
@@ -69927,8 +69998,9 @@ pieceDrops = false
     const captureGuide = new Set(inspectMode ? pieceGuide?.capture || [] : legal.filter((move) => move.captured).map((move) => move.to));
     const jumpQuiet = new Set((inspectMode ? pieceGuide?.jumpQuiet : pieceGuide?.legalJumpQuiet) || []);
     const jumpCapture = new Set((inspectMode ? pieceGuide?.jumpCapture : pieceGuide?.legalJumpCapture) || []);
-    const history = game.history({ verbose: true }).slice(puzzleSession ? puzzleSession.puzzle.initialMoves.length : 0);
-    const last = history.at(-1);
+    const fullHistory = game.history({ verbose: true });
+    const history = fullHistory.slice(puzzleSession ? puzzleSession.puzzle.initialMoves.length : 0);
+    const last = history.at(-1) || (puzzleSession?.puzzle.setupMove && !puzzleSession.state().setupPending ? fullHistory.at(-1) : null);
     const displayProfile = editingSetup ? setupProfile() : game.profile;
     const displayInfo = (type) => displayProfile ? (0, import_design_options4.pieceInfoForProfile)(displayProfile, type) : (0, import_piece_catalog2.pieceInfo)(type);
     board.classList.toggle("experimental-board", Boolean(displayProfile));
@@ -70023,11 +70095,11 @@ pieceDrops = false
     if (clock.expired) status = timeoutResult().status;
     if (editingSetup) status = "Build your army";
     document.querySelector("#status").textContent = status;
-    if (puzzleSession) document.querySelector("#status").textContent = puzzleSession.state().status === "solved" ? "Puzzle solved" : puzzleSession.state().status === "revealed" ? "Solution revealed" : `${side2(game.turn())} to move \xB7 Puzzle`;
+    if (puzzleSession) document.querySelector("#status").textContent = puzzleSession.state().status === "solved" ? "Puzzle solved" : puzzleSession.state().status === "revealed" ? "Solution revealed" : puzzleSession.state().setupPending ? "Watch the opponent move" : `${side2(game.turn())} to move \xB7 Puzzle`;
     const selectedPiece = guideSquare ? game.get(guideSquare) : null;
     const selectedDesign = selectedPiece ? designFor(selectedPiece.type) : null;
     const description = selectedDesign ? ` ${currentDesignOption(selectedDesign.id)?.description || ""}` : "";
-    document.querySelector("#hint").textContent = editingSetup ? "Click a starting piece to choose an upgrade. Start game when both armies are ready." : selectedPiece ? `${side2(selectedPiece.color)} ${infoFor(selectedPiece.type).name} on ${guideSquare}.${description}` : puzzleSession && puzzleSession.state().status !== "playing" ? "Retry this puzzle or return to the puzzle library." : isFinished() ? "Start a new game or undo a move to keep playing." : !canPlay() ? "Start or resume the clock to continue playing." : choosingGateSource ? eligibleGateSources.size ? `Select a highlighted original piece, then choose a destination and whether to deploy ${infoFor(selectedDrop).name}.` : `No legal development gate is available for ${infoFor(selectedDrop).name} right now. Your guard remains in reserve.` : selectedDrop ? `Drop your ${infoFor(selectedDrop).name} on a highlighted empty square in your half. The drop cannot give check.` : "Select a piece for legal moves. Use Inspect pieces to explore either army\u2019s movement patterns.";
+    document.querySelector("#hint").textContent = editingSetup ? "Click a starting piece to choose an upgrade. Start game when both armies are ready." : selectedPiece ? `${side2(selectedPiece.color)} ${infoFor(selectedPiece.type).name} on ${guideSquare}.${description}` : puzzleSession && puzzleSession.state().setupPending ? "The opponent moves first. Your puzzle starts after that move." : puzzleSession && puzzleSession.state().status !== "playing" ? "Retry this puzzle or return to the puzzle library." : isFinished() ? "Start a new game or undo a move to keep playing." : !canPlay() ? "Start or resume the clock to continue playing." : choosingGateSource ? eligibleGateSources.size ? `Select a highlighted original piece, then choose a destination and whether to deploy ${infoFor(selectedDrop).name}.` : `No legal development gate is available for ${infoFor(selectedDrop).name} right now. Your guard remains in reserve.` : selectedDrop ? `Drop your ${infoFor(selectedDrop).name} on a highlighted empty square in your half. The drop cannot give check.` : "Select a piece for legal moves. Use Inspect pieces to explore either army\u2019s movement patterns.";
     document.querySelector("#piece-guide-status").textContent = inspectMode ? guideError || (guideSquare && !pieceGuide ? "Loading movement pattern\u2026" : guideSquare ? "Movement pattern: dots are moves; red rings are captures. Other pieces, check and pins are ignored. Hops still need a hurdle. No moves are played in Inspect." : "Inspect mode: select any piece to see its movement pattern without blockers.") : guideSquare && inspectedSquare ? "Select a piece belonging to the side to move, or turn on Inspect pieces to explore this piece." : "Only legal moves are shown: gray dots for moves and gray rings for captures.";
     document.querySelector("#inspect-mode").setAttribute("aria-pressed", String(inspectMode));
     document.querySelector("#drawing-mode").disabled = editingSetup;

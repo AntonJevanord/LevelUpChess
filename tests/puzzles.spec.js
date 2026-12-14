@@ -1,9 +1,10 @@
 const { test, expect } = require('@playwright/test');
 const { pathToFileURL } = require('node:url');
 const path = require('node:path');
+const { Chess } = require('chess.js');
 const examples = require('../src/puzzle-examples.json');
 const materialExample = require('../tests-unit/fixtures/material-puzzle-pack.json');
-const { pieceLabel } = require('../src/puzzle-data');
+const { pieceLabel, derivePuzzlePieces } = require('../src/puzzle-data');
 const { inPanel } = require('./ui-panels');
 const url = process.env.TEST_FILE_URL ? pathToFileURL(path.resolve(__dirname, '../index.html')).href : process.env.TEST_BASE_URL || 'http://127.0.0.1:4173';
 const square = (page, name) => page.locator(`[data-square="${name}"]`);
@@ -84,6 +85,40 @@ test('a puzzle supports hints, legal wrong answers, solve, retry and return to t
   await expect(page.locator('#puzzle-toolbar')).not.toBeVisible();
   await expect(square(page, 'e4')).toHaveAttribute('aria-label', 'e4 White pawn');
   await expect(page.locator('#status')).toHaveText('Black to move');
+});
+
+test('an imported puzzle shows the opponent setup move before play and on retry', async ({ page }) => {
+  const initialFen = '7k/3p4/5KQ1/4P3/8/8/8/8 b - - 0 1';
+  const root = new Chess(initialFen); root.move({ from: 'd7', to: 'd5' });
+  const puzzle = { ...structuredClone(examples.puzzles[0]), id: 'opponent-setup-browser',
+    initialFen, initialMoves: ['d7d5'], setupMove: 'd7d5', fen: root.fen() };
+  puzzle.pieces = await derivePuzzlePieces(puzzle, { createGame: async fen => new Chess(fen) });
+  const pack = { schemaVersion: 1, format: 'levelup-puzzle-pack', profiles: {}, puzzles: [puzzle] };
+  await page.clock.pauseAt(new Date('2026-12-14T00:00:00Z'));
+  await openLibrary(page);
+  await importPack(page, pack);
+  const malformed = structuredClone(pack); malformed.puzzles[0].setupMove = 'd7d6';
+  await page.locator('#puzzle-pack-file').setInputFiles({ name: 'bad-setup.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(malformed)) });
+  await expect(page.locator('#puzzle-import-status')).toContainText('Could not load');
+  await expect(page.locator('.puzzle-card[data-puzzle-id="opponent-setup-browser"]')).toHaveCount(1);
+  await page.locator('.puzzle-card button').click();
+  await expect(page.locator('#puzzle-toolbar')).toHaveAttribute('data-status', 'intro');
+  await expect(page.locator('#status')).toHaveText('Watch the opponent move');
+  await expect(page.locator('#puzzle-hint')).toBeDisabled();
+  await expect(page.locator('#puzzle-reveal')).toBeDisabled();
+  await expect(square(page, 'd7')).toHaveAttribute('aria-label', 'd7 Black pawn');
+  await expect(square(page, 'd5')).toHaveAttribute('aria-label', 'd5 empty');
+  await page.clock.runFor(700);
+  await expect(page.locator('#puzzle-toolbar')).toHaveAttribute('data-status', 'playing');
+  await expect(square(page, 'd5')).toHaveAttribute('aria-label', 'd5 Black pawn');
+  await expect(square(page, 'd5')).toHaveClass(/last-move/);
+  await page.locator('#puzzle-retry').click();
+  await expect(page.locator('#puzzle-toolbar')).toHaveAttribute('data-status', 'intro');
+  await expect(square(page, 'd7')).toHaveAttribute('aria-label', 'd7 Black pawn');
+  await page.clock.runFor(700);
+  await expect(page.locator('#puzzle-toolbar')).toHaveAttribute('data-status', 'playing');
+  await square(page, 'g6').click(); await square(page, 'g7').click();
+  await expect(page.locator('#puzzle-toolbar')).toHaveAttribute('data-status', 'solved');
 });
 
 test('a malformed pack import is contained and cannot replace the game or puzzle library', async ({ page }) => {
