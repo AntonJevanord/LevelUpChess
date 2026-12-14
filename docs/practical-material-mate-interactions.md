@@ -27,6 +27,14 @@ screening them. `37WF7` and `NRp9g` remain unverified within three solver moves
 using their complete saved receipts. A fresh engine run is needed to decide
 whether any of the mixed-score positions passes the material audit.
 
+The returned [300-position v4 run](../experiments/puzzles/results/practical-material-v4-001.review.md)
+has now answered that question: `8wfch` and `Q1VGC` are engine-supported,
+`Vb695` is capture-supported, and `Poc3m` remains engine-supported. The newer
+audit also recovers `2izAk`. `37WF7` and `NRp9g` remain unverified. The new
+mate-in-one horizon scan causes one former support, `brNEy`, to reach the
+3,000-visit cap; a later version should shorten that scan without rewriting
+the completed v4 run.
+
 Run the focused pilot on Windows after pulling `version_20`:
 
 ```powershell
@@ -42,7 +50,8 @@ npm.cmd run puzzles:screen:v4 -- --input puzzle-results/lichess-600/lichess-600.
 
 An `engine-supported` result means the sampled first move has a clear engine
 preference and its stated material gain survives a bounded tactical audit.
-It is not an all-defense proof or a playable puzzle. The two delayed-gain
-cases should stay unverified under the three-move material goal unless a
-separate goal or longer bound is explicitly tested. V3 results resume only
+It is not an all-defense proof or a playable puzzle. `37WF7` is retired from
+the three-move material shortlist because its source defense `...Kd8` loses
+more quickly than the engine-selected `...Ke7`. `NRp9g` can be considered
+under a separate longer material or advantage goal. V3 results resume only
 with `puzzles:screen:v3`.

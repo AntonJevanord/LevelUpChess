@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "format": "levelup-practical-material-v4-uploads-001",
+  "sources": [
+    {
+      "role": "report.json",
+      "file": "practical-material-v4-001.report.json.gz",
+      "compression": "gzip",
+      "rawBytes": 6195,
+      "rawSha256": "b7128e39b01441589dfacdac5f3e7b0ff0403cbfee50d35f74bef312a7c454fb",
+      "archiveBytes": 1577,
+      "archiveSha256": "172780ff2d9cf9e3fd4e3b04503cc334704917385f00d241a38bd3857f62443e"
+    },
+    {
+      "role": "results.jsonl",
+      "file": "practical-material-v4-001.results.jsonl.gz",
+      "compression": "gzip",
+      "rawBytes": 5545949,
+      "rawSha256": "d2367eecc907861ce089cf935af01cde2fb4d617bab5a3b960011a10d669b054",
+      "archiveBytes": 492007,
+      "archiveSha256": "f17899752b4b1d400909e288a12b49225421bb9ee832e06c01ebb9d5498cfaf9"
+    }
+  ]
+}

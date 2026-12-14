@@ -1,0 +1,78 @@
+{
+  "format": "levelup-practical-material-v4-review-001",
+  "sourceManifest": "practical-material-v4-001.sources.json",
+  "validation": {
+    "journalRows": 300,
+    "journalHashesValid": true,
+    "reportReaggregated": true,
+    "sourcesSemanticallyMatchArchived600": true,
+    "selectedLinesAndPvsLegal": true,
+    "nativeReceiptsReparsed": 381,
+    "selectedPvPliesReplayed": 10277,
+    "uploadedOwnerAndInputs": false,
+    "scope": "Uploaded report and journal are internally consistent and match the archived Lichess source. The run owner and copied input were not supplied, so full engine-binary and code bindings cannot be independently reconstructed. No new engine search or full decision replay."
+  },
+  "outcomes": {
+    "positions": 300,
+    "supported": 278,
+    "counts": {
+      "engine-supported": 158,
+      "capture-supported": 120,
+      "rejected": 19,
+      "unverified": 3
+    },
+    "reasons": {
+      "engine-gap-and-bounded-tactical-audit": 156,
+      "engine-order-and-bounded-tactical-audit": 2,
+      "single-adequate-immediate-capture": 120,
+      "no-clear-engine-move": 19,
+      "material-target-not-stably-met-within-bound": 2,
+      "material-settling-unresolved": 1
+    },
+    "supportedBySourceLength": {
+      "oneSolverMove": 99,
+      "twoSolverMoves": 94,
+      "threeSolverMoves": 85
+    },
+    "engineSearches": 381,
+    "recordedElapsedMs": 262117,
+    "supportedRootMatchesSource": 278,
+    "captureVisitCaps": [
+      "brNEy"
+    ]
+  },
+  "comparisonWithV3": {
+    "priorSupported": 274,
+    "retained": 273,
+    "gained": [
+      "8wfch",
+      "Poc3m",
+      "2izAk",
+      "Q1VGC",
+      "Vb695"
+    ],
+    "lost": [
+      "brNEy"
+    ],
+    "unchangedWithheld": 21
+  },
+  "notable": {
+    "8wfch": "Engine-supported; 600-centipawn gain; selected line matches the source.",
+    "Q1VGC": "Engine-supported; bounded 500-centipawn gain; stops before the source's later recapture.",
+    "Vb695": "Capture-supported; bounded 400-centipawn gain; stops before the source's later recapture.",
+    "Poc3m": "Engine-supported; exact mate-in-one horizon check refutes the apparent recapture.",
+    "2izAk": "Engine-supported; exact mate-in-one horizon check permits the 200-centipawn target.",
+    "37WF7": "Still unverified; the engine selects ...Ke7, which delays the gain past the three-solver-move bound. The source's ...Kd8 is not its selected best defense.",
+    "NRp9g": "Still unverified; the stronger ...Kh7 line delays material realization beyond the bound.",
+    "brNEy": "Previously supported, now unverified when the added mate-in-one horizon scan reaches the 3000-visit capture cap."
+  },
+  "brNEySensitivityReplay": {
+    "source": "Saved native receipts from the uploaded v4 row",
+    "uploadedResult": false,
+    "changedSetting": "captureNodeLimit: 3000 to 5000",
+    "otherSettingsUnchanged": true,
+    "status": "engine-supported",
+    "boundedGainCp": 200,
+    "captureVisits": 3493
+  }
+}
