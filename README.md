@@ -22,6 +22,8 @@ Right-click for a circle or right-drag for an arrow; repeat to remove a mark, or
 
 Puzzles are grouped by source game with labels such as **1a, 1b, 2a**. **Start timed practice** records solving time, attempted moves, hints, retries, reveals and skips. **Export results** downloads a JSON log with exact puzzle IDs and source information. Menus and hidden tabs pause the timer; export before closing the page.
 
+For candidate experiments, [replay one saved Pegasus game](docs/puzzle-candidate-workbench.md) from its starting FEN and move sequence with a small read-only JavaScript example.
+
 At the final mating step, every legal checkmate is accepted, including multiple mate-in-one answers. Earlier moves and canonical hints stay fixed. The [revised screening tests](docs/practical-finishers-and-settling.md) also address material settling after a tactic has finished.
 
 The setup budget is 1–9 points per side. Choose **Level 1/2/3 roster · expanded** for 12, 15 and 13 designs, including five new alternatives with the colors of their original counterparts. The original **current** rosters and every earlier library retain their rules. The [version-19 guide](docs/version19.md) gives the roster, Windows branch-switch instructions and panel commands. Historical family workshops remain selectable for earlier mixed-tier setups.
