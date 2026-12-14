@@ -87,15 +87,18 @@ class MultiPVEngine extends UciEngine {
     return metadata;
   }
 
-  async searchMultiPV({ fen, moves = [], nodes = 80000, multipv = 3, legalMoveCount, signal } = {}) {
+  async searchMultiPV({ fen, moves = [], nodes = 80000, depth = null, multipv = 3, legalMoveCount, signal } = {}) {
     if (typeof fen !== 'string' || !fen || /[\r\n\0]/.test(fen) || fen.length > 65536) throw new Error('Invalid probe FEN.');
     if (!Array.isArray(moves) || moves.length > 10000 || moves.some(move => !MOVE.test(move))) throw new Error('Invalid probe history.');
     positive(nodes, 'node budget'); positive(multipv, 'MultiPV count'); positive(legalMoveCount, 'legal move count');
+    if (depth !== null) positive(depth, 'search depth');
     return this._run(signal, async () => {
       this._requireReady();
       await this._exchange([this._spin('MultiPV', multipv), 'isready'], (line, done) => { if (line === 'readyok') done(); });
       const rawLines = [], started = Date.now();
-      return this._exchange([`position fen ${fen}${moves.length ? ` moves ${moves.join(' ')}` : ''}`, `go nodes ${nodes}`], (line, done) => {
+      const go = `go nodes ${nodes}${depth === null ? '' : ` depth ${depth}`}`;
+
+      return this._exchange([`position fen ${fen}${moves.length ? ` moves ${moves.join(' ')}` : ''}`, go], (line, done) => {
         if (line.startsWith('info ')) { parseMultiPVInfo(line); rawLines.push(line); }
         if (!line.startsWith('bestmove ')) return;
         const bestmove = line.split(/\s+/)[1];

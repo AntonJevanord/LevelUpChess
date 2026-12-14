@@ -29,6 +29,7 @@ function readArgs(argv) {
     mode: 'all',
     multipv: 32,
     nodes: 500000,
+    depth: 7,
     maxMate: 3,
     games: Infinity,
     skipOpening: true
@@ -54,6 +55,7 @@ function readArgs(argv) {
       '--mode': 'mode',
       '--multipv': 'multipv',
       '--nodes': 'nodes',
+      '--depth': 'depth',
       '--max-mate': 'maxMate',
       '--games': 'games'
     }[flag];
@@ -64,7 +66,7 @@ function readArgs(argv) {
 
     const value = argv[++i];
 
-    opt[key] = ['multipv', 'nodes', 'maxMate', 'games']
+    opt[key] = ['multipv', 'nodes', 'depth', 'maxMate', 'games']
       .includes(key) ? Number(value) : value;
   }
 
@@ -245,6 +247,7 @@ async function scanGame(game, {
           fen,
           moves: [],
           nodes: options.nodes,
+          depth: options.depth,
           multipv: count,
           legalMoveCount: legal.length
         });
